@@ -123,7 +123,7 @@ input.in{direction:ltr;text-align:left}
 .scn small{display:flex;align-items:center;gap:6px;font-size:11.5px;font-weight:600;margin-bottom:2px}
 .sc1{background:rgba(45,212,160,.08);border:1px solid rgba(45,212,160,.2)}.sc1 small{color:var(--up)}
 .sc2{background:rgba(240,80,110,.08);border:1px solid rgba(240,80,110,.2)}.sc2 small{color:var(--dn)}
-.unlock{display:flex;align-items:center;justify-content:center;gap:8px;height:48px;border-radius:14px;background:var(--acc);color:#fff;font-weight:600;margin-top:14px}
+.cnd{position:relative;height:300px;margin:14px -4px 4px;border-radius:16px;background:linear-gradient(180deg,rgba(255,255,255,.02),rgba(255,255,255,0));border:1px solid var(--ln);overflow:hidden;direction:ltr}.cndc{position:absolute;inset:6px 0 0 4px}.cndfb{position:absolute;inset:0;display:grid;place-items:center;color:var(--mut);font-size:12.5px;direction:rtl}.cnd.lk .cndc{filter:blur(3px);opacity:.6}.cnd .shotlk{direction:rtl}.unlock{display:flex;align-items:center;justify-content:center;gap:8px;height:48px;border-radius:14px;background:var(--acc);color:#fff;font-weight:600;margin-top:14px}
 .view.enter>*{animation:rise .5s cubic-bezier(.2,.8,.2,1) both}
 .view.enter>*:nth-child(2){animation-delay:40ms}.view.enter>*:nth-child(3){animation-delay:80ms}.view.enter>*:nth-child(4){animation-delay:120ms}.view.enter>*:nth-child(5){animation-delay:160ms}.view.enter>*:nth-child(6){animation-delay:200ms}.view.enter>*:nth-child(7){animation-delay:240ms}.view.enter>*:nth-child(n+8){animation-delay:280ms}
 @keyframes rise{from{opacity:0;transform:translateY(12px)}}
@@ -249,6 +249,25 @@ function ladder(a){const L=a.levels||[];if(!L.length)return '';const P=+a.price|
  let path='';const pp=(a.path||[]).map(Number);if(pp.length>1){const xs=pp.map((_,i)=>33+i*(33/(pp.length-1)));const d=pp.map((v,i)=>(i?'L':'M')+xs[i]+' '+Y(v)).join(' ');const last=pp.length-1,up=pp[last]>pp[last-1];
   path=`<svg class="lpath" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="${d}" fill="none" stroke="#B9A6FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg><span class="lhead" style="left:${xs[last]}%;top:${Y(pp[last])}%">${ic(up?'up':'down',14,2.6,'#fff')}</span>`}
  return `<div class="lad" role="img" aria-label="نەخشەی ئاستەکان">${rows}${path}${P?`<div class="lnow" style="top:${Y(P)}%"><span class="ltr">${fmt(P)}</span><small>ئێستا</small></div>`:''}</div>`}
+const CSYM={XAUUSD:'PAXGUSDT'},KC={};let LWP=null;
+function lwLoad(){if(window.LightweightCharts)return Promise.resolve();return LWP||(LWP=new Promise((ok,no)=>{const s=document.createElement('script');s.src='lw.js';s.onload=ok;s.onerror=()=>{LWP=null;no()};document.head.appendChild(s)}))}
+async function kl(sym){if(KC[sym])return KC[sym];const q=`/api/v3/klines?symbol=${CSYM[sym]}&interval=1d&limit=200`;
+ for(const h of ['https://data-api.binance.vision','https://api.binance.com']){try{const r=await fetch(h+q);if(!r.ok)continue;const j=await r.json();if(!Array.isArray(j)||!j.length)continue;
+  return KC[sym]=j.map(k=>({time:Math.floor(k[0]/1e3),open:+k[1],high:+k[2],low:+k[3],close:+k[4]}))}catch(e){}}throw new Error('no data')}
+function mountCandles(){document.querySelectorAll('.cnd').forEach(async el=>{const all=[D.latestFull,...D.analyses].filter(Boolean),a=all.find(x=>x.id===el.dataset.cid)||{sym:el.dataset.sym},lock=el.classList.contains('lk');
+ try{await lwLoad();const data=await kl(el.dataset.sym);if(!el.isConnected)return;el.querySelector('.cndfb')?.remove();
+  const box=document.createElement('div');box.className='cndc';el.prepend(box);
+  const L=lock?[]:(a.levels||[]),ps=L.map(x=>+x.p);
+  const c=LightweightCharts.createChart(box,{autoSize:true,layout:{background:{type:'solid',color:'transparent'},textColor:'#8D96BC',fontFamily:'Inter,sans-serif',fontSize:11},
+   grid:{vertLines:{visible:false},horzLines:{color:'rgba(255,255,255,.045)'}},rightPriceScale:{borderVisible:false,scaleMargins:{top:.1,bottom:.08}},
+   timeScale:{borderVisible:false,rightOffset:4,barSpacing:5},crosshair:{mode:0,vertLine:{color:'rgba(255,255,255,.2)',labelBackgroundColor:'#141B3B'},horzLine:{color:'rgba(255,255,255,.2)',labelBackgroundColor:'#141B3B'}},
+   handleScroll:{mouseWheel:false,pressedMouseMove:true,horzTouchDrag:true,vertTouchDrag:false},handleScale:{mouseWheel:false,pinch:true,axisPressedMouseMove:false}});
+  const s=c.addCandlestickSeries({upColor:'#2DD4A0',downColor:'#F0506E',borderVisible:false,wickUpColor:'#2DD4A0',wickDownColor:'#F0506E',priceFormat:{type:'price',precision:2,minMove:.01},
+   autoscaleInfoProvider:o=>{const r=o();if(!r||!ps.length)return r;return {priceRange:{minValue:Math.min(r.priceRange.minValue,...ps),maxValue:Math.max(r.priceRange.maxValue,...ps)}}}});
+  s.setData(data);
+  L.forEach(x=>s.createPriceLine({price:+x.p,color:x.t==='r'?'#F0506E':'#2DD4A0',lineWidth:1,lineStyle:2,axisLabelVisible:true,title:''}));
+  c.timeScale().setVisibleLogicalRange({from:data.length-120,to:data.length+3});
+ }catch(e){const fb=el.querySelector('.cndfb');if(lock){if(fb)fb.textContent='';return}el.outerHTML=ladder(a)}})}
 function anaCard(a,lock,full){const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome],rich=a.img||(a.levels&&a.levels.length);
  const head=`<div class="row1">${coinH(a.sym)}<div style="flex:1"><b style="font-size:15.5px">${NAME[a.sym]||esc(a.sym)}</b>${a.tf?` <span class="tfc ltr">${esc(a.tf)}</span>`:''}<div class="mut" style="font-size:11.5px">${esc(fDate(a.created_at))}</div></div><span class="pill ${b[1]}">${ic(b[2],14,2.4)}${b[0]}</span></div>`;
  if(!rich)return `<div class="panel ana">${head}
@@ -256,9 +275,9 @@ function anaCard(a,lock,full){const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome],
  ${lock?`<a class="unlock shine" href="#pro">${ic('lock',18,2)}شیکارییەکە بخوێنەوە</a>`:`<p class="${full?'':'clamp'}">${esc(a.body)}</p>`}
  ${!lock&&o?`<div style="margin-top:10px"><span class="badge ${o[1]}">${o[0]}</span></div>`:''}</div>`;
  return `<div class="panel ana anx">${head}
- ${a.img?`<a class="shot ${lock?'lk':''}" ${lock?'href="#pro"':`href="${esc(a.img)}" target="_blank" rel="noopener"`}><img src="${esc(a.img)}" alt="چارتی شیکاری ${NAME[a.sym]||''}" loading="lazy">${lock?`<span class="shotlk">${ic('lock',22,2)}<b>شیکاری تەواو بۆ پڕۆیە</b></span>`:`<span class="zoom">${ic('chart',14,2)}گەورەکردن</span>`}</a>`:''}
+ ${CSYM[a.sym]?`<div class="cnd${lock?' lk':''}" data-cid="${esc(a.id||'')}" data-sym="${esc(a.sym)}"><div class="cndfb">چارت بار ئەبێت...</div>${lock?`<a class="shotlk" href="#pro">${ic('lock',22,2)}<b>ئاستەکان بۆ پڕۆیە</b></a>`:''}</div>`:''}
  ${lock?`<a class="unlock shine" href="#pro">${ic('lock',18,2)}پڕۆ بکەرەوە بۆ خوێندنەوەی</a>`:`
- ${ladder(a)}
+ ${CSYM[a.sym]?'':ladder(a)}
  ${a.body?`<p class="${full?'':'clamp'}">${esc(a.body)}</p>`:''}
  ${a.main||a.invalid?`<div class="scn">${a.main?`<div class="sc1"><small>${ic('check',14,2.4)}سیناریۆی سەرەکی</small><span>${esc(a.main)}</span></div>`:''}${a.invalid?`<div class="sc2"><small>${ic('x',14,2.4)}کەی هەڵدەوەشێتەوە</small><span>${esc(a.invalid)}</span></div>`:''}</div>`:''}
  ${o?`<div style="margin-top:12px"><span class="badge ${o[1]}">${o[0]}</span>${a.outcome_note?` <span class="mut" style="font-size:12px">${esc(a.outcome_note)}</span>`:''}</div>`:''}`}</div>`}
@@ -344,7 +363,7 @@ function render(){let h=location.hash.slice(1);if(!VIEWS[h])h='home';
  const vw=$('vw');vw.classList.remove('enter');vw.innerHTML=VIEWS[h]();void vw.offsetWidth;vw.classList.add('enter');
  document.querySelectorAll('.tab a').forEach(a=>{if(a.dataset.t===h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  const g=$('greet');if(g){const hr=+iq(Date.now()).hour;g.textContent=hr<12?'بەیانیت باش':hr<18?'ڕۆژت باش':'ئێوارەت باش'}
- if(h==='home')mountQuotes();if(h==='news')mountWorld();if(h==='chart')mountChart();
+ if(h==='home')mountQuotes();if(h==='news')mountWorld();if(h==='chart')mountChart();if(h==='analysis')mountCandles();
  bind(h);tick()}
 function bind(h){
  document.querySelectorAll('[data-wf]').forEach(b=>b.onclick=()=>{WF=b.dataset.wf;render()});
