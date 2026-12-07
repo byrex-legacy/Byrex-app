@@ -95,6 +95,34 @@ input.in{direction:ltr;text-align:left}
 .note{display:flex;gap:10px;align-items:flex-start;background:rgba(245,184,74,.07);border:1px solid rgba(245,184,74,.18);border-radius:14px;padding:12px;font-size:12.5px;line-height:1.85;margin-bottom:4px}
 .stp2{display:flex;gap:12px;align-items:flex-start}.stp2 .n{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;background:rgba(124,92,255,.16);color:var(--acc2);font:700 13px Inter;flex:none;margin-top:2px}.stp2 b{display:block;font-size:14px}.stp2 small{display:block;font-size:12px;color:var(--mut);line-height:1.7}
 .wn{display:flex;gap:12px;padding:14px;border-bottom:1px solid var(--ln)}.nl>.wn:last-child{border-bottom:0}.wt{width:76px;height:76px;border-radius:16px;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}.wt small{font-size:10px;color:rgba(255,255,255,.9);font-weight:600;max-width:70px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.wb{flex:1}.wc2{font-size:11.5px;font-weight:600}.wb b{display:block;font-size:14.5px;line-height:1.7;margin-top:2px}.wb p{margin:4px 0 4px;font-size:13px;line-height:1.85;color:#C5CBE6}.wb small{font-size:11.5px}
+.tfc{display:inline-flex;align-items:center;height:20px;padding:0 7px;border-radius:6px;background:rgba(255,255,255,.08);font:600 11px Inter;color:var(--mut);vertical-align:2px}
+.anx{padding:16px;position:relative;overflow:hidden}
+.anx::before{content:"";position:absolute;inset:-40% -20% auto;height:220px;background:radial-gradient(50% 60% at 50% 50%,rgba(124,92,255,.18),transparent 70%);pointer-events:none}
+.shot{display:block;position:relative;margin:14px -4px 0;border-radius:16px;overflow:hidden;border:1px solid var(--ln);background:#fff;box-shadow:0 18px 40px -22px rgba(0,0,0,.9)}
+.shot img{display:block;width:100%;height:auto;max-height:260px;object-fit:cover;object-position:right center;transition:transform .5s ease}
+.shot:active img{transform:scale(1.02)}
+.shot.lk img{filter:blur(14px) saturate(.7);transform:scale(1.08)}
+.shotlk{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:rgba(6,10,26,.55);color:#fff;font-size:14px}
+.zoom{position:absolute;bottom:8px;left:8px;display:inline-flex;align-items:center;gap:5px;height:28px;padding:0 10px;border-radius:9px;background:rgba(6,10,26,.75);color:#fff;font-size:11.5px;backdrop-filter:blur(6px)}
+.lad{position:relative;height:270px;margin:16px 0 4px;border-radius:16px;background:linear-gradient(180deg,rgba(240,80,110,.06),rgba(255,255,255,.015) 50%,rgba(45,212,160,.06));border:1px solid var(--ln);overflow:hidden}
+.lrow{position:absolute;left:0;right:0;height:0;direction:ltr;animation:fadeIn .5s both}.lrow i{position:absolute;left:0;right:0;top:0;border-top:1px dashed;opacity:.55}
+
+.lp{position:absolute;left:10px;bottom:3px;font:700 12px Inter}
+.ll{position:absolute;right:10px;bottom:3px;direction:rtl;unicode-bidi:isolate;font-size:11px;line-height:1.4;color:var(--mut);white-space:nowrap;max-width:34%;overflow:hidden;text-overflow:ellipsis}
+.lnow{position:absolute;left:10px;transform:translateY(-50%);display:flex;align-items:center;gap:6px;z-index:2}
+.lnow span{font:700 12.5px Inter;background:#fff;color:#0B1030;border-radius:8px;padding:3px 8px;box-shadow:0 0 0 4px rgba(255,255,255,.12),0 0 18px rgba(255,255,255,.45);animation:pulse 2s ease-in-out infinite}
+.lnow small{font-size:10.5px;color:var(--ink)}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(255,255,255,.04),0 0 26px rgba(255,255,255,.3)}}
+@keyframes fadeIn{from{opacity:0;transform:translateX(12px)}}
+.lpath{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.lpath{clip-path:inset(0 100% 0 0);animation:draw 1.6s .7s cubic-bezier(.2,.8,.2,1) forwards}.lpath path{filter:drop-shadow(0 0 6px rgba(167,139,250,.8))}
+@keyframes draw{to{clip-path:inset(0 0 0 0)}}
+.lhead{position:absolute;transform:translate(-50%,-50%);width:24px;height:24px;border-radius:50%;background:var(--acc);display:grid;place-items:center;z-index:2;box-shadow:0 0 16px rgba(124,92,255,.9);animation:fadeIn .4s 2.1s both}
+.scn{display:grid;gap:8px;margin-top:12px}
+.scn>div{border-radius:14px;padding:10px 12px;font-size:13px;line-height:1.85}
+.scn small{display:flex;align-items:center;gap:6px;font-size:11.5px;font-weight:600;margin-bottom:2px}
+.sc1{background:rgba(45,212,160,.08);border:1px solid rgba(45,212,160,.2)}.sc1 small{color:var(--up)}
+.sc2{background:rgba(240,80,110,.08);border:1px solid rgba(240,80,110,.2)}.sc2 small{color:var(--dn)}
 .unlock{display:flex;align-items:center;justify-content:center;gap:8px;height:48px;border-radius:14px;background:var(--acc);color:#fff;font-weight:600;margin-top:14px}
 .view.enter>*{animation:rise .5s cubic-bezier(.2,.8,.2,1) both}
 .view.enter>*:nth-child(2){animation-delay:40ms}.view.enter>*:nth-child(3){animation-delay:80ms}.view.enter>*:nth-child(4){animation-delay:120ms}.view.enter>*:nth-child(5){animation-delay:160ms}.view.enter>*:nth-child(6){animation-delay:200ms}.view.enter>*:nth-child(7){animation-delay:240ms}.view.enter>*:nth-child(n+8){animation-delay:280ms}
@@ -215,11 +243,25 @@ function mountChart(){const el=$('tvc');if(!el)return;if(PREVIEW){el.innerHTML='
 /* ---------- components ---------- */
 function topBar(title){return `<div class="bar">${title?`<b style="font-size:20px;font-weight:700;flex:1">${title}</b>`:`<img class="logo" src="logo.png" alt="BYREX"><div style="flex:1"><span class="greet" id="greet"></span><b class="brand ltr">${APP}</b></div>`}${ADMIN?`<a class="ib" href="#admin" aria-label="بەڕێوەبردن">${ic('gear',19,1.8)}</a>`:''}${!title&&!PRO()?`<a class="ib" href="#pro" aria-label="پڕۆ">${ic('star',19,1.8)}</a>`:''}<a class="ib" href="https://t.me/byrexsupport" aria-label="پشتگیری">${ic('tg',19,1.8)}</a></div>`}
 function lightCard(){const l=light();return `<div class="panel light" id="light"><span class="lamp ${l[0]}"></span><div><b>${l[1]}</b><small>${l[2]}</small></div></div>`}
-function anaCard(a,lock){const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome];
- return `<div class="panel ana"><div class="row1">${coinH(a.sym)}<div style="flex:1"><b style="font-size:15px">${NAME[a.sym]||esc(a.sym)}</b><div class="mut" style="font-size:11.5px">${esc(fDate(a.created_at))}</div></div><span class="pill ${b[1]}">${ic(b[2],14,2.4)}${b[0]}</span></div>
+function ladder(a){const L=a.levels||[];if(!L.length)return '';const P=+a.price||null,ps=[...L.map(x=>+x.p),...(P?[P]:[]),...((a.path||[]).map(Number))],mx=Math.max(...ps),mn=Math.min(...ps),pad=(mx-mn)*.12||10;
+ const Y=v=>((mx+pad-v)/((mx-mn)+pad*2)*100),fmt=v=>Number(v).toLocaleString('en-US',{maximumFractionDigits:2});
+ const rows=L.map((x,i)=>{const r=x.t==='r',c=r?'var(--dn)':'var(--up)';return `<div class="lrow" style="top:${Y(x.p)}%;animation-delay:${300+i*90}ms"><span class="lp ltr" style="color:${c}">${fmt(x.p)}</span><i style="border-color:${c}"></i><span class="ll">${esc(x.l||'')}</span></div>`}).join('');
+ let path='';const pp=(a.path||[]).map(Number);if(pp.length>1){const xs=pp.map((_,i)=>33+i*(33/(pp.length-1)));const d=pp.map((v,i)=>(i?'L':'M')+xs[i]+' '+Y(v)).join(' ');const last=pp.length-1,up=pp[last]>pp[last-1];
+  path=`<svg class="lpath" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="${d}" fill="none" stroke="#B9A6FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg><span class="lhead" style="left:${xs[last]}%;top:${Y(pp[last])}%">${ic(up?'up':'down',14,2.6,'#fff')}</span>`}
+ return `<div class="lad" role="img" aria-label="نەخشەی ئاستەکان">${rows}${path}${P?`<div class="lnow" style="top:${Y(P)}%"><span class="ltr">${fmt(P)}</span><small>ئێستا</small></div>`:''}</div>`}
+function anaCard(a,lock,full){const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome],rich=a.img||(a.levels&&a.levels.length);
+ const head=`<div class="row1">${coinH(a.sym)}<div style="flex:1"><b style="font-size:15.5px">${NAME[a.sym]||esc(a.sym)}</b>${a.tf?` <span class="tfc ltr">${esc(a.tf)}</span>`:''}<div class="mut" style="font-size:11.5px">${esc(fDate(a.created_at))}</div></div><span class="pill ${b[1]}">${ic(b[2],14,2.4)}${b[0]}</span></div>`;
+ if(!rich)return `<div class="panel ana">${head}
  ${lock?'':(a.res||a.sup?`<div class="lv2"><div><small>ئاستی بەرز (ڕێزیستەنس)</small><b class="ltr dn">${esc(a.res||'—')}</b></div><div><small>ئاستی نزم (ساپۆرت)</small><b class="ltr up">${esc(a.sup||'—')}</b></div></div>`:'')}
- ${lock?`<div class="lv2"><div><small>ئاستی بەرز (ڕێزیستەنس)</small><b class="ltr dn">•••</b></div><div><small>ئاستی نزم (ساپۆرت)</small><b class="ltr up">•••</b></div></div><a class="unlock shine" href="#pro">${ic('lock',18,2)}شیکارییەکە بخوێنەوە</a>`:`<p>${esc(a.body)}</p>`}
- ${!lock&&o?`<div style="margin-top:10px"><span class="badge ${o[1]}">${o[0]}</span>${a.outcome_note?` <span class="mut" style="font-size:12px">${esc(a.outcome_note)}</span>`:''}</div>`:''}</div>`}
+ ${lock?`<a class="unlock shine" href="#pro">${ic('lock',18,2)}شیکارییەکە بخوێنەوە</a>`:`<p class="${full?'':'clamp'}">${esc(a.body)}</p>`}
+ ${!lock&&o?`<div style="margin-top:10px"><span class="badge ${o[1]}">${o[0]}</span></div>`:''}</div>`;
+ return `<div class="panel ana anx">${head}
+ ${a.img?`<a class="shot ${lock?'lk':''}" ${lock?'href="#pro"':`href="${esc(a.img)}" target="_blank" rel="noopener"`}><img src="${esc(a.img)}" alt="چارتی شیکاری ${NAME[a.sym]||''}" loading="lazy">${lock?`<span class="shotlk">${ic('lock',22,2)}<b>شیکاری تەواو بۆ پڕۆیە</b></span>`:`<span class="zoom">${ic('chart',14,2)}گەورەکردن</span>`}</a>`:''}
+ ${lock?`<a class="unlock shine" href="#pro">${ic('lock',18,2)}پڕۆ بکەرەوە بۆ خوێندنەوەی</a>`:`
+ ${ladder(a)}
+ ${a.body?`<p class="${full?'':'clamp'}">${esc(a.body)}</p>`:''}
+ ${a.main||a.invalid?`<div class="scn">${a.main?`<div class="sc1"><small>${ic('check',14,2.4)}سیناریۆی سەرەکی</small><span>${esc(a.main)}</span></div>`:''}${a.invalid?`<div class="sc2"><small>${ic('x',14,2.4)}کەی هەڵدەوەشێتەوە</small><span>${esc(a.invalid)}</span></div>`:''}</div>`:''}
+ ${o?`<div style="margin-top:12px"><span class="badge ${o[1]}">${o[0]}</span>${a.outcome_note?` <span class="mut" style="font-size:12px">${esc(a.outcome_note)}</span>`:''}</div>`:''}`}</div>`}
 function newsRow(n){const now=Date.now(),past=Date.parse(n.at)<=now,p=predFor(n),pr=p&&PRED[p.pred],rd=reading(n),big=['NFP','CPI','FOMC'].includes(n.kind);
  let predH='';
  if(big&&!past){predH=p?`<div class="pred"><span class="mut" style="font-size:11.5px">پێشبینی من:</span><span class="pill ${pr[1]}">${ic(pr[2],14,2.4)}${pr[0]}</span></div>${p.note?`<div class="rd">${esc(p.note)}</div>`:''}`:(n.pred&&!PRO()?`<div class="pred"><a class="pill pa" href="#pro">${ic('lock',13,2.2)}پێشبینی ئاراستە بۆ پڕۆیە</a></div>`:'')}
