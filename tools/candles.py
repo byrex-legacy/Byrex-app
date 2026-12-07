@@ -7,7 +7,7 @@ os.makedirs(os.path.join(out_dir, "candles"), exist_ok=True)
 now = dt.datetime.now(dt.timezone.utc)
 
 def get(url, binary=False):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=12) as r:
         b = r.read()
         return b if binary else b.decode("utf-8", "replace")
 
@@ -31,16 +31,22 @@ def duka_hours(sym, day, point):
         rows.append((t, o * point, h * point, l * point, c * point, v))
     return rows
 
-def duka_daily(sym, point, days=420):
-    out = []; d = (now - dt.timedelta(days=days)).date()
-    while d <= now.date():
+def duka_daily(sym, point, days=150):
+    from concurrent.futures import ThreadPoolExecutor
+    ds = [(now - dt.timedelta(days=k)).date() for k in range(days, -1, -1)]
+    ds = [d for d in ds if d.weekday() != 5]
+    errs = []
+    def one(d):
         try:
             rows = [r for r in duka_hours(sym, d, point) if r[5] > 0]
             if rows:
-                out.append({"t": d.isoformat(), "o": round(rows[0][1], 2), "h": round(max(r[2] for r in rows), 2), "l": round(min(r[3] for r in rows), 2), "c": round(rows[-1][4], 2)})
-        except Exception:
-            pass
-        d += dt.timedelta(days=1)
+                return {"t": d.isoformat(), "o": round(rows[0][1], 2), "h": round(max(r[2] for r in rows), 2), "l": round(min(r[3] for r in rows), 2), "c": round(rows[-1][4], 2)}
+        except Exception as e:
+            errs.append(str(e)[:80])
+        return None
+    with ThreadPoolExecutor(12) as ex:
+        out = [x for x in ex.map(one, ds) if x]
+    status["duka_errs"] = errs[:5] + [len(errs)]
     return out
 
 status = {"updated": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "tries": {}}
@@ -53,7 +59,7 @@ for sym, ysym, point in (("XAUUSD", "XAUUSD=X", 0.001), ("XAGUSD", "XAGUSD=X", 0
         status["tries"][sym + " yahoo " + ysym] = {"ok": False, "err": str(e)[:200]}
     if sym == "XAUUSD":
         try:
-            c = duka_daily(sym, point, days=200); status["tries"][sym + " dukascopy"] = {"ok": bool(c), "n": len(c), "last": c[-3:] if c else None}
+            c = duka_daily(sym, point); status["tries"][sym + " dukascopy"] = {"ok": bool(c), "n": len(c), "last": c[-3:] if c else None}
             if c: best[sym] = ("dukascopy spot", c)
         except Exception as e:
             status["tries"][sym + " dukascopy"] = {"ok": False, "err": str(e)[:200]}

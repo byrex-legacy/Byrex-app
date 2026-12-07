@@ -4,14 +4,17 @@ on:
     - cron: "23 */2 * * *"
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, bot]
     paths: [".github/workflows/candles.yml", "tools/candles.py"]
 permissions:
   contents: write
-concurrency: candles
+concurrency:
+  group: candles
+  cancel-in-progress: true
 jobs:
   fetch:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - name: Fetch candles
