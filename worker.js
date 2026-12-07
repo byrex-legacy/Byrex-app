@@ -1,0 +1,183 @@
+// BYREX server (Cloudflare Worker).
+// - /api/activate, /api/check: Pro codes, each code works on at most 2 devices.
+// - /api/admin/*: code management for the owner, protected by the ADMIN_PASS secret.
+// Everything else is served from the static files.
+
+const MAX_DEVICES = 2;
+const enc = new TextEncoder();
+
+const json = (data, status = 200) => new Response(JSON.stringify(data), {
+  status,
+  headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' }
+});
+
+// Iraq time (UTC+3, no daylight saving)
+const iqNow = () => new Date(Date.now() + 3 * 3600e3);
+const curMonth = () => { const d = iqNow(); return String(d.getUTCFullYear()).slice(2) + String(d.getUTCMonth() + 1).padStart(2, '0'); };
+const monthEnd = yymm => Date.UTC(2000 + +yymm.slice(0, 2), +yymm.slice(2), 1) - 3 * 3600e3; // first moment of next month, Iraq time
+
+const b64u = buf => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+const unb64u = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+
+async function hmacKey(env) {
+  let secret = await env.KV.get('sys:secret');
+  if (!secret) {
+    secret = b64u(crypto.getRandomValues(new Uint8Array(32)));
+    await env.KV.put('sys:secret', secret);
+  }
+  return crypto.subtle.importKey('raw', enc.encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign', 'verify']);
+}
+
+async function makeToken(env, payload) {
+  const body = b64u(enc.encode(JSON.stringify(payload)));
+  const sig = await crypto.subtle.sign('HMAC', await hmacKey(env), enc.encode(body));
+  return body + '.' + b64u(sig);
+}
+
+async function readToken(env, token) {
+  const [body, sig] = String(token || '').split('.');
+  if (!body || !sig) return null;
+  const ok = await crypto.subtle.verify('HMAC', await hmacKey(env), unb64u(sig), enc.encode(body));
+  if (!ok) return null;
+  try { return JSON.parse(new TextDecoder().decode(unb64u(body))); } catch { return null; }
+}
+
+const normCode = c => String(c || '').trim().toUpperCase().replace(/\s+/g, '');
+const validDev = d => typeof d === 'string' && /^[A-Za-z0-9_-]{16,64}$/.test(d);
+const getRec = async (env, code) => { const r = await env.KV.get('c:' + code); return r ? JSON.parse(r) : null; };
+const putRec = (env, code, rec) => env.KV.put('c:' + code, JSON.stringify(rec));
+
+// How long a token stays valid before the app must check again
+function expiryFor(rec) {
+  const soon = Date.now() + 7 * 864e5;
+  return rec.t === 'month' ? Math.min(monthEnd(rec.m), soon) : soon;
+}
+
+function codeProblem(rec) {
+  if (!rec) return 'not_found';
+  if (rec.off) return 'off';
+  if (rec.t === 'month' && rec.m !== curMonth()) return rec.m < curMonth() ? 'expired' : 'not_yet';
+  return '';
+}
+
+async function activate(env, req) {
+  const { code: raw, dev } = await req.json().catch(() => ({}));
+  const code = normCode(raw);
+  if (!/^BYX-(VIP|\d{4})-[A-Z0-9]{5}$/.test(code) || !validDev(dev)) return json({ ok: false, err: 'not_found' });
+  const rec = await getRec(env, code);
+  const bad = codeProblem(rec);
+  if (bad) return json({ ok: false, err: bad });
+  rec.devs = rec.devs || [];
+  if (!rec.devs.includes(dev)) {
+    if (rec.devs.length >= MAX_DEVICES) return json({ ok: false, err: 'used' });
+    rec.devs.push(dev);
+    rec.first = rec.first || Date.now();
+    await putRec(env, code, rec);
+  }
+  const exp = expiryFor(rec);
+  return json({ ok: true, token: await makeToken(env, { c: code, d: dev, e: exp }), exp, type: rec.t, month: rec.m || null });
+}
+
+async function check(env, req) {
+  const { token, dev } = await req.json().catch(() => ({}));
+  const p = await readToken(env, token);
+  if (!p || p.d !== dev) return json({ ok: false, err: 'bad_token' });
+  const rec = await getRec(env, p.c);
+  const bad = codeProblem(rec);
+  if (bad) return json({ ok: false, err: bad });
+  if (!(rec.devs || []).includes(dev)) return json({ ok: false, err: 'reset' });
+  const exp = expiryFor(rec);
+  return json({ ok: true, token: await makeToken(env, { c: p.c, d: dev, e: exp }), exp, type: rec.t, month: rec.m || null });
+}
+
+// ---------- admin ----------
+const fails = new Map(); // per-isolate brute force brake
+
+function isAdmin(env, req) {
+  const ip = req.headers.get('cf-connecting-ip') || '?';
+  const f = fails.get(ip) || { n: 0, t: 0 };
+  if (f.n >= 8 && Date.now() - f.t < 15 * 60e3) return 'locked';
+  const pass = req.headers.get('x-admin') || '';
+  const ok = env.ADMIN_PASS && env.ADMIN_PASS.length >= 8 && pass === env.ADMIN_PASS;
+  if (!ok) { fails.set(ip, { n: f.n + 1, t: Date.now() }); return 'no'; }
+  fails.delete(ip);
+  return 'yes';
+}
+
+const ALPH = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+const randPart = () => Array.from(crypto.getRandomValues(new Uint8Array(5)), b => ALPH[b % ALPH.length]).join('');
+
+async function admin(env, req, path) {
+  const a = isAdmin(env, req);
+  if (a === 'locked') return json({ ok: false, err: 'locked' }, 429);
+  if (a !== 'yes') return json({ ok: false, err: 'auth' }, 401);
+  const body = req.method === 'POST' ? await req.json().catch(() => ({})) : {};
+
+  if (path === 'login') return json({ ok: true, month: curMonth() });
+
+  if (path === 'codes') {
+    const out = [];
+    let cursor;
+    do {
+      const page = await env.KV.list({ prefix: 'c:', cursor });
+      for (const k of page.keys) {
+        const rec = await getRec(env, k.name.slice(2));
+        if (rec) out.push({ code: k.name.slice(2), ...rec, devs: (rec.devs || []).length });
+      }
+      cursor = page.list_complete ? null : page.cursor;
+    } while (cursor);
+    out.sort((x, y) => (y.created || 0) - (x.created || 0));
+    return json({ ok: true, month: curMonth(), codes: out });
+  }
+
+  if (path === 'create') {
+    const t = body.type === 'month' ? 'month' : 'vip';
+    const m = t === 'month' ? String(body.month || curMonth()) : null;
+    if (t === 'month' && !/^\d{4}$/.test(m)) return json({ ok: false, err: 'month' }, 400);
+    const n = Math.max(1, Math.min(50, +body.count || 1));
+    const made = [];
+    for (let i = 0; i < n; i++) {
+      let code;
+      do { code = `BYX-${t === 'vip' ? 'VIP' : m}-${randPart()}`; } while (await env.KV.get('c:' + code));
+      await putRec(env, code, { t, m, note: String(body.note || '').slice(0, 80), devs: [], off: false, created: Date.now() });
+      made.push(code);
+    }
+    return json({ ok: true, codes: made });
+  }
+
+  const code = normCode(body.code);
+  const rec = await getRec(env, code);
+  if (!rec) return json({ ok: false, err: 'not_found' }, 404);
+
+  if (path === 'update') {
+    if ('off' in body) rec.off = !!body.off;
+    if ('note' in body) rec.note = String(body.note || '').slice(0, 80);
+    if (body.reset) rec.devs = [];
+    await putRec(env, code, rec);
+    return json({ ok: true });
+  }
+  if (path === 'delete') {
+    await env.KV.delete('c:' + code);
+    return json({ ok: true });
+  }
+  return json({ ok: false, err: 'unknown' }, 404);
+}
+
+export default {
+  async fetch(req, env) {
+    const url = new URL(req.url);
+    const p = url.pathname;
+    if (p.startsWith('/api/')) {
+      if (!env.KV) return json({ ok: false, err: 'not_configured' }, 500);
+      try {
+        if (p === '/api/activate' && req.method === 'POST') return await activate(env, req);
+        if (p === '/api/check' && req.method === 'POST') return await check(env, req);
+        if (p.startsWith('/api/admin/')) return await admin(env, req, p.slice(11));
+        return json({ ok: false, err: 'unknown' }, 404);
+      } catch (e) {
+        return json({ ok: false, err: 'server' }, 500);
+      }
+    }
+    return env.ASSETS.fetch(req);
+  }
+};
