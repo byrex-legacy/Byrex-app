@@ -3,7 +3,7 @@
  "short_name": "BYREX",
  "start_url": "./",
  "display": "standalone",
- "background_color": "#050A2E",
+ "background_color": "#01301E",
  "theme_color": "#0E1F86",
  "dir": "rtl",
  "lang": "ckb",

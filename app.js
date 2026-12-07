@@ -24,7 +24,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .up{color:var(--up)}.dn{color:var(--dn)}.mut{color:var(--mut)}
 .panel{background:var(--s1);border:1px solid var(--ln);border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.04)}
 .bar{display:flex;align-items:center;gap:12px;min-height:56px}
-.logo{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(145deg,#8B7BFF,#5B6CFF);color:#fff;font:700 18px Inter;flex:none}
+.logo{width:40px;height:44px;object-fit:contain;flex:none}
 .brand{font:700 17px Inter;letter-spacing:.01em}
 .greet{display:block;font-size:12px;color:var(--mut);line-height:1.3}
 .ib{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.05);border:1px solid var(--ln);flex:none;color:var(--ink)}
@@ -213,7 +213,7 @@ function mountChart(){const el=$('tvc');if(!el)return;if(PREVIEW){el.innerHTML='
  tvWidget(el,'advanced-chart',{autosize:true,symbol:TV[CS],interval:'60',timezone:'Asia/Baghdad',theme:'dark',style:'1',locale:'en',backgroundColor:'rgba(5,10,46,1)',gridColor:'rgba(255,255,255,0.06)',hide_side_toolbar:false,allow_symbol_change:true,save_image:true,calendar:false,support_host:'https://www.tradingview.com'})}
 
 /* ---------- components ---------- */
-function topBar(title){return `<div class="bar">${title?`<b style="font-size:20px;font-weight:700;flex:1">${title}</b>`:`<span class="logo">B</span><div style="flex:1"><span class="greet" id="greet"></span><b class="brand ltr">${APP}</b></div>`}${ADMIN?`<a class="ib" href="#admin" aria-label="بەڕێوەبردن">${ic('gear',19,1.8)}</a>`:''}${!title&&!PRO()?`<a class="ib" href="#pro" aria-label="پڕۆ">${ic('star',19,1.8)}</a>`:''}<a class="ib" href="https://t.me/byrexsupport" aria-label="پشتگیری">${ic('tg',19,1.8)}</a></div>`}
+function topBar(title){return `<div class="bar">${title?`<b style="font-size:20px;font-weight:700;flex:1">${title}</b>`:`<img class="logo" src="logo.png" alt="BYREX"><div style="flex:1"><span class="greet" id="greet"></span><b class="brand ltr">${APP}</b></div>`}${ADMIN?`<a class="ib" href="#admin" aria-label="بەڕێوەبردن">${ic('gear',19,1.8)}</a>`:''}${!title&&!PRO()?`<a class="ib" href="#pro" aria-label="پڕۆ">${ic('star',19,1.8)}</a>`:''}<a class="ib" href="https://t.me/byrexsupport" aria-label="پشتگیری">${ic('tg',19,1.8)}</a></div>`}
 function lightCard(){const l=light();return `<div class="panel light" id="light"><span class="lamp ${l[0]}"></span><div><b>${l[1]}</b><small>${l[2]}</small></div></div>`}
 function anaCard(a,lock){const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome];
  return `<div class="panel ana"><div class="row1">${coinH(a.sym)}<div style="flex:1"><b style="font-size:15px">${NAME[a.sym]||esc(a.sym)}</b><div class="mut" style="font-size:11.5px">${esc(fDate(a.created_at))}</div></div><span class="pill ${b[1]}">${ic(b[2],14,2.4)}${b[0]}</span></div>
