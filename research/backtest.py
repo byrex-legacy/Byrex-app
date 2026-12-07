@@ -226,12 +226,19 @@ def stats(trades):
 
 SLS, TPS = [30, 50, 70, 100], [100, 150, 200]
 # volatility-scaled stops: SL = k x ATR(14 sessions), TP = RR x SL
-ATR_K, RRS = [0.15, 0.25, 0.4], [1.0, 1.5, 2.0]
+ATR_K, RRS = [0.25, 0.4, 0.6], [0.5, 0.7, 1.0, 1.5, 2.0]
 sess_range = {d: max(b["h"] for b in sessions[d]) - min(b["l"] for b in sessions[d]) for d in days}
 def atr_pips(k_day):
     prev = [sess_range[days[j]] for j in range(max(0, k_day - 14), k_day)]
     return sum(prev) / len(prev) / PIP if prev else None
-FILTERS = {"base": (False, False), "news": (True, False), "fund": (False, True), "news+fund": (True, True)}
+FILTERS = {"base": (False, 0, False), "news": (True, 0, False), "fund": (False, 1, False), "news+fund": (True, 1, False),
+           "fund2": (False, 2, False), "news+fund2": (True, 2, False), "news+fund+D": (True, 1, True), "news+fund2+D": (True, 2, True)}
+# daily trend: previous session close above/below the 20-session average close
+sess_close = {d: sessions[d][-1]["c"] for d in days}
+def daily_trend(k_day):
+    prev = [sess_close[days[j]] for j in range(max(0, k_day - 20), k_day)]
+    if len(prev) < 20: return 0
+    return 1 if prev[-1] > sum(prev) / len(prev) else -1
 start = dt.date(2025, 1, 1)
 split = dt.date(2026, 1, 1)
 plan = []  # (day, strategy, direction, entry, start_idx, fundamental score)
@@ -242,8 +249,9 @@ for k in range(1, len(days)):
     lv, direction = levels_for(day, sessions[days[k - 1]])
     f = fundamental(day)
     a = atr_pips(k)
+    dtr = daily_trend(k)
     for s, (d, px, at) in lv.items():
-        plan.append((day, s, d, px, at, f, a))
+        plan.append((day, s, d, px, at, f, a, dtr))
 
 # confluence: 3+ strategies within $3 of each other on the same day and side
 by_day = defaultdict(list)
@@ -258,17 +266,19 @@ for day, ps in by_day.items():
             best = group
     if best:
         px = sum(q[3] for q in best) / len(best)
-        conf_plan.append((day, "confluence", best[0][2], px, min(q[4] for q in best), best[0][5], best[0][6], len(best)))
+        conf_plan.append((day, "confluence", best[0][2], px, min(q[4] for q in best), best[0][5], best[0][6], best[0][7]))
 
 results = []
 CONFIGS = [("fixed", sl, tp) for sl in SLS for tp in TPS] + [("atr", k, rr) for k in ATR_K for rr in RRS]
-for fname, (nf, ff) in FILTERS.items():
+for fname, (nf, ff, df) in FILTERS.items():
     for mode, x, y in CONFIGS:
             sl, tp = x, y
             tr = defaultdict(list)
             for p in plan + conf_plan:
-                day, s, d, px, at, f, a = p[:7]
-                if ff and f * d <= 0:
+                day, s, d, px, at, f, a, dtr = p[:8]
+                if ff and f * d < ff:
+                    continue
+                if df and dtr != d:
                     continue
                 if mode == "atr":
                     if not a:
@@ -310,3 +320,11 @@ for r in both[:25]:
     lines2.append(f"{r['strategy']} | {r['filter']} | {r['mode']} {r['sl']}/{r['tp']} | 2025 {a['n']} {a['win']}% {a['net']}p pf{a['pf']} dd{a['maxdd']} | 2026 {b['n']} {b['win']}% {b['net']}p pf{b['pf']} dd{b['maxdd']}")
 open(os.path.join(OUT, "summary.md"), "a").write("\n".join(lines2) + "\n")
 print("\n".join(lines2))
+lines3 = ["", "## high win rate: win>=63% in BOTH years, pf>1.15 each, n>=15 each"]
+hw = [r for r in results if r["2025"].get("n",0)>=15 and r["2026"].get("n",0)>=15 and r["2025"]["win"]>=63 and r["2026"]["win"]>=63 and (r["2025"].get("pf") or 0)>1.15 and (r["2026"].get("pf") or 0)>1.15]
+hw.sort(key=lambda r: min(r["2025"]["win"], r["2026"]["win"]), reverse=True)
+for r in hw[:30]:
+    a, b = r["2025"], r["2026"]
+    lines3.append(f"{r['strategy']} | {r['filter']} | {r['mode']} {r['sl']}/{r['tp']} | 2025 {a['n']} {a['win']}% {a['net']}p pf{a['pf']} dd{a['maxdd']} | 2026 {b['n']} {b['win']}% {b['net']}p pf{b['pf']} dd{b['maxdd']}")
+open(os.path.join(OUT, "summary.md"), "a").write("\n".join(lines3) + "\n")
+print("\n".join(lines3))
