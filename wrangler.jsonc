@@ -1,9 +1,16 @@
 {
-  // Cloudflare Workers config for the BYREX app (static files served from the repo root)
+  // Cloudflare Worker for the BYREX app: static files from the repo root, plus /api for Pro codes
   "name": "byrex",
+  "main": "worker.js",
   "compatibility_date": "2025-09-01",
   "assets": {
     "directory": "./",
-    "not_found_handling": "single-page-application"
-  }
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "kv_namespaces": [
+    { "binding": "KV", "id": "2385e04131b2496e9ca2aed23d423216" }
+  ],
+  "keep_vars": true
 }
