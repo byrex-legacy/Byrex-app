@@ -1,0 +1,27 @@
+name: Fetch gold 5-minute history
+on:
+  workflow_dispatch:
+  push:
+    branches: [research]
+    paths: ["research/fetch_m5.py", ".github/workflows/fetch.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: fetch
+  cancel-in-progress: true
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download
+        run: python3 research/fetch_m5.py research/data
+      - name: Save data
+        run: |
+          git config user.name "BYREX bot"
+          git config user.email "byrex-legacy@users.noreply.github.com"
+          git add research/data
+          git commit -qm "Gold 5-minute history" || exit 0
+          git pull -q --rebase origin research
+          git push origin HEAD:research
