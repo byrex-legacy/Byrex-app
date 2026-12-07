@@ -273,7 +273,7 @@ def trade_session(day, direction, level, place_time, mode, slp, tpx, news_filter
             continue
         if news_filter and near_news(b["t"]):
             return None
-        if KZ and not kill_zone(b["t"]):
+        if KZ and not ny_window(b["t"]):
             continue
         if mode == "limit":
             sl = slp
@@ -298,6 +298,12 @@ def trade_session(day, direction, level, place_time, mode, slp, tpx, news_filter
     return None
 
 # ---------- ICT and volume additions ----------
+IQ = dt.timezone(dt.timedelta(hours=3))
+def ny_window(t):
+    """New York open (08:00 New York time) until 19:00 Iraq time"""
+    ny = t.astimezone(NY)
+    return ny.hour * 60 + ny.minute >= 8 * 60 and t.astimezone(IQ).hour < 19
+
 def kill_zone(t):
     """London 02:00-05:00 and New York 07:00-11:00 (New York time)"""
     h = t.astimezone(NY).hour + t.astimezone(NY).minute / 60
@@ -339,7 +345,7 @@ def sweep_trade(day, prev, tpx, news_filter, kz_only, vol_confirm):
         for lvl in lows:
             if b["l"] < lvl:
                 ext[1] = min(ext[1] or b["l"], b["l"])
-                if b["c"] > lvl and (not kz_only or kill_zone(b["t"])) and (not news_filter or not near_news(b["t"])):
+                if b["c"] > lvl and (not kz_only or ny_window(b["t"])) and (not news_filter or not near_news(b["t"])):
                     if vol_confirm and b["v"] < 1.5 * avg_vol(i):
                         continue
                     risk = (b["c"] - ext[1]) / PIP + 10
@@ -350,7 +356,7 @@ def sweep_trade(day, prev, tpx, news_filter, kz_only, vol_confirm):
         for lvl in highs:
             if b["h"] > lvl:
                 ext[-1] = max(ext[-1] or b["h"], b["h"])
-                if b["c"] < lvl and (not kz_only or kill_zone(b["t"])) and (not news_filter or not near_news(b["t"])):
+                if b["c"] < lvl and (not kz_only or ny_window(b["t"])) and (not news_filter or not near_news(b["t"])):
                     if vol_confirm and b["v"] < 1.5 * avg_vol(i):
                         continue
                     risk = (ext[-1] - b["c"]) / PIP + 10
@@ -401,8 +407,7 @@ for day, ps in by_day.items():
 
 CONFIGS = [("limit", sl, tp) for sl in (70, 85, 100) for tp in (100, 150, 200)] + \
           [("confirm", 0, tp) for tp in (100, 150, 200)] + [("confirm", 0, rr) for rr in (1.0, 1.5, 2.0)]
-FILTERS = {"base": (False, 0, False), "fund": (False, 1, False), "news+fund": (True, 1, False),
-           "kz": (False, 0, True), "kz+news+fund": (True, 1, True)}
+FILTERS = {"ny": (False, 0, True), "ny+fund": (False, 1, True), "ny+news": (True, 0, True), "ny+news+fund": (True, 1, True)}
 results = []
 KZ = False
 for fname, (nf, ff, kz) in FILTERS.items():
