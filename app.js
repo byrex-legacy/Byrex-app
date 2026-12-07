@@ -103,7 +103,7 @@ input.in{direction:ltr;text-align:left}
 .btn,.unlock,.ib,.plan,.mini,.tab a{transition:transform .15s ease}
 .btn:active,.unlock:active,.ib:active,.plan:active,.mini:active,.tab a:active{transform:scale(.96)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.tv{border-radius:20px;overflow:hidden;border:1px solid var(--ln);background:var(--s1)}
+.tv{color-scheme:light;border-radius:20px;overflow:hidden;border:1px solid var(--ln);background:var(--s1)}
 .tvt{margin:10px -16px 0;border-radius:0;border-left:0;border-right:0;height:46px}
 .tvc{height:calc(100svh - 250px);min-height:420px}
 .tvfb{display:grid;place-items:center;height:100%;color:var(--mut);font-size:12.5px;text-align:center;padding:16px;line-height:1.9}
@@ -201,13 +201,13 @@ function reading(n){if(!n.act)return '';const a=num(n.act),f=num(n.fc);if(a==nul
 function tvWidget(el,file,cfg){el.innerHTML='<div class="tradingview-widget-container" style="height:100%;width:100%"><div class="tradingview-widget-container__widget" style="height:100%;width:100%"></div></div>';
  const s=document.createElement('script');s.src='https://s3.tradingview.com/external-embedding/embed-widget-'+file+'.js';s.async=true;s.textContent=JSON.stringify(cfg);
  s.onerror=()=>{el.innerHTML='<div class="tvfb">نرخی زیندوو بار نەبوو. ئینتەرنێتەکەت بپشکنە.</div>'};el.firstChild.appendChild(s)}
-const TV={XAUUSD:'OANDA:XAUUSD',NAS100:'OANDA:NAS100USD',DXY:'TVC:DXY',US10Y:'TVC:US10Y',XAGUSD:'OANDA:XAGUSD',EURUSD:'FX:EURUSD',BTCUSD:'BITSTAMP:BTCUSD',ETHUSD:'BITSTAMP:ETHUSD'};
+const TV={XAUUSD:'OANDA:XAUUSD',NAS100:'OANDA:NAS100USD',DXY:'CAPITALCOM:DXY',US10Y:'TVC:US10Y',XAGUSD:'OANDA:XAGUSD',EURUSD:'FX:EURUSD',BTCUSD:'BITSTAMP:BTCUSD',ETHUSD:'BITSTAMP:ETHUSD'};
 function mountTicker(){const el=$('tick');if(!el||el.dataset.m)return;el.dataset.m=1;if(PREVIEW){el.remove();return}
  tvWidget(el,'ticker-tape',{symbols:[{proName:TV.XAUUSD,title:'Gold'},{proName:TV.XAGUSD,title:'Silver'},{proName:TV.EURUSD,title:'EUR/USD'},{proName:TV.BTCUSD,title:'Bitcoin'},{proName:TV.NAS100,title:'Nasdaq'},{proName:TV.DXY,title:'DXY'},{proName:TV.US10Y,title:'US10Y'}],showSymbolLogo:true,isTransparent:true,displayMode:'compact',colorTheme:'dark',locale:'en'})}
 function mountQuotes(){const el=$('mq');if(!el||el.dataset.m)return;el.dataset.m=1;if(PREVIEW){el.innerHTML='<div class="tvfb">نرخە زیندووەکان لەسەر ماڵپەڕەکەت دەرئەکەون:<br>زێڕ، زیو، یۆرۆ، بیتکۆین، ئیسیریۆم، نازداک و دۆلار ئیندێکس</div>';return}
- tvWidget(el,'market-quotes',{width:'100%',height:'100%',symbolsGroups:[{name:'Markets',symbols:[{name:TV.XAUUSD,displayName:'Gold'},{name:TV.XAGUSD,displayName:'Silver'},{name:TV.EURUSD,displayName:'EUR/USD'},{name:TV.DXY,displayName:'US Dollar Index'},{name:TV.BTCUSD,displayName:'Bitcoin'},{name:TV.ETHUSD,displayName:'Ethereum'},{name:TV.NAS100,displayName:'Nasdaq 100'}]}],showSymbolLogo:true,isTransparent:true,colorTheme:'dark',locale:'en',backgroundColor:'rgba(0,0,0,0)'})}
+ tvWidget(el,'market-quotes',{width:'100%',height:'100%',symbolsGroups:[{name:'Markets',symbols:[{name:TV.XAUUSD,displayName:'Gold'},{name:TV.XAGUSD,displayName:'Silver'},{name:TV.EURUSD,displayName:'EUR/USD'},{name:TV.DXY,displayName:'US Dollar Index'},{name:TV.BTCUSD,displayName:'Bitcoin'},{name:TV.ETHUSD,displayName:'Ethereum'},{name:TV.NAS100,displayName:'Nasdaq 100'}]}],showSymbolLogo:true,isTransparent:false,colorTheme:'dark',locale:'en',backgroundColor:'#0E1430'})}
 function mountWorld(){const el=$('wn');if(!el||el.dataset.m)return;el.dataset.m=1;if(PREVIEW){el.innerHTML='<div class="tvfb">هەواڵە جیهانییەکان لەسەر ماڵپەڕەکەت دەرئەکەون و خۆیان نوێ ئەبنەوە</div>';return}
- tvWidget(el,'timeline',{feedMode:'all_symbols',isTransparent:true,displayMode:'regular',width:'100%',height:'100%',colorTheme:'dark',locale:'en'})}
+ tvWidget(el,'timeline',{feedMode:'all_symbols',isTransparent:false,backgroundColor:'#0E1430',displayMode:'regular',width:'100%',height:'100%',colorTheme:'dark',locale:'en'})}
 let CS='XAUUSD';
 function mountChart(){const el=$('tvc');if(!el)return;if(PREVIEW){el.innerHTML='<div class="tvfb">چارتی زیندوو لەسەر ماڵپەڕەکەت کار ئەکات.<br>لێرە تەنها پێشبینینی دیزاینە.</div>';return}
  tvWidget(el,'advanced-chart',{autosize:true,symbol:TV[CS],interval:'60',timezone:'Asia/Baghdad',theme:'dark',style:'1',locale:'en',backgroundColor:'rgba(5,10,46,1)',gridColor:'rgba(255,255,255,0.06)',hide_side_toolbar:false,allow_symbol_change:true,save_image:true,calendar:false,support_host:'https://www.tradingview.com'})}
@@ -245,8 +245,8 @@ function vWorld(){const list=(D.world||[]).filter(w=>WF==='all'||w.cat===WF);
 /* ---------- views ---------- */
 function vHome(){const t=D.teaser,la=latest(),up=D.news.filter(n=>Date.parse(n.at)>Date.now()&&(n.imp||0)>=3).slice(0,2),l=light();const b=t&&(BIAS[t.bias]||BIAS.range);
  return `${topBar()}
- <div class="hero"><small>مەیلی ئەمڕۆ${t?' · '+NAME[t.sym]:''}</small>
- <div class="big">${t?`<span class="arr" style="background:${b[1]==='pb'?'rgba(45,212,160,.12)':b[1]==='ps'?'rgba(240,80,110,.12)':'rgba(255,255,255,.06)'};color:${b[1]==='pb'?'var(--up)':b[1]==='ps'?'var(--dn)':'var(--mut)'}">${ic(b[2],22,2.4)}</span><span>${b[0]}</span>`:'<span>بەم زووانە</span>'}</div>
+ <div class="hero"><small>${t?'مەیلی ئەمڕۆ · '+NAME[t.sym]:'بازاڕ ئێستا'}</small>
+ <div class="big">${t?`<span class="arr" style="background:${b[1]==='pb'?'rgba(45,212,160,.12)':b[1]==='ps'?'rgba(240,80,110,.12)':'rgba(255,255,255,.06)'};color:${b[1]==='pb'?'var(--up)':b[1]==='ps'?'var(--dn)':'var(--mut)'}">${ic(b[2],22,2.4)}</span><span>${b[0]}</span>`:'<span style="font-size:26px">بەخێربێیت</span>'}</div>
  <div class="subl"><span class="status" id="light"><i class="${l[0]}"></i>${l[1]}</span><span class="status"><span class="mut">هەواڵی داهاتوو</span>&nbsp;<b id="cdn" style="font-weight:600">—</b></span></div><span id="cdnL" hidden></span></div>
  <div class="h2"><b>نرخەکان</b><a href="#chart">چارت</a></div><div class="tv" id="mq" style="height:400px"></div>
  <div class="h2"><b>شیکاری ئەمڕۆ</b><a href="#analysis">هەمووی</a></div>${la?anaCard(la,false):t?anaCard({...t,body:''},true):'<div class="panel empty">شیکاری نوێ بەم زووانە دائەنرێت</div>'}
