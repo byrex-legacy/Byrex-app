@@ -1,31 +1,68 @@
-# Fetches real daily XAU/USD spot candles and writes candles/XAUUSD.json (run by GitHub Actions).
-import csv, io, json, os, sys, time, urllib.request, datetime as dt
+# Fetches real daily XAU/USD spot candles and writes candles/<SYM>.json (run by GitHub Actions).
+import json, lzma, os, struct, sys, urllib.request, datetime as dt
 
-UA = {"User-Agent": "Mozilla/5.0 (BYREX data bot)"}
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
 out_dir = sys.argv[1] if len(sys.argv) > 1 else "out"
 os.makedirs(os.path.join(out_dir, "candles"), exist_ok=True)
-log = []
+now = dt.datetime.now(dt.timezone.utc)
 
-def get(url):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return r.read().decode("utf-8", "replace")
+def get(url, binary=False):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+        b = r.read()
+        return b if binary else b.decode("utf-8", "replace")
 
-def stooq(sym):
-    txt = get(f"https://stooq.com/q/d/l/?s={sym}&i=d")
-    rows = list(csv.DictReader(io.StringIO(txt)))
-    if not rows or "Close" not in rows[0]:
-        raise ValueError("stooq: unexpected response: " + txt[:120].replace("\n", " "))
-    c = [{"t": r["Date"], "o": float(r["Open"]), "h": float(r["High"]), "l": float(r["Low"]), "c": float(r["Close"])} for r in rows if r.get("Close") not in (None, "", "0")]
-    return c[-400:]
+def yahoo(ysym):
+    j = json.loads(get(f"https://query1.finance.yahoo.com/v8/finance/chart/{ysym}?range=1y&interval=1d"))
+    r = j["chart"]["result"][0]; q = r["indicators"]["quote"][0]; out = []
+    for i, t in enumerate(r["timestamp"]):
+        o, h, l, c = q["open"][i], q["high"][i], q["low"][i], q["close"][i]
+        if None in (o, h, l, c): continue
+        out.append({"t": dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime("%Y-%m-%d"), "o": round(o, 2), "h": round(h, 2), "l": round(l, 2), "c": round(c, 2)})
+    return out, r["meta"].get("regularMarketPrice")
 
-result = {"updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "sources": {}}
-for sym, sq in (("XAUUSD", "xauusd"), ("XAGUSD", "xagusd")):
+def duka_hours(sym, day, point):
+    # hourly BID candles for one UTC day (month is 0-based in the URL)
+    url = f"https://datafeed.dukascopy.com/datafeed/{sym}/{day.year}/{day.month-1:02d}/{day.day:02d}/BID_candles_hour_1.bi5"
+    raw = get(url, True)
+    if not raw: return []
+    data = lzma.decompress(raw); rows = []
+    for k in range(0, len(data) - 23, 24):
+        t, o, c, l, h, v = struct.unpack(">5if", data[k:k+24])
+        rows.append((t, o * point, h * point, l * point, c * point, v))
+    return rows
+
+def duka_daily(sym, point, days=420):
+    out = []; d = (now - dt.timedelta(days=days)).date()
+    while d <= now.date():
+        try:
+            rows = [r for r in duka_hours(sym, d, point) if r[5] > 0]
+            if rows:
+                out.append({"t": d.isoformat(), "o": round(rows[0][1], 2), "h": round(max(r[2] for r in rows), 2), "l": round(min(r[3] for r in rows), 2), "c": round(rows[-1][4], 2)})
+        except Exception:
+            pass
+        d += dt.timedelta(days=1)
+    return out
+
+status = {"updated": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "tries": {}}
+best = {}
+for sym, ysym, point in (("XAUUSD", "XAUUSD=X", 0.001), ("XAGUSD", "XAGUSD=X", 0.001)):
     try:
-        c = stooq(sq)
-        json.dump({"sym": sym, "src": "stooq spot", "updated": result["updated"], "d": c}, open(os.path.join(out_dir, "candles", sym + ".json"), "w"), separators=(",", ":"))
-        result["sources"][sym] = {"ok": True, "n": len(c), "last": c[-1]}
+        c, rp = yahoo(ysym); status["tries"][sym + " yahoo " + ysym] = {"ok": bool(c), "n": len(c), "last": c[-1] if c else None, "rmp": rp}
+        if c and sym not in best: best[sym] = ("yahoo " + ysym, c)
     except Exception as e:
-        result["sources"][sym] = {"ok": False, "err": str(e)[:300]}
-json.dump(result, open(os.path.join(out_dir, "status.json"), "w"), indent=1)
-print(json.dumps(result, indent=1))
+        status["tries"][sym + " yahoo " + ysym] = {"ok": False, "err": str(e)[:200]}
+    if sym == "XAUUSD":
+        try:
+            c = duka_daily(sym, point, days=200); status["tries"][sym + " dukascopy"] = {"ok": bool(c), "n": len(c), "last": c[-3:] if c else None}
+            if c: best[sym] = ("dukascopy spot", c)
+        except Exception as e:
+            status["tries"][sym + " dukascopy"] = {"ok": False, "err": str(e)[:200]}
+        try:
+            c, rp = yahoo("GC=F"); status["tries"]["GC=F"] = {"ok": bool(c), "n": len(c), "last": c[-1] if c else None, "rmp": rp}
+        except Exception as e:
+            status["tries"]["GC=F"] = {"ok": False, "err": str(e)[:200]}
+for sym, (src, c) in best.items():
+    json.dump({"sym": sym, "src": src, "updated": status["updated"], "d": c[-400:]}, open(os.path.join(out_dir, "candles", sym + ".json"), "w"), separators=(",", ":"))
+status["chosen"] = {k: v[0] for k, v in best.items()}
+json.dump(status, open(os.path.join(out_dir, "status.json"), "w"), indent=1)
+print(json.dumps(status, indent=1))
