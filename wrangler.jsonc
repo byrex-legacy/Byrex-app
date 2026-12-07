@@ -12,5 +12,6 @@
   "kv_namespaces": [
     { "binding": "KV", "id": "2385e04131b2496e9ca2aed23d423216" }
   ],
-  "keep_vars": true
+  "keep_vars": true,
+  "build": { "command": "node tools/setpass.mjs" }
 }

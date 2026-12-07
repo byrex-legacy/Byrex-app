@@ -8,3 +8,4 @@ wrangler.jsonc
 worker.js
 .wrangler
 .dev.vars
+pass.gen.js

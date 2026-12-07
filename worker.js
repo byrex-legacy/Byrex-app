@@ -3,6 +3,8 @@
 // - /api/admin/*: code management for the owner, protected by the ADMIN_PASS secret.
 // Everything else is served from the static files.
 
+import { PASS_HASH } from './pass.gen.js';
+
 const MAX_DEVICES = 2;
 const enc = new TextEncoder();
 
@@ -93,12 +95,15 @@ async function check(env, req) {
 // ---------- admin ----------
 const fails = new Map(); // per-isolate brute force brake
 
-function isAdmin(env, req) {
+const sha256 = async s => [...new Uint8Array(await crypto.subtle.digest('SHA-256', enc.encode(s)))].map(x => x.toString(16).padStart(2, '0')).join('');
+
+async function isAdmin(env, req) {
   const ip = req.headers.get('cf-connecting-ip') || '?';
   const f = fails.get(ip) || { n: 0, t: 0 };
   if (f.n >= 8 && Date.now() - f.t < 15 * 60e3) return 'locked';
   const pass = req.headers.get('x-admin') || '';
-  const ok = env.ADMIN_PASS && env.ADMIN_PASS.length >= 8 && pass === env.ADMIN_PASS;
+  // password from the runtime secret, or from the build secret (stored only as a hash)
+  const ok = pass.length >= 8 && ((env.ADMIN_PASS && pass === env.ADMIN_PASS) || (PASS_HASH && (await sha256(pass)) === PASS_HASH));
   if (!ok) { fails.set(ip, { n: f.n + 1, t: Date.now() }); return 'no'; }
   fails.delete(ip);
   return 'yes';
@@ -108,7 +113,7 @@ const ALPH = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 const randPart = () => Array.from(crypto.getRandomValues(new Uint8Array(5)), b => ALPH[b % ALPH.length]).join('');
 
 async function admin(env, req, path) {
-  const a = isAdmin(env, req);
+  const a = await isAdmin(env, req);
   if (a === 'locked') return json({ ok: false, err: 'locked' }, 429);
   if (a !== 'yes') return json({ ok: false, err: 'auth' }, 401);
   const body = req.method === 'POST' ? await req.json().catch(() => ({})) : {};
