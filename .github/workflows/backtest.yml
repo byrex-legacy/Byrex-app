@@ -3,22 +3,23 @@ on:
   workflow_dispatch:
   push:
     branches: [research]
-    paths: ["research/*.py", "!research/fetch_m5.py", ".github/workflows/backtest.yml"]
+    paths: ["research/*.py", "!research/fetch_m5.py", "!research/fetch_month.py", "!research/backtest_v2.py", ".github/workflows/backtest.yml"]
 permissions:
   contents: write
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: Backtest
         run: |
-          python3 research/backtest5m.py research/results
+          python3 research/backtest_v2.py research/results
       - name: Save results
         run: |
           git config user.name "BYREX bot"
           git config user.email "byrex-legacy@users.noreply.github.com"
           git add research/results
           git commit -qm "Backtest results" || exit 0
+          git pull -q --rebase origin research
           git push origin HEAD:research

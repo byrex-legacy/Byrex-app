@@ -1,0 +1,41 @@
+name: Fetch gold history by month
+on:
+  workflow_dispatch:
+  push:
+    branches: [research]
+    paths: ["research/fetch_month.py", ".github/workflows/fetch_matrix.yml"]
+permissions:
+  contents: write
+jobs:
+  month:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        month: ["2024-01", "2024-02", "2024-03", "2024-04", "2024-05", "2024-06", "2024-07", "2024-08", "2024-09", "2024-10", "2024-11", "2024-12", "2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"]
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 research/fetch_month.py ${{ matrix.month }} m5
+      - uses: actions/upload-artifact@v4
+        with:
+          name: m5-${{ matrix.month }}
+          path: m5
+  merge:
+    needs: month
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: parts
+      - run: python3 research/fetch_month.py merge parts research/data/XAUUSD_5m.csv.gz
+      - run: |
+          git config user.name "BYREX bot"
+          git config user.email "byrex-legacy@users.noreply.github.com"
+          git add research/data
+          git commit -qm "Gold 5-minute history" || exit 0
+          git pull -q --rebase origin research
+          git push origin HEAD:research
