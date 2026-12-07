@@ -324,7 +324,7 @@ function vNews(){const now=Date.now(),list=D.news.filter(n=>Date.parse(n.at)>now
  const flush=()=>{if(grp.length)out+=`<div class="day">${esc(fDate(grp[0].at))}</div><div class="panel nl">${grp.map(newsRow).join('')}</div>`;grp=[]};
  list.forEach(n=>{const k=dayKey(n.at);if(k!==last){flush();last=k}grp.push(n)});flush();
  return `${topBar('هەواڵەکانی هەفتە')}<div class="note">${ic('news',18,2,'#FFC857')}<span>کاتەکان بە کاتی عێراقن. بۆ NFP و CPI و FOMC پێشبینی ئاراستەی زێڕم پێش هەواڵەکە دائەنێم، و دوای دەرچوونی ئەپەکە خۆی هەواڵەکە ئەخوێنێتەوە.</span></div>${out||'<div class="panel empty" style="margin-top:12px">خشتەی ئەم هەفتەیە بەم زووانە دائەنرێت</div>'}
- <div class="h2"><b>هەواڵی جیهان</b><span>زیندوو · ئینگلیزی</span></div><div class="tv" id="wn" style="height:560px"></div>`}
+ ${(D.world||[]).length?`<div class="h2"><b>هەواڵی جیهان</b><a href="#world">هەمووی</a></div><div class="panel nl">${D.world.slice(0,3).map(wCard).join('')}</div>`:''}`}
 function vResults(){const all=accStats(),wk=accStats(7),na=D.analyses.filter(x=>x.outcome),nn=D.news.filter(x=>x.result&&x.pred).slice().reverse();
  return `${topBar('ئەنجامەکان')}<div class="mut" style="font-size:12.5px;margin:-2px 2px 12px">ڕاست و هەڵە پێکەوە، بە ئاشکرا</div>
  <div class="panel wk"><b style="font-size:17px;position:relative">ئەنجامی ئەم هەفتە</b><div class="row"><div><b class="ltr">${wk.an?`${wk.aw}/${wk.an}`:'—'}</b><small>شیکاری ڕاست</small></div><div><b class="ltr">${wk.nn?`${wk.nw}/${wk.nn}`:'—'}</b><small>پێشبینی هەواڵی ڕاست</small></div></div><small style="display:block;margin-top:12px;position:relative;opacity:.85" class="ltr">${APP}</small></div>
