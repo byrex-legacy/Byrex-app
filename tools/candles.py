@@ -45,3 +45,32 @@ for sym, ysym in (("XAUUSD", "GC=F"), ("XAGUSD", "SI=F")):
 status["quotes"] = [(q["sym"], q["p"], q["chg"], len(q["spark"])) for q in quotes]
 json.dump(status, open(os.path.join(out_dir, "status.json"), "w"), indent=1)
 print(json.dumps(status, indent=1))
+
+# Local dollar price (IQD per 100 USD) from a public Telegram channel preview page.
+import re, html as H
+def local_usd():
+    req = urllib.request.Request("https://t.me/s/PMCgroup", headers=UA)
+    with urllib.request.urlopen(req, timeout=15) as r:
+        page = r.read().decode("utf-8", "replace")
+    out = []
+    for blk in page.split('tgme_widget_message_wrap')[1:]:
+        tm = re.search(r'<time[^>]*datetime="([^"]+)"', blk)
+        tx = re.search(r'tgme_widget_message_text[^>]*>(.*?)</div>', blk, re.S)
+        if not tm or not tx: continue
+        txt = H.unescape(re.sub(r'<[^>]+>', ' ', tx.group(1)))
+        m = re.search(r'100\s*\$\s*=\s*([\d][\d,\.]{4,})', txt)
+        if not m: continue
+        v = int(re.sub(r'[^\d]', '', m.group(1)))
+        if 100000 <= v <= 300000: out.append({"t": tm.group(1), "p": v})
+    return out
+try:
+    lu = local_usd()
+    if lu:
+        qj = json.load(open(os.path.join(out_dir, "quotes.json")))
+        qj["iqd"] = {"p": lu[-1]["p"], "t": lu[-1]["t"], "hist": [x["p"] for x in lu][-20:], "first": lu[0]["p"]}
+        json.dump(qj, open(os.path.join(out_dir, "quotes.json"), "w"), separators=(",", ":"))
+    status["iqd"] = lu[-3:] if lu else "none"
+except Exception as e:
+    status["errors"]["iqd"] = str(e)[:200]
+json.dump(status, open(os.path.join(out_dir, "status.json"), "w"), indent=1)
+print("iqd", status.get("iqd"))
