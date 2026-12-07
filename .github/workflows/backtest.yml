@@ -13,7 +13,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Backtest
-        run: python3 research/backtest.py research/results
+        run: |
+          python3 research/backtest5m.py research/results
       - name: Save results
         run: |
           git config user.name "BYREX bot"
