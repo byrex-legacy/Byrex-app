@@ -225,6 +225,12 @@ def stats(trades):
 
 
 SLS, TPS = [30, 50, 70, 100], [100, 150, 200]
+# volatility-scaled stops: SL = k x ATR(14 sessions), TP = RR x SL
+ATR_K, RRS = [0.15, 0.25, 0.4], [1.0, 1.5, 2.0]
+sess_range = {d: max(b["h"] for b in sessions[d]) - min(b["l"] for b in sessions[d]) for d in days}
+def atr_pips(k_day):
+    prev = [sess_range[days[j]] for j in range(max(0, k_day - 14), k_day)]
+    return sum(prev) / len(prev) / PIP if prev else None
 FILTERS = {"base": (False, False), "news": (True, False), "fund": (False, True), "news+fund": (True, True)}
 start = dt.date(2025, 1, 1)
 split = dt.date(2026, 1, 1)
@@ -235,8 +241,9 @@ for k in range(1, len(days)):
         continue
     lv, direction = levels_for(day, sessions[days[k - 1]])
     f = fundamental(day)
+    a = atr_pips(k)
     for s, (d, px, at) in lv.items():
-        plan.append((day, s, d, px, at, f))
+        plan.append((day, s, d, px, at, f, a))
 
 # confluence: 3+ strategies within $3 of each other on the same day and side
 by_day = defaultdict(list)
@@ -251,17 +258,22 @@ for day, ps in by_day.items():
             best = group
     if best:
         px = sum(q[3] for q in best) / len(best)
-        conf_plan.append((day, "confluence", best[0][2], px, min(q[4] for q in best), best[0][5], len(best)))
+        conf_plan.append((day, "confluence", best[0][2], px, min(q[4] for q in best), best[0][5], best[0][6], len(best)))
 
 results = []
+CONFIGS = [("fixed", sl, tp) for sl in SLS for tp in TPS] + [("atr", k, rr) for k in ATR_K for rr in RRS]
 for fname, (nf, ff) in FILTERS.items():
-    for sl in SLS:
-        for tp in TPS:
+    for mode, x, y in CONFIGS:
+            sl, tp = x, y
             tr = defaultdict(list)
             for p in plan + conf_plan:
-                day, s, d, px, at, f = p[:6]
+                day, s, d, px, at, f, a = p[:7]
                 if ff and f * d <= 0:
                     continue
+                if mode == "atr":
+                    if not a:
+                        continue
+                    sl, tp = round(x * a), round(x * a * y)
                 r = simulate(day, d, px, at, sl, tp, nf)
                 if r:
                     r["day"] = day.isoformat()
@@ -269,7 +281,7 @@ for fname, (nf, ff) in FILTERS.items():
             for s, ts in tr.items():
                 ins = [t for t in ts if t["day"] < split.isoformat()]
                 oos = [t for t in ts if t["day"] >= split.isoformat()]
-                results.append({"strategy": s, "filter": fname, "sl": sl, "tp": tp,
+                results.append({"strategy": s, "filter": fname, "mode": mode, "sl": x, "tp": y,
                                 "all": stats(ts), "2025": stats(ins), "2026": stats(oos)})
 
 meta = {"generated": dt.datetime.now(UTC).isoformat(), "bars": len(bars), "from": bars[0]["t"].isoformat(),
@@ -279,14 +291,22 @@ json.dump({"meta": meta, "results": results}, open(os.path.join(OUT, "backtest.j
 
 # short text summary: best setting per strategy, chosen on 2025 only and then checked on 2026
 lines = [f"# Backtest {meta['from'][:10]} to {meta['to'][:10]}", json.dumps(meta), ""]
-lines.append("strategy | filter | SL | TP | 2025 n win% net pf dd | 2026 n win% net pf dd")
+lines.append("strategy | filter | mode | SL | TP | 2025 n win% net pf dd | 2026 n win% net pf dd")
 for s in STRATS + ["confluence"]:
     cand = [r for r in results if r["strategy"] == s and r["2025"].get("n", 0) >= 15]
     if not cand:
         lines.append(f"{s} | not enough trades"); continue
     best = max(cand, key=lambda r: r["2025"]["net"])
     a, b = best["2025"], best["2026"]
-    lines.append(f"{s} | {best['filter']} | {best['sl']} | {best['tp']} | {a['n']} {a['win']} {a['net']} {a['pf']} {a['maxdd']} | "
+    lines.append(f"{s} | {best['filter']} | {best['mode']} | {best['sl']} | {best['tp']} | {a['n']} {a['win']} {a['net']} {a['pf']} {a['maxdd']} | "
                  f"{b.get('n',0)} {b.get('win','-')} {b.get('net','-')} {b.get('pf','-')} {b.get('maxdd','-')}")
 open(os.path.join(OUT, "summary.md"), "w").write("\n".join(lines) + "\n")
 print("\n".join(lines))
+lines2 = ["", "## settings profitable in both 2025 and 2026 (pf>1.2 each, n>=20 each)"]
+both = [r for r in results if r["2025"].get("n",0)>=20 and r["2026"].get("n",0)>=20 and (r["2025"].get("pf") or 0)>1.2 and (r["2026"].get("pf") or 0)>1.2]
+both.sort(key=lambda r: min(r["2025"]["pf"], r["2026"]["pf"]), reverse=True)
+for r in both[:25]:
+    a, b = r["2025"], r["2026"]
+    lines2.append(f"{r['strategy']} | {r['filter']} | {r['mode']} {r['sl']}/{r['tp']} | 2025 {a['n']} {a['win']}% {a['net']}p pf{a['pf']} dd{a['maxdd']} | 2026 {b['n']} {b['win']}% {b['net']}p pf{b['pf']} dd{b['maxdd']}")
+open(os.path.join(OUT, "summary.md"), "a").write("\n".join(lines2) + "\n")
+print("\n".join(lines2))
