@@ -1,0 +1,23 @@
+name: Strategy backtest
+on:
+  workflow_dispatch:
+  push:
+    branches: [research]
+    paths: ["research/*.py", ".github/workflows/backtest.yml"]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Backtest
+        run: python3 research/backtest.py research/results
+      - name: Save results
+        run: |
+          git config user.name "BYREX bot"
+          git config user.email "byrex-legacy@users.noreply.github.com"
+          git add research/results
+          git commit -qm "Backtest results" || exit 0
+          git push origin HEAD:research
