@@ -273,6 +273,8 @@ def trade_session(day, direction, level, place_time, mode, slp, tpx, news_filter
             continue
         if news_filter and near_news(b["t"]):
             return None
+        if KZ and not kill_zone(b["t"]):
+            continue
         if mode == "limit":
             sl = slp
             entry, j = level, i
@@ -295,6 +297,72 @@ def trade_session(day, direction, level, place_time, mode, slp, tpx, news_filter
             return {"pips": round(p, 1), "res": r, "t": b["t"].isoformat(), "sl": round(sl)}
     return None
 
+# ---------- ICT and volume additions ----------
+def kill_zone(t):
+    """London 02:00-05:00 and New York 07:00-11:00 (New York time)"""
+    h = t.astimezone(NY).hour + t.astimezone(NY).minute / 60
+    return 2 <= h < 5 or 7 <= h < 11
+
+def order_block(idx, direction, ref):
+    """last opposite hourly candle before a move that broke its extreme, within 72 hours"""
+    for i in range(idx - 3, max(2, idx - 72), -1):
+        b = bars[i]
+        nxt = bars[i + 1:i + 3]
+        if direction == 1 and b["c"] < b["o"] and any(x["c"] > b["h"] for x in nxt) and b["h"] < ref:
+            return b["h"]
+        if direction == -1 and b["c"] > b["o"] and any(x["c"] < b["l"] for x in nxt) and b["l"] > ref:
+            return b["l"]
+    return None
+
+def avg_vol(i, n=20):
+    seg = m5[max(0, i - n):i]
+    return sum(b["v"] for b in seg) / len(seg) if seg else 0
+
+def sweep_trade(day, prev, tpx, news_filter, kz_only, vol_confirm):
+    """ICT liquidity sweep: price takes out yesterday's or Asia's high/low, then a 5m candle closes back inside.
+    Entry at that close, stop beyond the sweep extreme (70-100 pips), one trade per session."""
+    s0 = SESS_IDX.get(day)
+    if s0 is None:
+        return None
+    H, L = max(b["h"] for b in prev), min(b["l"] for b in prev)
+    i = s0
+    asia_h = asia_l = None
+    ext = {1: None, -1: None}
+    while i < len(m5) and session_of(m5[i]["t"]) == day:
+        b = m5[i]
+        ny_h = b["t"].astimezone(NY).hour
+        if asia_h is None and ny_h >= 2 and ny_h < 18 and i > s0:
+            seg = [x for x in m5[s0:i]]
+            asia_h, asia_l = max(x["h"] for x in seg), min(x["l"] for x in seg)
+        lows = [L] + ([asia_l] if asia_l else [])
+        highs = [H] + ([asia_h] if asia_h else [])
+        for lvl in lows:
+            if b["l"] < lvl:
+                ext[1] = min(ext[1] or b["l"], b["l"])
+                if b["c"] > lvl and (not kz_only or kill_zone(b["t"])) and (not news_filter or not near_news(b["t"])):
+                    if vol_confirm and b["v"] < 1.5 * avg_vol(i):
+                        continue
+                    risk = (b["c"] - ext[1]) / PIP + 10
+                    if risk <= 100:
+                        sl = max(70, round(risk)); tp = tpx if tpx > 10 else round(sl * tpx)
+                        p, r = run_trade(m5, i + 1, 1, b["c"], sl, tp)
+                        return {"pips": round(p, 1), "res": r, "t": b["t"].isoformat(), "dir": 1}
+        for lvl in highs:
+            if b["h"] > lvl:
+                ext[-1] = max(ext[-1] or b["h"], b["h"])
+                if b["c"] < lvl and (not kz_only or kill_zone(b["t"])) and (not news_filter or not near_news(b["t"])):
+                    if vol_confirm and b["v"] < 1.5 * avg_vol(i):
+                        continue
+                    risk = (ext[-1] - b["c"]) / PIP + 10
+                    if risk <= 100:
+                        sl = max(70, round(risk)); tp = tpx if tpx > 10 else round(sl * tpx)
+                        p, r = run_trade(m5, i + 1, -1, b["c"], sl, tp)
+                        return {"pips": round(p, 1), "res": r, "t": b["t"].isoformat(), "dir": -1}
+        i += 1
+    return None
+
+ICT = {"fvg", "ict_ob", "ict_ote"}
+VOL = {"poc", "va", "vwap"}
 m5_start = session_of(m5[0]["t"]) + dt.timedelta(days=1)
 plan = []
 for k in range(1, len(days)):
@@ -302,9 +370,20 @@ for k in range(1, len(days)):
     if day < m5_start or len(sessions[day]) < 6:
         continue
     lv, direction = levels_for(day, sessions[days[k - 1]])
+    if not lv and not direction:
+        continue
+    prev = sessions[days[k - 1]]
+    i0 = sessions[day][0]["i"]; open_px = sessions[day][0]["o"]
+    H, L = max(b["h"] for b in prev), min(b["l"] for b in prev)
+    ob = order_block(i0, direction, open_px)
+    if ob: lv["ict_ob"] = (direction, ob, i0)
+    ote = H - 0.705 * (H - L) if direction == 1 else L + 0.705 * (H - L)
+    if (direction == 1 and ote < open_px) or (direction == -1 and ote > open_px):
+        lv["ict_ote"] = (direction, ote, i0)
     f = fundamental(day)
     for s, (d, px, at) in lv.items():
-        plan.append((day, s, d, px, bars[at]["t"], f))
+        if s in ICT or s in VOL:
+            plan.append((day, s, d, px, bars[at]["t"], f))
 # confluence
 by_day = defaultdict(list)
 for p in plan:
@@ -312,17 +391,22 @@ for p in plan:
 for day, ps in by_day.items():
     best = None
     for p in ps:
-        g = [q for q in ps if q[2] == p[2] and abs(q[3] - p[3]) <= 3.0 and q[1] != "asia"]
-        if len(g) >= 3 and (best is None or len(g) > len(best)):
-            best = g
+        if p[1] not in ICT:
+            continue
+        g = [q for q in ps if q[2] == p[2] and abs(q[3] - p[3]) <= 3.0 and q[1] in VOL]
+        if g and (best is None or len(g) > len(best) - 1):
+            best = [p] + g
     if best:
-        plan.append((day, "confluence", best[0][2], sum(q[3] for q in best) / len(best), min(q[4] for q in best), best[0][5]))
+        plan.append((day, "ict+volume", best[0][2], sum(q[3] for q in best) / len(best), min(q[4] for q in best), best[0][5]))
 
 CONFIGS = [("limit", sl, tp) for sl in (70, 85, 100) for tp in (100, 150, 200)] + \
           [("confirm", 0, tp) for tp in (100, 150, 200)] + [("confirm", 0, rr) for rr in (1.0, 1.5, 2.0)]
-FILTERS = {"base": (False, 0), "fund": (False, 1), "news+fund": (True, 1)}
+FILTERS = {"base": (False, 0, False), "fund": (False, 1, False), "news+fund": (True, 1, False),
+           "kz": (False, 0, True), "kz+news+fund": (True, 1, True)}
 results = []
-for fname, (nf, ff) in FILTERS.items():
+KZ = False
+for fname, (nf, ff, kz) in FILTERS.items():
+    KZ = kz
     for mode, slp, tpx in CONFIGS:
         tr = defaultdict(list)
         for day, s, d, px, t0, f in plan:
@@ -331,6 +415,15 @@ for fname, (nf, ff) in FILTERS.items():
             r = trade_session(day, d, px, t0, mode, slp, tpx, nf)
             if r:
                 tr[s].append(r)
+        if mode == "confirm":
+            for vc in (False, True):
+                for k in range(1, len(days)):
+                    day = days[k]
+                    if day < m5_start:
+                        continue
+                    r = sweep_trade(day, sessions[days[k - 1]], tpx, nf, kz, vc)
+                    if r and (not ff or fundamental(day) * r["dir"] >= ff):
+                        tr["ict_sweep" + ("+vol" if vc else "")].append(r)
         for s, ts in tr.items():
             results.append({"strategy": s, "filter": fname, "mode": mode, "sl": slp, "tp": tpx, "all": stats(ts)})
 
@@ -348,7 +441,7 @@ for r in sorted([r for r in ok if r["all"]["win"] >= 60 and (r["all"].get("pf") 
     a = r["all"]
     lines.append(f"{r['strategy']} | {r['filter']} | {r['mode']} sl{r['sl']} tp{r['tp']} | n{a['n']} win{a['win']}% net{a['net']}p pf{a['pf']} dd{a['maxdd']}")
 lines += ["", "## per strategy, best setting"]
-for s in STRATS + ["confluence"]:
+for s in ["fvg", "ict_ob", "ict_ote", "ict_sweep", "ict_sweep+vol", "poc", "va", "vwap", "ict+volume"]:
     c = [r for r in ok if r["strategy"] == s]
     if c:
         r = max(c, key=lambda r: r["all"]["net"]); a = r["all"]
