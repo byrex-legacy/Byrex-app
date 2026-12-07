@@ -1,7 +1,7 @@
-name: Gold candles
+name: Market data
 on:
   schedule:
-    - cron: "23 */2 * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
   push:
     branches: [main, bot]
@@ -14,7 +14,7 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - name: Fetch candles
