@@ -94,11 +94,32 @@ export async function pushTick(env, now = Date.now()) {
       const left = Date.parse(n.at) - now;
       if (left > 25 * 6e4 && left <= 40 * 6e4) {
         await addMessage(env, { id: 'news-' + n.id, kind: 'news', title: `${n.name} لە نیو کاتژمێری تردا`,
-          body: n.pred ? 'پێشبینیمان بۆ زێڕ ئامادەیە بۆ ئەندامانی پڕۆ. ئامادە بە، بازاڕ دەجووڵێت' : 'ئامادە بە، بازاڕ دەجووڵێت', url: '#news' });
+          body: (n.pred || n.has_pred) ? 'پێشبینیمان بۆ زێڕ ئامادەیە بۆ ئەندامانی پڕۆ. ئامادە بە، بازاڕ دەجووڵێت' : 'ئامادە بە، بازاڕ دەجووڵێت', url: '#news' });
       }
     }
+    // after the news: tell people honestly whether our prediction was right (result is filled by the calendar task)
+    for (const n of j.news || []) {
+      if (!['NFP', 'CPI', 'FOMC'].includes(n.kind) || !(n.pred || n.has_pred) || !['hit', 'miss'].includes(n.result)) continue;
+      if (now - Date.parse(n.at) > 36 * 3600e3) continue;
+      // CPI and Core CPI come out together: one message for both
+      await addMessage(env, { id: 'review-' + n.kind + '-' + n.at, kind: 'review', title: `${n.name}: ${n.result === 'hit' ? 'پێشبینییەکەمان ڕاست دەرچوو' : 'ئەمجارە پێشبینییەکەمان هەڵە دەرچوو'}`,
+        body: `${n.act ? (n.kind === 'FOMC' ? `سوود بوو بە ${n.act}. ` : `ژمارەکە ${n.act} هات. `) : ''}وردەکارییەکەی لە بەشی ئەنجامدایە`, url: '#results' });
+    }
+    // 4) weekly summary, Friday 20:00 Iraq time: how our predictions and analyses did this week (hits and misses, honestly)
+    if (d.getUTCDay() === 5 && d.getUTCHours() === 20 && d.getUTCMinutes() < 10) {
+      const wk = now - 7 * 864e5, inWk = t => { const x = Date.parse(t); return x > wk && x <= now; };
+      const preds = (j.news || []).filter(n => (n.pred || n.has_pred) && (n.result === 'hit' || n.result === 'miss') && inWk(n.at));
+      const anas = [...(j.analyses || []), ...(j.markets || [])].filter(a => a.outcome && inWk(a.outcome_at));
+      const parts = [];
+      if (preds.length) parts.push(`پێشبینی هەواڵەکان: ${preds.filter(n => n.result === 'hit').length} لە ${preds.length} ڕاست ${preds.filter(n => n.result === 'hit').length > 1 ? 'بوون' : 'بوو'}`);
+      if (anas.length) {
+        const h = anas.filter(a => a.outcome === 'hit').length, p = anas.filter(a => a.outcome === 'partial').length, m = anas.filter(a => a.outcome === 'miss').length;
+        parts.push('شیکارییەکان: ' + [h && `${h} ${h > 1 ? 'گەیشتنە' : 'گەیشتە'} ئامانج`, p && `${p} بە بەشێک ${p > 1 ? 'گەیشتن' : 'گەیشت'}`, m && `${m} ${m > 1 ? 'هەڵوەشانەوە' : 'هەڵوەشایەوە'}`].filter(Boolean).join('، '));
+      }
+      if (parts.length) await addMessage(env, { id: 'week-' + day, kind: 'week', title: 'کورتەی ئەم هەفتەیە', body: parts.join(' · '), url: '#results' });
+    }
   } catch (e) {}
-  // 4) send
+  // 5) send
   await sendBatch(env);
 }
 
