@@ -7,10 +7,10 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
 CHANNELS = {
     # gold_only=True: keep only posts that mention gold. False: keep everything except posts only about other markets
     "livemarketoutlook": {"gold_only": False},
-    "tradertheory": {"gold_only": True},
+    "tradertheory": {"gold_only": False},  # ICT channel: gold, dollar (DXY) and ICT lessons; crypto/Nasdaq-only posts are dropped
 }
 GOLD = re.compile(r"gold|xau|زێڕ|ذهب", re.I)
-OTHER = re.compile(r"\b(nasdaq|us30|us100|nas100|btc|bitcoin|eth|eurusd|gbpusd|cadchf|eurchf|usdjpy|audusd|silver|xag|oil|dxy|spx|s&p)\b", re.I)
+OTHER = re.compile(r"\b(nasdaq|us30|us100|nas100|btc|bitcoin|eth|eurusd|gbpusd|cadchf|eurchf|usdjpy|audusd|silver|xag|oil|spx|s&p|crypto|liquidations)\b", re.I)
 KEEP_DAYS = 10
 os.makedirs(os.path.join(OUT, "img"), exist_ok=True)
 
