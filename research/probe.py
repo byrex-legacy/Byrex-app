@@ -4,7 +4,7 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
 def page(u):
     with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=20) as r:
         return r.read().decode("utf-8", "replace")
-url = "https://t.me/s/tradertheory"
+url = "https://t.me/s/livemarketoutlook"
 seen = 0
 for _ in range(4):
     p = page(url)
