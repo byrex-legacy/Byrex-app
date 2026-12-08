@@ -1,0 +1,39 @@
+name: Analysis feeds
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/feeds.yml", "tools/feeds.py"]
+permissions:
+  contents: write
+concurrency:
+  group: feeds
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Previous feeds
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          ref: feeds
+          path: feeds
+      - name: Collect posts
+        run: |
+          mkdir -p feeds
+          python3 tools/feeds.py feeds
+      - name: Publish to feeds branch
+        run: |
+          cd feeds
+          rm -rf .git
+          git init -q -b feeds
+          git config user.name "BYREX bot"
+          git config user.email "byrex-legacy@users.noreply.github.com"
+          git add -A
+          git commit -qm "Update feeds"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" feeds
