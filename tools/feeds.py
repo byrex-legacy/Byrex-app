@@ -6,8 +6,9 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else "feeds"
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
 CHANNELS = {
     # gold_only=True: keep only posts that mention gold. False: keep everything except posts only about other markets
-    "livemarketoutlook": {"gold_only": False},
-    "tradertheory": {"gold_only": False},  # ICT channel: gold, dollar (DXY) and ICT lessons; crypto/Nasdaq-only posts are dropped
+    # Barham wants everything these two channels say, on any market; the analysis task skips adverts.
+    "livemarketoutlook": {"all": True},
+    "tradertheory": {"all": True},
 }
 GOLD = re.compile(r"gold|xau|زێڕ|ذهب", re.I)
 OTHER = re.compile(r"\b(nasdaq|us30|us100|nas100|btc|bitcoin|eth|eurusd|gbpusd|cadchf|eurchf|usdjpy|audusd|silver|xag|oil|spx|s&p|crypto|liquidations)\b", re.I)
@@ -41,8 +42,11 @@ def parse(page, ch):
     return posts, prev.group(1) if prev else None
 
 
-def wanted(p, gold_only):
+def wanted(p, cfg):
     t = p["text"]
+    if cfg.get("all"):
+        return bool(t or p["tg_imgs"] or p["tv"])
+    gold_only = cfg.get("gold_only")
     if GOLD.search(t):
         return True
     if gold_only:
@@ -77,7 +81,7 @@ for ch, cfg in CHANNELS.items():
             errors.append(f"{ch}: {e}"); break
         for p in posts:
             seen[ch] = seen.get(ch, 0) + 1
-            if p["at"] >= cut and wanted(p, cfg["gold_only"]):
+            if p["at"] >= cut and wanted(p, cfg):
                 fresh[(ch, p["id"])] = p
             elif p["at"] >= cut:
                 print(f"  skip {ch}/{p['id']} {p['at']}: {p['text'][:70]!r} imgs={len(p['tg_imgs'])} tv={len(p['tv'])}")
