@@ -1,0 +1,176 @@
+{
+ "updated": "2026-12-08T12:01:17Z",
+ "analyses": [
+  {
+   "id": "xau-h4-20261206-19035",
+   "created_at": "2026-12-06T20:34:19Z",
+   "updated_at": "2026-12-08T12:01:17Z",
+   "sym": "XAUUSD",
+   "tf": "H4",
+   "bias": "up",
+   "price": 3794.59
+  },
+  {
+   "id": "xau-2026-12-07",
+   "created_at": "2026-12-06T20:20:30Z",
+   "sym": "XAUUSD",
+   "tf": "4D",
+   "bias": "up",
+   "price": 3789.82,
+   "outcome": null,
+   "updated_at": "2026-12-08T12:01:17Z"
+  }
+ ],
+ "news": [
+  {
+   "id": "fomc-2026-12",
+   "at": "2026-12-09T19:00:00Z",
+   "cur": "USD",
+   "name": "بڕیاری سوودی فیدراڵ",
+   "kind": "FOMC",
+   "imp": 3,
+   "prev": "3.75% - 4.00%",
+   "fc": "4.00% - 4.25%",
+   "act": "",
+   "result": null,
+   "has_pred": true
+  },
+  {
+   "id": "fomc-pc-2026-12",
+   "at": "2026-12-09T19:30:00Z",
+   "cur": "USD",
+   "name": "کۆنفرانسی ڕۆژنامەوانی سەرۆکی فیدراڵ",
+   "kind": "FOMC",
+   "imp": 3,
+   "prev": "",
+   "fc": "",
+   "act": "",
+   "result": null
+  },
+  {
+   "id": "cpi-2026-12",
+   "at": "2026-12-10T13:30:00Z",
+   "cur": "USD",
+   "name": "هەڵاوسانی مانگانە (CPI)",
+   "kind": "CPI",
+   "imp": 3,
+   "prev": "0.4%",
+   "fc": "-0.1%",
+   "act": "",
+   "result": null,
+   "has_pred": true
+  },
+  {
+   "id": "ccpi-2026-12",
+   "at": "2026-12-10T13:30:00Z",
+   "cur": "USD",
+   "name": "هەڵاوسانی بنەڕەتی مانگانە (Core CPI)",
+   "kind": "CPI",
+   "imp": 3,
+   "prev": "0.3%",
+   "fc": "0.3%",
+   "act": "",
+   "result": null,
+   "has_pred": true
+  },
+  {
+   "id": "claims-2026-12-10",
+   "at": "2026-12-10T13:30:00Z",
+   "cur": "USD",
+   "name": "داواکاری بێکاری هەفتانە (Jobless Claims)",
+   "kind": "other",
+   "imp": 2,
+   "prev": "181K",
+   "fc": "",
+   "act": ""
+  }
+ ],
+ "notes": [
+  {
+   "id": "livemarketoutlook-19042",
+   "at": "2026-12-07T13:41:31Z",
+   "kind": "news",
+   "title": "فیدراڵ: قسەکانی داهاتوو گرنگترن لە بڕیارەکە",
+   "text": "بەرزکردنەوەی سوود بە 0.25% لەم کۆبوونەوەیەی فیدراڵدا زۆر چاوەڕوانکراوە و بازاڕ پێشتر حیسابی بۆ کردووە.\nئەوەی زێڕ دەجووڵێنێ ئەوەیە فیدراڵ چی دەڵێ بۆ 2027: بەرزکردنەوەی زیاتر یان سووککردن. لێرەوە دەکرێ جووڵەی توند ببینین."
+  },
+  {
+   "id": "livemarketoutlook-19036",
+   "at": "2026-12-06T20:36:42Z",
+   "kind": "news",
+   "title": "یۆرۆ/فرانک: هەوڵی گەڕانەوە بۆ سەرەوە",
+   "text": "یۆرۆ بەرامبەر فرانکی سویسری (EURCHF) لە چارتی 2 ڕۆژیدا لە سەر هێڵی خوارەوەی کەناڵەکەی کڕیاری بینی و ئێستا ڕووی لە سەرەوەیە. پێمان وایە ئەگەر ئەم ناوچەیە ڕابگرێ، هەوڵ دەدا بەرەو سەرەوە بڕوا و ئەو بۆشاییە نرخەی (FVG) سەرەوە پڕ بکاتەوە."
+  },
+  {
+   "id": "livemarketoutlook-19033",
+   "at": "2026-12-06T20:29:19Z",
+   "kind": "news",
+   "title": "زیو: نیشانەی گەڕانەوە لە ناوچەی نزم",
+   "text": "زیو لە چارتی 2 ڕۆژیدا دوای دابەزینێکی درێژ، لە خوارەوەی کەناڵەکەی کڕیاری بینی و دەستی کردووە بە گەڕانەوە بۆ سەرەوە. پێمان وایە ئەگەر تۆزێک بگەڕێتەوە و ڕاوەستێ، دەتوانێ بەرز بێتەوە بۆ پڕکردنەوەی ئەو بۆشاییەی (IMB) کە لە سەرەوە ماوە."
+  },
+  {
+   "id": "livemarketoutlook-19030",
+   "at": "2026-12-06T20:27:05Z",
+   "kind": "news",
+   "title": "نازداک: کۆکردنەوە پێش بەرزبوونەوە",
+   "text": "نازداک لە چارتی 2 ڕۆژیدا دوای دابەزینێکی توند لە لوتکەکەی، ئێستا لە کۆکردنەوەدایە. پێمان وایە ڕەنگە جارێکی تر خوارەوە تاقی بکاتەوە بۆ ناوچەی کۆکردنەوە (Accumulation)، و دواتر هەوڵی بەرزبوونەوە بدا بەرەو ئەو ناوچەیەی پێشتر زۆر مامەڵەی تێدا کرا."
+  },
+  {
+   "id": "tradertheory-8828",
+   "at": "2026-12-06T16:54:58Z",
+   "kind": "news",
+   "title": "بیتکۆین: لە ناوچەی هەرزانی چەند ساڵدا",
+   "text": "بە پێی بیرۆکەی گران و هەرزان (Premium/Discount)، بیتکۆین ئێستا لە یەکێک لە هەرزانترین ناوچەکانی چەند ساڵی ڕابردوودایە بەراورد بە کات و نرخ. ئەمە بیرکردنەوەیەکی درێژخایەنە، نەک بۆ مامەڵەی ڕۆژانە. بەڵام هەمیشە ڕیسکەکەت کەم بێ."
+  },
+  {
+   "id": "livemarketoutlook-19025",
+   "at": "2026-12-06T13:05:32Z",
+   "kind": "plan",
+   "title": "هەفتەیەکی گەرم: فیدراڵ و هەڵاوسان",
+   "text": "چوارشەممە 9ی کانوونی یەکەم بڕیاری سوودی فیدراڵ دەردەچێ و پێنجشەممە 10ی مانگ داتای هەڵاوسانی ئەمریکا (CPI)، کە پێشبینی دەکرێ مانگانە 0.1% دابەزێ.\nبە گشتی هەڵاوسانی نزمتر و فیدراڵی نەرمتر یارمەتی زێڕ دەدەن، بەڵام ژمارەی گەرمتر و فیدراڵی توندتر فشاری دەخەنە سەری."
+  },
+  {
+   "id": "tradertheory-8823",
+   "at": "2026-12-03T11:11:53Z",
+   "kind": "news",
+   "title": "بیتکۆین: زۆربەی ستۆپەکان لە خوارەوەن",
+   "text": "زۆربەی ستۆپ و لیکویدەیشنەکانی بیتکۆین (Liquidity) لە خوار نرخی بازاڕن. بازاڕ زۆر جار پێش ئەوەی ئاڕاستە بگۆڕێ دەچێ ئەو ستۆپانە دەگرێ، بۆیە ئاگاداری دابەزینێکی تر بە."
+  },
+  {
+   "id": "tradertheory-8820",
+   "at": "2026-12-01T12:09:17Z",
+   "kind": "tip",
+   "title": "وانە: ژمارەی ساکار، قازانجی بەردەوام",
+   "text": "ئەگەر لە هەر مامەڵەیەکدا ئەوەندەی دەیخەیتە مەترسییەوە ئەوەندەش ئامانجت بێ (1:1)، و لە 10 مامەڵەدا 7یان سەرکەوتوو بن، ئەوا 7 بردنەوە و 3 دۆڕان دەکاتە 4 قات زیاتر لە مەترسییەکەت.\nپێمان وایە لە زێڕدا نهێنی گەورە نیە، بەردەوامی و ڕێکخستنی مەترسی گرنگترە لە ئامانجی زۆر گەورە."
+  },
+  {
+   "id": "tradertheory-8818",
+   "at": "2026-11-30T14:52:16Z",
+   "kind": "news",
+   "title": "دۆلار بەرەو بۆشایی نرخی مانگانە",
+   "text": "نیشاندەری دۆلار (DXY) گەیشتۆتە سەرەتای بۆشایی نرخێکی (FVG) گەورەی چارتی مانگانە.\nپێمان وایە دۆلار حەز دەکا ئەم بۆشاییە پڕ بکاتەوە. ئەگەر دۆلار بەهێزتر بێ، ئەوە فشار دەخاتە سەر زێڕ، بۆیە دەبێ چاومان لێی بێ."
+  },
+  {
+   "id": "tradertheory-8814",
+   "at": "2026-11-29T11:56:56Z",
+   "kind": "tip",
+   "title": "وانە: نرخ بەرەو کوێ دەڕوا؟",
+   "text": "نرخ زۆرجار دەچێ بۆ ئەو شوێنانەی ستۆپەکان لێی کۆبوونەتەوە (Liquidity): بەرزترین و نزمترینی ڕۆژی پێشوو، هەفتەی پێشوو، دانیشتنی لەندەن و دانیشتنی ئاسیا، هەروەها ئەو بەرزی و نزمییانەی وەک یەکن.\nلە زێڕدا پێش ئەوەی بڕیار بدەی، ئەم خاڵانە لەسەر چارتەکەت دیاری بکە. زۆرجار ئامانجی جووڵەکە یان شوێنی گەڕانەوەکە دەبن."
+  }
+ ],
+ "markets": [
+  {
+   "id": "cadchf-3d-20261206-19028",
+   "created_at": "2026-12-06T20:22:02Z",
+   "updated_at": "2026-12-08T12:01:17Z",
+   "sym": "CADCHF",
+   "tf": "3D",
+   "bias": "up",
+   "price": 0.599
+  }
+ ],
+ "sealed": {
+  "v": 1,
+  "iv": "DsTonGTMgcpnoF+m",
+  "ct": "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"
+ }
+}
