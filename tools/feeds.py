@@ -67,7 +67,7 @@ except Exception:
     pass
 
 cut = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=KEEP_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
-errors, fresh = [], {}
+errors, fresh, seen = [], {}, {}
 for ch, cfg in CHANNELS.items():
     url = f"https://t.me/s/{ch}"
     for _ in range(4):
@@ -76,8 +76,11 @@ for ch, cfg in CHANNELS.items():
         except Exception as e:
             errors.append(f"{ch}: {e}"); break
         for p in posts:
+            seen[ch] = seen.get(ch, 0) + 1
             if p["at"] >= cut and wanted(p, cfg["gold_only"]):
                 fresh[(ch, p["id"])] = p
+            elif p["at"] >= cut:
+                print(f"  skip {ch}/{p['id']} {p['at']}: {p['text'][:70]!r} imgs={len(p['tg_imgs'])} tv={len(p['tv'])}")
         if not prev or not posts or min(p["at"] for p in posts) < cut:
             break
         url = "https://t.me" + prev if prev.startswith("/") else prev
@@ -113,6 +116,7 @@ for f in os.listdir(os.path.join(OUT, "img")):
 posts = sorted(keep.values(), key=lambda p: p["at"], reverse=True)
 json.dump({"updated": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "errors": errors[:20], "posts": posts},
           open(os.path.join(OUT, "posts.json"), "w"), ensure_ascii=False, indent=1)
+print("seen per channel:", seen)
 print(len(posts), "posts kept,", len(used), "images,", len(errors), "errors")
 for e in errors[:10]:
     print(" ", e)
