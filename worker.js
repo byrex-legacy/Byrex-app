@@ -5,7 +5,7 @@
 // Everything else is served from the static files.
 
 import { PASS_HASH } from './pass.gen.js';
-import { tick, adminSignals } from './signals.js';
+import { tick, adminSignals, tdKey } from './signals.js';
 
 const MAX_DEVICES = 2;
 const enc = new TextEncoder();
@@ -126,8 +126,8 @@ async function admin(env, req, path) {
 
   if (path === 'signals-test') {
     // checks the Twelve Data key with one small request
-    if (!env.TD_KEY) return json({ ok: false, err: 'no_key' });
-    const r = await fetch('https://api.twelvedata.com/time_series?symbol=XAU/USD&interval=5min&outputsize=1&timezone=UTC&apikey=' + encodeURIComponent(env.TD_KEY));
+    if (!tdKey(env)) return json({ ok: false, err: 'no_key' });
+    const r = await fetch('https://api.twelvedata.com/time_series?symbol=XAU/USD&interval=5min&outputsize=1&timezone=UTC&apikey=' + encodeURIComponent(tdKey(env)));
     const j = await r.json().catch(() => ({}));
     if (j.status !== 'ok') return json({ ok: false, err: 'data', msg: String(j.message || r.status).slice(0, 200) });
     return json({ ok: true, price: +j.values[0].close, at: j.values[0].datetime });

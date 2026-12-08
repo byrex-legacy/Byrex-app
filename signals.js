@@ -9,7 +9,11 @@
 //   - No trade if the entry candle is within 1 hour of NFP, CPI or FOMC.
 // 1 pip = $0.10. Results include 3 pips of spread per trade.
 
+import { BUILD_TD_KEY } from './pass.gen.js';
+
 export const PIP = 0.1, SPREAD = 3;
+// Twelve Data key: runtime secret, or the build secret passed in by tools/setpass.mjs
+export const tdKey = env => env.TD_KEY || BUILD_TD_KEY || '';
 
 // Official release dates (New York time). NFP and CPI at 08:30, FOMC decision at 14:00.
 // Sources: bls.gov/schedule (2024-2027), federalreserve.gov FOMC calendars. October 2025 NFP and CPI were cancelled.
@@ -151,7 +155,7 @@ export function replay(tr, m5) {
 
 // ---------- live part (Cloudflare cron, every 5 minutes) ----------
 async function td(env, interval, size, extra = '') {
-  const url = `https://api.twelvedata.com/time_series?symbol=XAU/USD&interval=${interval}&outputsize=${size}&timezone=UTC&order=asc${extra}&apikey=${encodeURIComponent(env.TD_KEY)}`;
+  const url = `https://api.twelvedata.com/time_series?symbol=XAU/USD&interval=${interval}&outputsize=${size}&timezone=UTC&order=asc${extra}&apikey=${encodeURIComponent(tdKey(env))}`;
   const r = await fetch(url);
   const j = await r.json();
   if (j.status !== 'ok' || !Array.isArray(j.values)) throw new Error('data: ' + (j.message || j.code || r.status));
@@ -166,7 +170,7 @@ const utcStr = t => new Date(t).toISOString().slice(0, 19).replace('T', ' ');
 
 export async function tick(env, now = Date.now()) {
   const health = { last: now, err: null };
-  if (!env.TD_KEY) { health.err = 'no_key'; await kput(env, 'sig:health', health); return; }
+  if (!tdKey(env)) { health.err = 'no_key'; await kput(env, 'sig:health', health); return; }
   const n = ny(now);
   const list = await kget(env, 'sig:list', []);
   const open = list.filter(x => x.status === 'open' || x.status === 'tp1');
@@ -214,7 +218,7 @@ export async function adminSignals(env) {
     list: await kget(env, 'sig:list', []),
     day: await kget(env, 'sig:day', null),
     health: await kget(env, 'sig:health', null),
-    hasKey: !!env.TD_KEY,
+    hasKey: !!tdKey(env),
     newsUntil: NEWS_LAST_DAY
   };
 }
