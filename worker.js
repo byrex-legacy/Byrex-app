@@ -46,7 +46,8 @@ async function makeToken(env, payload) {
 async function readToken(env, token) {
   const [body, sig] = String(token || '').split('.');
   if (!body || !sig) return null;
-  const ok = await crypto.subtle.verify('HMAC', await hmacKey(env), unb64u(sig), enc.encode(body));
+  let ok = false;
+  try { ok = await crypto.subtle.verify('HMAC', await hmacKey(env), unb64u(sig), enc.encode(body)); } catch { return null; } // broken token: treat as no token
   if (!ok) return null;
   try { return JSON.parse(new TextDecoder().decode(unb64u(body))); } catch { return null; }
 }

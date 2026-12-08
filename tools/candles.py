@@ -65,7 +65,7 @@ def candles(ysym, rng, iv, b, fmt, dg=2):
     for i, t in enumerate(r["timestamp"]):
         o, h, l, cl = q["open"][i], q["high"][i], q["low"][i], q["close"][i]
         if None in (o, h, l, cl): continue
-        c.append({"t": dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime(fmt), "o": round(o - b, dg), "h": round(h - b, dg), "l": round(l - b, dg), "c": round(cl - b, dg)})
+        c.append({"t": dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime(fmt), "o": round(o - b, dg), "h": round(max(o, h, l, cl) - b, dg), "l": round(min(o, h, l, cl) - b, dg), "c": round(cl - b, dg)})  # Yahoo sometimes sends a high below the open
     return c
 
 # daily and hourly candles, shifted by today's futures-spot gap so they line up with spot prices
