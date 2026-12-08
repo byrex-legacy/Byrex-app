@@ -2,12 +2,14 @@
 // - /api/activate, /api/check: Pro codes, each code works on at most 2 devices.
 // - /api/admin/*: code management for the owner, protected by the ADMIN_PASS secret.
 // - /api/quotes: live world prices (quotes.js), cached 30 seconds.
+// - /api/push/*: notifications (push.js): daily quote 09:00, new analysis, 30 minutes before big news.
 // - cron every 5 minutes: private gold signal forward test (signals.js), visible only on the admin page.
 // Everything else is served from the static files.
 
 import { PASS_HASH } from './pass.gen.js';
 import { tick, adminSignals, tdKey } from './signals.js';
 import { liveQuotes } from './quotes.js';
+import { pushTick, pushApi, pushStats } from './push.js';
 
 const MAX_DEVICES = 2;
 const enc = new TextEncoder();
@@ -124,7 +126,7 @@ async function admin(env, req, path) {
 
   if (path === 'login') return json({ ok: true, month: curMonth() });
 
-  if (path === 'signals') return json({ ok: true, ...(await adminSignals(env)) });
+  if (path === 'signals') return json({ ok: true, ...(await adminSignals(env)), push: await pushStats(env) });
 
   if (path === 'signals-test') {
     // checks the Twelve Data key with one small request
@@ -195,6 +197,7 @@ export default {
       try {
         if (p === '/api/activate' && req.method === 'POST') return await activate(env, req);
         if (p === '/api/check' && req.method === 'POST') return await check(env, req);
+        if (p.startsWith('/api/push/')) return await pushApi(env, req, p.slice(10));
         if (p.startsWith('/api/admin/')) return await admin(env, req, p.slice(11));
         return json({ ok: false, err: 'unknown' }, 404);
       } catch (e) {
@@ -204,6 +207,6 @@ export default {
     return env.ASSETS.fetch(req);
   },
   async scheduled(event, env, ctx) {
-    if (env.KV) ctx.waitUntil(tick(env, event.scheduledTime));
+    if (env.KV) ctx.waitUntil(Promise.allSettled([tick(env, event.scheduledTime), pushTick(env, event.scheduledTime)]));
   }
 };

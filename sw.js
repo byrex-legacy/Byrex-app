@@ -1,6 +1,6 @@
 // BYREX service worker: opens fast and keeps working on weak or no internet.
 // App files and data: try the network first (max 3 s), fall back to the last saved copy.
-const CACHE = 'byrex-v1';
+const CACHE = 'byrex-v2';
 const SHELL = ['./', 'index.html', 'app.js', 'config.js', 'manifest.json', 'logo.png', 'icon-192.png',
   'kufi-400.woff2', 'kufi-600.woff2', 'kufi-700.woff2', 'data.json', 'world.json'];
 
@@ -44,5 +44,29 @@ self.addEventListener('fetch', e => {
       if (hit) return hit;
       return fetch(req);
     }
+  })());
+});
+
+// Notifications: the push carries no text; ask the server what to show (same text for everyone).
+self.addEventListener('push', e => {
+  e.waitUntil((async () => {
+    let m = null;
+    try { m = (await (await fetch('/api/push/latest', { cache: 'no-store' })).json()).m; } catch (err) {}
+    const title = (m && m.title) || 'BYREX';
+    return self.registration.showNotification(title, {
+      body: (m && m.body) || 'شتێکی نوێ لە ئەپەکە هەیە',
+      icon: 'icon-192.png', badge: 'icon-192.png', tag: (m && m.id) || 'byrex', dir: 'rtl', lang: 'ckb',
+      data: { url: (m && m.url) || '#inbox' }
+    });
+  })());
+});
+
+self.addEventListener('notificationclick', e => {
+  e.notification.close();
+  const url = new URL('./' + ((e.notification.data && e.notification.data.url) || '#inbox'), self.registration.scope).href;
+  e.waitUntil((async () => {
+    const all = await clients.matchAll({ type: 'window', includeUncontrolled: true });
+    for (const c of all) { if ('focus' in c) { await c.focus(); if ('navigate' in c) c.navigate(url); return; } }
+    return clients.openWindow(url);
   })());
 });
