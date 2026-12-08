@@ -148,7 +148,12 @@ async function content2(env, req, txt) {
   for (const a of [...(d.analyses || []), ...(d.markets || [])]) {
     delete a.src; // internal
     const active = !a.outcome && now - Date.parse(a.created_at) < 7 * 864e5;
-    if (!pro && (active || d.locked_all)) { for (const k of A_PRO) delete a[k]; a.locked = true; }
+    if (!pro && (active || d.locked_all)) {
+      // tell the locked card which parts exist (target, entry zone, stop), without their numbers
+      const L = a.levels || [];
+      if (a.levels) a.has = { tg: (a.path || []).length > 1, buy: L.some(x => !x.inv && /کڕین|فرۆشتن/.test(x.l || '')), stp: L.some(x => x.inv), lv: L.length > 0 };
+      for (const k of A_PRO) delete a[k]; a.locked = true;
+    }
   }
   for (const n of d.news || []) {
     if (!pro && (n.pred || n.has_pred) && (Date.parse(n.at) > now || d.locked_all)) { delete n.pred_note; n.pred = 'locked'; }

@@ -295,11 +295,12 @@ async function load(){splash();setTimeout(()=>{if(!onboard())installGuide()},260
 async function getData(){
  if(!PREVIEW)try{const r=await fetch('/api/content',{headers:{'x-pro':ls.get('byx_tok')||'','x-dev':devId()},cache:'no-store'});if(r.ok){const j=await r.json();if(Array.isArray(j.analyses))return j}}catch(e){}
  const j=await getJ('data.json'),lk=!!j.sealed||!PRO(),now=Date.now();j.pro=null;
- if(lk)[...(j.analyses||[]),...(j.markets||[])].forEach(a=>{if(j.sealed||(!a.outcome&&now-Date.parse(a.created_at)<7*864e5)){['levels','res','sup','path','body','main','invalid','target_note','img'].forEach(k=>delete a[k]);a.locked=true}});
+ if(lk)[...(j.analyses||[]),...(j.markets||[])].forEach(a=>{if(j.sealed||(!a.outcome&&now-Date.parse(a.created_at)<7*864e5)){a.has=hasOf(a);['levels','res','sup','path','body','main','invalid','target_note','img'].forEach(k=>delete a[k]);a.locked=true}});
  if(lk)(j.news||[]).forEach(n=>{if((n.pred||n.has_pred)&&(j.sealed||Date.parse(n.at)>now)){n.pred='locked';delete n.pred_note}});
  return j}
 function useData(j){const an=(j.analyses||[]).slice().sort((x,y)=>Date.parse(y.created_at)-Date.parse(x.created_at));D.cpro=j.pro;
- D.latestFull=an[0]||null;D.teaser=an[0]?{sym:an[0].sym,bias:an[0].bias,tf:an[0].tf,created_at:an[0].created_at}:null;D.analyses=an.slice(1);D.markets=(j.markets||[]).slice().sort((x,y)=>Date.parse(y.updated_at||y.created_at)-Date.parse(x.updated_at||x.created_at));D.notes=(j.notes||[]).slice().sort((x,y)=>Date.parse(y.at)-Date.parse(x.at));D.news=(j.news||[]).slice().sort((x,y)=>Date.parse(x.at)-Date.parse(y.at))}
+ D.latestFull=an[0]||null;D.teaser=an[0]?{sym:an[0].sym,bias:an[0].bias,tf:an[0].tf,created_at:an[0].created_at,has:an[0].has||hasOf(an[0])}:null;D.analyses=an.slice(1);D.markets=(j.markets||[]).slice().sort((x,y)=>Date.parse(y.updated_at||y.created_at)-Date.parse(x.updated_at||x.created_at));D.notes=(j.notes||[]).slice().sort((x,y)=>Date.parse(y.at)-Date.parse(x.at));D.news=(j.news||[]).slice().sort((x,y)=>Date.parse(x.at)-Date.parse(y.at))}
+const hasOf=a=>{const L=a.levels||[];return a.levels?{tg:(a.path||[]).length>1,buy:L.some(x=>!x.inv&&/کڕین|فرۆشتن/.test(x.l||'')),stp:L.some(x=>x.inv),lv:L.length>0}:null};
 async function reloadData(){try{useData(await getData());render()}catch(e){}}
 const PRO=()=>!!D.pro;
 const latest=()=>PRO()&&D.latestFull&&!D.latestFull.locked?D.latestFull:null;
@@ -513,7 +514,7 @@ function anaCard(a,lock,full){const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome],
   tg=pp.length>1?pp[pp.length-1]:null,stp=L.find(x=>x.inv),buy=L.find(x=>!x.inv&&/کڕین|فرۆشتن/.test(x.l||'')),tg2=L.filter(x=>/ئامانج/.test(x.l||'')&&tg!=null&&(a.bias==='down'?+x.p<tg:+x.p>tg)).sort((x,y)=>Math.abs(x.p-tg)-Math.abs(y.p-tg))[0];
  const tfK={'4D':'4 ڕۆژی','1D':'ڕۆژانە','D':'ڕۆژانە','1W':'هەفتانە','W':'هەفتانە','4H':'4 کاتژمێری','1H':'1 کاتژمێری'};
  const hd=`<div class="axh"><div class="row1">${coinH(a.sym)}<div><b class="axt">${NAME[a.sym]||esc(a.sym)}</b><small class="axs">${a.tf?esc(tfK[a.tf]||a.tf)+' · ':''}${esc(fDate(a.created_at))}</small></div></div><span class="pill ${b[1]}">${ic(b[2],14,2.4)}${b[0]}</span></div>`;
- if(lock)return `<div class="ax">${hd}${KSYM[a.sym]?`<div class="axc axlk" data-sym="${esc(a.sym)}" data-tf="${esc(a.tf||'1D')}">${candleSvg({sym:a.sym,tf:a.tf,levels:[]},null)}<a class="axlock" href="#pro"><span>${ic('lock',22,2)}</span><b>ئاستەکان و ئامانج بۆ ئەندامانی پڕۆیە</b></a></div><div class="axtiles blur"><div><small>ئامانج</small><b class="ltr">0,000</b></div><div><small>ناوچەی کڕین</small><b class="ltr">0,000</b></div><div><small>هەڵوەشانەوە</small><b class="ltr">0,000</b></div></div>`:''}<a class="unlock shine" href="#pro">${ic('lock',18,2)}پڕۆ بکەرەوە بۆ بینینی شیکارییەکە</a></div>`;
+ if(lock)return `<div class="ax">${hd}${KSYM[a.sym]?`<div class="axc axlk" data-sym="${esc(a.sym)}" data-tf="${esc(a.tf||'1D')}">${candleSvg({sym:a.sym,tf:a.tf,levels:[]},null)}<a class="axlock" href="#pro"><span>${ic('lock',22,2)}</span><b>${a.has&&!a.has.tg?'ئاستەکان و ڕوونکردنەوەکە بۆ ئەندامانی پڕۆیە':'ئاستەکان و ئامانج بۆ ئەندامانی پڕۆیە'}</b></a></div>${(()=>{const h=a.has||{tg:1,buy:1,stp:1},t=[h.tg&&'ئامانج',h.buy&&(a.bias==='down'?'ناوچەی فرۆشتن':'ناوچەی کڕین'),h.stp&&'هەڵوەشانەوە',!h.tg&&!h.buy&&!h.stp&&h.lv&&'ئاستە گرنگەکان'].filter(Boolean);return t.length?`<div class="axtiles blur">${t.map(x=>`<div><small>${x}</small><b class="ltr">0,000</b></div>`).join('')}</div>`:''})()}`:''}<a class="unlock shine" href="#pro">${ic('lock',18,2)}پڕۆ بکەرەوە بۆ بینینی شیکارییەکە</a></div>`;
  let bar='';if(stp&&tg!=null){const lo=Math.min(+stp.p,tg),hi=Math.max(+stp.p,tg),pos=v=>Math.max(0,Math.min(100,(v-lo)/(hi-lo)*100)),dn=+stp.p>tg;
   bar=`<div class="axr" dir="ltr"><div class="axbar${dn?' rev':''}"></div>${buy?`<div class="axm" style="left:${pos(+buy.p)}%"><span>${a.bias==='down'?'فرۆشتن':'کڕین'}</span><i></i></div>`:''}${P?`<div class="axn" style="left:${pos(P)}%"><em></em><span>${F(P)}</span></div>`:''}</div>
   <div class="axe" dir="ltr"><span style="color:${dn?'#F5C66A':'var(--dn)'}">${dn?F(tg)+' ئامانج':F(stp.p)+' ستۆپ'}</span><span style="color:${dn?'var(--dn)':'#F5C66A'}">${dn?F(stp.p)+' ستۆپ':F(tg)+' ئامانج'}</span></div>`}
@@ -609,7 +610,7 @@ function vNews(){const now=Date.now(),list=D.news.filter(n=>Date.parse(n.at)>now
  list.forEach(n=>{const k=dayKey(n.at);if(k!==last){flush();last=k}grp.push(n)});flush();
  const np=D.news.filter(n=>n.pred&&Date.parse(n.at)>now).length;
  const promo=PRO()?'':`<a class="ppro" href="#pro"><div class="ppro-t"><span class="ppro-i">${ic('lock',16,2.2)}</span><b>پێش هەر هەواڵێکی گەورە، پێت دەڵێین زێڕ بەرز دەبێتەوە یان دادەبەزێت</b></div>
-  <div class="ppro-ex"><span class="ltr">CPI · 16:30</span><span class="ppro-b">${ic('up',14,2.4)}زێڕ بەرز دەبێتەوە</span></div>
+  <div class="ppro-ex"><span class="ltr">FOMC · NFP · CPI</span><span class="ppro-b">${ic('lock',13,2.4)}زێڕ بەرز یان نزم؟</span></div>
   <div class="ppro-f"><span>${np?`ئەم هەفتەیە <b class="ltr">${np}</b> پێشبینی ئامادەیە`:'تایبەتە بە ئەندامانی پڕۆ'}</span><span class="ppro-c">پڕۆ بکەرەوە ${ic('back',14,2.4)}</span></div></a>`;
  return `${topBar('هەواڵە گرنگەکان')}<div class="mut" style="font-size:13.5px;margin:-2px 2px 4px">هەواڵە ئابوورییە گرنگەکانی ئەم هەفتە · کاتەکان بە کاتی عێراقن</div>${promo}${out||'<div class="panel empty" style="margin-top:12px">خشتەی ئەم هەفتەیە بەم زووانە دائەنرێت</div>'}`}
 function ring(p,c,lab,sub){const r=42,C=2*Math.PI*r,v=p==null?0:p;
