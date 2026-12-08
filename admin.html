@@ -104,7 +104,7 @@ label{display:block;font-size:12.5px;color:var(--mut);margin:8px 0 4px}
     <div class="card">
       <b>کۆدی نوێ</b>
       <div class="row" style="margin-top:8px">
-        <div><label for="ty">جۆر</label><select class="in" id="ty"><option value="vip">هەمیشەیی (بڕۆکەر)</option><option value="month">مانگانە</option></select></div>
+        <div><label for="ty">جۆر</label><select class="in" id="ty"><option value="days">30 ڕۆژ (لە ڕۆژی چالاککردنەوە)</option><option value="vip">هەمیشەیی (بڕۆکەر)</option><option value="month">مانگی ساڵنامە (کۆن)</option></select></div>
         <div id="mw" hidden><label for="mo">مانگ</label><select class="in" id="mo"></select></div>
         <div style="flex:.6"><label for="ct">ژمارە</label><input class="in" id="ct" type="number" min="1" max="50" value="1" inputmode="numeric"></div>
       </div>
@@ -177,18 +177,21 @@ function start(m){CUR=m;$('login').hidden=true;$('tabs').hidden=false;showTab(TA
   for(let i=0;i<4;i++){const v=String(y).padStart(2,'0')+String(mm).padStart(2,'0');mo.innerHTML+=`<option value="${v}">${monthName(v)}${i===0?' (ئەم مانگە)':''}</option>`;mm++;if(mm>12){mm=1;y++}}
   load()}
 $('ty').onchange=()=>{$('mw').hidden=$('ty').value!=='month'};
-function state(c){if(c.off)return['ڕاگیراو','t-off'];if(c.t==='month'&&c.m<CUR)return['بەسەرچوو','t-exp'];return c.devs?['بەکارهاتوو · '+c.devs+' مۆبایل','t-used']:['نەدراو','t-free']}
+const dd=t=>{const d=new Date(t+3*3600e3);return d.getUTCDate()+'/'+(d.getUTCMonth()+1)};
+const left=c=>c.until?Math.ceil((c.until-Date.now())/864e5):null;
+function state(c){if(c.off)return['ڕاگیراو','t-off'];if(c.t==='month'&&c.m<CUR)return['بەسەرچوو','t-exp'];if(c.t==='days'&&c.until&&c.until<Date.now())return['بەسەرچوو','t-exp'];return c.devs?['بەکارهاتوو · '+c.devs+' مۆبایل','t-used']:['نەدراو','t-free']}
 async function load(){try{const j=await call('codes');ALL=j.codes||[];CUR=j.month||CUR;draw()}catch(e){}}
 function draw(){
   $('sAll').textContent=ALL.length;$('sUsed').textContent=ALL.filter(c=>c.devs).length;$('sFree').textContent=ALL.filter(c=>!c.devs&&!c.off).length;$('sOff').textContent=ALL.filter(c=>c.off).length;
-  const fs=[['all','هەموو'],['vip','هەمیشەیی'],['month','مانگانە'],['free','نەدراو'],['used','بەکارهاتوو'],['off','ڕاگیراو']];
+  const fs=[['all','هەموو'],['vip','هەمیشەیی'],['month','مانگانە'],['soon','نزیکی تەواوبوون'],['free','نەدراو'],['used','بەکارهاتوو'],['off','ڕاگیراو']];
   $('fl').innerHTML=fs.map(f=>`<button data-f="${f[0]}" aria-pressed="${F===f[0]}">${f[1]}</button>`).join('');
   $('fl').querySelectorAll('button').forEach(b=>b.onclick=()=>{F=b.dataset.f;draw()});
   const q=$('q').value.trim().toUpperCase();
-  const L=ALL.filter(c=>(F==='all'||(F==='vip'&&c.t==='vip')||(F==='month'&&c.t==='month')||(F==='free'&&!c.devs&&!c.off)||(F==='used'&&c.devs)||(F==='off'&&c.off))&&(!q||c.code.includes(q)||(c.note||'').toUpperCase().includes(q)));
-  $('list').innerHTML=L.length?L.map(c=>{const s=state(c);return `<div class="code"><div class="ct"><span class="cc">${esc(c.code)}</span><span class="tag ${c.t==='vip'?'t-vip':'t-m'}">${c.t==='vip'?'هەمیشەیی':'مانگی '+monthName(c.m)}</span><span class="tag ${s[1]}">${s[0]}</span></div>
+  const L=ALL.filter(c=>(F==='all'||(F==='vip'&&c.t==='vip')||(F==='month'&&(c.t==='month'||c.t==='days'))||(F==='soon'&&c.t==='days'&&c.until&&left(c)<=3)||(F==='free'&&!c.devs&&!c.off)||(F==='used'&&c.devs)||(F==='off'&&c.off))&&(!q||c.code.includes(q)||(c.note||'').toUpperCase().includes(q)));
+  $('list').innerHTML=L.length?L.map(c=>{const s=state(c);return `<div class="code"><div class="ct"><span class="cc">${esc(c.code)}</span><span class="tag ${c.t==='vip'?'t-vip':'t-m'}">${c.t==='vip'?'هەمیشەیی':c.t==='days'?(c.until?`تا ${dd(c.until)} · ${Math.max(0,left(c))} ڕۆژ ماوە`:`${c.days||30} ڕۆژ، هێشتا دەستی پێ نەکردووە`):'مانگی '+monthName(c.m)}</span><span class="tag ${s[1]}">${s[0]}</span></div>
   ${c.note?`<div class="note">${esc(c.note)}</div>`:''}
   <div class="acts"><button class="btn gh sm" data-a="copy" data-c="${esc(c.code)}">کۆپی</button><button class="btn gh sm" data-a="msg" data-c="${esc(c.code)}">کۆپی نامە</button><button class="btn gh sm" data-a="note" data-c="${esc(c.code)}">تێبینی</button>
+  ${c.t==='days'?`<button class="btn gh sm" data-a="ext" data-c="${esc(c.code)}" style="color:var(--up)">+30 ڕۆژ</button>`:''}
   ${c.devs?`<button class="btn gh sm" data-a="reset" data-c="${esc(c.code)}">سڕینەوەی مۆبایلەکان</button>`:''}
   <button class="btn gh sm" data-a="${c.off?'on':'off'}" data-c="${esc(c.code)}" style="color:${c.off?'var(--up)':'var(--dn)'}">${c.off?'چالاککردنەوە':'ڕاگرتن'}</button>
   <button class="btn gh sm" data-a="del" data-c="${esc(c.code)}">سڕینەوە</button></div></div>`}).join(''):'<div class="empty">هیچ کۆدێک نییە</div>';
@@ -205,6 +208,7 @@ async function act(a,code,b){
     if(a==='reset'){if(!confirm('مۆبایلەکانی ئەم کۆدە بسڕدرێنەوە؟ کڕیارەکە دەتوانێ دووبارە کۆدەکە بخاتە ناو مۆبایلێکی نوێ.'))return;await call('update',{code,reset:true})}
     if(a==='off'){if(!confirm('ئەم کۆدە ڕابگیرێ؟ پڕۆ لەو کەسە دەسێنرێتەوە.'))return;await call('update',{code,off:true})}
     if(a==='on')await call('update',{code,off:false});
+    if(a==='ext'){if(!confirm('30 ڕۆژ بۆ ئەم کۆدە زیاد بکرێت؟ کڕیارەکە هەمان کۆد دەمێنێت و پێویست ناکات هیچ بکات.'))return;await call('update',{code,extend:30})}
     if(a==='del'){if(!confirm('ئەم کۆدە بە تەواوی بسڕدرێتەوە؟'))return;await call('delete',{code})}
     load();
   }catch(e){}

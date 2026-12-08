@@ -60,20 +60,23 @@ const putRec = (env, code, rec) => env.KV.put('c:' + code, JSON.stringify(rec));
 // How long a token stays valid before the app must check again
 function expiryFor(rec) {
   const soon = Date.now() + 7 * 864e5;
-  return rec.t === 'month' ? Math.min(monthEnd(rec.m), soon) : soon;
+  if (rec.t === 'month') return Math.min(monthEnd(rec.m), soon);
+  if (rec.t === 'days' && rec.until) return Math.min(rec.until, soon);
+  return soon;
 }
 
 function codeProblem(rec) {
   if (!rec) return 'not_found';
   if (rec.off) return 'off';
   if (rec.t === 'month' && rec.m !== curMonth()) return rec.m < curMonth() ? 'expired' : 'not_yet';
+  if (rec.t === 'days' && rec.until && Date.now() > rec.until) return 'expired';
   return '';
 }
 
 async function activate(env, req) {
   const { code: raw, dev } = await req.json().catch(() => ({}));
   const code = normCode(raw);
-  if (!/^BYX-(VIP|\d{4})-[A-Z0-9]{5}$/.test(code) || !validDev(dev)) return json({ ok: false, err: 'not_found' });
+  if (!/^BYX-(VIP|PRO|\d{4})-[A-Z0-9]{5}$/.test(code) || !validDev(dev)) return json({ ok: false, err: 'not_found' });
   const rec = await getRec(env, code);
   const bad = codeProblem(rec);
   if (bad) return json({ ok: false, err: bad });
@@ -82,10 +85,12 @@ async function activate(env, req) {
     if (rec.devs.length >= MAX_DEVICES) return json({ ok: false, err: 'used' });
     rec.devs.push(dev);
     rec.first = rec.first || Date.now();
+    // day codes (30 days) start counting when the customer first enters the code
+    if (rec.t === 'days' && !rec.until) rec.until = Date.now() + (rec.days || 30) * 864e5;
     await putRec(env, code, rec);
   }
   const exp = expiryFor(rec);
-  return json({ ok: true, token: await makeToken(env, { c: code, d: dev, e: exp }), exp, type: rec.t, month: rec.m || null });
+  return json({ ok: true, token: await makeToken(env, { c: code, d: dev, e: exp }), exp, type: rec.t, month: rec.m || null, until: rec.until || null });
 }
 
 async function check(env, req) {
@@ -97,7 +102,7 @@ async function check(env, req) {
   if (bad) return json({ ok: false, err: bad });
   if (!(rec.devs || []).includes(dev)) return json({ ok: false, err: 'reset' });
   const exp = expiryFor(rec);
-  return json({ ok: true, token: await makeToken(env, { c: p.c, d: dev, e: exp }), exp, type: rec.t, month: rec.m || null });
+  return json({ ok: true, token: await makeToken(env, { c: p.c, d: dev, e: exp }), exp, type: rec.t, month: rec.m || null, until: rec.until || null });
 }
 
 // ---------- content (Pro parts only for Pro users) ----------
@@ -219,15 +224,16 @@ async function admin(env, req, path) {
   }
 
   if (path === 'create') {
-    const t = body.type === 'month' ? 'month' : 'vip';
+    const t = ['month', 'days'].includes(body.type) ? body.type : 'vip';
     const m = t === 'month' ? String(body.month || curMonth()) : null;
     if (t === 'month' && !/^\d{4}$/.test(m)) return json({ ok: false, err: 'month' }, 400);
+    const days = t === 'days' ? Math.max(1, Math.min(366, +body.days || 30)) : null;
     const n = Math.max(1, Math.min(50, +body.count || 1));
     const made = [];
     for (let i = 0; i < n; i++) {
       let code;
-      do { code = `BYX-${t === 'vip' ? 'VIP' : m}-${randPart()}`; } while (await env.KV.get('c:' + code));
-      await putRec(env, code, { t, m, note: String(body.note || '').slice(0, 80), devs: [], off: false, created: Date.now() });
+      do { code = `BYX-${t === 'vip' ? 'VIP' : t === 'days' ? 'PRO' : m}-${randPart()}`; } while (await env.KV.get('c:' + code));
+      await putRec(env, code, { t, m, days, until: null, note: String(body.note || '').slice(0, 80), devs: [], off: false, created: Date.now() });
       made.push(code);
     }
     return json({ ok: true, codes: made });
@@ -241,6 +247,13 @@ async function admin(env, req, path) {
     if ('off' in body) rec.off = !!body.off;
     if ('note' in body) rec.note = String(body.note || '').slice(0, 80);
     if (body.reset) rec.devs = [];
+    // renew a day code: add days to the end date (or from today if it already ran out); same code, customer does nothing
+    if (body.extend && rec.t === 'days') {
+      const add = Math.max(1, Math.min(366, +body.extend)) * 864e5;
+      if (!rec.until) rec.days = (rec.days || 30) + add / 864e5;
+      else rec.until = Math.max(rec.until, Date.now()) + add;
+      rec.renewed = (rec.renewed || 0) + 1;
+    }
     await putRec(env, code, rec);
     return json({ ok: true });
   }
