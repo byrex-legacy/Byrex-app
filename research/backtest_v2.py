@@ -116,6 +116,23 @@ def run_trade(d, j, entry, sl, tp):
             return tp - SPREAD
     return (c[end - 1] - entry) / PIP - SPREAD if end > j else -SPREAD
 
+def run_managed(d, j, entry, sl, r2):
+    """half closed at 1R, stop moved to entry, other half targets r2 x risk. returns pips for the full position"""
+    o, h, l, c = VIEW[d]
+    stop, t1, t2 = entry - sl * PIP, entry + sl * PIP, entry + r2 * sl * PIP
+    end = min(N, j + 288)
+    for i in range(j, end):
+        if l[i] <= stop:
+            return -sl - SPREAD
+        if h[i] >= t1:
+            for k in range(i + 1, end):
+                if l[k] <= entry:
+                    return 0.5 * sl - SPREAD
+                if h[k] >= t2:
+                    return 0.5 * sl + 0.5 * r2 * sl - SPREAD
+            return 0.5 * sl + 0.5 * (c[end - 1] - entry) / PIP - SPREAD
+    return (c[end - 1] - entry) / PIP - SPREAD if end > j else -SPREAD
+
 def pending(d, start, stop_i, entry, sl):
     """limit order from bar start until stop_i (exclusive). returns (fill index, best move before fill in pips) or None"""
     o, h, l, c = VIEW[d]
@@ -369,7 +386,7 @@ for tr in (False, True):
     SETUPS[f"silver bullet{t} | limit edge"] = (lambda day, a=tr: e_silver_bullet(day, a, False))
     SETUPS[f"silver bullet{t} | limit 50%"] = (lambda day, a=tr: e_silver_bullet(day, a, True))
 
-EXITS = [("tp", 70), ("tp", 100), ("tp", 150), ("tp", 200), ("rr", 1.0), ("rr", 1.5), ("rr", 2.0)]
+EXITS = [("tp", 30), ("tp", 50), ("tp", 70), ("tp", 100), ("tp", 150), ("tp", 200), ("rr", 1.0), ("rr", 1.5), ("rr", 2.0), ("half", 2.0), ("half", 3.0)]
 FILTERS = {"none": (False, False), "news": (True, False), "fund": (False, True), "news+fund": (True, True)}
 PERIODS = [("2024", dt.date(2024, 1, 1), dt.date(2025, 1, 1)), ("2025", dt.date(2025, 1, 1), dt.date(2026, 1, 1)),
            ("2026", dt.date(2026, 1, 1), dt.date(2100, 1, 1))]
@@ -414,10 +431,15 @@ for sname, fn in SETUPS.items():
     for kind, x in EXITS:
         trades_all = []
         for e in entries:
-            tp = x if kind == "tp" else round(e["sl"] * x)
+            tp = x if kind == "tp" else round(e["sl"] * (1 if kind == "half" else x))
             if e["pre"] >= tp:
                 continue  # target reached before the order filled: signal cancelled
-            pips = -e["sl"] - SPREAD if e.get("instant_sl") else run_trade(e["d"], e["i"], e["px"], e["sl"], tp)
+            if e.get("instant_sl"):
+                pips = -e["sl"] - SPREAD
+            elif kind == "half":
+                pips = run_managed(e["d"], e["i"], e["px"], e["sl"], x)
+            else:
+                pips = run_trade(e["d"], e["i"], e["px"], e["sl"], tp)
             trades_all.append({"pips": round(pips, 1), "day": e["day"], "date": e["date"], "news": e["news"], "fund": e["fund"],
                                "sl": e["sl"], "d": e["d"]})
         for fname, (nf, ff) in FILTERS.items():
@@ -453,6 +475,23 @@ for sname in SETUPS:
     c = [r for r in results if r["setup"] == sname and r["all"].get("n", 0) >= 40]
     if c:
         lines.append(line(max(c, key=lambda r: r["all"]["net"])))
+lines += ["", "## E. honest forward check: best exit/filter chosen on 2024+2025 only, then its 2026 result (never seen when choosing)"]
+def merged(r):
+    n = r["2024"].get("n", 0) + r["2025"].get("n", 0)
+    net = (r["2024"].get("net", 0) or 0) + (r["2025"].get("net", 0) or 0)
+    return n, net
+picks = []
+for sname in SETUPS:
+    c = [r for r in results if r["setup"] == sname and merged(r)[0] >= 30 and min(r["2024"].get("pf", 0) or 0, r["2025"].get("pf", 0) or 0) >= 1.0]
+    if c:
+        picks.append(max(c, key=lambda r: merged(r)[1] / max(1, merged(r)[0])))
+for r in sorted(picks, key=lambda r: r["2026"].get("net", -9999) if r["2026"].get("n") else -9999, reverse=True):
+    lines.append(line(r))
+lines += ["", "## D. win rate against target size (filter none), shows the 70% trade-off"]
+for sname in SETUPS:
+    row = [r for r in results if r["setup"] == sname and r["filter"] == "none" and r["exit"].startswith("tp")]
+    if row and row[0]["all"].get("n", 0) >= 40:
+        lines.append(sname + " || " + " | ".join(f"{r['exit']}: {r['all']['win']}% net{r['all']['net']}p" for r in row))
 open(os.path.join(OUT, "summary_v2.md"), "w").write("\n".join(lines) + "\n")
 json.dump({"generated": dt.datetime.now(UTC).isoformat(), "volatility": vol_ctx, "tested": tested,
            "results": [{k: v for k, v in r.items()} for r in results]},
