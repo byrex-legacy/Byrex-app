@@ -131,13 +131,18 @@ def save(key, val):
 try:
     g = []
     for t, txt in tg_posts("nrxuhwall"):
-        k = {}
-        for kar, v in re.findall(r'(?:عەیار|عيار|عەيار)\s*(21|18|24)\D{0,12}?(\d[\d,\.]*)\s*هەزار', txt):
-            n = float(v.replace(',', '')) * 1000
-            if 100000 <= n <= 5000000: k[kar] = int(round(n))
-        if "21" in k: g.append({"t": t, "k21": k["21"], "k18": k.get("18")})
+        # the post has a selling part ("فرۆشتنی زێڕ") and then a buy-back part ("کڕینەوەی زێڕ")
+        parts = re.split(r'[کڪ]ڕینەوە', txt, maxsplit=1)
+        def karats(part):
+            k = {}
+            for kar, v in re.findall(r'(?:عەیار|عيار|عەيار)\s*(21|18|24)\D{0,12}?(\d[\d,\.]*)\s*هەزار', part):
+                n = float(v.replace(',', '')) * 1000
+                if 100000 <= n <= 5000000 and kar not in k: k[kar] = int(round(n))
+            return k
+        sell, buy = karats(parts[0]), (karats(parts[1]) if len(parts) > 1 else {})
+        if "21" in sell: g.append({"t": t, "k21": sell["21"], "k18": sell.get("18"), "b21": buy.get("21"), "b18": buy.get("18")})
     if g:
-        save("gold_iq", {"k21": g[-1]["k21"], "k18": g[-1]["k18"], "t": g[-1]["t"], "hist": [x["k21"] for x in g][-20:]})
+        save("gold_iq", {**g[-1], "hist": [x["k21"] for x in g][-20:]})
     status["gold_iq"] = g[-2:] if g else "none"
 except Exception as e:
     status["errors"]["gold_iq"] = str(e)[:200]
