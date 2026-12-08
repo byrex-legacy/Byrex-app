@@ -1,23 +1,24 @@
-# Checks how fresh different free gold/silver price sources are (run on GitHub).
-import json, time, urllib.request
+# Reads the latest posts of a public Telegram channel (web preview) and prints text + image links.
+import re, html, urllib.request
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
-def get(u):
+def page(u):
     with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=20) as r:
-        return json.loads(r.read())
-now = time.time()
-print("now", time.strftime("%Y-%m-%d %H:%M:%S", time.gmtime(now)))
-for s in ["XAUUSD=X", "XAGUSD=X", "GC=F", "SI=F", "EURUSD=X", "DX-Y.NYB", "NQ=F", "^NDX", "BTC-USD"]:
-    try:
-        j = get(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.request.quote(s)}?range=1d&interval=1m")
-        m = j["chart"]["result"][0]["meta"]; ts = j["chart"]["result"][0].get("timestamp") or [0]
-        print(f"yahoo {s:10s} price {m.get('regularMarketPrice')} lastTrade {round((now - m.get('regularMarketTime', 0))/60,1)} min ago, last 1m bar {round((now - ts[-1])/60,1)} min ago, exch {m.get('exchangeName')} delay {m.get('exchangeDataDelayedBy')}")
-    except Exception as e:
-        print("yahoo", s, "ERR", str(e)[:100])
-for name, u in [("swissquote XAU", "https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/XAU/USD"),
-                ("swissquote XAG", "https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/XAG/USD"),
-                ("binance PAXG", "https://data-api.binance.vision/api/v3/ticker/price?symbol=PAXGUSDT"),
-                ("gold-api XAU", "https://api.gold-api.com/price/XAU"), ("gold-api XAG", "https://api.gold-api.com/price/XAG")]:
-    try:
-        j = get(u); print(name, json.dumps(j)[:300])
-    except Exception as e:
-        print(name, "ERR", str(e)[:100])
+        return r.read().decode("utf-8", "replace")
+url = "https://t.me/s/tradertheory"
+seen = 0
+for _ in range(4):
+    p = page(url)
+    blocks = p.split('tgme_widget_message_wrap')[1:]
+    for blk in blocks:
+        pid = re.search(r'data-post="([^"]+)"', blk)
+        tm = re.search(r'<time[^>]*datetime="([^"]+)"', blk)
+        tx = re.search(r'tgme_widget_message_text[^>]*>(.*?)</div>', blk, re.S)
+        imgs = re.findall(r"background-image:url\('([^']+)'\)", blk)
+        text = html.unescape(re.sub(r'<br/?>', '\n', re.sub(r'<(?!br)[^>]+>', '', tx.group(1)))) if tx else ''
+        print("=====", pid.group(1) if pid else '?', tm.group(1) if tm else '?', "| images:", len([i for i in imgs if 'telesco' in i or 'cdn' in i]))
+        print(text[:700])
+        seen += 1
+    m = re.search(r'<link rel="prev" href="([^"]+)"', p)
+    if not m: break
+    url = "https://t.me" + m.group(1) if m.group(1).startswith('/') else m.group(1)
+print("posts read", seen)
