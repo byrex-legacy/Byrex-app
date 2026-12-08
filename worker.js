@@ -160,7 +160,7 @@ async function content2(env, req, txt) {
     delete n.has_pred;
   }
   delete d.locked_all;
-  return json({ ...d, pro });
+  return json({ ...d, pro, k: !!BUILD_PRO_KEY }); // k: the server has the key that opens the sealed Pro parts
 }
 
 // ---------- admin ----------
