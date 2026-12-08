@@ -1,4 +1,4 @@
-# Probe: does the live server have the Pro key, and what does a free device get?
+# Probe (run 2): does the live server have the Pro key, and what does a free device get?
 import json, urllib.request
 r = urllib.request.urlopen(urllib.request.Request("https://byrex.byrexteam.workers.dev/api/content", headers={"User-Agent": "byrex-probe"}), timeout=20)
 d = json.load(r)
