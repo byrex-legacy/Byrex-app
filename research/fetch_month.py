@@ -40,6 +40,20 @@ with ThreadPoolExecutor(3) as ex:
             missing.append(str(day))
         else:
             minutes.extend(rows)
+import time
+for rnd in range(4):  # slow second passes for days the server refused (HTTP 503 = too many requests)
+    if not missing:
+        break
+    time.sleep(30 + rnd * 30)
+    again = []
+    for ds in missing:
+        day, rows = ns["duka_day"](dt.date.fromisoformat(ds))
+        if rows is None:
+            again.append(ds)
+        else:
+            minutes.extend(rows)
+        time.sleep(3)
+    missing = again
 bars = ns["to_5m"](minutes)
 os.makedirs(sys_argv[2], exist_ok=True)
 with gzip.open(os.path.join(sys_argv[2], f"{sys_argv[1]}.csv.gz"), "wt") as f:
