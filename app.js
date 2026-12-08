@@ -4,7 +4,7 @@ const CFG=window.BYREX_CONFIG||{};
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
-const PERR={not_found:'ئەم کۆدە هەڵەیە، جارێکی تر بینووسەرەوە',off:'ئەم کۆدە ڕاگیراوە. نامەیەکم بۆ بنێرە لە پشتگیری، یارمەتیت دەدەم',expired:'ماوەی ئەم کۆدە تەواو بووە',not_yet:'ئەم کۆدە هێشتا کاتی نەهاتووە',used:'ئەم کۆدە پێشتر لەسەر دوو مۆبایل بەکارهاتووە. نامەیەکم بۆ بنێرە لە پشتگیری، یارمەتیت دەدەم',reset:'کۆدەکەت لەم مۆبایلە لابرا',net:'وا دیارە ئینتەرنێتت نیە، دووبارە هەوڵ بدەرەوە',server:'ببورە، کێشەیەک دروست بوو. دووبارە هەوڵ بدەرەوە'};
+const PERR={not_found:'ئەم کۆدە هەڵەیە، جارێکی تر بینووسەرەوە',off:'ئەم کۆدە ڕاگیراوە. نامەیەکمان بۆ بنێرە لە پشتگیری، یارمەتیت دەدەین',expired:'ماوەی ئەم کۆدە تەواو بووە',not_yet:'ئەم کۆدە هێشتا کاتی نەهاتووە',used:'ئەم کۆدە پێشتر لەسەر دوو مۆبایل بەکارهاتووە. نامەیەکمان بۆ بنێرە لە پشتگیری، یارمەتیت دەدەین',reset:'کۆدەکەت لەم مۆبایلە لابرا',net:'وا دیارە ئینتەرنێتت نیە، دووبارە هەوڵ بدەرەوە',server:'ببورە، کێشەیەک دروست بوو. دووبارە هەوڵ بدەرەوە'};
 function devId(){let d=ls.get('byx_dev');if(!d||d.length<16){const a=new Uint8Array(16);crypto.getRandomValues(a);d=[...a].map(x=>x.toString(16).padStart(2,'0')).join('');ls.set('byx_dev',d)}return d}
 async function api(path,body){try{const r=await fetch('/api/'+path,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)});const j=await r.json().catch(()=>null);return j||{ok:false,err:'server'}}catch(e){return {ok:false,err:'net'}}}
 async function proActivate(code){const j=await api('activate',{code,dev:devId()});if(j.ok){ls.set('byx_tok',j.token);ls.set('byx_exp',String(j.exp));D.pro=true;return ''}return PERR[j.err]||PERR.server}
@@ -393,9 +393,9 @@ function mountChart(){const el=$('tvc'),q=$('tvq');if(!el)return;if(PREVIEW){el.
  if(q)tvWidget(q,'single-quote',{symbol:TV[CS],width:'100%',isTransparent:true,colorTheme:'dark',locale:'en'});
  tvWidget(el,'advanced-chart',{autosize:true,symbol:TV[CS],interval:TF,timezone:'Asia/Baghdad',theme:'dark',style:'1',locale:'en',backgroundColor:'#0E1430',gridColor:'rgba(255,255,255,0.04)',hide_top_toolbar:true,hide_side_toolbar:true,hide_legend:false,hide_volume:true,withdateranges:false,allow_symbol_change:false,save_image:false,calendar:false,details:false,hotlist:false,support_host:'https://www.tradingview.com'})}
 function myLv(){const a=D.latestFull,t=D.teaser,sym=(a||t||{}).sym;if(sym!==CS)return '';
- if(!PRO())return `<a class="mylv lk" href="#pro">${ic('lock',16,2)}<span>ئاستەکانی شیکاریی من بۆ ئەندامانی پڕۆیە</span></a>`;
+ if(!PRO())return `<a class="mylv lk" href="#pro">${ic('lock',16,2)}<span>ئاستەکانی شیکاریی ئێمە بۆ ئەندامانی پڕۆیە</span></a>`;
  const L=(a.levels||[]).slice().sort((x,y)=>y.p-x.p),pe=(a.path||[]).map(Number).pop();if(!L.length)return '';
- return `<div class="h2" style="margin-top:18px"><b>ئاستەکانی من</b><a href="#analysis">شیکارییەکە</a></div><div class="lvchips">${L.map(x=>{const c=pe!=null&&Math.abs(+x.p-pe)<.01?'g':x.t==='r'||x.inv?'r':'s';return `<a href="#analysis" class="lvc ${c}"><b class="ltr">${Number(x.p).toLocaleString('en-US')}</b><small>${esc(x.l||'')}</small></a>`}).join('')}</div>`}
+ return `<div class="h2" style="margin-top:18px"><b>ئاستەکانی ئێمە</b><a href="#analysis">شیکارییەکە</a></div><div class="lvchips">${L.map(x=>{const c=pe!=null&&Math.abs(+x.p-pe)<.01?'g':x.t==='r'||x.inv?'r':'s';return `<a href="#analysis" class="lvc ${c}"><b class="ltr">${Number(x.p).toLocaleString('en-US')}</b><small>${esc(x.l||'')}</small></a>`}).join('')}</div>`}
 
 /* ---------- components ---------- */
 function topBar(title){return `<div class="bar">${title?`<b style="font-size:20px;font-weight:700;flex:1">${title}</b>`:`<img class="logo" src="logo.png" alt="BYREX"><div style="flex:1"><span class="greet" id="greet"></span><b class="brand ltr">${APP}</b></div>`}${ADMIN?`<a class="ib" href="#admin" aria-label="بەڕێوەبردن">${ic('gear',19,1.8)}</a>`:''}${!title&&!PRO()?`<a class="ib" href="#pro" aria-label="پڕۆ">${ic('star',19,1.8)}</a>`:''}<a class="ib bell" href="#inbox" aria-label="ئاگادارییەکان">${ic('bell',19,1.8)}<i id="bdot" hidden></i></a><a class="supb" href="https://t.me/byrexsupport" target="_blank" rel="noopener" aria-label="پشتگیری لە تێلێگرام">${ic('tg',17,2)}<span>پشتگیری</span></a></div>`}
@@ -503,14 +503,14 @@ async function shareStory(a){const btn=document.querySelector(`[data-share="${a.
  }catch(e){console.error('story',e);alert0('ببورە، ستۆرییەکە دروست نەبوو. دووبارە هەوڵ بدەرەوە')}
  if(btn){btn.disabled=false;btn.innerHTML=btn.dataset.t}}
 function alert0(m){const t=document.createElement('div');t.className='toast';t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),3e3)}
-function anaCard(a,lock,full){const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome],rich=a.img||(a.levels&&a.levels.length)||(lock&&KSYM[a.sym]);
+function anaCard(a,lock,full){const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome],rich=a.img||(a.levels&&a.levels.length)||KSYM[a.sym];
  const head=`<div class="row1">${coinH(a.sym)}<div style="flex:1"><b style="font-size:15.5px">${NAME[a.sym]||esc(a.sym)}</b>${a.tf?` <span class="tfc ltr">${esc(a.tf)}</span>`:''}<div class="mut" style="font-size:13px">${esc(fDate(a.created_at))}</div></div><span class="pill ${b[1]}">${ic(b[2],14,2.4)}${b[0]}</span></div>`;
  if(!rich)return `<div class="panel ana">${head}
  ${lock?'':(a.res||a.sup?`<div class="lv2"><div><small>ئاستی بەرز (ڕێزیستەنس)</small><b class="ltr dn">${esc(a.res||'—')}</b></div><div><small>ئاستی نزم (ساپۆرت)</small><b class="ltr up">${esc(a.sup||'—')}</b></div></div>`:'')}
  ${lock?`<a class="unlock shine" href="#pro">${ic('lock',18,2)}شیکارییەکە بخوێنەوە</a>`:`<p class="${full?'':'clamp'}">${esc(a.body)}</p>`}
  ${!lock&&o?`<div style="margin-top:10px"><span class="badge ${o[1]}">${o[0]}</span></div>`:''}</div>`;
  const L=a.levels||[],pp=(a.path||[]).map(Number),P=+a.price||null,F=v=>Number(v).toLocaleString('en-US',{maximumFractionDigits:DG(a.sym)}),
-  tg=pp.length>1?pp[pp.length-1]:null,stp=L.find(x=>x.inv),buy=L.find(x=>x.t==='s'&&!x.inv),tg2=L.filter(x=>x.t==='r'&&tg!=null&&(a.bias==='down'?+x.p<tg:+x.p>tg)).sort((x,y)=>Math.abs(x.p-tg)-Math.abs(y.p-tg))[0];
+  tg=pp.length>1?pp[pp.length-1]:null,stp=L.find(x=>x.inv),buy=L.find(x=>!x.inv&&/کڕین|فرۆشتن/.test(x.l||'')),tg2=L.filter(x=>x.t==='r'&&tg!=null&&(a.bias==='down'?+x.p<tg:+x.p>tg)).sort((x,y)=>Math.abs(x.p-tg)-Math.abs(y.p-tg))[0];
  const tfK={'4D':'4 ڕۆژی','1D':'ڕۆژانە','D':'ڕۆژانە','1W':'هەفتانە','W':'هەفتانە','4H':'4 کاتژمێری','1H':'1 کاتژمێری'};
  const hd=`<div class="axh"><div class="row1">${coinH(a.sym)}<div><b class="axt">${NAME[a.sym]||esc(a.sym)}</b><small class="axs">${a.tf?esc(tfK[a.tf]||a.tf)+' · ':''}${esc(fDate(a.created_at))}</small></div></div><span class="pill ${b[1]}">${ic(b[2],14,2.4)}${b[0]}</span></div>`;
  if(lock)return `<div class="ax">${hd}${KSYM[a.sym]?`<div class="axc axlk" data-sym="${esc(a.sym)}" data-tf="${esc(a.tf||'1D')}">${candleSvg({sym:a.sym,tf:a.tf,levels:[]},null)}<a class="axlock" href="#pro"><span>${ic('lock',22,2)}</span><b>ئاستەکان و ئامانج بۆ ئەندامانی پڕۆیە</b></a></div><div class="axtiles blur"><div><small>ئامانج</small><b class="ltr">0,000</b></div><div><small>ناوچەی کڕین</small><b class="ltr">0,000</b></div><div><small>هەڵوەشانەوە</small><b class="ltr">0,000</b></div></div>`:''}<a class="unlock shine" href="#pro">${ic('lock',18,2)}پڕۆ بکەرەوە بۆ بینینی شیکارییەکە</a></div>`;
@@ -527,7 +527,7 @@ function anaCard(a,lock,full){const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome],
 const nmK=t=>esc(t).replace(/\(([A-Za-z0-9 .\/-]+)\)/g,'<span class="ltr" style="white-space:nowrap">($1)</span>');
 function newsRow(n){const now=Date.now(),past=Date.parse(n.at)<=now,p=predFor(n),pr=p&&PRED[p.pred],rd=reading(n),big=['NFP','CPI','FOMC'].includes(n.kind);
  let predH='';
- if(big&&!past){predH=p?`<div class="pred"><span class="mut" style="font-size:13px">پێشبینی من:</span><span class="pill ${pr[1]}">${ic(pr[2],14,2.4)}${pr[0]}</span></div>${p.note?`<div class="rd">${esc(p.note)}</div>`:''}`:(n.pred&&!PRO()?`<div class="pred"><a class="pill pa" href="#pro">${ic('lock',13,2.2)}پێشبینی کڕین و فرۆشتن بۆ ئەندامانی پڕۆیە</a></div>`:'')}
+ if(big&&!past){predH=p?`<div class="pred"><span class="mut" style="font-size:13px">پێشبینی ئێمە:</span><span class="pill ${pr[1]}">${ic(pr[2],14,2.4)}${pr[0]}</span></div>${p.note?`<div class="rd">${esc(p.note)}</div>`:''}`:(n.pred&&!PRO()?`<div class="pred"><a class="pill pa" href="#pro">${ic('lock',13,2.2)}پێشبینی کڕین و فرۆشتن بۆ ئەندامانی پڕۆیە</a></div>`:'')}
  else if(big&&past&&pr){const r=OUT[n.result];predH=`<div class="pred"><span class="mut" style="font-size:13px">پێشبینی بوو:</span><span class="pill ${pr[1]}">${pr[0]}</span>${r?`<span class="badge ${r[1]}">${r[0]}</span>`:''}</div>`}
  return `<div class="nr" style="align-items:flex-start;${past&&!n.act?'opacity:.55':''}"><div class="tm ltr">${esc(fTime(n.at))}<small>${esc(n.cur||'USD')}</small></div><div class="k">${nmK(n.name)}<div class="v"><span>پێشوو <b class="ltr">${esc(n.prev||'—')}</b></span><span>پێشبینی <b class="ltr">${esc(n.fc||'—')}</b></span>${n.act?`<span>ئەنجام <b class="ltr" style="color:#AFC3FF">${esc(n.act)}</b></span>`:''}</div>${rd?`<div class="rd">${rd}</div>`:''}${predH}</div><div style="text-align:center;flex:none">${imp(n.imp||1)}<small style="display:block;font-size:11.5px;color:${(n.imp||1)>=3?'var(--warn)':'var(--mut)'}">${IMPW[n.imp||1]}</small></div></div>`}
 function accStats(days){const since=days?Date.now()-days*864e5:0;
@@ -556,7 +556,7 @@ function vWorld(){const list=(D.world||[]).filter(w=>WF==='all'||w.cat===WF);
 
 /* ---------- views ---------- */
 const SUP='byrexsupport',SUPT=[['lock','کێشەم لە کۆدی پڕۆ هەیە','سڵاو، کێشەم لە کۆدی پڕۆ هەیە.'],['card','پرسیارم لە سەر پارەدان هەیە','سڵاو، پرسیارم لە سەر پارەدان هەیە.'],['ana','پرسیارم لە سەر شیکارییەک هەیە','سڵاو، پرسیارم لە سەر شیکارییەک هەیە.'],['tg','شتێکی تر','سڵاو، پرسیارێکم هەیە.']];
-function supportCard(){return `<div class="sup"><div class="suph"><span class="supi">${ic('tg',22,1.9)}</span><div><b>پشتگیری</b><small>پرسیارت هەیە یان کێشەیەک؟ بابەتەکە هەڵبژێرە، نامەکەت بۆ ئامادە دەکەم لە تێلێگرام</small></div></div>
+function supportCard(){return `<div class="sup"><div class="suph"><span class="supi">${ic('tg',22,1.9)}</span><div><b>پشتگیری</b><small>پرسیارت هەیە یان کێشەیەک؟ بابەتەکە هەڵبژێرە، نامەکەت بۆ ئامادە دەکەین لە تێلێگرام</small></div></div>
  <div class="supl">${SUPT.map(t=>`<a href="https://t.me/${SUP}?text=${encodeURIComponent(t[2])}" target="_blank" rel="noopener"><span>${ic(t[0],17,2)}</span>${t[1]}<i>${ic('back',16,2)}</i></a>`).join('')}</div></div>`}
 function vHome(){const t=D.teaser,la=latest(),up=D.news.filter(n=>Date.parse(n.at)>Date.now()&&(n.imp||0)>=3).slice(0,1),nt=D.notes[0],l=light();const b=t&&(BIAS[t.bias]||BIAS.range);
  return `${topBar()}
