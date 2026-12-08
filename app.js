@@ -451,7 +451,7 @@ function candleSvg(a,K){const L=a.levels||[],pp=(a.path||[]).map(Number),f=v=>Nu
  const Y=v=>T+(mx+pad-v)/((mx-mn)+pad*2)*(B-T);let g='';const pills=[];
  const tg=pp.length>1?pp[pp.length-1]:null;
  // future zone
- g+=`<rect x="${cx1+4}" y="${T-6}" width="${fx1-cx1}" height="${B-T+12}" rx="10" fill="url(#axf)"/><text x="${(cx1+fx1)/2+4}" y="${T-12}" fill="#7D87B0" font-size="10.5" font-weight="600" text-anchor="middle">پێشبینی</text>`;
+ if(pp.length>1)g+=`<rect x="${cx1+4}" y="${T-6}" width="${fx1-cx1}" height="${B-T+12}" rx="10" fill="url(#axf)"/><text x="${(cx1+fx1)/2+4}" y="${T-12}" fill="#7D87B0" font-size="10.5" font-weight="600" text-anchor="middle">پێشبینی</text>`;
  // levels
  L.forEach(x=>{const y=Y(+x.p),isT=tg!=null&&Math.abs(+x.p-tg)<.01,c=isT?'#F5C66A':x.t==='r'||x.inv?'#F0506E':'#2DD4A0';
   g+=`<line x1="${cx0}" x2="${lx}" y1="${y}" y2="${y}" stroke="${c}" stroke-opacity="${isT?.7:.45}" stroke-dasharray="2 4"/>`;
