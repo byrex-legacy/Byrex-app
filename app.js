@@ -170,6 +170,13 @@ input.in{direction:ltr;text-align:left}
 .lamp.r{background:radial-gradient(circle at 35% 30%,#FFC2CE,#FF5C7A 55%,#B3203F);box-shadow:0 0 24px rgba(255,92,122,.6);animation:blink 1.4s ease-in-out infinite}
 .lamp.x{background:radial-gradient(circle at 35% 30%,#C9D0EE,#6B76A8 60%,#3A4270)}
 @keyframes blink{50%{box-shadow:0 0 6px rgba(255,92,122,.2)}}
+.ppro{display:block;margin:12px 0 4px;padding:14px;border-radius:18px;border:1px solid rgba(124,92,255,.45);background:linear-gradient(150deg,rgba(124,92,255,.22),rgba(124,92,255,.06) 60%,var(--s1));box-shadow:0 10px 30px rgba(124,92,255,.15)}
+.ppro-t{display:flex;align-items:flex-start;gap:10px}.ppro-t b{font-size:15px;line-height:1.7}
+.ppro-i{flex:none;width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:var(--acc);color:#fff}
+.ppro-ex{display:flex;align-items:center;justify-content:space-between;margin-top:12px;padding:10px 12px;border-radius:12px;background:rgba(0,0,0,.25);font:600 13px Inter,Kufi;color:var(--mut)}
+.ppro-b{display:inline-flex;align-items:center;gap:5px;height:26px;padding:0 10px;border-radius:8px;background:rgba(45,212,160,.14);color:var(--up);font:600 13px Kufi,Inter;filter:blur(3.5px)}
+.ppro-f{display:flex;align-items:center;justify-content:space-between;margin-top:12px;font-size:13px;color:#C9BCFF}
+.ppro-c{display:inline-flex;align-items:center;gap:4px;height:32px;padding:0 12px;border-radius:10px;background:var(--acc);color:#fff;font-weight:700}
 .pred{display:flex;align-items:center;gap:8px;margin-top:8px;flex-wrap:wrap}.pred .pill.pa{white-space:normal;height:auto;min-height:26px;padding:4px 10px;line-height:1.6;max-width:100%}
 .rd{margin-top:8px;font-size:13px;line-height:1.8;color:#C9D3FF;background:rgba(5,10,45,.45);border-radius:12px;padding:8px 10px}
 .acc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
@@ -512,7 +519,11 @@ function vChart(){const nm=(CSN.find(x=>x[0]===CS)||[])[1]||CS;
 function vNews(){const now=Date.now(),list=D.news.filter(n=>Date.parse(n.at)>now-7*864e5);let out='',last='',grp=[];
  const flush=()=>{if(grp.length)out+=`<div class="day">${esc(fDate(grp[0].at))}</div><div class="panel nl">${grp.map(newsRow).join('')}</div>`;grp=[]};
  list.forEach(n=>{const k=dayKey(n.at);if(k!==last){flush();last=k}grp.push(n)});flush();
- return `${topBar('هەواڵە گرنگەکان')}<div class="mut" style="font-size:13.5px;margin:-2px 2px 4px">هەواڵە ئابوورییە گرنگەکانی ئەم هەفتە · کاتەکان بە کاتی عێراقن</div>${out||'<div class="panel empty" style="margin-top:12px">خشتەی ئەم هەفتەیە بەم زووانە دائەنرێت</div>'}`}
+ const np=D.news.filter(n=>n.pred&&Date.parse(n.at)>now).length;
+ const promo=PRO()?'':`<a class="ppro" href="#pro"><div class="ppro-t"><span class="ppro-i">${ic('lock',16,2.2)}</span><b>پێش هەر هەواڵێکی گەورە، پێت دەڵێین زێڕ بەرز دەبێتەوە یان دادەبەزێت</b></div>
+  <div class="ppro-ex"><span class="ltr">CPI · 16:30</span><span class="ppro-b">${ic('up',14,2.4)}زێڕ بەرز دەبێتەوە</span></div>
+  <div class="ppro-f"><span>${np?`ئەم هەفتەیە <b class="ltr">${np}</b> پێشبینی ئامادەیە`:'تایبەتە بە ئەندامانی پڕۆ'}</span><span class="ppro-c">پڕۆ بکەرەوە ${ic('back',14,2.4)}</span></div></a>`;
+ return `${topBar('هەواڵە گرنگەکان')}<div class="mut" style="font-size:13.5px;margin:-2px 2px 4px">هەواڵە ئابوورییە گرنگەکانی ئەم هەفتە · کاتەکان بە کاتی عێراقن</div>${promo}${out||'<div class="panel empty" style="margin-top:12px">خشتەی ئەم هەفتەیە بەم زووانە دائەنرێت</div>'}`}
 function ring(p,c,lab,sub){const r=42,C=2*Math.PI*r,v=p==null?0:p;
  return `<div class="rg"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="${r}" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="9"/><circle class="rga" cx="50" cy="50" r="${r}" fill="none" stroke="${c}" stroke-width="9" stroke-linecap="round" stroke-dasharray="${C*v/100} ${C}" transform="rotate(-90 50 50)" style="--c:${C}"/></svg>
  <div class="rgv"><b class="ltr">${p==null?'—':p+'%'}</b></div><div class="rgl"><b>${lab}</b><small>${sub}</small></div></div>`}
@@ -527,7 +538,7 @@ function vResults(){const all=accStats(),wk=accStats(7),na=D.analyses.filter(x=>
  <p class="fine">ئەم ئەپە بۆ خوێندنەوە و فێربوونە. ئامۆژگاری کڕین و فرۆشتن نیە.</p>`}
 function vPro(){const BL=CFG.BROKER_LINK||'',MD=CFG.MIN_DEPOSIT||'',MP=CFG.MONTHLY_PRICE||'';
  return `<div class="bar"><a class="ib" href="#home" aria-label="داخستن">${ic('x',18,2)}</a><b style="font-size:20px;font-weight:700;flex:1"></b></div>
- <div class="prh"><div class="prg"></div><img src="logo.png" alt=""><div class="prt">BYREX <span>PRO</span></div><p>ئاستەکان، ئامانج و پێشبینییەکان پێش هەمووان</p></div>
+ <div class="prh"><div class="prg"></div><img src="logo.png" alt=""><div class="prt">BYREX <span>PRO</span></div><p>ئاستەکان، ئامانج، و پێشبینی زێڕ پێش هەواڵە گەورەکان</p></div>
  <div class="prc"><div class="prc-h"><span></span><b>بێ پڕۆ</b><b class="g">پڕۆ</b></div>${[['نرخەکان و چارتی زیندوو',1,1],['هەواڵی جیهان و خشتەی هەفتە',1,1],['مەیلی بازاڕ',1,1],['ئاستەکان و ئامانجی شیکاری',0,1],['پێشبینی زێڕ پێش هەواڵە گەورەکان',0,1],['شیکارییە کۆنەکان و ئەنجامەکان',1,1]].map(r=>`<div class="prc-r"><span>${r[0].replace(/(NFP|CPI|FOMC)/g,'<span class="ltr">$1</span>')}</span><i class="${r[1]?'y':'n'}">${r[1]?ic('check',15,2.6):ic('x',14,2.4)}</i><i class="y g">${ic('check',15,2.6)}</i></div>`).join('')}</div>
  ${PRO()?`<div class="panel" style="padding:16px;margin-top:12px;text-align:center"><b class="up">پڕۆ چالاکە</b><button class="btn gh" id="logout" style="margin-top:12px">سڕینەوەی کۆد لەم مۆبایلە</button></div>`:`
  <div class="seg" style="margin-top:16px" role="group" aria-label="ڕێگای کردنەوە"><button type="button" id="pA" aria-pressed="true">هەژماری بڕۆکەر</button><button type="button" id="pB" aria-pressed="false">مانگانە</button></div>
