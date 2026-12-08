@@ -16,8 +16,8 @@ async function proCheck(){const t=ls.get('byx_tok');if(!t)return;const exp=+ls.g
 const proLeft=()=>{const u=+ls.get('byx_until')||0;return u?Math.ceil((u-Date.now())/864e5):null};
 const RENEW='https://t.me/byrexsupport?text='+encodeURIComponent('سڵاو، دەمەوێ پڕۆکەم تازە بکەمەوە');
 function renewBar(){const n=proLeft();
- if(PRO()&&n!=null&&n<=3)return `<a class="rnw" href="${RENEW}" target="_blank" rel="noopener"><span class="rnw-i">${ic('clock',18,2)}</span><div><b>${n<=0?'پڕۆکەت ئەمڕۆ تەواو دەبێت':`پڕۆکەت <span class="ltr">${n}</span> ڕۆژی ماوە`}</b><small>بۆ تازەکردنەوە نامەمان بۆ بنێرە، هەمان کۆدت دەمێنێت</small></div></a>`;
- if(!PRO()&&ls.get('byx_ended'))return `<a class="rnw" href="#pro"><span class="rnw-i">${ic('lock',18,2)}</span><div><b>ماوەی پڕۆکەت تەواو بوو</b><small>تازەی بکەرەوە بۆ ئەوەی ئاستەکان و پێشبینییەکان بەردەوام ببینیت</small></div></a>`;
+ if(PRO()&&n!=null&&n<=3)return `<a class="rnw" href="${RENEW}" target="_blank" rel="noopener"><span class="rnw-i">${ic('clock',18,2)}</span><div><b>${n<=0?'پڕۆکەت ئەمڕۆ تەواو دەبێت':`پڕۆکەت <span class="ltr">${n}</span> ڕۆژی ماوە`}</b><small>بۆ تازەکردنەوە نامەمان بۆ بنێرە</small></div></a>`;
+ if(!PRO()&&ls.get('byx_ended'))return `<a class="rnw" href="#pro"><span class="rnw-i">${ic('lock',18,2)}</span><div><b>ماوەی پڕۆکەت تەواو بوو</b><small>بۆ تازەکردنەوە نامەمان بۆ بنێرە</small></div></a>`;
  return ''}
 
 const CSS=`@font-face{font-family:Kufi;src:url(kufi-400.woff2) format('woff2');font-weight:300 500;font-display:swap}@font-face{font-family:Kufi;src:url(kufi-600.woff2) format('woff2');font-weight:600;font-display:swap}@font-face{font-family:Kufi;src:url(kufi-700.woff2) format('woff2');font-weight:700 900;font-display:swap}:root{color-scheme:dark;--bg:#060A1A;--s1:#0E1430;--s2:#141B3B;--ln:rgba(255,255,255,.07);--ink:#F2F4FF;--mut:#A9B1D3;--dim:#7D87B0;--acc:#7C5CFF;--acc2:#9B85FF;--up:#2DD4A0;--dn:#F0506E;--warn:#F5B84A}

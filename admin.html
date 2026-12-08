@@ -208,7 +208,7 @@ async function act(a,code,b){
     if(a==='reset'){if(!confirm('مۆبایلەکانی ئەم کۆدە بسڕدرێنەوە؟ کڕیارەکە دەتوانێ دووبارە کۆدەکە بخاتە ناو مۆبایلێکی نوێ.'))return;await call('update',{code,reset:true})}
     if(a==='off'){if(!confirm('ئەم کۆدە ڕابگیرێ؟ پڕۆ لەو کەسە دەسێنرێتەوە.'))return;await call('update',{code,off:true})}
     if(a==='on')await call('update',{code,off:false});
-    if(a==='ext'){if(!confirm('30 ڕۆژ بۆ ئەم کۆدە زیاد بکرێت؟ کڕیارەکە هەمان کۆد دەمێنێت و پێویست ناکات هیچ بکات.'))return;await call('update',{code,extend:30})}
+    if(a==='ext'){if(!confirm('30 ڕۆژ بۆ ئەم کۆدە زیاد بکرێت؟'))return;await call('update',{code,extend:30})}
     if(a==='del'){if(!confirm('ئەم کۆدە بە تەواوی بسڕدرێتەوە؟'))return;await call('delete',{code})}
     load();
   }catch(e){}
