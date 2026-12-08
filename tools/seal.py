@@ -42,10 +42,12 @@ def open_(src, dst):
 
 def close(src, dst):
     d = json.load(open(src, encoding="utf-8"))
+    if "sealed" in d:
+        sys.exit("this file is still sealed: run open first, edit the opened copy, then close it")
     d.pop("sealed", None)
     box = {"a": {}, "m": {}, "n": {}}
-    for key, part in (("analyses", "a"), ("markets", "m")):
-        for a in d.get(key, []):
+    for group, part in (("analyses", "a"), ("markets", "m")):
+        for a in d.get(group, []):
             p = {k: a.pop(k) for k in A_PRO if k in a}
             if p:
                 box[part][a["id"]] = p
