@@ -1,6 +1,7 @@
 # Publishes real market data for the BYREX app to the "data" branch (run by GitHub Actions).
 # quotes.json: price, daily change and an intraday sparkline for each symbol.
-# candles/XAUUSD.json, candles/XAGUSD.json: daily candles.
+# candles/XAUUSD.json, candles/XAGUSD.json: daily candles; *_H.json: hourly candles (both shifted to spot).
+# Physical market prices from public Telegram channels: dollar (PMCgroup), gold (nrxuhwall), PAMP silver (YarGold_Co).
 import json, os, sys, urllib.request, datetime as dt
 
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
@@ -14,9 +15,24 @@ def chart(ysym, rng, iv):
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=15) as r:
         return json.loads(r.read())["chart"]["result"][0]
 
+def spot(metal):
+    """real-time spot price (USD per ounce): gold-api.com, Swissquote as backup"""
+    try:
+        with urllib.request.urlopen(urllib.request.Request(f"https://api.gold-api.com/price/{metal}", headers=UA), timeout=10) as r:
+            v = float(json.loads(r.read())["price"])
+            if v > 0: return v
+    except Exception:
+        pass
+    with urllib.request.urlopen(urllib.request.Request(f"https://forex-data-feed.swissquote.com/public-quotes/bboquotes/instrument/{metal}/USD", headers=UA), timeout=10) as r:
+        sp = json.loads(r.read())[0]["spreadProfilePrices"][0]
+        return (sp["bid"] + sp["ask"]) / 2
+
 QUOTES = [("XAUUSD", "GC=F"), ("XAGUSD", "SI=F"), ("EURUSD", "EURUSD=X"), ("DXY", "DX-Y.NYB"),
           ("BTCUSD", "BTC-USD"), ("ETHUSD", "ETH-USD"), ("NAS100", "NQ=F")]
+SPOT = {"XAUUSD": "XAU", "XAGUSD": "XAG"}   # Yahoo only has futures for metals: shift them to the live spot price
+DELAYED = {"DXY": 10, "NAS100": 10}          # minutes late on the free source
 status = {"updated": stamp, "errors": {}}
+basis = {}
 quotes = []
 for sym, ysym in QUOTES:
     try:
@@ -24,24 +40,47 @@ for sym, ysym in QUOTES:
         closes = [c for c in r["indicators"]["quote"][0]["close"] if c is not None]
         price = m.get("regularMarketPrice") or (closes[-1] if closes else None)
         prev = m.get("chartPreviousClose") or m.get("previousClose")
+        src = ysym
+        if sym in SPOT and price:
+            try:
+                sp = spot(SPOT[sym]); b = price - sp
+                if abs(b) < 0.05 * sp:   # sanity: futures and spot are close
+                    basis[sym] = b; price = sp; prev = prev - b if prev else None
+                    closes = [c - b for c in closes]; src = "spot"
+            except Exception as e:
+                status["errors"]["spot " + sym] = str(e)[:200]
         step = max(1, len(closes) // 40)
-        quotes.append({"sym": sym, "src": ysym, "p": price, "prev": prev,
-                       "chg": round((price / prev - 1) * 100, 3) if price and prev else None,
-                       "t": m.get("regularMarketTime"), "spark": [round(c, 5) for c in closes[::step]][-40:]})
+        item = {"sym": sym, "src": src, "p": round(price, 5) if price else price, "prev": prev,
+                "chg": round((price / prev - 1) * 100, 3) if price and prev else None,
+                "t": m.get("regularMarketTime"), "spark": [round(c, 5) for c in closes[::step]][-40:]}
+        if sym in DELAYED: item["delay"] = DELAYED[sym]
+        quotes.append(item)
     except Exception as e:
         status["errors"][sym] = str(e)[:200]
 json.dump({"updated": stamp, "q": quotes}, open(os.path.join(out_dir, "quotes.json"), "w"), separators=(",", ":"))
 
+def candles(ysym, rng, iv, b, fmt):
+    r = chart(ysym, rng, iv); q = r["indicators"]["quote"][0]; c = []
+    for i, t in enumerate(r["timestamp"]):
+        o, h, l, cl = q["open"][i], q["high"][i], q["low"][i], q["close"][i]
+        if None in (o, h, l, cl): continue
+        c.append({"t": dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime(fmt), "o": round(o - b, 2), "h": round(h - b, 2), "l": round(l - b, 2), "c": round(cl - b, 2)})
+    return c
+
+# daily and hourly candles, shifted by today's futures-spot gap so they line up with spot prices
 for sym, ysym in (("XAUUSD", "GC=F"), ("XAGUSD", "SI=F")):
+    b = basis.get(sym, 0.0)
     try:
-        r = chart(ysym, "1y", "1d"); q = r["indicators"]["quote"][0]; c = []
-        for i, t in enumerate(r["timestamp"]):
-            o, h, l, cl = q["open"][i], q["high"][i], q["low"][i], q["close"][i]
-            if None in (o, h, l, cl): continue
-            c.append({"t": dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime("%Y-%m-%d"), "o": round(o, 2), "h": round(h, 2), "l": round(l, 2), "c": round(cl, 2)})
-        json.dump({"sym": sym, "src": ysym, "updated": stamp, "d": c[-400:]}, open(os.path.join(out_dir, "candles", sym + ".json"), "w"), separators=(",", ":"))
+        c = candles(ysym, "1y", "1d", b, "%Y-%m-%d")
+        json.dump({"sym": sym, "src": ysym, "shift": round(-b, 2), "updated": stamp, "d": c[-400:]}, open(os.path.join(out_dir, "candles", sym + ".json"), "w"), separators=(",", ":"))
     except Exception as e:
         status["errors"]["candles " + sym] = str(e)[:200]
+    try:
+        c = candles(ysym, "60d", "60m", b, "%Y-%m-%dT%H:%MZ")
+        json.dump({"sym": sym, "src": ysym, "shift": round(-b, 2), "updated": stamp, "d": c[-700:]}, open(os.path.join(out_dir, "candles", sym + "_H.json"), "w"), separators=(",", ":"))
+    except Exception as e:
+        status["errors"]["hourly " + sym] = str(e)[:200]
+status["basis"] = {k: round(v, 2) for k, v in basis.items()}
 status["quotes"] = [(q["sym"], q["p"], q["chg"], len(q["spark"])) for q in quotes]
 json.dump(status, open(os.path.join(out_dir, "status.json"), "w"), indent=1)
 print(json.dumps(status, indent=1))
@@ -74,3 +113,57 @@ except Exception as e:
     status["errors"]["iqd"] = str(e)[:200]
 json.dump(status, open(os.path.join(out_dir, "status.json"), "w"), indent=1)
 print("iqd", status.get("iqd"))
+
+# Physical gold (IQD per mithqal, 21 and 18 karat), euro (USD per 100 EUR) and PAMP silver (USD) from public Telegram channels.
+def tg_posts(ch):
+    req = urllib.request.Request(f"https://t.me/s/{ch}", headers=UA)
+    with urllib.request.urlopen(req, timeout=15) as r:
+        page = r.read().decode("utf-8", "replace")
+    for blk in page.split('tgme_widget_message_wrap')[1:]:
+        tm = re.search(r'<time[^>]*datetime="([^"]+)"', blk)
+        tx = re.search(r'tgme_widget_message_text[^>]*>(.*?)</div>', blk, re.S)
+        if tm and tx:
+            yield tm.group(1), H.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'<br\s*/?>', '\n', tx.group(1))))
+def save(key, val):
+    qj = json.load(open(os.path.join(out_dir, "quotes.json")))
+    qj[key] = val
+    json.dump(qj, open(os.path.join(out_dir, "quotes.json"), "w"), separators=(",", ":"))
+try:
+    g = []
+    for t, txt in tg_posts("nrxuhwall"):
+        k = {}
+        for kar, v in re.findall(r'(?:عەیار|عيار|عەيار)\s*(21|18|24)\D{0,12}?(\d[\d,\.]*)\s*هەزار', txt):
+            n = float(v.replace(',', '')) * 1000
+            if 100000 <= n <= 5000000: k[kar] = int(round(n))
+        if "21" in k: g.append({"t": t, "k21": k["21"], "k18": k.get("18")})
+    if g:
+        save("gold_iq", {"k21": g[-1]["k21"], "k18": g[-1]["k18"], "t": g[-1]["t"], "hist": [x["k21"] for x in g][-20:]})
+    status["gold_iq"] = g[-2:] if g else "none"
+except Exception as e:
+    status["errors"]["gold_iq"] = str(e)[:200]
+try:
+    e = []
+    for t, txt in tg_posts("PMCgroup"):   # euro: "100€=107.5$/108.5$"
+        m = re.search(r'100\s*€\s*=\s*(\d+(?:\.\d+)?)\s*\$?\s*/\s*(\d+(?:\.\d+)?)', txt)
+        if m:
+            b, sl = float(m.group(1)), float(m.group(2))
+            if 50 <= b <= 300 and 50 <= sl <= 300: e.append({"t": t, "b": b, "s": sl})
+    if e:
+        save("eur_iq", {"b": e[-1]["b"], "s": e[-1]["s"], "t": e[-1]["t"], "hist": [x["b"] for x in e][-20:]})
+    status["eur_iq"] = e[-2:] if e else "none"
+except Exception as ex:
+    status["errors"]["eur_iq"] = str(ex)[:200]
+try:
+    a = []
+    for t, txt in tg_posts("YarGold_Co"):
+        m = re.search(r'زیوی\s*پاڵم[^$]{0,20}\$\s*(\d[\d,\.]*)', txt)
+        if m:
+            v = float(m.group(1).replace(',', ''))
+            if 100 <= v <= 20000: a.append({"t": t, "p": v})
+    if a:
+        save("pamp_ag", {"p": a[-1]["p"], "t": a[-1]["t"], "hist": [x["p"] for x in a][-20:]})
+    status["pamp_ag"] = a[-2:] if a else "none"
+except Exception as e:
+    status["errors"]["pamp_ag"] = str(e)[:200]
+json.dump(status, open(os.path.join(out_dir, "status.json"), "w"), indent=1)
+print("gold_iq", status.get("gold_iq"), "eur_iq", status.get("eur_iq"), "pamp_ag", status.get("pamp_ag"))

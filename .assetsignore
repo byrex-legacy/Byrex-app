@@ -10,3 +10,4 @@ worker.js
 .dev.vars
 pass.gen.js
 signals.js
+quotes.js

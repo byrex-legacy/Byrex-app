@@ -1,11 +1,13 @@
 // BYREX server (Cloudflare Worker).
 // - /api/activate, /api/check: Pro codes, each code works on at most 2 devices.
 // - /api/admin/*: code management for the owner, protected by the ADMIN_PASS secret.
+// - /api/quotes: live world prices (quotes.js), cached 30 seconds.
 // - cron every 5 minutes: private gold signal forward test (signals.js), visible only on the admin page.
 // Everything else is served from the static files.
 
 import { PASS_HASH } from './pass.gen.js';
 import { tick, adminSignals, tdKey } from './signals.js';
+import { liveQuotes } from './quotes.js';
 
 const MAX_DEVICES = 2;
 const enc = new TextEncoder();
@@ -182,9 +184,12 @@ async function admin(env, req, path) {
 }
 
 export default {
-  async fetch(req, env) {
+  async fetch(req, env, ctx) {
     const url = new URL(req.url);
     const p = url.pathname;
+    if (p === '/api/quotes') {
+      try { return await liveQuotes(req, ctx); } catch (e) { return json({ ok: false, err: 'server' }, 500); }
+    }
     if (p.startsWith('/api/')) {
       if (!env.KV) return json({ ok: false, err: 'not_configured' }, 500);
       try {
