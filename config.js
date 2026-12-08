@@ -2,6 +2,6 @@
 window.BYREX_CONFIG = {
   APP_NAME: 'BYREX',
   BROKER_LINK: '',      /* your partner (IB) link */
-  MIN_DEPOSIT: '',      /* e.g. '100$' */
-  MONTHLY_PRICE: ''     /* e.g. '25,000 IQD' */
+  MIN_DEPOSIT: '300$',  /* smallest broker deposit for free Pro */
+  MONTHLY_PRICE: '100$' /* monthly Pro price */
 };

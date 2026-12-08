@@ -46,7 +46,9 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .pb{background:rgba(45,212,160,.12);color:var(--up)}.ps{background:rgba(240,80,110,.12);color:var(--dn)}.pn{background:rgba(255,255,255,.06);color:var(--mut)}.pa{background:rgba(124,92,255,.16);color:var(--acc2)}.pw{background:rgba(245,184,74,.12);color:var(--warn)}
 .coin{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font:700 13px Inter;flex:none}
 .coin.cg{background:rgba(245,184,74,.14);color:#F5C66A}
-.coin.cq{background:rgba(84,112,255,.16);color:#9DB0FF}
+.mks{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mks a{display:flex;align-items:center;gap:10px;padding:10px;border-radius:14px;background:var(--s1);border:1px solid var(--ln);color:inherit;text-decoration:none;min-width:0}.mks a span{display:flex;flex-direction:column;min-width:0}.mks b{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mks small{font-size:12px;display:flex;align-items:center;gap:3px}.mks .coin{width:34px;height:34px}
+.mkf{display:flex;gap:6px;overflow-x:auto;margin:-4px 0 12px;padding-bottom:2px;scrollbar-width:none}.mkf::-webkit-scrollbar{display:none}.mkf button{flex:none;height:34px;padding:0 14px;border-radius:999px;border:1px solid var(--ln);background:var(--s1);color:var(--mut);font:600 13.5px Kufi,Inter;cursor:pointer}.mkf button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.coin.cq{background:rgba(84,112,255,.16);color:#9DB0FF}.coin.cs{background:rgba(200,210,230,.12);color:#D6DEEE}.coin.cb{background:rgba(247,147,26,.14);color:#F7A440}.coin.cu{background:rgba(45,212,160,.12);color:#2DD4A0}
 .row1{display:flex;align-items:center;gap:12px}
 .ana{padding:16px}
 .ana p{margin:12px 0 0;font-size:14px;line-height:2;color:#D3D8F0;white-space:pre-line}
@@ -231,8 +233,11 @@ const toIQinputs=iso=>{const o=iq(iso);return [o.year+'-'+o.month+'-'+o.day,o.ho
 const num=s=>{const m=String(s??'').replace(/,/g,'').match(/-?\d+(\.\d+)?/);return m?parseFloat(m[0]):null};
 const IC={bell:'<path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/>',calc:'<rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7h7M8.5 11h.01M12 11h.01M15.5 11h.01M8.5 14.5h.01M12 14.5h.01M15.5 14.5h.01M8.5 18h.01M12 18h3.5"/>',quote:'<path d="M9 7H6a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h2v1a3 3 0 0 1-3 3M20 7h-3a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h2v1a3 3 0 0 1-3 3"/>',globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/>',bank:'<path d="M3 9l9-5 9 5"/><path d="M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/>',drop:'<path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z"/>',shield:'<path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/>',chip:'<rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/>',pin:'<path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/>',home:'<path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/>',ana:'<path d="M7 4v16M17 4v16"/><rect x="4.5" y="8" width="5" height="7" rx="1"/><rect x="14.5" y="6" width="5" height="9" rx="1"/>',chart:'<path d="M3 17l5-5 4 4 8-9"/><path d="M15 7h5v5"/>',news:'<rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/>',res:'<path d="M5 20V10M12 20V4M19 20v-7"/>',lock:'<rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',tg:'<path d="M21 4L3 11l6 2 2 6 3-4 5 4z"/><path d="M9 13l8-6"/>',gear:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>',back:'<path d="M9 6l6 6-6 6"/>',x:'<path d="M6 6l12 12M18 6L6 18"/>',share:'<path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 002 2h10a2 2 0 002-2v-6"/>',plus:'<path d="M12 5v14M5 12h14"/>',card:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M7 15h4"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',expand:'<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>',check:'<path d="M5 12.5l4.5 4.5L19 7"/>',star:'<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>',up:'<path d="M12 19V5M6 11l6-6 6 6"/>',down:'<path d="M12 5v14M6 13l6 6 6-6"/>',flat:'<path d="M5 12h14"/>'};
 const ic=(k,s=20,w=1.9,c='currentColor')=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k]}</svg>`;
-const NAME={XAUUSD:'زێڕ',NAS100:'نازداک'};
-const coinH=sym=>`<span class="coin ${sym==='XAUUSD'?'cg':'cq'}">${sym==='XAUUSD'?'Au':'N'}</span>`;
+const NAME={XAUUSD:'زێڕ',XAGUSD:'زیو',NAS100:'نازداک',US30:'داو جۆنز',SPX500:'S&P 500',BTCUSD:'بیتکۆین',ETHUSD:'ئیسیریۆم',DXY:'دۆلار (DXY)',USOIL:'نەوت',EURUSD:'یۆرۆ/دۆلار',GBPUSD:'پاوەند/دۆلار',USDJPY:'دۆلار/یەن',USDCHF:'دۆلار/فرەنک',EURCHF:'یۆرۆ/فرەنک',CADCHF:'کەنەدی/فرەنک',AUDUSD:'ئوسترالی/دۆلار'};
+const COIN={XAUUSD:['cg','Au'],XAGUSD:['cs','Ag'],BTCUSD:['cb','₿'],ETHUSD:['cq','Ξ'],NAS100:['cq','N'],US30:['cq','DJ'],SPX500:['cq','S&P'],DXY:['cu','$'],USOIL:['cq','Oil']};
+const DG=s=>/JPY/.test(s||'')?3:/^[A-Z]{6}$/.test(s||'')&&!/^(XAU|XAG|BTC|ETH)/.test(s)?5:2;
+const symL=s=>/^[A-Z]{6}$/.test(s||'')?s.slice(0,3)+'/'+s.slice(3):(s||'');
+const coinH=sym=>{const c=COIN[sym]||['cq',String(sym||'').slice(0,3)];return `<span class="coin ${c[0]}"${c[1].length>2?' style="font-size:11px"':''}>${esc(c[1])}</span>`};
 const imp=n=>`<span class="imp" aria-label="گرنگی ${n} لە 3">${[1,2,3].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')}</span>`;
 const IMPW=['','لاواز','مامناوەند','بەهێز'];
 const BIAS={up:['بەرزبوونەوە','pb','up'],down:['دابەزین','ps','down'],range:['لە مەودادا','pn','flat']};
@@ -241,7 +246,7 @@ const OUT={hit:['ڕاست دەرچوو','hit'],miss:['هەڵە دەرچوو','mi
 const KIND={NFP:'NFP',CPI:'CPI',FOMC:'FOMC',other:'هیتر'};
 
 /* ---------- data ---------- */
-let D={teaser:null,analyses:[],news:[],notes:[],pro:null};
+let D={teaser:null,analyses:[],markets:[],news:[],notes:[],pro:null};
 const NK={news:'هەواڵ',plan:'پلان',tip:'ئامۆژگاری'};
 function notesBlock(){return D.notes.length?`<div class="h2"><b>تێبینییەکانی بازاڕ</b><span>کورت و خێرا</span></div><div class="panel nts">${D.notes.slice(0,6).map(n=>`<div class="nt"><div class="nth"><span class="ntk k-${esc(n.kind||'tip')}">${NK[n.kind]||'تێبینی'}</span><small class="wago">${ic('clock',13,2.2)}${Date.now()-Date.parse(n.at)<864e5?ago(n.at):(o=>`<span class="ltr">${+o.day}/${+o.month}</span>`)(iq(n.at))}</small></div><b>${esc(n.title)}</b><p>${esc(n.text)}</p></div>`).join('')}</div>`:''}
 const DEMO_NEWS=[
@@ -282,14 +287,23 @@ if('serviceWorker' in navigator&&!window.BYREX_PREVIEW&&location.protocol==='htt
 async function load(){splash();setTimeout(()=>{if(!onboard())installGuide()},2600);setTimeout(loadInbox,3000);
  try{const j=await getJ('world.json');D.world=Array.isArray(j)?j:(j.items||[])}catch(e){}
  if(PREVIEW&&!(D.world||[]).length){D.worldDemo=true;D.world=Object.keys(WCAT).map(k=>({cat:k,country:'',title:'ناونیشانی هەواڵەکە لێرە دەرئەکەوێت',body:'کورتەی هەواڵەکە بە دوو سێ ڕستەی سادە لێرە ئەنووسرێت.'}))}
- try{{const j=await getJ('data.json');const an=(j.analyses||[]).slice().sort((x,y)=>Date.parse(y.created_at)-Date.parse(x.created_at));
-  D.latestFull=an[0]||null;D.teaser=an[0]?{sym:an[0].sym,bias:an[0].bias,tf:an[0].tf,created_at:an[0].created_at}:null;D.analyses=an.slice(1);D.notes=(j.notes||[]).slice().sort((x,y)=>Date.parse(y.at)-Date.parse(x.at));D.news=(j.news||[]).slice().sort((x,y)=>Date.parse(x.at)-Date.parse(y.at))}}catch(e){}
+ try{useData(await getData())}catch(e){}
  if(PREVIEW&&!D.news.length)D.news=DEMO_NEWS;
- ls.del('byx_code');proCheck();
+ ls.del('byx_code');if(D.cpro)D.pro=true;proCheck().then(()=>{if(D.pro&&D.cpro===false)reloadData()});
 }
+/* data.json comes through the server: Pro parts (levels, targets, news calls) only reach Pro devices */
+async function getData(){
+ if(!PREVIEW)try{const r=await fetch('/api/content',{headers:{'x-pro':ls.get('byx_tok')||'','x-dev':devId()},cache:'no-store'});if(r.ok){const j=await r.json();if(Array.isArray(j.analyses))return j}}catch(e){}
+ const j=await getJ('data.json'),lk=!!j.sealed||!PRO(),now=Date.now();j.pro=null;
+ if(lk)[...(j.analyses||[]),...(j.markets||[])].forEach(a=>{if(j.sealed||(!a.outcome&&now-Date.parse(a.created_at)<7*864e5)){['levels','res','sup','path','body','main','invalid','target_note','img'].forEach(k=>delete a[k]);a.locked=true}});
+ if(lk)(j.news||[]).forEach(n=>{if((n.pred||n.has_pred)&&(j.sealed||Date.parse(n.at)>now)){n.pred='locked';delete n.pred_note}});
+ return j}
+function useData(j){const an=(j.analyses||[]).slice().sort((x,y)=>Date.parse(y.created_at)-Date.parse(x.created_at));D.cpro=j.pro;
+ D.latestFull=an[0]||null;D.teaser=an[0]?{sym:an[0].sym,bias:an[0].bias,tf:an[0].tf,created_at:an[0].created_at}:null;D.analyses=an.slice(1);D.markets=(j.markets||[]).slice().sort((x,y)=>Date.parse(y.updated_at||y.created_at)-Date.parse(x.updated_at||x.created_at));D.notes=(j.notes||[]).slice().sort((x,y)=>Date.parse(y.at)-Date.parse(x.at));D.news=(j.news||[]).slice().sort((x,y)=>Date.parse(x.at)-Date.parse(y.at))}
+async function reloadData(){try{useData(await getData());render()}catch(e){}}
 const PRO=()=>!!D.pro;
-const latest=()=>PRO()?D.latestFull:null;
-const predFor=n=>{if(!n.pred)return null;if(Date.parse(n.at)<=Date.now()||PRO())return {pred:n.pred,note:n.pred_note};return null};
+const latest=()=>PRO()&&D.latestFull&&!D.latestFull.locked?D.latestFull:null;
+const predFor=n=>{if(!n.pred||n.pred==='locked')return null;if(Date.parse(n.at)<=Date.now()||PRO())return {pred:n.pred,note:n.pred_note};return null};
 
 /* ---------- market time ---------- */
 const ZF={};const zp=(d,tz)=>{const f=ZF[tz]||(ZF[tz]=new Intl.DateTimeFormat('en-US',{timeZone:tz,hour:'numeric',weekday:'short',hourCycle:'h23'}));const o={};f.formatToParts(d).forEach(p=>o[p.type]=p.value);return {h:+o.hour%24,w:o.weekday}};
@@ -422,18 +436,18 @@ function viz(a){const L=a.levels||[];if(!L.length)return '';
   <radialGradient id="vr2" cx=".9" cy=".1" r=".7"><stop offset="0" stop-color="#6B5420" stop-opacity=".45"/><stop offset="1" stop-color="#6B5420" stop-opacity="0"/></radialGradient></defs>
   <rect width="${W}" height="${H}" fill="#07090F"/><rect width="${W}" height="${H}" fill="url(#vr1)"/><rect width="${W}" height="${H}" fill="url(#vr2)"/>
   <image href="logo.png" x="${W/2-90}" y="${H/2-100}" width="180" height="200" opacity=".045"/>
-  <text x="14" y="26" fill="#8D96BC" font-size="12" font-weight="600" font-family="Inter" letter-spacing="2.5">${esc((a.sym||'').replace('XAUUSD','XAU/USD'))}${a.tf?' · '+esc(a.tf):''}</text>
+  <text x="14" y="26" fill="#8D96BC" font-size="12" font-weight="600" font-family="Inter" letter-spacing="2.5">${esc(symL(a.sym))}${a.tf?' · '+esc(a.tf):''}</text>
   ${g}</svg></div>`}
-const KSYM={XAUUSD:1,XAGUSD:1},KCACHE={},KURL='https://raw.githubusercontent.com/byrex-legacy/Byrex-app/data/candles/';
+const KSYM=Object.fromEntries(Object.keys(NAME).map(k=>[k,1])),KCACHE={},KURL='https://raw.githubusercontent.com/byrex-legacy/Byrex-app/data/candles/';
 async function getK(sym,tf){const k=sym+tf;if(KCACHE[k])return KCACHE[k];if(!KSYM[sym])throw 0;const hr=/^H(\d+)$/i.exec(tf||'');
  const r=await fetch(KURL+sym+(hr?'_H':'')+'.json?v='+Math.floor(Date.now()/6e5));if(!r.ok)throw 0;const j=await r.json(),d=(j.d||[]).map(x=>({o:+x.o,h:+x.h,l:+x.l,c:+x.c}));if(!d.length)throw 0;
  const grp=hr?Math.max(1,+hr[1]):tf==='4D'?4:tf==='3D'?3:tf==='2D'?2:tf==='1W'||tf==='W'?5:1,out=[];
  for(let e=d.length;e>0;e-=grp){const g=d.slice(Math.max(0,e-grp),e);out.unshift({o:g[0].o,h:Math.max(...g.map(x=>x.h)),l:Math.min(...g.map(x=>x.l)),c:g[g.length-1].c})}
  return KCACHE[k]=out.slice(-24)}
-function candleSvg(a,K){const L=a.levels||[],pp=(a.path||[]).map(Number),f=v=>Number(v).toLocaleString('en-US',{maximumFractionDigits:2});
+function candleSvg(a,K){const L=a.levels||[],pp=(a.path||[]).map(Number),f=v=>Number(v).toLocaleString('en-US',{maximumFractionDigits:DG(a.sym)});
  const live=K&&K.length?K[K.length-1].c:null,P=live||+a.price||null;
  const W=340,H=340,T=34,B=H-16,cx0=10,cx1=K?214:120,fx1=262,lx=268;
- const vals=[...L.map(x=>+x.p),...pp,...(P?[P]:[]),...(K?K.flatMap(x=>[x.h,x.l]):[])],mx=Math.max(...vals),mn=Math.min(...vals),pad=(mx-mn)*.07||10;
+ const vals=[...L.map(x=>+x.p),...pp,...(P?[P]:[]),...(K?K.flatMap(x=>[x.h,x.l]):[])],mx=Math.max(...vals),mn=Math.min(...vals),pad=(mx-mn)*.07||Math.abs(mx)*.002||1;
  const Y=v=>T+(mx+pad-v)/((mx-mn)+pad*2)*(B-T);let g='';const pills=[];
  const tg=pp.length>1?pp[pp.length-1]:null;
  // future zone
@@ -455,18 +469,18 @@ function candleSvg(a,K){const L=a.levels||[],pp=(a.path||[]).map(Number),f=v=>Nu
   <circle class="axpu" cx="${ex}" cy="${ey}" r="14" fill="#F5C66A"/><circle cx="${ex}" cy="${ey}" r="6" fill="#F5C66A"/>`}
  // current price
  if(P){const y=Y(P);g+=`<line x1="${cx0}" x2="${lx}" y1="${y}" y2="${y}" stroke="#fff" stroke-opacity=".5" stroke-width="1"/><circle cx="${cx1}" cy="${y}" r="5" fill="#fff"/><circle class="axpu w" cx="${cx1}" cy="${y}" r="11" fill="#fff"/>
-  `;pills.push({y,bg:'#fff',op:1,fg:'#0B0F22',t:f(Math.round(P*100)/100),now:1})}
+  `;pills.push({y,bg:'#fff',op:1,fg:'#0B0F22',t:f(P),now:1})}
  pills.sort((p,q)=>p.y-q.y);for(let i=1;i<pills.length;i++)if(pills[i].y-pills[i-1].y<25){const d=(25-(pills[i].y-pills[i-1].y))/2;pills[i-1].y2=(pills[i-1].y2??pills[i-1].y)-d;pills[i].y2=pills[i].y+d}
  for(let i=1;i<pills.length;i++){const a=pills[i-1].y2??pills[i-1].y,bb=pills[i].y2??pills[i].y;if(bb-a<25)pills[i].y2=a+25}
  pills.forEach(p=>{const y=p.y2??p.y;if(y!==p.y)g+=`<line x1="${lx-6}" x2="${lx}" y1="${p.y}" y2="${y}" stroke="${p.bg}" stroke-opacity=".6"/>`;
   g+=`<rect x="${lx}" y="${y-11}" width="${W-lx-2}" height="22" rx="7" fill="${p.bg}" fill-opacity="${p.op}"${p.now?' stroke="#fff" stroke-width="1"':''}/><text x="${(lx+W-2)/2}" y="${y+4.5}" fill="${p.fg}" font-size="12" font-weight="800" font-family="Inter" text-anchor="middle">${p.t}</text>`});
  const chg=K&&K.length>1?(K[K.length-1].c/K[K.length-2].c-1)*100:null;
- return `<div class="axch"><div class="axct"><span class="ltr">${esc((a.sym||'').replace('XAUUSD','XAU/USD'))}${a.tf?' · '+esc(a.tf):''}</span>${K?`${chg!=null?`<span class="axlv">دوایین مۆم <b class="ltr ${chg>=0?'up':'dn'}">${chg>=0?'+':''}${chg.toFixed(2)}%</b></span>`:''}`:''}</div>
+ return `<div class="axch"><div class="axct"><span class="ltr">${esc(symL(a.sym))}${a.tf?' · '+esc(a.tf):''}</span>${K?`${chg!=null?`<span class="axlv">دوایین مۆم <b class="ltr ${chg>=0?'up':'dn'}">${chg>=0?'+':''}${chg.toFixed(2)}%</b></span>`:''}`:''}</div>
  <svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="چارتی شیکاری"><defs>
  <linearGradient id="axg" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#2DD4A0"/><stop offset="1" stop-color="#F5C66A"/></linearGradient>
  <linearGradient id="axf" x1="0" x2="1"><stop offset="0" stop-color="#F5C66A" stop-opacity=".09"/><stop offset="1" stop-color="#F5C66A" stop-opacity=".02"/></linearGradient>
  <filter id="axb" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4"/></filter></defs>${g}</svg></div>`}
-function mountAna(){document.querySelectorAll('.axc').forEach(async el=>{const a=el.dataset.aid?[D.latestFull,...D.analyses].find(x=>x&&x.id===el.dataset.aid):{sym:el.dataset.sym,tf:el.dataset.tf,levels:[]};if(!a||!KSYM[a.sym])return;const lk=el.querySelector('.axlock');
+function mountAna(){document.querySelectorAll('.axc').forEach(async el=>{const a=el.dataset.aid?[D.latestFull,...D.analyses,...D.markets].find(x=>x&&x.id===el.dataset.aid):{sym:el.dataset.sym,tf:el.dataset.tf,levels:[]};if(!a||!KSYM[a.sym])return;const lk=el.querySelector('.axlock');
  try{const K=await getK(a.sym,a.tf||'1D');if(el.isConnected){el.innerHTML=candleSvg(a,K);if(lk)el.appendChild(lk)}}catch(e){}})}
 async function shareStory(a){const btn=document.querySelector(`[data-share="${a.id}"]`);if(btn){btn.disabled=true;btn.dataset.t=btn.innerHTML;btn.textContent='دروست دەکرێ...'}
  try{await document.fonts.ready;const W=1080,H=1920,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
@@ -495,7 +509,7 @@ function anaCard(a,lock,full){const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome],
  ${lock?'':(a.res||a.sup?`<div class="lv2"><div><small>ئاستی بەرز (ڕێزیستەنس)</small><b class="ltr dn">${esc(a.res||'—')}</b></div><div><small>ئاستی نزم (ساپۆرت)</small><b class="ltr up">${esc(a.sup||'—')}</b></div></div>`:'')}
  ${lock?`<a class="unlock shine" href="#pro">${ic('lock',18,2)}شیکارییەکە بخوێنەوە</a>`:`<p class="${full?'':'clamp'}">${esc(a.body)}</p>`}
  ${!lock&&o?`<div style="margin-top:10px"><span class="badge ${o[1]}">${o[0]}</span></div>`:''}</div>`;
- const L=a.levels||[],pp=(a.path||[]).map(Number),P=+a.price||null,F=v=>Number(v).toLocaleString('en-US',{maximumFractionDigits:2}),
+ const L=a.levels||[],pp=(a.path||[]).map(Number),P=+a.price||null,F=v=>Number(v).toLocaleString('en-US',{maximumFractionDigits:DG(a.sym)}),
   tg=pp.length>1?pp[pp.length-1]:null,stp=L.find(x=>x.inv),buy=L.find(x=>x.t==='s'&&!x.inv),tg2=L.filter(x=>x.t==='r'&&tg!=null&&(a.bias==='down'?+x.p<tg:+x.p>tg)).sort((x,y)=>Math.abs(x.p-tg)-Math.abs(y.p-tg))[0];
  const tfK={'4D':'4 ڕۆژی','1D':'ڕۆژانە','D':'ڕۆژانە','1W':'هەفتانە','W':'هەفتانە','4H':'4 کاتژمێری','1H':'1 کاتژمێری'};
  const hd=`<div class="axh"><div class="row1">${coinH(a.sym)}<div><b class="axt">${NAME[a.sym]||esc(a.sym)}</b><small class="axs">${a.tf?esc(tfK[a.tf]||a.tf)+' · ':''}${esc(fDate(a.created_at))}</small></div></div><span class="pill ${b[1]}">${ic(b[2],14,2.4)}${b[0]}</span></div>`;
@@ -551,15 +565,24 @@ function vHome(){const t=D.teaser,la=latest(),up=D.news.filter(n=>Date.parse(n.a
  <div class="subl"><span class="status" id="light"><i class="${l[0]}"></i>${l[1]}</span><span class="status"><span class="mut">هەواڵی داهاتوو</span>&nbsp;<b id="cdn" style="font-weight:600">—</b></span></div><span id="cdnL" hidden></span></div>
  <div class="h2"><b>نرخەکان</b><a href="#chart">هەمووی</a></div><div class="strip" id="mstrip">${Array.from({length:4},()=>'<div class="sti sk"></div>').join('')}</div>
  <div class="h2"><b>شیکاری ئەمڕۆ</b><a href="#analysis">هەمووی</a></div>${la?anaCard(la,false):t?anaCard({...t,body:''},true):'<div class="panel empty">شیکاری نوێ بەم زووانە دائەنرێت</div>'}
+ ${mkChips()}
  <div class="h2"><b>هەواڵی داهاتوو</b><a href="#news">هەفتە</a></div><div class="panel nl">${up.length?up.map(newsRow).join(''):'<div class="empty">لەم چەند ڕۆژەدا هەواڵی گەورە نیە</div>'}</div>
  ${nt?`<div class="h2"><b>دوایین تێبینی</b><a href="#analysis">هەمووی</a></div><div class="panel nts"><div class="nt"><div class="nth"><span class="ntk k-${esc(nt.kind||'tip')}">${NK[nt.kind]||'تێبینی'}</span><small class="wago">${ic('clock',13,2.2)}${ago(nt.at)}</small></div><b>${esc(nt.title)}</b><p>${esc(nt.text)}</p></div></div>`:''}
  <div style="margin-top:26px">${supportCard()}</div>`}
+let AS='gold',MF='';
+function mkChips(){const L=D.markets.slice(0,8);if(!L.length)return '';
+ return `<div class="h2"><b>بازاڕەکانی تر</b><a href="#analysis" data-as="mk">هەمووی</a></div><div class="mks">${L.map(a=>{const b=BIAS[a.bias]||BIAS.range;return `<a href="#analysis" data-as="mk" data-mf="${esc(a.sym)}">${coinH(a.sym)}<span><b>${NAME[a.sym]||esc(a.sym)}</b><small class="${b[1]==='pb'?'up':b[1]==='ps'?'dn':'mut'}">${ic(b[2],12,2.6)}${b[0]}</small></span></a>`}).join('')}</div>`}
+function vMarkets(){const syms=[...new Set(D.markets.map(a=>a.sym))],L=D.markets.filter(a=>!MF||a.sym===MF);
+ return `${syms.length>1?`<div class="mkf">${[['','هەمووی'],...syms.map(x=>[x,NAME[x]||x])].map(x=>`<button type="button" data-mf="${esc(x[0])}" aria-pressed="${MF===x[0]}">${esc(x[1])}</button>`).join('')}</div>`:''}
+ ${L.length?L.map(a=>`<div style="margin-bottom:12px">${anaCard(a,!!a.locked)}</div>`).join(''):'<div class="panel empty">کە شیکاری بۆ بازاڕەکانی تر دانرا، لێرە دەردەکەوێ</div>'}`}
 function vAnalysis(){const t=D.teaser,la=latest(),hist=D.analyses;
- return `${topBar('شیکاری')}<div class="mut" style="font-size:13.5px;margin:-2px 2px 12px">زێڕ بەرەو کوێ ئەچێت؟ ئاستە گرنگەکان لێرەن</div>
+ const seg=`<div class="seg2" role="group" aria-label="بازاڕ"><button type="button" data-as="gold" aria-pressed="${AS==='gold'}">زێڕ</button><button type="button" data-as="mk" aria-pressed="${AS==='mk'}">بازاڕەکانی تر${D.markets.length?` <span class="ltr">${D.markets.length}</span>`:''}</button></div>`;
+ if(AS==='mk')return `${topBar('شیکاری')}${seg}${vMarkets()}${notesBlock()}`;
+ return `${topBar('شیکاری')}${seg}<div class="mut" style="font-size:13.5px;margin:-2px 2px 12px">زێڕ بەرەو کوێ ئەچێت؟ ئاستە گرنگەکان لێرەن</div>
  ${la?anaCard(la,false):t?anaCard({...t,body:''},true):'<div class="panel empty">شیکاری نوێ بەم زووانە</div>'}
  ${notesBlock()}
- <div class="h2"><b>شیکارییە کۆنەکان</b><span>بۆ هەمووان ئاشکرایە</span></div>
- ${hist.length?hist.map(a=>`<div style="margin-bottom:10px">${anaCard(a,false)}</div>`).join(''):'<div class="panel empty">کە شیکاری نوێ دانرا، ئەوەی پێشوو ئەچێتە ئێرە</div>'}`}
+ <div class="h2"><b>شیکارییە کۆنەکان</b><span>کە تەواو بوو بۆ هەمووان ئاشکرا دەبێ</span></div>
+ ${hist.length?hist.map(a=>`<div style="margin-bottom:10px">${anaCard(a,!!a.locked)}</div>`).join(''):'<div class="panel empty">کە شیکاری نوێ دانرا، ئەوەی پێشوو ئەچێتە ئێرە</div>'}`}
 let CALC='gold';
 function calcHTML(){return `<div class="h2" id="calc"><b>حاسیبە</b><span>خێرا و ئاسان</span></div><div class="seg2" role="group" aria-label="حاسیبە"><button data-calc="gold" aria-pressed="${CALC==='gold'}">نرخی زێڕ</button><button data-calc="lot" aria-pressed="${CALC==='lot'}">قەبارەی Lot</button></div>
  <div class="panel calc">${CALC==='gold'?`<div class="crow"><label>کێش<input class="in ltr" id="cW" inputmode="decimal" value="1"></label><label>یەکە<select class="in" id="cU"><option value="5">مسقاڵ</option><option value="1">گرام</option></select></label><label>عەیار<select class="in" id="cK"><option>21</option><option>24</option><option>22</option><option>18</option></select></label></div><div class="cout" id="cO"></div><small class="cnote">یەک مسقاڵ 5 گرامە. نرخی دووکان جیاوازە و کرێی دروستکردنی تێدا نییە.</small>`
@@ -636,8 +659,9 @@ function render(){let h=location.hash.slice(1);if(!VIEWS[h])h='home';
  if(h==='home'||h==='chart')mountQuotes();if(h==='inbox'){paintInbox();loadInbox()}if(h==='news')mountWorld();if(h==='chart')mountChart();if(h==='analysis'||h==='home')mountAna();
  bind(h);tick()}
 function bind(h){
+ document.querySelectorAll('[data-as],[data-mf]').forEach(b=>b.onclick=e=>{if(b.dataset.as)AS=b.dataset.as;if(b.dataset.mf!=null)MF=b.dataset.mf;if(h==='analysis'){e.preventDefault();render();if(b.closest('.mkf'))return;window.scrollTo(0,0)}});
  document.querySelectorAll('[data-wf]').forEach(b=>b.onclick=()=>{WF=b.dataset.wf;render()});
- document.querySelectorAll('[data-share]').forEach(b=>b.onclick=()=>{const a=[D.latestFull,...D.analyses].find(x=>x&&x.id===b.dataset.share);if(a)shareStory(a)});{const on=$('pOn'),off=$('pOff'),re=()=>{const c=$('pcd');if(c)c.outerHTML=pushCard();bind(h)};if(on)on.onclick=async()=>{on.disabled=true;await pushOn();re()};if(off)off.onclick=async()=>{await pushOff();re()}}
+ document.querySelectorAll('[data-share]').forEach(b=>b.onclick=()=>{const a=[D.latestFull,...D.analyses,...D.markets].find(x=>x&&x.id===b.dataset.share);if(a)shareStory(a)});{const on=$('pOn'),off=$('pOff'),re=()=>{const c=$('pcd');if(c)c.outerHTML=pushCard();bind(h)};if(on)on.onclick=async()=>{on.disabled=true;await pushOn();re()};if(off)off.onclick=async()=>{await pushOff();re()}}
  document.querySelectorAll('[data-calc]').forEach(b=>b.onclick=()=>{CALC=b.dataset.calc;render();const c=$('calc');if(c)c.scrollIntoView({block:'start'})});
  ['cW','cU','cK','lB','lR','lS'].forEach(id=>{const e=$(id);if(e)e.oninput=e.onchange=runCalc});runCalc();
  document.querySelectorAll('[data-pseg]').forEach(b=>b.onclick=()=>{PSEG=b.dataset.pseg;document.querySelectorAll('[data-pseg]').forEach(x=>x.setAttribute('aria-pressed',x===b));paintQ()});
@@ -653,8 +677,8 @@ function bind(h){
   $('txSend').onclick=()=>{const v=$('txNo').value.trim();if(v.length<3){$('pmsg').className='msg dn';$('pmsg').textContent='ژمارەی پارەدانەکە بنووسە';return}go(TG('سڵاو، پارەی پڕۆی مانگانەم دا\nژمارەی پارەدان: '+v))};
   $('codeForm').onsubmit=async e=>{e.preventDefault();const c=$('code').value.trim().toUpperCase();const m=$('msg');
    if(!/^BYX-(\d{4}|VIP)-[A-Z0-9]{5}$/.test(c)){m.className='msg dn';m.textContent='شێوەی کۆدەکە هەڵەیە';return}
-   m.className='msg';m.textContent='دەپشکنرێ...';const er=await proActivate(c);if(er){m.className='msg dn';m.textContent=er}else{location.hash='#analysis'}}}
- if(h==='pro'&&PRO())$('logout').onclick=()=>{ls.del('byx_tok');ls.del('byx_exp');D.pro=null;render()};
+   m.className='msg';m.textContent='دەپشکنرێ...';const er=await proActivate(c);if(er){m.className='msg dn';m.textContent=er}else{m.textContent='پڕۆ چالاک بوو، کەمێک چاوەڕێ بکە...';await reloadData();location.hash='#analysis'}}}
+ if(h==='pro'&&PRO())$('logout').onclick=()=>{ls.del('byx_tok');ls.del('byx_exp');D.pro=null;reloadData()};
 
 }
 function tick(){const el=$('cdn');if(el){const n=nextBig();

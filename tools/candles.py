@@ -1,6 +1,7 @@
 # Publishes real market data for the BYREX app to the "data" branch (run by GitHub Actions).
 # quotes.json: price, daily change and an intraday sparkline for each symbol.
 # candles/XAUUSD.json, candles/XAGUSD.json: daily candles; *_H.json: hourly candles (both shifted to spot).
+# candles/<market>.json and _H.json for the other markets in the app's analyses (NAS100, BTCUSD, EURUSD...).
 # Physical market prices from public Telegram channels: dollar (PMCgroup), gold (nrxuhwall), PAMP silver (YarGold_Co).
 import json, os, sys, urllib.request, datetime as dt
 
@@ -59,12 +60,12 @@ for sym, ysym in QUOTES:
         status["errors"][sym] = str(e)[:200]
 json.dump({"updated": stamp, "q": quotes}, open(os.path.join(out_dir, "quotes.json"), "w"), separators=(",", ":"))
 
-def candles(ysym, rng, iv, b, fmt):
+def candles(ysym, rng, iv, b, fmt, dg=2):
     r = chart(ysym, rng, iv); q = r["indicators"]["quote"][0]; c = []
     for i, t in enumerate(r["timestamp"]):
         o, h, l, cl = q["open"][i], q["high"][i], q["low"][i], q["close"][i]
         if None in (o, h, l, cl): continue
-        c.append({"t": dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime(fmt), "o": round(o - b, 2), "h": round(h - b, 2), "l": round(l - b, 2), "c": round(cl - b, 2)})
+        c.append({"t": dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime(fmt), "o": round(o - b, dg), "h": round(h - b, dg), "l": round(l - b, dg), "c": round(cl - b, dg)})
     return c
 
 # daily and hourly candles, shifted by today's futures-spot gap so they line up with spot prices
@@ -80,6 +81,17 @@ for sym, ysym in (("XAUUSD", "GC=F"), ("XAGUSD", "SI=F")):
         json.dump({"sym": sym, "src": ysym, "shift": round(-b, 2), "updated": stamp, "d": c[-700:]}, open(os.path.join(out_dir, "candles", sym + "_H.json"), "w"), separators=(",", ":"))
     except Exception as e:
         status["errors"]["hourly " + sym] = str(e)[:200]
+# other markets the analysis channels talk about (charts in the app's "other markets" analyses)
+MARKETS = [("NAS100", "^NDX", 2), ("US30", "^DJI", 2), ("SPX500", "^GSPC", 2), ("BTCUSD", "BTC-USD", 2), ("ETHUSD", "ETH-USD", 2),
+           ("DXY", "DX-Y.NYB", 3), ("USOIL", "CL=F", 2), ("EURUSD", "EURUSD=X", 5), ("GBPUSD", "GBPUSD=X", 5), ("USDJPY", "JPY=X", 3),
+           ("USDCHF", "CHF=X", 5), ("EURCHF", "EURCHF=X", 5), ("CADCHF", "CADCHF=X", 5), ("AUDUSD", "AUDUSD=X", 5)]
+for sym, ysym, dg in MARKETS:
+    for rng, iv, fmt, suf, keep in (("1y", "1d", "%Y-%m-%d", "", 400), ("60d", "60m", "%Y-%m-%dT%H:%MZ", "_H", 700)):
+        try:
+            c = candles(ysym, rng, iv, 0.0, fmt, dg)
+            json.dump({"sym": sym, "src": ysym, "updated": stamp, "d": c[-keep:]}, open(os.path.join(out_dir, "candles", sym + suf + ".json"), "w"), separators=(",", ":"))
+        except Exception as e:
+            status["errors"][f"candles {sym}{suf}"] = str(e)[:200]
 status["basis"] = {k: round(v, 2) for k, v in basis.items()}
 status["quotes"] = [(q["sym"], q["p"], q["chg"], len(q["spark"])) for q in quotes]
 json.dump(status, open(os.path.join(out_dir, "status.json"), "w"), indent=1)

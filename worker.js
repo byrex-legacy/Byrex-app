@@ -1,12 +1,13 @@
 // BYREX server (Cloudflare Worker).
 // - /api/activate, /api/check: Pro codes, each code works on at most 2 devices.
+// - /api/content: the app's data.json; Pro parts (sealed in the public repo, see tools/seal.py) only for a valid Pro code.
 // - /api/admin/*: code management for the owner, protected by the ADMIN_PASS secret.
 // - /api/quotes: live world prices (quotes.js), cached 30 seconds.
 // - /api/push/*: notifications (push.js): daily quote 09:00, new analysis, 30 minutes before big news.
 // - cron every 5 minutes: private gold signal forward test (signals.js), visible only on the admin page.
 // Everything else is served from the static files.
 
-import { PASS_HASH } from './pass.gen.js';
+import { PASS_HASH, BUILD_PRO_KEY } from './pass.gen.js';
 import { tick, adminSignals, tdKey } from './signals.js';
 import { liveQuotes } from './quotes.js';
 import { pushTick, pushApi, pushStats } from './push.js';
@@ -98,6 +99,65 @@ async function check(env, req) {
   return json({ ok: true, token: await makeToken(env, { c: p.c, d: dev, e: exp }), exp, type: rec.t, month: rec.m || null });
 }
 
+// ---------- content (Pro parts only for Pro users) ----------
+const RAWC = 'https://raw.githubusercontent.com/byrex-legacy/Byrex-app/content/';
+const A_PRO = ['levels', 'res', 'sup', 'path', 'body', 'main', 'invalid', 'target_note', 'src', 'img'];
+
+async function unseal(d) {
+  if (!d.sealed) return d;
+  const s = d.sealed; delete d.sealed;
+  if (!BUILD_PRO_KEY) { d.locked_all = true; return d; }
+  const key = await crypto.subtle.importKey('raw', Uint8Array.from(atob(BUILD_PRO_KEY), c => c.charCodeAt(0)), 'AES-GCM', false, ['decrypt']);
+  const box = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: Uint8Array.from(atob(s.iv), c => c.charCodeAt(0)) }, key, Uint8Array.from(atob(s.ct), c => c.charCodeAt(0)))));
+  for (const a of d.analyses || []) Object.assign(a, (box.a || {})[a.id] || {});
+  for (const a of d.markets || []) Object.assign(a, (box.m || {})[a.id] || {});
+  for (const n of d.news || []) Object.assign(n, (box.n || {})[n.id] || {});
+  return d;
+}
+
+async function isPro(env, req) {
+  const p = await readToken(env, req.headers.get('x-pro'));
+  const dev = req.headers.get('x-dev');
+  if (!p || p.d !== dev || !(p.e > Date.now())) return false;
+  const rec = await getRec(env, p.c);
+  return !codeProblem(rec) && (rec.devs || []).includes(dev);
+}
+
+async function content(env, req, ctx) {
+  // per-isolate memory first (the Cache API does nothing on workers.dev), then the edge cache, then GitHub
+  let txt = MEMC.t > Date.now() - 6e4 ? MEMC.s : null;
+  if (!txt) {
+    const cache = caches.default, ck = new Request('https://byrex.cache/content/data.json');
+    const hit = await cache.match(ck);
+    if (hit) txt = await hit.text();
+    else {
+      const r = await fetch(RAWC + 'data.json?v=' + Math.floor(Date.now() / 6e4));
+      if (!r.ok) return MEMC.s ? content2(env, req, MEMC.s) : json({ ok: false, err: 'source' }, 502);
+      txt = await r.text();
+      ctx.waitUntil(cache.put(ck, new Response(txt, { headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=60' } })));
+    }
+    MEMC.s = txt; MEMC.t = Date.now();
+  }
+  return content2(env, req, txt);
+}
+const MEMC = { s: null, t: 0 };
+
+async function content2(env, req, txt) {
+  let d = await unseal(JSON.parse(txt));
+  const pro = !d.locked_all && await isPro(env, req), now = Date.now();
+  for (const a of [...(d.analyses || []), ...(d.markets || [])]) {
+    delete a.src; // internal
+    const active = !a.outcome && now - Date.parse(a.created_at) < 7 * 864e5;
+    if (!pro && (active || d.locked_all)) { for (const k of A_PRO) delete a[k]; a.locked = true; }
+  }
+  for (const n of d.news || []) {
+    if (!pro && (n.pred || n.has_pred) && (Date.parse(n.at) > now || d.locked_all)) { delete n.pred_note; n.pred = 'locked'; }
+    delete n.has_pred;
+  }
+  delete d.locked_all;
+  return json({ ...d, pro });
+}
+
 // ---------- admin ----------
 const fails = new Map(); // per-isolate brute force brake
 
@@ -126,7 +186,7 @@ async function admin(env, req, path) {
 
   if (path === 'login') return json({ ok: true, month: curMonth() });
 
-  if (path === 'signals') return json({ ok: true, ...(await adminSignals(env)), push: await pushStats(env) });
+  if (path === 'signals') return json({ ok: true, ...(await adminSignals(env)), push: await pushStats(env), proKey: !!BUILD_PRO_KEY });
 
   if (path === 'signals-test') {
     // checks the Twelve Data key with one small request
@@ -198,6 +258,7 @@ export default {
         if (p === '/api/activate' && req.method === 'POST') return await activate(env, req);
         if (p === '/api/check' && req.method === 'POST') return await check(env, req);
         if (p.startsWith('/api/push/')) return await pushApi(env, req, p.slice(10));
+        if (p === '/api/content') return await content(env, req, ctx);
         if (p.startsWith('/api/admin/')) return await admin(env, req, p.slice(11));
         return json({ ok: false, err: 'unknown' }, 404);
       } catch (e) {
