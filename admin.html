@@ -145,10 +145,10 @@ function drawSig(j){
   const h=j.health,now=Date.now();
   let st,col,sub='';
   if(!j.hasKey){st='کلیلی Twelve Data دانەنراوە';col='var(--dn)';sub='سیستەمەکە تا کلیلەکە دانەنرێت کار ناکات'}
-  else if(h&&h.err){st='هەڵە هەیە';col='var(--dn)';sub=h.err}
+  else if(h&&h.err&&h.err!=='no_key'){st='هەڵە هەیە';col='var(--dn)';sub=h.err}
   else{st='سیستەمەکە کار دەکات';col='var(--up)'}
   $('hsT').innerHTML=`<span class="dot" style="background:${col}"></span>${esc(st)}`;
-  $('hsS').textContent=(sub?sub+' · ':'')+(h&&h.last?'دوایین پشکنین: '+iq(h.last):'هێشتا نەپشکنیوە')+' · خشتەی هەواڵەکان تا '+j.newsUntil.split('-').reverse().join('/');
+  $('hsS').textContent=(sub?sub+' · ':'')+(h&&h.last&&h.err!=='no_key'?'دوایین پشکنین: '+iq(h.last):'لە کاتی نیویۆرکدا دەست بە پشکنین دەکات')+' · خشتەی هەواڵەکان تا '+j.newsUntil.split('-').reverse().join('/');
   const d=j.day,p=d&&d.plan;
   $('dyD').textContent=d?d.day:'';
   if(!d)$('dyB').textContent='کاتی نیویۆرک هێشتا دەستی پێ نەکردووە';
