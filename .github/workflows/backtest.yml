@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [research]
-    paths: ["research/*.py", "!research/fetch_m5.py", "!research/fetch_month.py", "!research/backtest_v2.py", ".github/workflows/backtest.yml"]
+    paths: ["research/*.py", "!research/fetch_m5.py", "!research/fetch_month.py", ".github/workflows/backtest.yml"]
 permissions:
   contents: write
 jobs:
