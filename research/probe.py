@@ -4,9 +4,9 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
 def page(u):
     with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=20) as r:
         return r.read().decode("utf-8", "replace")
-url = "https://t.me/s/livemarketoutlook"
 seen = 0
-for _ in range(4):
+for url in ["https://t.me/s/nrxuhwall", "https://t.me/s/YarGold_Co"]:
+  for _ in range(1):
     p = page(url)
     blocks = p.split('tgme_widget_message_wrap')[1:]
     for blk in blocks:
