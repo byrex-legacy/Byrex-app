@@ -1,0 +1,12 @@
+name: Probe price sources
+on:
+  push:
+    branches: [research]
+    paths: ["research/probe.py", ".github/workflows/probe.yml"]
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 research/probe.py
