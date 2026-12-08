@@ -453,7 +453,7 @@ function candleSvg(a,K){const L=a.levels||[],pp=(a.path||[]).map(Number),f=v=>Nu
  // future zone
  if(pp.length>1)g+=`<rect x="${cx1+4}" y="${T-6}" width="${fx1-cx1}" height="${B-T+12}" rx="10" fill="url(#axf)"/><text x="${(cx1+fx1)/2+4}" y="${T-12}" fill="#7D87B0" font-size="10.5" font-weight="600" text-anchor="middle">پێشبینی</text>`;
  // levels
- L.forEach(x=>{const y=Y(+x.p),isT=tg!=null&&Math.abs(+x.p-tg)<.01,c=isT?'#F5C66A':x.t==='r'||x.inv?'#F0506E':'#2DD4A0';
+ L.forEach(x=>{const y=Y(+x.p),isT=tg!=null&&pp.slice(1).some(v=>Math.abs(+x.p-v)<1e-9)&&(a.bias==='down'?+x.p<+pp[0]:+x.p>+pp[0]),c=isT?'#F5C66A':x.t==='r'||x.inv?'#F0506E':'#2DD4A0';
   g+=`<line x1="${cx0}" x2="${lx}" y1="${y}" y2="${y}" stroke="${c}" stroke-opacity="${isT?.7:.45}" stroke-dasharray="2 4"/>`;
   pills.push({y,bg:c,op:isT?1:.16,fg:isT?'#1A1305':c,t:f(x.p)})});
  // candles
@@ -510,7 +510,7 @@ function anaCard(a,lock,full){const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome],
  ${lock?`<a class="unlock shine" href="#pro">${ic('lock',18,2)}شیکارییەکە بخوێنەوە</a>`:`<p class="${full?'':'clamp'}">${esc(a.body)}</p>`}
  ${!lock&&o?`<div style="margin-top:10px"><span class="badge ${o[1]}">${o[0]}</span></div>`:''}</div>`;
  const L=a.levels||[],pp=(a.path||[]).map(Number),P=+a.price||null,F=v=>Number(v).toLocaleString('en-US',{maximumFractionDigits:DG(a.sym)}),
-  tg=pp.length>1?pp[pp.length-1]:null,stp=L.find(x=>x.inv),buy=L.find(x=>!x.inv&&/کڕین|فرۆشتن/.test(x.l||'')),tg2=L.filter(x=>x.t==='r'&&tg!=null&&(a.bias==='down'?+x.p<tg:+x.p>tg)).sort((x,y)=>Math.abs(x.p-tg)-Math.abs(y.p-tg))[0];
+  tg=pp.length>1?pp[pp.length-1]:null,stp=L.find(x=>x.inv),buy=L.find(x=>!x.inv&&/کڕین|فرۆشتن/.test(x.l||'')),tg2=L.filter(x=>/ئامانج/.test(x.l||'')&&tg!=null&&(a.bias==='down'?+x.p<tg:+x.p>tg)).sort((x,y)=>Math.abs(x.p-tg)-Math.abs(y.p-tg))[0];
  const tfK={'4D':'4 ڕۆژی','1D':'ڕۆژانە','D':'ڕۆژانە','1W':'هەفتانە','W':'هەفتانە','4H':'4 کاتژمێری','1H':'1 کاتژمێری'};
  const hd=`<div class="axh"><div class="row1">${coinH(a.sym)}<div><b class="axt">${NAME[a.sym]||esc(a.sym)}</b><small class="axs">${a.tf?esc(tfK[a.tf]||a.tf)+' · ':''}${esc(fDate(a.created_at))}</small></div></div><span class="pill ${b[1]}">${ic(b[2],14,2.4)}${b[0]}</span></div>`;
  if(lock)return `<div class="ax">${hd}${KSYM[a.sym]?`<div class="axc axlk" data-sym="${esc(a.sym)}" data-tf="${esc(a.tf||'1D')}">${candleSvg({sym:a.sym,tf:a.tf,levels:[]},null)}<a class="axlock" href="#pro"><span>${ic('lock',22,2)}</span><b>ئاستەکان و ئامانج بۆ ئەندامانی پڕۆیە</b></a></div><div class="axtiles blur"><div><small>ئامانج</small><b class="ltr">0,000</b></div><div><small>ناوچەی کڕین</small><b class="ltr">0,000</b></div><div><small>هەڵوەشانەوە</small><b class="ltr">0,000</b></div></div>`:''}<a class="unlock shine" href="#pro">${ic('lock',18,2)}پڕۆ بکەرەوە بۆ بینینی شیکارییەکە</a></div>`;
@@ -520,7 +520,7 @@ function anaCard(a,lock,full){const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome],
  return `<div class="ax"><img class="axw" src="logo.png" alt="">${hd}
   <div class="axc" data-aid="${esc(a.id||'')}">${candleSvg(a,null)}</div>
   <div class="axtiles">${tg!=null?`<div class="gt"><small>ئامانج</small><b class="ltr">${F(tg)}</b></div>`:''}${buy?`<div><small>${a.bias==='down'?'ناوچەی فرۆشتن':'ناوچەی کڕین'}</small><b class="ltr" style="color:var(--up)">${F(buy.p)}</b></div>`:''}${stp?`<div><small>هەڵوەشانەوە</small><b class="ltr" style="color:var(--dn)">${F(stp.p)}</b></div>`:''}</div>
-  ${a.target_note||tg2?`<div class="axnote">${a.target_note?`<span>${esc(a.target_note)}</span>`:''}${tg2?`<span>ئامانجی دووەم <b class="ltr">${F(tg2.p)}</b></span>`:''}</div>`:''}
+  ${(()=>{const mids=pp.slice(1,-1).filter(v=>a.bias==='down'?v<pp[0]:v>pp[0]);return a.target_note||tg2||mids.length?`<div class="axnote">${a.target_note?`<span>${esc(a.target_note)}</span>`:''}${mids.length?`<span>ئامانجەکانی پێشتر <b class="ltr">${mids.map(F).join(' · ')}</b></span>`:''}${tg2?`<span>ئامانجی دواتر <b class="ltr">${F(tg2.p)}</b></span>`:''}</div>`:''})()}
   <div class="axrows">${a.body?`<div class="axrow"><span class="axk k0">چارت</span><span class="${full?'':'clamp'}">${esc(a.body)}</span></div>`:''}${a.main?`<div class="axrow"><span class="axk k1">سیناریۆ</span><span>${esc(a.main)}</span></div>`:''}${a.invalid?`<div class="axrow"><span class="axk k2">ئاگاداری</span><span>${esc(a.invalid)}</span></div>`:''}</div>
   <button type="button" class="btn gh shr" data-share="${esc(a.id||'')}">${ic('share',18,2)}هاوبەشکردن وەک ستۆری</button>
   ${o?`<div style="margin-top:12px;position:relative"><span class="badge ${o[1]}">${o[0]}</span>${a.outcome_note?` <span class="mut" style="font-size:13px">${esc(a.outcome_note)}</span>`:''}</div>`:''}</div>`}
