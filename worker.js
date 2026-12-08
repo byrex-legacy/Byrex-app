@@ -1,9 +1,11 @@
 // BYREX server (Cloudflare Worker).
 // - /api/activate, /api/check: Pro codes, each code works on at most 2 devices.
 // - /api/admin/*: code management for the owner, protected by the ADMIN_PASS secret.
+// - cron every 5 minutes: private gold signal forward test (signals.js), visible only on the admin page.
 // Everything else is served from the static files.
 
 import { PASS_HASH } from './pass.gen.js';
+import { tick, adminSignals } from './signals.js';
 
 const MAX_DEVICES = 2;
 const enc = new TextEncoder();
@@ -120,6 +122,17 @@ async function admin(env, req, path) {
 
   if (path === 'login') return json({ ok: true, month: curMonth() });
 
+  if (path === 'signals') return json({ ok: true, ...(await adminSignals(env)) });
+
+  if (path === 'signals-test') {
+    // checks the Twelve Data key with one small request
+    if (!env.TD_KEY) return json({ ok: false, err: 'no_key' });
+    const r = await fetch('https://api.twelvedata.com/time_series?symbol=XAU/USD&interval=5min&outputsize=1&timezone=UTC&apikey=' + encodeURIComponent(env.TD_KEY));
+    const j = await r.json().catch(() => ({}));
+    if (j.status !== 'ok') return json({ ok: false, err: 'data', msg: String(j.message || r.status).slice(0, 200) });
+    return json({ ok: true, price: +j.values[0].close, at: j.values[0].datetime });
+  }
+
   if (path === 'codes') {
     const out = [];
     let cursor;
@@ -184,5 +197,8 @@ export default {
       }
     }
     return env.ASSETS.fetch(req);
+  },
+  async scheduled(event, env, ctx) {
+    if (env.KV) ctx.waitUntil(tick(env, event.scheduledTime));
   }
 };

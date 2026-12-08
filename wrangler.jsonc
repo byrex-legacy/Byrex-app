@@ -13,5 +13,7 @@
     { "binding": "KV", "id": "2385e04131b2496e9ca2aed23d423216" }
   ],
   "keep_vars": true,
+  // private signal test: runs every 5 minutes (signals.js)
+  "triggers": { "crons": ["*/5 * * * *"] },
   "build": { "command": "node tools/setpass.mjs" }
 }

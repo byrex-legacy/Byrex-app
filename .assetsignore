@@ -9,3 +9,4 @@ worker.js
 .wrangler
 .dev.vars
 pass.gen.js
+signals.js

@@ -41,17 +41,59 @@ input,select,button{font:inherit;color:inherit}
 .empty{text-align:center;color:var(--mut);padding:20px;font-size:13.5px}
 .new{background:rgba(45,212,160,.08);border:1px solid rgba(45,212,160,.3);border-radius:14px;padding:10px;margin-top:10px;font:600 14px/2 Inter;direction:ltr;text-align:left;white-space:pre-wrap;word-break:break-all}
 label{display:block;font-size:12.5px;color:var(--mut);margin:8px 0 4px}
+.seg{display:flex;gap:4px;background:var(--s1);border:1px solid var(--ln);border-radius:14px;padding:4px;margin-bottom:12px}
+.seg button{flex:1;height:38px;border:0;border-radius:10px;background:none;color:var(--mut);font-weight:700;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--acc);color:#fff}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-inline-end:6px;vertical-align:middle}
+.sub{font-size:12.5px;color:var(--mut)}
+.kv{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.kv.k4{grid-template-columns:repeat(2,1fr)}
+.kv div{background:var(--s2);border-radius:12px;padding:8px 10px}.kv small{display:block;font-size:11.5px;color:var(--mut)}.kv b{font:700 14.5px Inter;direction:ltr;display:block;text-align:right}
+.sig{padding:12px;border-bottom:1px solid var(--ln)}.sig:last-child{border-bottom:0}
+.sig .ct{justify-content:space-between}
+.pips{font:800 16px Inter;direction:ltr}.up{color:var(--up)}.dn{color:var(--dn)}
+.t-buy{background:rgba(45,212,160,.14);color:var(--up)}.t-sell{background:rgba(240,80,110,.15);color:var(--dn)}
+.rules{font-size:12.5px;color:var(--mut);line-height:1.9;margin:0;padding-inline-start:18px}
 [hidden]{display:none!important}
 </style>
 </head>
 <body>
 <div class="w">
-  <h1><img src="logo.png" alt="">بەڕێوەبردنی کۆدەکانی پڕۆ</h1>
+  <h1><img src="logo.png" alt="">بەڕێوەبردنی BYREX</h1>
 
   <div class="card" id="login">
     <label for="pw">پاسوۆرد</label>
     <form id="lf" class="row"><input class="in" id="pw" type="password" autocomplete="current-password"><button class="btn" style="flex:none;width:96px">چوونەژوور</button></form>
     <div class="msg" id="lm" role="status"></div>
+  </div>
+
+  <div class="seg" id="tabs" hidden><button data-t="codes" aria-pressed="true">کۆدەکان</button><button data-t="sig" aria-pressed="false">سیگناڵ (تاقیکردنەوە)</button></div>
+
+  <div id="sigv" hidden>
+    <div class="card">
+      <div class="hd"><b id="hsT">...</b><button class="btn gh sm" id="tk">پشکنینی کلیل</button></div>
+      <div class="sub" id="hsS"></div>
+    </div>
+    <div class="card">
+      <div class="hd"><b>ئەمڕۆ</b><span class="sub" id="dyD"></span></div>
+      <div id="dyB" class="sub" style="margin-top:6px"></div>
+    </div>
+    <div class="stats"><div><b id="gN">0</b><small>سیگناڵ</small></div><div><b id="gW">0</b><small>قازانج</small></div><div><b id="gL">0</b><small>ستۆپ</small></div><div><b id="gP" style="direction:ltr">0</b><small>پیپ</small></div></div>
+    <div class="card" style="padding:0" id="sigL"></div>
+    <div class="card">
+      <b style="font-size:14px">یاساکانی سیستەم</b>
+      <ul class="rules">
+        <li>تەنها کاتی نیویۆرک: 8 ی بەیانی نیویۆرک تا 7 ی ئێوارەی عێراق</li>
+        <li>ئاراستە: EMA50 و EMA200 لەسەر 1 کاتژمێر</li>
+        <li>ناوچە: FVG ـی 1 کاتژمێری کە پڕ نەبووەتەوە</li>
+        <li>چوونە ناو: مۆمی 5 خولەکی دەگاتە ناوچەکە و بە پێچەوانە دادەخرێت</li>
+        <li>ستۆپ: 70 تا 100 پیپ</li>
+        <li>نیوە لە 1:1 دادەخرێت، ستۆپ دەچێتە سەر Entry، ئەوەی ماوە تا 1:3</li>
+        <li>یەک کاتژمێر پێش و دوای NFP و CPI و FOMC مامەڵە ناکرێت</li>
+        <li>لە هەر مامەڵەیەک 3 پیپ وەک Spread کەم کراوەتەوە</li>
+      </ul>
+    </div>
   </div>
 
   <div id="main" hidden>
@@ -86,11 +128,46 @@ async function call(path,body){
   if(j.err==='auth'||j.err==='locked'){logout(j.err==='locked'?'زۆر هەوڵی هەڵە درا. 15 خولەک چاوەڕێ بکە':'پاسوۆرد هەڵەیە');throw 0}
   return j;
 }
-function logout(m){PW='';try{sessionStorage.removeItem('byx_adm')}catch(e){}$('main').hidden=true;$('login').hidden=false;if(m){$('lm').className='msg err';$('lm').textContent=m}}
+function logout(m){PW='';try{sessionStorage.removeItem('byx_adm')}catch(e){}$('main').hidden=true;$('sigv').hidden=true;$('tabs').hidden=true;$('login').hidden=false;if(m){$('lm').className='msg err';$('lm').textContent=m}}
 $('lf').onsubmit=async e=>{e.preventDefault();PW=$('pw').value;$('lm').className='msg';$('lm').textContent='...';
   try{const j=await call('login');if(j.ok){try{sessionStorage.setItem('byx_adm',PW)}catch(e){}start(j.month)}}catch(e){}};
 function monthName(m){return '20'+m.slice(0,2)+'/'+m.slice(2)}
-function start(m){CUR=m;$('login').hidden=true;$('main').hidden=false;
+let TAB='codes';
+function showTab(t){TAB=t;$('main').hidden=t!=='codes';$('sigv').hidden=t!=='sig';
+  $('tabs').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t));if(t==='sig')loadSig()}
+$('tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>showTab(b.dataset.t));
+const iq=t=>{const d=new Date(t+3*3600e3);return d.toISOString().slice(5,16).replace('T',' · ').replace('-','/')};
+const fx=v=>v==null?'-':(+v).toFixed(2);
+const ST={open:['کراوەیە','t-m'],tp1:['TP1 گەیشت · ستۆپ لەسەر Entry','t-vip'],win:['TP2 گەیشت','t-used'],be:['داخرا لەسەر Entry','t-free'],loss:['ستۆپ','t-off'],timeout:['24 کاتژمێر تەواو بوو','t-exp']};
+const WHY={no_level:'ئەمڕۆ FVG ـی گونجاو نییە، سیگناڵ نییە',no_entry:'نرخ نەگەیشتە ناوچەکە، سیگناڵ نەدرا',news:'هەواڵی گرنگ بوو، مامەڵە نەکرا',trade:'سیگناڵ درا',not_enough_history:'داتای پێشوو کەمە'};
+async function loadSig(){try{const j=await call('signals');drawSig(j)}catch(e){}}
+function drawSig(j){
+  const h=j.health,now=Date.now();
+  let st,col,sub='';
+  if(!j.hasKey){st='کلیلی Twelve Data دانەنراوە';col='var(--dn)';sub='سیستەمەکە تا کلیلەکە دانەنرێت کار ناکات'}
+  else if(h&&h.err){st='هەڵە هەیە';col='var(--dn)';sub=h.err}
+  else{st='سیستەمەکە کار دەکات';col='var(--up)'}
+  $('hsT').innerHTML=`<span class="dot" style="background:${col}"></span>${esc(st)}`;
+  $('hsS').textContent=(sub?sub+' · ':'')+(h&&h.last?'دوایین پشکنین: '+iq(h.last):'هێشتا نەپشکنیوە')+' · خشتەی هەواڵەکان تا '+j.newsUntil.split('-').reverse().join('/');
+  const d=j.day,p=d&&d.plan;
+  $('dyD').textContent=d?d.day:'';
+  if(!d)$('dyB').textContent='کاتی نیویۆرک هێشتا دەستی پێ نەکردووە';
+  else{
+    let t='';
+    if(p&&p.bias)t+=`<div class="kv"><div><small>ئاراستە</small><b class="${p.bias===1?'up':'dn'}">${p.bias===1?'BUY':'SELL'}</b></div><div><small>ناوچە (FVG)</small><b>${fx(p.level)}</b></div><div><small>نرخی دەستپێک</small><b>${fx(p.ref)}</b></div></div>`;
+    t+=`<div style="margin-top:8px">${d.done?esc(WHY[d.done]||d.done):'چاوەڕێی مۆمی دووپاتکردنەوە'}</div>`;
+    $('dyB').innerHTML=t}
+  const L=(j.list||[]).slice().reverse(),done=L.filter(x=>x.pips!=null);
+  $('gN').textContent=L.length;$('gW').textContent=done.filter(x=>x.pips>0).length;$('gL').textContent=done.filter(x=>x.pips<=0).length;
+  const sum=Math.round(done.reduce((a,x)=>a+x.pips,0));$('gP').textContent=(sum>0?'+':'')+sum;$('gP').className=sum>0?'up':sum<0?'dn':'';
+  $('sigL').innerHTML=L.length?L.map(x=>{const s=ST[x.status]||[x.status,'t-free'];return `<div class="sig"><div class="ct"><span><span class="tag ${x.d===1?'t-buy':'t-sell'}">${x.d===1?'BUY':'SELL'}</span> <span class="sub">${iq(x.at)}</span></span>${x.pips!=null?`<span class="pips ${x.pips>0?'up':'dn'}">${x.pips>0?'+':''}${x.pips}</span>`:''}</div>
+    <div class="kv k4"><div><small>Entry</small><b>${fx(x.entry)}</b></div><div><small>Stop · <bdi>${x.sl}</bdi> پیپ</small><b>${fx(x.stop)}</b></div><div><small>TP1</small><b>${fx(x.tp1)}</b></div><div><small>TP2</small><b>${fx(x.tp2)}</b></div></div>
+    <div style="margin-top:8px"><span class="tag ${s[1]}">${esc(s[0])}</span></div></div>`}).join(''):'<div class="empty">هێشتا هیچ سیگناڵێک نەدراوە</div>';
+}
+$('tk').onclick=async e=>{const b=e.target,o=b.textContent;b.disabled=true;b.textContent='...';
+  try{const j=await call('signals-test');alert(j.ok?'کلیلەکە کار دەکات ✓\nنرخی زێڕ: '+j.price+'\n'+j.at+' UTC':(j.err==='no_key'?'کلیلی TD_KEY دانەنراوە':'هەڵە: '+(j.msg||j.err)))}catch(e){}
+  b.disabled=false;b.textContent=o};
+function start(m){CUR=m;$('login').hidden=true;$('tabs').hidden=false;showTab(TAB);
   const mo=$('mo');mo.innerHTML='';let y=+m.slice(0,2),mm=+m.slice(2);
   for(let i=0;i<4;i++){const v=String(y).padStart(2,'0')+String(mm).padStart(2,'0');mo.innerHTML+=`<option value="${v}">${monthName(v)}${i===0?' (ئەم مانگە)':''}</option>`;mm++;if(mm>12){mm=1;y++}}
   load()}
