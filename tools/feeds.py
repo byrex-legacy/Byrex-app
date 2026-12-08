@@ -5,7 +5,7 @@ import html, json, os, re, sys, time, urllib.request, datetime as dt
 OUT = sys.argv[1] if len(sys.argv) > 1 else "feeds"
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
 CHANNELS = {
-    # channel: keep every post that mentions gold, plus (gold_only=False) image or chart posts without text
+    # gold_only=True: keep only posts that mention gold. False: keep everything except posts only about other markets
     "livemarketoutlook": {"gold_only": False},
     "tradertheory": {"gold_only": True},
 }
@@ -48,8 +48,10 @@ def wanted(p, gold_only):
     if gold_only:
         return False
     if OTHER.search(t):
-        return False  # clearly about another market
-    return bool(p["tg_imgs"] or p["tv"])  # chart without a caption: the analysis task decides from the image
+        return False  # clearly about another market only
+    # everything else from a gold channel: charts without captions, news comments, trading plans.
+    # the analysis task decides what is useful and skips adverts.
+    return bool(t or p["tg_imgs"] or p["tv"])
 
 
 def tv_png(link):
