@@ -5,7 +5,7 @@ def page(u):
     with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=20) as r:
         return r.read().decode("utf-8", "replace")
 seen = 0
-for url in ["https://t.me/s/PMCgroup"]:
+for url in ["https://t.me/s/nrxuhwall"]:
   for _ in range(1):
     p = page(url)
     blocks = p.split('tgme_widget_message_wrap')[1:]
@@ -16,7 +16,7 @@ for url in ["https://t.me/s/PMCgroup"]:
         imgs = re.findall(r"background-image:url\('([^']+)'\)", blk)
         text = html.unescape(re.sub(r'<br/?>', '\n', re.sub(r'<(?!br)[^>]+>', '', tx.group(1)))) if tx else ''
         print("=====", pid.group(1) if pid else '?', tm.group(1) if tm else '?', "| images:", len([i for i in imgs if 'telesco' in i or 'cdn' in i]))
-        print(text[:700])
+        print(text[:2500])
         seen += 1
     m = re.search(r'<link rel="prev" href="([^"]+)"', p)
     if not m: break
