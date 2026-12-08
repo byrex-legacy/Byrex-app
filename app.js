@@ -54,6 +54,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .pb{background:rgba(45,212,160,.12);color:var(--up)}.ps{background:rgba(240,80,110,.12);color:var(--dn)}.pn{background:rgba(255,255,255,.06);color:var(--mut)}.pa{background:rgba(124,92,255,.16);color:var(--acc2)}.pw{background:rgba(245,184,74,.12);color:var(--warn)}
 .coin{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font:700 13px Inter;flex:none}
 .coin.cg{background:rgba(245,184,74,.14);color:#F5C66A}
+.why{padding:6px 14px}.whyr{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--ln)}.whyr:last-child{border-bottom:0}.whyr b{display:block;font-size:15px}.whyr small{display:block;color:var(--mut);font-size:13px;line-height:1.75;margin-top:2px}.whyi{flex:none;width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:rgba(124,92,255,.14);color:#B7A6FF}
 .rnw{display:flex;gap:12px;align-items:center;margin:0 0 14px;padding:12px 14px;border-radius:16px;background:linear-gradient(135deg,rgba(245,198,106,.16),rgba(245,198,106,.06));border:1px solid rgba(245,198,106,.35);color:inherit;text-decoration:none}.rnw b{display:block;font-size:15px}.rnw small{display:block;color:var(--mut);font-size:12.5px;margin-top:2px}.rnw-i{flex:none;width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:rgba(245,198,106,.18);color:#F5C66A}
 .lgl{display:flex;justify-content:center;gap:8px;margin:14px 0 6px;font-size:12.5px;color:var(--mut)}.lgl a{color:var(--mut);text-decoration:underline;text-underline-offset:3px}.lgp{padding:16px 16px 6px}.lgp h3{font-size:15.5px;margin:0 0 6px}.lgp p{font-size:14px;line-height:1.85;color:var(--mut);margin:0 0 12px}
 .mks{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mks a{display:flex;align-items:center;gap:10px;padding:10px;border-radius:14px;background:var(--s1);border:1px solid var(--ln);color:inherit;text-decoration:none;min-width:0}.mks a span{display:flex;flex-direction:column;min-width:0}.mks b{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mks small{font-size:12px;display:flex;align-items:center;gap:3px}.mks .coin{width:34px;height:34px}
@@ -659,7 +660,11 @@ function vPro(){const BL=CFG.BROKER_LINK||'',MD=CFG.MIN_DEPOSIT||'',MP=CFG.MONTH
  <div style="margin-top:22px">${supportCard()}</div><p class="fine">${BL?'هاوبەشی ئەو بڕۆکەرەین. ':''}ترەید مەترسی لەدەستدانی پارەی تێدایە.</p>${legalLinks()}`}
 
 /* ---------- terms and privacy ---------- */
-const legalLinks=()=>`<div class="lgl"><a href="#terms">مەرجەکانی بەکارهێنان</a><span>·</span><a href="#privacy">تایبەتمەندی</a></div>`;
+const legalLinks=()=>`<div class="lgl"><a href="#about">دەربارەی ئێمە</a><span>·</span><a href="#terms">مەرجەکانی بەکارهێنان</a><span>·</span><a href="#privacy">تایبەتمەندی</a></div>`;
+function vAbout(){return `<div class="bar"><a class="ib" href="#home" aria-label="گەڕانەوە">${ic('x',18,2)}</a><b style="font-size:20px;font-weight:700;flex:1">دەربارەی ئێمە</b></div>
+ <div class="prh" style="margin-bottom:6px"><div class="prg"></div><img src="logo.png" alt=""><div class="prt">BYREX</div><p>نرخ، شیکاری و هەواڵی بازاڕ، بە کوردی و بە ڕوونی</p></div>
+ <div class="h2"><b>بۆچی BYREX؟</b></div><div class="panel why">${[['star','ملیۆنێک بینەر','لە سۆشیاڵ میدیاکان، و خەڵک ڕۆژانە کارەکانمان دەبینن.'],['clock','ماوەیەکی زۆرە لە بازاڕداین','لە ناو خەڵکداین و کارەکانمان لەبەردەم هەمووانن.'],['res','هیچ شتێک ناشارینەوە','هەموو پێشبینی و شیکارییەک، ڕاست بێت یان هەڵە، لە بەشی ئەنجام بۆ هەمووان دیارە.'],['shield','مەترسی بچووک','هەرگیز ناڵێین هەموو پارەکەت بخەیتە یەک مامەڵەوە. یەکەم شت پاراستنی پارەکەتە.']].map(x=>`<div class="whyr"><span class="whyi">${ic(x[0],18,2)}</span><div><b>${x[1]}</b><small>${x[2]}</small></div></div>`).join('')}</div>
+ <div style="margin-top:18px">${supportCard()}</div>${legalLinks()}`}
 function legalPage(title,upd,items){return `<div class="bar"><a class="ib" href="#home" aria-label="گەڕانەوە">${ic('x',18,2)}</a><b style="font-size:20px;font-weight:700;flex:1">${title}</b></div>
  <div class="mut" style="font-size:13px;margin:0 2px 12px">دوایین نوێکردنەوە: <span class="ltr">${upd}</span></div>
  <div class="panel lgp">${items.map(x=>`<h3>${x[0]}</h3>${x.slice(1).map(t=>`<p>${t}</p>`).join('')}`).join('')}</div>
@@ -683,7 +688,7 @@ function vPrivacy(){return legalPage('تایبەتمەندی','8/12/2026',[
 let ADMIN=false;
 if(CFG.WA_TOKEN&&!window.BYREX_PREVIEW)try{const sc=document.createElement('script');sc.defer=true;sc.src='https://static.cloudflareinsights.com/beacon.min.js';sc.setAttribute('data-cf-beacon',JSON.stringify({token:CFG.WA_TOKEN}));document.head.appendChild(sc)}catch(e){}
 /* ---------- render ---------- */
-const VIEWS={terms:vTerms,privacy:vPrivacy,inbox:vInbox,home:vHome,analysis:vAnalysis,chart:vChart,news:vNews,world:vWorld,results:vResults,pro:vPro};
+const VIEWS={about:vAbout,terms:vTerms,privacy:vPrivacy,inbox:vInbox,home:vHome,analysis:vAnalysis,chart:vChart,news:vNews,world:vWorld,results:vResults,pro:vPro};
 const TABS=[['home','سەرەکی','home'],['analysis','شیکاری','ana'],['chart','نرخ','chart'],['news','ئابووری','news'],['world','جیهان','globe'],['results','ئەنجام','res']];
 function render(){let h=location.hash.slice(1);if(!VIEWS[h])h='home';
  if(!$('vw'))$('app').innerHTML=`<section class="view" id="vw"></section><nav class="tab" aria-label="بەشەکان">${TABS.map(t=>`<a href="#${t[0]}" data-t="${t[0]}" aria-label="${t[1]}">${ic(t[2],22,1.8)}<span>${t[1]}</span></a>`).join('')}</nav><div id="obw"></div>`;
