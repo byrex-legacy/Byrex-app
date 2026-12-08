@@ -630,14 +630,14 @@ function vPro(){const BL=CFG.BROKER_LINK||'',MD=CFG.MIN_DEPOSIT||'',MP=CFG.MONTH
  <div class="prh"><div class="prg"></div><img src="logo.png" alt=""><div class="prt">BYREX <span>PRO</span></div><p>ئاستەکان، ئامانج، و پێشبینی زێڕ پێش هەواڵە گەورەکان</p></div>
  <div class="prc"><div class="prc-h"><span></span><b>بێ پڕۆ</b><b class="g">پڕۆ</b></div>${[['نرخەکان و چارتی زیندوو',1,1],['هەواڵی جیهان و خشتەی هەفتە',1,1],['مەیلی بازاڕ',1,1],['ئاستەکان و ئامانجی شیکاری',0,1],['پێشبینی زێڕ پێش هەواڵە گەورەکان',0,1],['شیکارییە کۆنەکان و ئەنجامەکان',1,1]].map(r=>`<div class="prc-r"><span>${r[0].replace(/(NFP|CPI|FOMC)/g,'<span class="ltr">$1</span>')}</span><i class="${r[1]?'y':'n'}">${r[1]?ic('check',15,2.6):ic('x',14,2.4)}</i><i class="y g">${ic('check',15,2.6)}</i></div>`).join('')}</div>
  ${PRO()?`<div class="panel" style="padding:16px;margin-top:12px;text-align:center"><b class="up">پڕۆ چالاکە</b><button class="btn gh" id="logout" style="margin-top:12px">سڕینەوەی کۆد لەم مۆبایلە</button></div>`:`
- <div class="seg" style="margin-top:16px" role="group" aria-label="ڕێگای کردنەوە"><button type="button" id="pA" aria-pressed="true">هەژماری بڕۆکەر</button><button type="button" id="pB" aria-pressed="false">مانگانە</button></div>
+ ${BL?`<div class="seg" style="margin-top:16px" role="group" aria-label="ڕێگای کردنەوە"><button type="button" id="pA" aria-pressed="true">هەژماری بڕۆکەر</button><button type="button" id="pB" aria-pressed="false">مانگانە</button></div>
  <div id="wA"><div class="panel form" style="margin-top:10px">
   <div class="stp2"><span class="n">1</span><div><b>هەژمار بکەرەوە</b><small>بێ پارە بۆ پڕۆ${MD?`، بەس کەمترین پارەی هەژمارەکە <span class="ltr">${esc(MD)}</span> بێت`:''}</small></div></div>
   <a class="btn pri" id="brokerBtn" href="${BL?esc(BL):'#'}" target="_blank" rel="noopener">هەژمار بکەرەوە</a>
   <div class="stp2"><span class="n">2</span><div><b>ژمارەی هەژمارەکەت بنێرە</b><small>دوای پشکنین کۆدی پڕۆی هەمیشەییت بۆ دێت</small></div></div>
   <input class="in" id="accNo" inputmode="numeric" placeholder="ژمارەی هەژمار" aria-label="ژمارەی هەژمار">
-  <button type="button" class="btn gh" id="accSend">${ic('tg',18,1.8)}ناردن بۆ پشکنین</button></div></div>
- <div id="wB" hidden><div class="panel form" style="margin-top:10px">
+  <button type="button" class="btn gh" id="accSend">${ic('tg',18,1.8)}ناردن بۆ پشکنین</button></div></div>`:''}
+ <div id="wB"${BL?' hidden':''}><div class="panel form" style="margin-top:${BL?10:16}px">
   ${MP?`<div style="text-align:center"><small class="mut">مانگانە</small><div style="font:700 30px Inter">${esc(MP)}</div></div>`:''}
   <div class="stp2"><span class="n">1</span><div><b>ڕێگای پارەدان هەڵبژێرە</b><small>ژمارەی پارەدانت بە تایبەتی لە تێلێگرام بۆ دێت</small></div></div>
   <div class="fg3">${['FIB','FastPay','ZainCash'].map(m=>`<button type="button" class="btn gh ltr" data-pay="${m}" style="font-size:13px">${m}</button>`).join('')}</div>
@@ -646,7 +646,7 @@ function vPro(){const BL=CFG.BROKER_LINK||'',MD=CFG.MIN_DEPOSIT||'',MP=CFG.MONTH
   <button type="button" class="btn gh" id="txSend">${ic('tg',18,1.8)}ناردن بۆ پشکنین</button></div></div>
  <div class="msg" id="pmsg" role="status" style="margin-top:8px"></div>
  <div class="h2"><b>کۆدت بۆ هات؟</b></div><form id="codeForm" style="display:flex;gap:8px"><input class="in" id="code" placeholder="BYX-XXXX-XXXXX" autocomplete="off" aria-label="کۆدی پڕۆ" style="text-transform:uppercase"><button class="btn pri" style="width:96px;flex:none">کردنەوە</button></form><div class="msg" id="msg" role="status" style="margin-top:6px"></div>`}
- <div style="margin-top:22px">${supportCard()}</div><p class="fine">هاوبەشی ئەو بڕۆکەرەین. ترەید مەترسی لەدەستدانی پارەی تێدایە.</p>`}
+ <div style="margin-top:22px">${supportCard()}</div><p class="fine">${BL?'هاوبەشی ئەو بڕۆکەرەین. ':''}ترەید مەترسی لەدەستدانی پارەی تێدایە.</p>`}
 
 let ADMIN=false;
 /* ---------- render ---------- */
@@ -671,9 +671,8 @@ function bind(h){
   ['mq','mstrip'].forEach(id=>{const el=$(id);if(el)el.onclick=pick})}document.querySelectorAll('[data-cs]').forEach(b=>b.onclick=()=>{CS=b.dataset.cs;render()});document.querySelectorAll('[data-tf]').forEach(b=>b.onclick=()=>{TF=b.dataset.tf;document.querySelectorAll('[data-tf]').forEach(x=>x.setAttribute('aria-pressed',x===b));mountChart()});{const w=$('chw');if(w){$('fsb').onclick=()=>{w.classList.add('fs');document.body.style.overflow='hidden'};$('fsx').onclick=()=>{w.classList.remove('fs');document.body.style.overflow=''}}}
  if(h==='pro'&&!PRO()){const TG=t=>'https://t.me/byrexsupport?text='+encodeURIComponent(t),go=u=>{location.href=u};
   const sp=v=>{$('pA').setAttribute('aria-pressed',v==='A');$('pB').setAttribute('aria-pressed',v==='B');$('wA').hidden=v!=='A';$('wB').hidden=v!=='B'};
-  $('pA').onclick=()=>sp('A');$('pB').onclick=()=>sp('B');
-  if(!CFG.BROKER_LINK)$('brokerBtn').onclick=e=>{e.preventDefault();go(TG('سڵاو، ئەمەوێ هەژمار بکەمەوە بۆ پڕۆ، لینکەکەم بۆ بنێرە'))};
-  $('accSend').onclick=()=>{const v=$('accNo').value.trim();if(!/^\d{3,20}$/.test(v)){$('pmsg').className='msg dn';$('pmsg').textContent='ژمارەی هەژمارەکە بنووسە';return}go(TG('سڵاو، هەژمارم کردەوە بۆ پڕۆ\nژمارەی هەژمار: '+v))};
+  if($('pA')){$('pA').onclick=()=>sp('A');$('pB').onclick=()=>sp('B')}
+  if($('accSend'))$('accSend').onclick=()=>{const v=$('accNo').value.trim();if(!/^\d{3,20}$/.test(v)){$('pmsg').className='msg dn';$('pmsg').textContent='ژمارەی هەژمارەکە بنووسە';return}go(TG('سڵاو، هەژمارم کردەوە بۆ پڕۆ\nژمارەی هەژمار: '+v))};
   document.querySelectorAll('[data-pay]').forEach(b=>b.onclick=()=>go(TG('سڵاو، ئەمەوێ پڕۆی مانگانە بکڕم بە '+b.dataset.pay+'، ژمارەی پارەدانم بۆ بنێرە')));
   $('txSend').onclick=()=>{const v=$('txNo').value.trim();if(v.length<3){$('pmsg').className='msg dn';$('pmsg').textContent='ژمارەی پارەدانەکە بنووسە';return}go(TG('سڵاو، پارەی پڕۆی مانگانەم دا\nژمارەی پارەدان: '+v))};
   $('codeForm').onsubmit=async e=>{e.preventDefault();const c=$('code').value.trim().toUpperCase();const m=$('msg');
