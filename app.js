@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261209j';
+const APPV='20261209k';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -157,7 +157,7 @@ input.in{direction:ltr;text-align:left}
 .obs b{display:block;font-size:20px;line-height:1.5}.obs p{margin:10px 0 0;font-size:14px;line-height:1.9;color:#C3C9E0}
 .obd{display:flex;justify-content:center;gap:6px;margin:18px 0 16px}.obd i{width:7px;height:7px;border-radius:4px;background:rgba(255,255,255,.2);transition:width .3s}.obd i.on{width:22px;background:var(--acc)}
 .obs .btn{width:100%}
-.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:2px 16px 6px;scrollbar-width:none}.strip::-webkit-scrollbar{display:none}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:16px;margin:0 -16px;padding:2px 16px 6px;scrollbar-width:none}.strip::-webkit-scrollbar{display:none}
 .sti{flex:none;width:136px;scroll-snap-align:start;display:block;background:linear-gradient(160deg,var(--s2),var(--s1));border:1px solid var(--ln);border-radius:18px;padding:11px 12px 12px;animation:qin .5s cubic-bezier(.2,.8,.2,1) both}
 .sti.sk{height:104px;background:linear-gradient(100deg,var(--s1) 30%,var(--s2) 50%,var(--s1) 70%);background-size:200% 100%;animation:skel 1.4s linear infinite}
 .stt{display:flex;align-items:center;gap:8px}.stt b{font-size:14px;font-weight:700}
@@ -382,7 +382,7 @@ function stripHTML(){const live=QL&&Date.now()-QLT<9e4,W=s=>(live&&QL.q.find(x=>
  const G=QD.gold_iq;if(G&&G.k21){const d=dl(G.hist);it.push(one({seg:'local',ico:QICO.XAUUSD.replace('qic','sic'),n:'زێڕی 21',v:N(G.k21),c:d,cs:N(Math.abs(d))}))}
  [['XAUUSD','زێڕ',2],['XAGUSD','زیو',2],['EURUSD','یۆرۆ',4]].forEach(([k,n,dg])=>{const q=W(k);if(q&&q.p!=null)it.push(one({seg:'world',qs:k,ico:(QICO[k]||'').replace('qic','sic'),n,v:Number(q.p).toLocaleString('en-US',{minimumFractionDigits:dg,maximumFractionDigits:dg}),c:q.chg,cs:Math.abs(q.chg||0).toFixed(2)+'%'}))});
  return it.join('')}
-function paintQ(){if(!QD)return;const e=$('mq');if(e)e.innerHTML=qHTML(PSEG);const st=$('mstrip');if(st)st.innerHTML=stripHTML()}
+function paintQ(){if(!QD)return;const e=$('mq');if(e)e.innerHTML=qHTML(PSEG);const st=$('mstrip');if(st){const x=st.scrollLeft;st.innerHTML=stripHTML();st.scrollLeft=x}}
 async function mountQuotes(force){const el=$('mq')||$('mstrip');if(!el)return;
  paintQ();
  liveQ();
