@@ -73,6 +73,46 @@ function codeProblem(rec) {
   return '';
 }
 
+// ---------- referrals: bring a friend who buys Pro, get one month of Pro free ----------
+// rd:<device> = the device's invite code (R + 5 letters); rc:<invite code> = {dev, friends:[{code,at}], months (earned), used (applied)}
+// pd:<device> = the Pro code last activated on that device (to add the free month to it)
+const getJ = async (env, k) => JSON.parse((await env.KV.get(k)) || 'null');
+const addDays = (rec, d) => { if (rec.t !== 'days') return false; if (!rec.until) rec.days = (rec.days || 30) + d; else rec.until = Math.max(rec.until, Date.now()) + d * 864e5; return true; };
+
+async function refApi(env, req) {
+  const { dev } = await req.json().catch(() => ({}));
+  if (!validDev(dev)) return json({ ok: false, err: 'bad' });
+  let code = await env.KV.get('rd:' + dev);
+  if (!code) {
+    do { code = 'R' + randPart(); } while (await env.KV.get('rc:' + code));
+    await env.KV.put('rd:' + dev, code);
+    await env.KV.put('rc:' + code, JSON.stringify({ dev, at: Date.now(), friends: [], months: 0, used: 0 }));
+  }
+  const r = await getJ(env, 'rc:' + code) || { friends: [], months: 0, used: 0 };
+  return json({ ok: true, code, friends: r.friends.length, months: r.months, pending: r.months - r.used });
+}
+
+// gives the inviter their earned free months: added to their current day code, or kept until they activate one
+async function payInviter(env, rc, refCode) {
+  if (rc.months <= rc.used) return;
+  const pc = await env.KV.get('pd:' + rc.dev);
+  const prec = pc ? await getRec(env, pc) : null;
+  if (prec && !prec.off && addDays(prec, (rc.months - rc.used) * 30)) { await putRec(env, pc, prec); rc.used = rc.months; }
+  await env.KV.put('rc:' + refCode, JSON.stringify(rc));
+}
+
+// a paid code (30-day or month) counts once, for the first inviter named; nobody can invite themselves
+async function applyRef(env, code, rec, ref, dev) {
+  ref = String(ref || '').trim().toUpperCase();
+  if (rec.ref || !['days', 'month'].includes(rec.t) || !/^R[A-Z0-9]{5}$/.test(ref)) return;
+  const rc = await getJ(env, 'rc:' + ref);
+  if (!rc || (dev && rc.dev === dev) || (rec.devs || []).includes(rc.dev)) return;
+  rec.ref = ref;
+  rc.friends.push({ code, at: Date.now() });
+  rc.months += 1;
+  await payInviter(env, rc, ref);
+}
+
 // ---------- Pro consent: the customer agrees to the terms before paying; kept on the server, signed, shown on the admin page ----------
 const TERMS_V = '1';
 const TERMS = [
@@ -98,7 +138,7 @@ async function agreeApi(env, req) {
 }
 
 async function activate(env, req) {
-  const { code: raw, dev, agree } = await req.json().catch(() => ({}));
+  const { code: raw, dev, agree, ref } = await req.json().catch(() => ({}));
   const code = normCode(raw);
   if (!/^BYX-(VIP|PRO|\d{4})-[A-Z0-9]{5}$/.test(code) || !validDev(dev)) return json({ ok: false, err: 'not_found' });
   const rec = await getRec(env, code);
@@ -114,6 +154,11 @@ async function activate(env, req) {
     rec.first = rec.first || Date.now();
     // day codes (30 days) start counting when the customer first enters the code
     if (rec.t === 'days' && !rec.until) rec.until = Date.now() + (rec.days || 30) * 864e5;
+    await env.KV.put('pd:' + dev, code);
+    await applyRef(env, code, rec, ref, dev);
+    // free months this device earned by inviting friends, waiting for a code to land on
+    const mine = await env.KV.get('rd:' + dev), rc = mine ? await getJ(env, 'rc:' + mine) : null;
+    if (rc && rc.months > rc.used && addDays(rec, (rc.months - rc.used) * 30)) { rc.used = rc.months; await env.KV.put('rc:' + mine, JSON.stringify(rc)); }
     await putRec(env, code, rec);
   }
   const exp = expiryFor(rec);
@@ -279,6 +324,7 @@ async function admin(env, req, path) {
   if (path === 'update') {
     if ('off' in body) rec.off = !!body.off;
     if ('note' in body) rec.note = String(body.note || '').slice(0, 80);
+    if (body.ref) { await applyRef(env, code, rec, body.ref, null); if (!rec.ref) return json({ ok: false, err: 'ref' }); }
     if (body.reset) rec.devs = [];
     // renew a day code: add days to the end date (or from today if it already ran out); same code, customer does nothing
     if (body.extend && rec.t === 'days') {
@@ -310,6 +356,7 @@ export default {
         if (p === '/api/activate' && req.method === 'POST') return await activate(env, req);
         if (p === '/api/check' && req.method === 'POST') return await check(env, req);
         if (p === '/api/agree' && req.method === 'POST') return await agreeApi(env, req);
+        if (p === '/api/ref' && req.method === 'POST') return await refApi(env, req);
         if (p.startsWith('/api/push/')) return await pushApi(env, req, p.slice(10));
         if (p === '/api/content') return await content(env, req, ctx);
         if (p.startsWith('/api/admin/')) return await admin(env, req, p.slice(11));

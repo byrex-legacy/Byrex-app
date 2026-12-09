@@ -44,7 +44,7 @@ async function addMessage(env, m) {
   log.unshift(m);
   await kput(env, 'push:log', log.slice(0, 40));
   const q = await kget(env, 'push:q', []);
-  q.push({ id: m.id, cursor: null });
+  q.push({ id: m.id, kind: m.kind === 'week' ? 'review' : m.kind, cursor: null });
   await kput(env, 'push:q', q);
 }
 
@@ -56,6 +56,7 @@ async function sendBatch(env) {
   await Promise.all(page.keys.map(async k => {
     const sub = await kget(env, k.name, null);
     if (!sub) return;
+    if (job.kind && (sub.off || []).includes(job.kind)) return; // this phone turned that kind off in Settings
     try {
       const r = await fetch(sub.endpoint, { method: 'POST', headers: { TTL: '21600', Urgency: 'normal', Authorization: await vapidHeader(env, sub.endpoint), 'Content-Length': '0' } });
       if (r.status === 404 || r.status === 410) await env.KV.delete(k.name); // phone unsubscribed
@@ -129,12 +130,15 @@ export async function pushApi(env, req, path) {
   if (path === 'key') return json({ ok: true, key: (await vapid(env)).pub });
   if (path === 'latest') { const log = await kget(env, 'push:log', []); return json({ ok: true, m: log[0] || null }); }
   if (path === 'list') { const log = await kget(env, 'push:log', []); return json({ ok: true, list: log.slice(0, 30) }); }
-  if ((path === 'sub' || path === 'unsub') && req.method === 'POST') {
+  if ((path === 'sub' || path === 'unsub' || path === 'prefs') && req.method === 'POST') {
     const b = await req.json().catch(() => ({}));
     const ep = b && b.sub && b.sub.endpoint;
     if (!ep || !/^https:\/\//.test(ep) || ep.length > 800) return json({ ok: false, err: 'bad' }, 400);
     const id = 'ps:' + await subId(ep);
-    if (path === 'sub') await kput(env, id, { endpoint: ep, t: Date.now() });
+    const KINDS = ['quote', 'analysis', 'news', 'review'];
+    const off = Array.isArray(b.off) ? b.off.filter(k => KINDS.includes(k)) : null;
+    if (path === 'sub') { const old = await kget(env, id, {}); await kput(env, id, { endpoint: ep, t: Date.now(), off: off || old.off || [] }); }
+    else if (path === 'prefs') { const old = await kget(env, id, null); if (old) await kput(env, id, { ...old, off: off || [] }); }
     else await env.KV.delete(id);
     return json({ ok: true });
   }

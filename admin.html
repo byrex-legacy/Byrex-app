@@ -189,8 +189,8 @@ function draw(){
   const q=$('q').value.trim().toUpperCase();
   const L=ALL.filter(c=>(F==='all'||(F==='vip'&&c.t==='vip')||(F==='month'&&(c.t==='month'||c.t==='days'))||(F==='soon'&&c.t==='days'&&c.until&&left(c)<=3)||(F==='free'&&!c.devs&&!c.off)||(F==='used'&&c.devs)||(F==='off'&&c.off))&&(!q||c.code.includes(q)||(c.note||'').toUpperCase().includes(q)));
   $('list').innerHTML=L.length?L.map(c=>{const s=state(c);return `<div class="code"><div class="ct"><span class="cc">${esc(c.code)}</span><span class="tag ${c.t==='vip'?'t-vip':'t-m'}">${c.t==='vip'?'هەمیشەیی':c.t==='days'?(c.until?`تا ${dd(c.until)} · ${Math.max(0,left(c))} ڕۆژ ماوە`:`${c.days||30} ڕۆژ، هێشتا دەستی پێ نەکردووە`):'مانگی '+monthName(c.m)}</span><span class="tag ${s[1]}">${s[0]}</span></div>
-  ${c.note?`<div class="note">${esc(c.note)}</div>`:''}
-  <div class="acts"><button class="btn gh sm" data-a="copy" data-c="${esc(c.code)}">کۆپی</button><button class="btn gh sm" data-a="msg" data-c="${esc(c.code)}">کۆپی نامە</button><button class="btn gh sm" data-a="note" data-c="${esc(c.code)}">تێبینی</button>
+  ${c.note?`<div class="note">${esc(c.note)}</div>`:''}${c.ref?`<div class="note">بە بانگهێشتی <b dir="ltr" style="unicode-bidi:isolate">${esc(c.ref)}</b> هاتووە، مانگێک بۆ ئەو دانرا</div>`:''}
+  <div class="acts"><button class="btn gh sm" data-a="copy" data-c="${esc(c.code)}">کۆپی</button><button class="btn gh sm" data-a="msg" data-c="${esc(c.code)}">کۆپی نامە</button><button class="btn gh sm" data-a="note" data-c="${esc(c.code)}">تێبینی</button>${c.t!=='vip'&&!c.ref?`<button class="btn gh sm" data-a="ref" data-c="${esc(c.code)}">بانگهێشت</button>`:''}
   ${c.t==='days'?`<button class="btn gh sm" data-a="ext" data-c="${esc(c.code)}" style="color:var(--up)">+30 ڕۆژ</button>`:''}
   ${c.devs?`<button class="btn gh sm" data-a="reset" data-c="${esc(c.code)}">سڕینەوەی مۆبایلەکان</button>`:''}
   <button class="btn gh sm" data-a="${c.off?'on':'off'}" data-c="${esc(c.code)}" style="color:${c.off?'var(--up)':'var(--dn)'}">${c.off?'چالاککردنەوە':'ڕاگرتن'}</button>
@@ -224,6 +224,7 @@ async function act(a,code,b){
     if(a==='reset'){if(!confirm('مۆبایلەکانی ئەم کۆدە بسڕدرێنەوە؟ کڕیارەکە دەتوانێ دووبارە کۆدەکە بخاتە ناو مۆبایلێکی نوێ.'))return;await call('update',{code,reset:true})}
     if(a==='off'){if(!confirm('ئەم کۆدە ڕابگیرێ؟ پڕۆ لەو کەسە دەسێنرێتەوە.'))return;await call('update',{code,off:true})}
     if(a==='on')await call('update',{code,off:false});
+    if(a==='ref'){const r=prompt('کۆدی بانگهێشت (وەک R7KQ2M) لە نامە تێلێگرامەکەیەوە:');if(!r)return;const j=await call('update',{code,ref:r.trim().toUpperCase()});if(j&&j.ok===false)return alert('ئەم کۆدی بانگهێشتە هەڵەیە یان ناشێت')}
     if(a==='ext'){if(!confirm('30 ڕۆژ بۆ ئەم کۆدە زیاد بکرێت؟'))return;await call('update',{code,extend:30})}
     if(a==='del'){if(!confirm('ئەم کۆدە بە تەواوی بسڕدرێتەوە؟'))return;await call('delete',{code})}
     load();
