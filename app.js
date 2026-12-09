@@ -651,10 +651,8 @@ function vPro(){const BL=CFG.BROKER_LINK||'',MD=CFG.MIN_DEPOSIT||'',MP=CFG.MONTH
  <div id="wB"${BL?' hidden':''}><div class="panel form" style="margin-top:${BL?10:16}px">
   ${MP?`<div style="text-align:center"><small class="mut">مانگانە</small><div style="font:700 30px Inter">${esc(MP)}</div><small class="mut" style="font-size:12px">پارەی بەشداربوون ناگەڕێتەوە</small></div>`:''}
   <div class="stp2"><span class="n">1</span><div><b>ڕێگای پارەدان هەڵبژێرە</b><small>ژمارەی پارەدانت بە تایبەتی لە تێلێگرام بۆ دێت</small></div></div>
-  <div class="fg3">${['FIB','FastPay','ZainCash'].map(m=>`<button type="button" class="btn gh ltr" data-pay="${m}" style="font-size:13px">${m}</button>`).join('')}</div>
-  <div class="stp2"><span class="n">2</span><div><b>دوای پارەدان، ژمارەی پارەدانەکە بنێرە</b><small>دوای پشکنین کۆدی ئەم مانگەت بۆ دێت</small></div></div>
-  <input class="in" id="txNo" placeholder="ژمارەی پارەدان" aria-label="ژمارەی پارەدان">
-  <button type="button" class="btn gh" id="txSend">${ic('tg',18,1.8)}ناردن بۆ پشکنین</button></div></div>
+  <div class="fg3" style="grid-template-columns:1fr 1fr">${['FIB','Qi Card'].map(m=>`<button type="button" class="btn gh ltr" data-pay="${m}" style="font-size:13px">${m}</button>`).join('')}</div>
+  <div class="stp2"><span class="n">2</span><div><b>وێنەی پارەدانەکە لە تێلێگرام بنێرە</b><small>دوای پشکنین کۆدی پڕۆت هەر لەوێ بۆ دێت</small></div></div></div></div>
  <div class="msg" id="pmsg" role="status" style="margin-top:8px"></div>
  <div class="h2"><b>کۆدت بۆ هات؟</b></div><form id="codeForm" style="display:flex;gap:8px"><input class="in" id="code" placeholder="BYX-XXXX-XXXXX" autocomplete="off" aria-label="کۆدی پڕۆ" style="text-transform:uppercase"><button class="btn pri" style="width:96px;flex:none">کردنەوە</button></form><div class="msg" id="msg" role="status" style="margin-top:6px"></div>`}
  <div style="margin-top:22px">${supportCard()}</div><p class="fine">${BL?'هاوبەشی ئەو بڕۆکەرەین. ':''}ترەید مەترسی لەدەستدانی پارەی تێدایە.</p>${legalLinks()}`}
@@ -712,7 +710,6 @@ function bind(h){
   if($('pA')){$('pA').onclick=()=>sp('A');$('pB').onclick=()=>sp('B')}
   if($('accSend'))$('accSend').onclick=()=>{const v=$('accNo').value.trim();if(!/^\d{3,20}$/.test(v)){$('pmsg').className='msg dn';$('pmsg').textContent='ژمارەی هەژمارەکە بنووسە';return}go(TG('سڵاو، هەژمارم کردەوە بۆ پڕۆ\nژمارەی هەژمار: '+v))};
   document.querySelectorAll('[data-pay]').forEach(b=>b.onclick=()=>go(TG('سڵاو، ئەمەوێ پڕۆی مانگانە بکڕم بە '+b.dataset.pay+'، ژمارەی پارەدانم بۆ بنێرە')));
-  $('txSend').onclick=()=>{const v=$('txNo').value.trim();if(v.length<3){$('pmsg').className='msg dn';$('pmsg').textContent='ژمارەی پارەدانەکە بنووسە';return}go(TG('سڵاو، پارەی پڕۆی مانگانەم دا\nژمارەی پارەدان: '+v))};
   $('codeForm').onsubmit=async e=>{e.preventDefault();const c=$('code').value.trim().toUpperCase();const m=$('msg');
    if(!/^BYX-(\d{4}|VIP)-[A-Z0-9]{5}$/.test(c)){m.className='msg dn';m.textContent='شێوەی کۆدەکە هەڵەیە';return}
    m.className='msg';m.textContent='دەپشکنرێ...';const er=await proActivate(c);if(er){m.className='msg dn';m.textContent=er}else{m.textContent='پڕۆ چالاک بوو، کەمێک چاوەڕێ بکە...';await reloadData();location.hash='#analysis'}}}
