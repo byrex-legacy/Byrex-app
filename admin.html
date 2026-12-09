@@ -194,15 +194,31 @@ function draw(){
   ${c.t==='days'?`<button class="btn gh sm" data-a="ext" data-c="${esc(c.code)}" style="color:var(--up)">+30 ڕۆژ</button>`:''}
   ${c.devs?`<button class="btn gh sm" data-a="reset" data-c="${esc(c.code)}">سڕینەوەی مۆبایلەکان</button>`:''}
   <button class="btn gh sm" data-a="${c.off?'on':'off'}" data-c="${esc(c.code)}" style="color:${c.off?'var(--up)':'var(--dn)'}">${c.off?'چالاککردنەوە':'ڕاگرتن'}</button>
-  <button class="btn gh sm" data-a="del" data-c="${esc(c.code)}">سڕینەوە</button></div></div>`}).join(''):'<div class="empty">هیچ کۆدێک نییە</div>';
+  <button class="btn gh sm" data-a="del" data-c="${esc(c.code)}">سڕینەوە</button></div>
+  ${(c.agree||[]).length?`<div class="acts">${c.agree.map(g=>`<button class="btn gh sm" data-a="agr" data-c="${esc(g)}" style="color:var(--up)">بەڵگەی ڕەزامەندی ${esc(g)}</button>`).join('')}</div>`:''}</div>`}).join(''):'<div class="empty">هیچ کۆدێک نییە</div>';
   $('list').querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>act(b.dataset.a,b.dataset.c,b));
 }
 $('q').oninput=draw;
 async function copy(t,b){try{await navigator.clipboard.writeText(t);if(b){const o=b.textContent;b.textContent='کۆپی کرا ✓';setTimeout(()=>b.textContent=o,1500)}}catch(e){prompt('کۆپی بکە:',t)}}
-const custMsg=c=>`کۆدی پڕۆی تۆ:\n${c}\n\nئەپەکە بکەرەوە، بچۆ بەشی پڕۆ و ئەم کۆدە لە خانەی "کۆدت بۆ هات؟" بنووسە.\nکۆدەکە تەنها لە مۆبایلی خۆت کار دەکا، بە کەسی مەدە.\n${location.origin}`;
+const custMsg=c=>`کۆدی پڕۆی تۆ:\n${c}\n\nئەپەکە بکەرەوە، بچۆ بەشی پڕۆ و ئەم کۆدە لە خانەی "کۆدەکە لێرە دابنێ" بنووسە.\nکۆدەکە تەنها لە مۆبایلی خۆت کار دەکا، بە کەسی مەدە.\n${location.origin}`;
+// consent record: kept on the server with its time, signed by the server; the customer's Telegram message carries the same number
+async function showAgree(id){let j;try{j=await call('agree',{id})}catch(e){return}if(!j||!j.ok)return alert('نەدۆزرایەوە');const g=j.ag,d=new Date(g.at+3*3600e3),p=n=>String(n).padStart(2,'0');
+ const t=`${d.getUTCDate()}/${d.getUTCMonth()+1}/${d.getUTCFullYear()} ${p(d.getUTCHours())}:${p(d.getUTCMinutes())}:${p(d.getUTCSeconds())}`;
+ const o=document.createElement('div');o.style.cssText='position:fixed;inset:0;z-index:99;background:rgba(0,0,0,.75);display:grid;place-items:center;padding:16px';
+ o.innerHTML=`<div style="background:#0E1430;border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:20px;max-width:480px;width:100%;line-height:1.9;font-size:14px">
+ <b style="font-size:18px">بەڵگەی ڕەزامەندی بە مەرجەکانی پڕۆ</b>
+ <div style="margin-top:10px">ژمارە: <b dir="ltr" style="unicode-bidi:isolate">${esc(g.id)}</b></div>
+ <div>کات (کاتی عێراق): <b dir="ltr" style="unicode-bidi:isolate">${t}</b></div>
+ <div>وڵات: <b dir="ltr" style="unicode-bidi:isolate">${esc(g.country||'-')}${g.city?' · '+esc(g.city):''}</b></div>
+ <div>ئامێر: <span dir="ltr" style="unicode-bidi:isolate;font-size:12px;opacity:.8">${esc(g.ua||'-')}</span></div>
+ <div style="margin-top:10px">ئەو خاڵانەی ڕازی بووە پێیان (وەشانی ${esc(g.v)}):</div><ul style="margin:6px 0 0;padding-right:18px">${g.text.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+ <div style="margin-top:12px;padding:10px 12px;border-radius:12px;background:${j.valid?'rgba(45,212,160,.12)':'rgba(240,80,110,.12)'};color:${j.valid?'#2DD4A0':'#F0506E'}">${j.valid?'واژۆی سێرڤەر دروستە: ئەم تۆمارە لە سێرڤەرەکەمان دروست کراوە و دەستکاری نەکراوە.':'واژۆکە نادروستە.'}</div>
+ <button class="btn gh" style="margin-top:14px;width:100%">داخستن</button></div>`;
+ document.body.appendChild(o);o.querySelector('button').onclick=()=>o.remove();o.onclick=e=>{if(e.target===o)o.remove()}}
 async function act(a,code,b){
   if(a==='copy')return copy(code,b);
   if(a==='msg')return copy(custMsg(code),b);
+  if(a==='agr')return showAgree(code);
   try{
     if(a==='note'){const c=ALL.find(x=>x.code===code);const n=prompt('تێبینی:',c&&c.note||'');if(n===null)return;await call('update',{code,note:n})}
     if(a==='reset'){if(!confirm('مۆبایلەکانی ئەم کۆدە بسڕدرێنەوە؟ کڕیارەکە دەتوانێ دووبارە کۆدەکە بخاتە ناو مۆبایلێکی نوێ.'))return;await call('update',{code,reset:true})}

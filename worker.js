@@ -73,8 +73,32 @@ function codeProblem(rec) {
   return '';
 }
 
+// ---------- Pro consent: the customer agrees to the terms before paying; kept on the server, signed, shown on the admin page ----------
+const TERMS_V = '1';
+const TERMS = [
+  'شیکاری و پێشبینییەکانمان بۆچوونی ئێمەن و هەمیشە ڕاست دەرناچن.',
+  'ترەید مەترسی لەدەستدانی پارەی تێدایە. هەر بڕیارێک و هەر زەرەرێک لە ئەستۆی خۆتە.',
+  'ئێمە ئامۆژگاری دارایی نادەین و بەرپرسیار نین لە هیچ زەرەرێک.',
+  'پارەی بەشداربوون ناگەڕێتەوە.',
+  'هەمووم خوێندەوە و ڕازیم بە مەرج و ڕێنماییەکان'
+];
+const agSign = async (env, rec) => { const { sig, ...r } = rec; return b64u(await crypto.subtle.sign('HMAC', await hmacKey(env), enc.encode(JSON.stringify(r)))); };
+const getAg = async (env, id) => (/^AGR-[A-Z0-9]{8}$/.test(String(id || '')) ? JSON.parse((await env.KV.get('ag:' + id)) || 'null') : null);
+
+async function agreeApi(env, req) {
+  const { dev } = await req.json().catch(() => ({}));
+  if (!validDev(dev)) return json({ ok: false, err: 'bad' });
+  let id;
+  do { id = 'AGR-' + randPart() + randPart().slice(0, 3); } while (await env.KV.get('ag:' + id));
+  const cf = req.cf || {};
+  const rec = { id, dev, at: Date.now(), v: TERMS_V, text: TERMS, country: cf.country || '', city: cf.city || '', ua: (req.headers.get('user-agent') || '').slice(0, 200) };
+  rec.sig = await agSign(env, rec);
+  await env.KV.put('ag:' + id, JSON.stringify(rec));
+  return json({ ok: true, id, at: rec.at });
+}
+
 async function activate(env, req) {
-  const { code: raw, dev } = await req.json().catch(() => ({}));
+  const { code: raw, dev, agree } = await req.json().catch(() => ({}));
   const code = normCode(raw);
   if (!/^BYX-(VIP|PRO|\d{4})-[A-Z0-9]{5}$/.test(code) || !validDev(dev)) return json({ ok: false, err: 'not_found' });
   const rec = await getRec(env, code);
@@ -83,6 +107,9 @@ async function activate(env, req) {
   rec.devs = rec.devs || [];
   if (!rec.devs.includes(dev)) {
     if (rec.devs.length >= MAX_DEVICES) return json({ ok: false, err: 'used' });
+    const ag = await getAg(env, agree);
+    if (!ag || ag.dev !== dev) return json({ ok: false, err: 'agree' });
+    rec.agree = Object.assign(rec.agree || {}, { [dev]: ag.id });
     rec.devs.push(dev);
     rec.first = rec.first || Date.now();
     // day codes (30 days) start counting when the customer first enters the code
@@ -215,7 +242,7 @@ async function admin(env, req, path) {
       const page = await env.KV.list({ prefix: 'c:', cursor });
       for (const k of page.keys) {
         const rec = await getRec(env, k.name.slice(2));
-        if (rec) out.push({ code: k.name.slice(2), ...rec, devs: (rec.devs || []).length });
+        if (rec) out.push({ code: k.name.slice(2), ...rec, devs: (rec.devs || []).length, agree: Object.values(rec.agree || {}) });
       }
       cursor = page.list_complete ? null : page.cursor;
     } while (cursor);
@@ -237,6 +264,12 @@ async function admin(env, req, path) {
       made.push(code);
     }
     return json({ ok: true, codes: made });
+  }
+
+  if (path === 'agree') {
+    const ag = await getAg(env, String(body.id || '').trim().toUpperCase());
+    if (!ag) return json({ ok: false, err: 'not_found' }, 404);
+    return json({ ok: true, ag, valid: ag.sig === await agSign(env, ag) });
   }
 
   const code = normCode(body.code);
@@ -276,6 +309,7 @@ export default {
       try {
         if (p === '/api/activate' && req.method === 'POST') return await activate(env, req);
         if (p === '/api/check' && req.method === 'POST') return await check(env, req);
+        if (p === '/api/agree' && req.method === 'POST') return await agreeApi(env, req);
         if (p.startsWith('/api/push/')) return await pushApi(env, req, p.slice(10));
         if (p === '/api/content') return await content(env, req, ctx);
         if (p.startsWith('/api/admin/')) return await admin(env, req, p.slice(11));
