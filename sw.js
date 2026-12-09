@@ -1,6 +1,6 @@
 // BYREX service worker: opens fast and keeps working on weak or no internet.
 // App files and data: try the network first (max 3 s), fall back to the last saved copy.
-const CACHE = 'byrex-v2';
+const CACHE = 'byrex-v3';
 const SHELL = ['./', 'index.html', 'app.js', 'config.js', 'manifest.json', 'logo.png', 'icon-192.png',
   'kufi-400.woff2', 'kufi-600.woff2', 'kufi-700.woff2', 'data.json', 'world.json'];
 
@@ -29,20 +29,20 @@ self.addEventListener('fetch', e => {
   const raw = u.hostname === 'raw.githubusercontent.com';
   if (!same && !raw) return; // TradingView, fonts etc. go straight to the network
 
+  const key = req.mode === 'navigate' ? 'index.html' : keyFor(req);
+  // the network copy is always saved when it arrives, even after the 3 s fallback, so the next open is up to date
+  const net = fetch(req).then(async res => {
+    if (res && res.ok) await (await caches.open(CACHE)).put(key, res.clone());
+    return res;
+  });
+  e.waitUntil(net.catch(() => {}));
   e.respondWith((async () => {
-    const cache = await caches.open(CACHE);
-    const key = req.mode === 'navigate' ? 'index.html' : keyFor(req);
     try {
-      const res = await Promise.race([
-        fetch(req),
-        new Promise((_, no) => setTimeout(() => no(new Error('slow')), 3000))
-      ]);
-      if (res && res.ok) cache.put(key, res.clone());
-      return res;
+      return await Promise.race([net, new Promise((_, no) => setTimeout(() => no(new Error('slow')), 3000))]);
     } catch (err) {
+      const cache = await caches.open(CACHE);
       const hit = await cache.match(key) || (same ? await cache.match(req, { ignoreSearch: true }) : null);
-      if (hit) return hit;
-      return fetch(req);
+      return hit || net;
     }
   })());
 });
