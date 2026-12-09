@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261209i';
+const APPV='20261209j';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -413,7 +413,7 @@ function myLv(){const a=D.latestFull,t=D.teaser,sym=(a||t||{}).sym;if(sym!==CS)r
 /* ---------- components ---------- */
 // one menu button in the top bar: Settings, Pro, notifications, support, about
 function openMenu(){const o=document.createElement('div');o.className='agr';const it=(h,i,t,s,c)=>`<a class="mnu-i${c?' '+c:''}" href="${h}"><span>${ic(i,19,2)}</span><div><b>${t}</b><small>${s}</small></div></a>`;
- o.innerHTML=`<div class="agr-s mnu"><i class="mnu-g"></i>${PRO()?'':it('#pro','star','BYREX پڕۆ','ئاستەکان، ئامانج و پێشبینی زێڕ','g')}${it('#settings','sliders','ڕێکخستن','ئاگادارییەکان، پڕۆکەم، هاوڕێکەت بهێنە')}${it('#inbox','bell','ئاگادارییەکان','دوایین ئاگادارییەکان')}${it('https://t.me/byrexsupport','tg','پشتگیری','لە تێلێگرام پرسیار بکە')}${it('#about','info','دەربارەی ئێمە','BYREX کێیە')}</div>`;
+ o.innerHTML=`<div class="agr-s mnu"><i class="mnu-g"></i>${PRO()?'':it('#pro','star','BYREX پڕۆ','ئاستەکان، ئامانج و پێشبینی بازاڕ','g')}${it('#settings','sliders','ڕێکخستن','ئاگادارییەکان، پڕۆکەم، هاوڕێکەت بهێنە')}${it('#inbox','bell','ئاگادارییەکان','دوایین ئاگادارییەکان')}${it('https://t.me/byrexsupport','tg','پشتگیری','لە تێلێگرام پرسیار بکە')}${it('#about','info','دەربارەی ئێمە','BYREX کێیە')}</div>`;
  document.body.appendChild(o);o.onclick=e=>{if(e.target===o||e.target.closest('a'))o.remove()};o.querySelectorAll('a[href^="https"]').forEach(a=>{a.target='_blank';a.rel='noopener'})}
 document.addEventListener('click',e=>{if(e.target.closest('[data-menu]'))openMenu()});
 function topBar(title){return `<div class="bar">${title?`<b style="font-size:20px;font-weight:700;flex:1">${title}</b>`:`<img class="logo" src="logo.png" alt="BYREX"><div style="flex:1"><span class="greet" id="greet"></span><b class="brand ltr">${APP}</b></div>`}${ADMIN?`<a class="ib" href="#admin" aria-label="بەڕێوەبردن">${ic('gear',19,1.8)}</a>`:''}<button type="button" class="ib" data-menu aria-label="مێنیو">${ic('menu',20,2)}</button><a class="ib bell" href="#inbox" aria-label="ئاگادارییەکان">${ic('bell',19,1.8)}<i id="bdot" hidden></i></a><a class="supb" href="https://t.me/byrexsupport" target="_blank" rel="noopener" aria-label="پشتگیری لە تێلێگرام">${ic('tg',17,2)}<span>پشتگیری</span></a></div>`}
