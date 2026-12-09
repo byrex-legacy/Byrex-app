@@ -3,6 +3,8 @@ window.BYREX_CONFIG = {
   APP_NAME: 'BYREX',
   BROKER_LINK: '',      /* your partner (IB) link; while empty the Pro page shows only the monthly plan */
   MIN_DEPOSIT: '',      /* smallest broker deposit for free Pro (set with the broker link) */
-  MONTHLY_PRICE: '100$', /* monthly Pro price */
+  MONTHLY_PRICE: '500$', /* monthly Pro price */
+  SALE_PRICE: '300$', /* discounted price shown until SALE_UNTIL; leave '' for no discount */
+  SALE_UNTIL: '2027-01-01', /* the discount ends at midnight (Iraq time) at the start of this day */
   WA_TOKEN: ''          /* Cloudflare Web Analytics token (visitor stats, no cookies); leave '' to turn off */
 };
