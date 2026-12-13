@@ -1,0 +1,44 @@
+name: Domain watch
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/domain.yml"]
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check byrex.com in the .com registry (RDAP)
+        run: |
+          mkdir -p /tmp/w && cd /tmp/w
+          python3 - <<'PY'
+          import json, urllib.request, urllib.error, datetime as dt
+          out = {"domain": "byrex.com", "checked": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")}
+          try:
+              with urllib.request.urlopen("https://rdap.verisign.com/com/v1/domain/byrex.com", timeout=20) as r:
+                  j = json.loads(r.read())
+              st = [s.lower() for s in j.get("status", [])]
+              ev = {e.get("eventAction"): e.get("eventDate") for e in j.get("events", [])}
+              out.update(registered=True, codes=st, expires=ev.get("expiration"), updated=ev.get("last changed"))
+              free_soon = any(k in " ".join(st) for k in ("redemption period", "pending delete", "pending restore"))
+              out["state"] = "dropping" if free_soon else "registered"
+          except urllib.error.HTTPError as e:
+              out.update(registered=False, state="available" if e.code == 404 else "error", http=e.code)
+          except Exception as e:
+              out.update(state="error", error=str(e)[:200])
+          json.dump(out, open("domain.json", "w"), indent=1)
+          print(json.dumps(out, indent=1))
+          PY
+      - name: Publish to watch branch
+        run: |
+          cd /tmp/w
+          git init -q -b watch
+          git config user.name "BYREX bot"
+          git config user.email "byrex-legacy@users.noreply.github.com"
+          git add -A && git commit -qm "Domain check"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" watch
