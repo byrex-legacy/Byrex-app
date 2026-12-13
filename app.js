@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261213o';
+const APPV='20261213p';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -256,6 +256,28 @@ html[dir=ltr] .dc-l{background:linear-gradient(90deg,rgba(255,255,255,.15),var(-
 .stm-l svg{width:38px;height:38px;padding:10px;border-radius:14px;background:rgba(11,11,13,.7);border:1px solid rgba(245,198,106,.35);box-sizing:border-box}
 .stm-f{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}.stm-f span{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:5px;height:32px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid var(--ln);font-size:12px;color:#ddd;white-space:nowrap;padding:0 6px}.stm-f svg{color:#4ECB8A;flex:none}
 html[dir=ltr] .stm-g{transform:none}html[dir=rtl] .stm-g{transform:scaleX(1)}
+.acat{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:4px 0 6px}
+.acat button{position:relative;display:flex;flex-direction:column;align-items:center;gap:7px;padding:12px 4px 10px;border-radius:20px;border:1px solid var(--ln);background:var(--s1);color:var(--mut);font:inherit;transition:background .25s,border-color .25s,transform .15s}
+.acat button:active{transform:scale(.96)}
+.acat b{font:400 14.5px K,sans-serif}
+.acat-i{width:40px;height:40px;border-radius:14px;display:grid;place-items:center;font:700 15px M,sans-serif;color:#0B0B0D}
+.c-mt{background:linear-gradient(145deg,#F7D58B,#C9973A)}.c-fx{background:linear-gradient(145deg,#7EE2A8,#2F9E63)}.c-cr{background:linear-gradient(145deg,#FFB86B,#E07A1F)}.c-st{background:linear-gradient(145deg,#9C9BFF,#5856D6);color:#fff}
+.acat button[aria-pressed=true]{background:linear-gradient(180deg,rgba(100,98,241,.28),rgba(100,98,241,.08));border-color:rgba(138,136,255,.55);color:#fff}
+.acat em{position:absolute;top:6px;inset-inline-end:8px;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--ind);color:#fff;font:600 11px M,sans-serif;font-style:normal;line-height:18px}
+.wait.rx{display:flex;align-items:center;gap:12px;text-align:start;padding:16px}.wait.rx img{width:64px;height:76px;object-fit:contain;flex:none}.wait.rx b{margin-top:0;font-size:16px}
+.lrd .coin{flex:none}
+.ne.old{opacity:.92;background:linear-gradient(180deg,rgba(255,255,255,.015),transparent)}
+.ne.old .ne-n{color:#cfcfd4}
+.ne-done{display:inline-flex;align-items:center;gap:4px;height:22px;padding:0 8px;border-radius:99px;background:rgba(255,255,255,.07);color:#bdbdc4;font-size:12px}
+.ne.r-hit{border-color:rgba(78,203,138,.35)!important}.ne.r-miss{border-color:rgba(240,98,110,.35)!important}
+.nres{display:flex;align-items:center;gap:10px;margin-top:12px;padding:10px 12px;border-radius:14px;text-align:start}
+.nres.hit{background:rgba(78,203,138,.1);border:1px solid rgba(78,203,138,.3)}.nres.miss{background:rgba(240,98,110,.1);border:1px solid rgba(240,98,110,.3)}
+.nres-i{width:32px;height:32px;border-radius:11px;display:grid;place-items:center;flex:none;color:#0B0B0D}.nres.hit .nres-i{background:#4ECB8A}.nres.miss .nres-i{background:#F0626E}
+.nres b{display:block;font:400 14.5px K,sans-serif}.nres.hit b{color:#4ECB8A}.nres.miss b{color:#F0626E}.nres small{display:block;color:var(--mut);font-size:12.5px;margin-top:2px}
+.lgb{font:600 12.5px M,sans-serif!important;color:#fff}
+.lgs{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.5);display:flex;align-items:flex-start;justify-content:center;padding:84px 20px 0;animation:in .2s both}
+.lgs>div{width:100%;max-width:380px;padding:14px;border-radius:24px;background:#16161B;border:1px solid var(--ln2);box-shadow:0 24px 50px -20px #000}
+.lgs b{display:block;font:400 16px K,sans-serif;margin:2px 4px 12px;text-align:start}
 /* ===== BYREX 2 (v6k) ===== */
 :root{--bg:#060608;--s1:#101014;--s2:#16161B;--ln:rgba(255,255,255,.07);--ln2:rgba(255,255,255,.12);--ink:#F3F3F5;--mut:#7E7E8A;--ind:#6462F1;--ind2:#8A88FF;--gold:#D9B45A;--up:#4ECB8A;--dn:#F0626E;--acc:#6462F1;--acc2:#8A88FF;--dim:#62626E}
 html,body{background:#000}
@@ -298,7 +320,7 @@ input.in,select.in{height:52px;border-radius:18px!important;background:var(--s2)
 .badge{height:28px;padding:0 10px;border-radius:999px;font:500 13.5px K,sans-serif;white-space:nowrap}
 .pill{height:28px;padding:0 10px;border-radius:999px;font:500 13.5px K,sans-serif}
 /* nav (v6k) */
-.tab{left:24px!important;right:24px!important;transform:none!important;width:auto!important;max-width:none!important;margin:0 auto;bottom:calc(env(safe-area-inset-bottom,0px) + 22px);height:68px;padding:0 6px;border-radius:999px;background:rgba(24,24,30,.72);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid var(--ln2);display:grid;grid-template-columns:repeat(4,1fr);align-items:center;box-shadow:0 20px 40px -20px rgba(0,0,0,.9)}
+.tab{left:24px!important;right:24px!important;transform:none!important;width:auto!important;max-width:none!important;margin:0 auto;bottom:calc(env(safe-area-inset-bottom,0px) + 22px);height:68px;padding:0 6px;border-radius:999px;background:rgba(24,24,30,.72);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid var(--ln2);display:grid;grid-template-columns:repeat(5,1fr);align-items:center;box-shadow:0 20px 40px -20px rgba(0,0,0,.9)}
 .tab a,.tab a[aria-current=page]{display:grid;place-items:center;height:auto;background:none!important;box-shadow:none!important;color:#8A8A96}.tab a:before,.tab a:after{display:none!important}
 .tab a span{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;transition:background .3s,box-shadow .3s}
 .tab a svg,.tab a[aria-current=page] svg{width:20px!important;height:20px!important;padding:0!important;background:none!important;box-shadow:none!important;color:inherit!important;opacity:1!important;animation:none!important}
@@ -542,7 +564,8 @@ const KIND={NFP:'NFP',CPI:'CPI',FOMC:'FOMC',other:'هیتر'};
 /* ---------- data ---------- */
 let D={teaser:null,analyses:[],markets:[],news:[],notes:[],pro:null};
 const NK={news:'هەواڵ',plan:'پلان',tip:'ئامۆژگاری'};
-function notesBlock(){return D.notes.length?`${sec('تێبینییەکانی بازاڕ')}<div class="nts">${D.notes.slice(0,12).map(n=>`<div class="nt"><div class="nth"><span class="ntk k-${esc(n.kind||'tip')}">${NK[n.kind]||'تێبینی'}</span><small class="wago">${ic('clock',13,2.2)}${Date.now()-Date.parse(n.at)<864e5?ago(n.at):(o=>`<span class="ltr">${+o.day}/${+o.month}</span>`)(iq(n.at))}</small></div><b>${esc(n.title)}</b><p>${esc(n.text)}</p></div>`).join('')}</div>`:''}
+function noteHTML(n){return `<div class="nt"><div class="nth"><span class="ntk k-${esc(n.kind||'tip')}">${NK[n.kind]||'تێبینی'}</span><small class="wago">${ic('clock',13,2.2)}${Date.now()-Date.parse(n.at)<864e5?ago(n.at):(o=>`<span class="ltr">${+o.day}/${+o.month}</span>`)(iq(n.at))}</small></div><b>${esc(n.title)}</b><p>${esc(n.text)}</p></div>`}
+function notesBlock(){return D.notes.length?`${sec('تێبینییەکانی بازاڕ')}<div class="nts">${D.notes.slice(0,12).map(noteHTML).join('')}</div>`:''}
 const DEMO_NEWS=[
  {id:'d1',at:'2026-12-09T19:00:00Z',cur:'USD',name:'بڕیاری سوودی فیدراڵ',kind:'FOMC',imp:3,prev:'3.75% - 4.00%',fc:'4.00% - 4.25%',act:null,pred:null,pred_note:null,result:null},
  {id:'d2',at:'2026-12-09T19:30:00Z',cur:'USD',name:'کۆنفرانسی ڕۆژنامەوانی سەرۆکی فیدراڵ',kind:'FOMC',imp:3,prev:null,fc:null,act:null,pred:null,pred_note:null,result:null},
@@ -610,7 +633,7 @@ if(DICT){new MutationObserver(ms=>{for(const m of ms){if(m.type==='characterData
 function setLang(l){try{localStorage.setItem('byx_lang',l)}catch(e){}location.reload()}
 function langPick(){return `<div class="lgp">${[['ku','کوردی'],['ar','العربية'],['en','English']].map(x=>`<button type="button" data-lang="${x[0]}" aria-pressed="${LANG===x[0]}" data-nt>${x[1]}</button>`).join('')}</div>`}
 // content written by the scheduled tasks in three languages: use the reader's language when it exists
-function locData(j){for(const a of [...(j.analyses||[]),...(j.markets||[])])a._on=a.outcome_note;if(LANG==='ku')return j;const S='_'+LANG,F=(o,ks)=>{if(o)for(const k of ks)if(o[k+S])o[k]=o[k+S]};
+function locData(j){for(const a of [...(j.analyses||[]),...(j.markets||[])])a._on=a.outcome_note;(j.notes||[]).forEach(n=>{n._tk=n.title});if(LANG==='ku')return j;const S='_'+LANG,F=(o,ks)=>{if(o)for(const k of ks)if(o[k+S])o[k]=o[k+S]};
  for(const a of [...(j.analyses||[]),...(j.markets||[])]){a._on=a.outcome_note;(a.levels||[]).forEach(v=>{v.lk=v.l});F(a,['body','main','invalid','target_note','outcome_note','title']);(a.levels||[]).forEach(v=>F(v,['l']))}
  (j.notes||[]).forEach(n=>F(n,['title','text']));(j.news||[]).forEach(n=>F(n,['name','pred_note','note']));return j}
 function useData(j){j=locData(j);try{j=JSON.parse(JSON.stringify(j).replace(/ڕاست دەرچوون/g,'سەرکەوتوو بوون').replace(/ڕاست دەرچوو/g,'سەرکەوتوو بوو'))}catch(e){}const an=(j.analyses||[]).slice().sort((x,y)=>Date.parse(y.created_at)-Date.parse(x.created_at));D.cpro=j.pro;
@@ -799,8 +822,8 @@ function tour(){let i=0;const o=document.createElement('div');o.className='agr t
 function openMenu(){const o=document.createElement('div');o.className='agr';const it=(h,i,t,s,c)=>`<a class="mnu-i${c?' '+c:''}" href="${h}"><span>${ic(i,19,2)}</span><div><b>${t}</b><small>${s}</small></div></a>`;
  o.innerHTML=`<div class="agr-s mnu"><i class="mnu-g"></i>${(ACC()||{}).owner?it('/admin','gear','بەڕێوەبردن','کۆدەکان، کڕیاران، ئاگادارییەکان','g'):''}${PRO()?'':it('#pro','star','BYREX پڕۆ','ئاستەکان، ئامانج و پێشبینی بازاڕ','g')}${it('#rexo','chat','قسە لەگەڵ ڕێکسۆ','پرسیار بکە، یان نامە بۆ تیمی بایڕێکس بنێرە')}${it('#settings','sliders','ڕێکخستن','ئاگادارییەکان، پڕۆکەم، هاوڕێکەت بهێنە')}${it('#inbox','bell','ئاگادارییەکان','دوایین ئاگادارییەکان')}${it('https://t.me/byrexsupport','tg','پشتگیری','لە تێلێگرام پرسیار بکە')}${it('#tour','info','ڕێنمایی ئەپەکە','ڕێکسۆ ئەپەکەت پیشان دەدات')}${it('#profile','globe','زمان','کوردی · العربية · English')}${it('#about','info','دەربارەی ئێمە','BYREX کێیە')}</div>`;
  document.body.appendChild(o);o.onclick=e=>{if(e.target===o||e.target.closest('a'))o.remove()};o.querySelectorAll('a[href^="https"]').forEach(a=>{a.target='_blank';a.rel='noopener'})}
-document.addEventListener('click',e=>{if(e.target.closest('[data-menu]'))openMenu();if(e.target.closest('[data-login]'))accLogin();if(e.target.closest('[data-trial]'))trialStart();const lg=e.target.closest('[data-lang]');if(lg&&lg.dataset.lang!==LANG)setLang(lg.dataset.lang)});
-function topBar(title){return `<div class="hd">${title?`<h1>${title}</h1>`:`<span class="hav"><img src="logo.png" alt="BYREX"></span><div class="hnm" style="flex:1"><b>BYREX</b><small id="greet"></small></div>`}${ADMIN?`<a class="ib" href="#admin" aria-label="بەڕێوەبردن">${ic('gear',19,1.8)}</a>`:''}<a class="ib bell" href="#inbox" aria-label="ئاگادارییەکان">${ic('bell',20,1.7)}<i id="bdot" hidden></i></a><button type="button" class="ib" data-menu aria-label="مێنیو">${ic('menu',20,1.7)}</button></div>`}
+document.addEventListener('click',e=>{if(e.target.closest('[data-menu]'))openMenu();if(e.target.closest('[data-lgm]')){const o=document.createElement('div');o.className='lgs';o.innerHTML=`<div><b>زمان</b>${langPick()}</div>`;o.onclick=ev=>{if(ev.target===o)o.remove()};document.body.appendChild(o)}if(e.target.closest('[data-login]'))accLogin();if(e.target.closest('[data-trial]'))trialStart();const lg=e.target.closest('[data-lang]');if(lg&&lg.dataset.lang!==LANG)setLang(lg.dataset.lang)});
+function topBar(title){return `<div class="hd">${title?`<h1>${title}</h1>`:`<span class="hav"><img src="logo.png" alt="BYREX"></span><div class="hnm" style="flex:1"><b>BYREX</b><small id="greet"></small></div>`}${title?'':`<button type="button" class="ib lgb" data-lgm aria-label="زمان" data-nt>${({ku:'KU',ar:'ع',en:'EN'})[LANG]}</button>`}${ADMIN?`<a class="ib" href="#admin" aria-label="بەڕێوەبردن">${ic('gear',19,1.8)}</a>`:''}<a class="ib bell" href="#inbox" aria-label="ئاگادارییەکان">${ic('bell',20,1.7)}<i id="bdot" hidden></i></a><button type="button" class="ib" data-menu aria-label="مێنیو">${ic('menu',20,1.7)}</button></div>`}
 function sec(t,h,l){return `<div class="sec"><b>${t}</b>${h?`<a class="sl" href="${h}">${l||''}${ic('arl',14,2.2)}</a>`:''}</div>`}
 function lightCard(){const l=light();return `<div class="panel light" id="light"><span class="lamp ${l[0]}"></span><div><b>${l[1]}</b><small>${l[2]}</small></div></div>`}
 function ladder(a){const L=a.levels||[];if(!L.length)return '';const P=+a.price||null,ps=[...L.map(x=>+x.p),...(P?[P]:[]),...((a.path||[]).map(Number))],mx=Math.max(...ps),mn=Math.min(...ps),pad=(mx-mn)*.12||10;
@@ -931,8 +954,9 @@ const nmK=t=>esc(t).replace(/\(([A-Za-z0-9 .\/-]+)\)/g,'<span class="ltr" style=
 function newsRow(n){const now=Date.now(),past=Date.parse(n.at)<=now,p=predFor(n),pr=p&&PRED[p.pred],rd=reading(n),big=['NFP','CPI','FOMC'].includes(n.kind);
  let predH='';
  if(big&&!past){predH=p?`<div class="pred"><span class="mut" style="font-size:13px">پێشبینی ئێمە:</span><span class="pill ${pr[1]}">${ic(pr[2],14,2.4)}${pr[0]}</span></div>${p.note?`<div class="rd">${esc(p.note)}</div>`:''}`:(n.pred&&!PRO()?`<div class="pred"><a class="pill pa" href="#pro">${ic('lock',13,2.2)}پێشبینی کڕین و فرۆشتن بۆ ئەندامانی پڕۆیە</a></div>`:'')}
- else if(big&&past&&pr){const r=OUT[n.result];predH=`<div class="pred"><span class="mut" style="font-size:13px">پێشبینی بوو:</span><span class="pill ${pr[1]}">${pr[0]}</span>${r?`<span class="badge ${r[1]}">${r[0]}</span>`:''}</div>`}
- return `<div class="ne${past&&!n.act?' dim':''}"><div class="ne-h"><span class="ne-t ltr">${esc(fTime(n.at))}</span><span class="ne-c ltr">${esc(n.cur||'USD')}</span><span class="ne-i${(n.imp||1)>=3?' hi':''}">${imp(n.imp||1)}${IMPW[n.imp||1]}</span></div>
+ else if(big&&past&&pr){const r=OUT[n.result];predH=r?`<div class="nres ${r[1]}"><span class="nres-i">${n.result==='hit'?ic('check',16,2.8):ic('x',16,2.8)}</span><div><b>${n.result==='hit'?'پێشبینییەکەمان سەرکەوتوو بوو':'پێشبینییەکەمان هەڵە دەرچوو'}</b><small>پێشبینیمان: ${pr[0]}</small></div></div>`:`<div class="pred"><span class="mut" style="font-size:13px">پێشبینیمان بوو:</span><span class="pill ${pr[1]}">${pr[0]}</span><span class="badge op">چاوەڕێی ئەنجامین</span></div>`}
+ const rs=past&&big&&pr&&OUT[n.result];
+ return `<div class="ne${past?' old':''}${rs?' r-'+n.result:''}"><div class="ne-h">${past?`<span class="ne-done">${ic('check',12,2.8)}دەرچوو</span>`:''}<span class="ne-t ltr">${esc(fTime(n.at))}</span><span class="ne-c ltr">${esc(n.cur||'USD')}</span><span class="ne-i${(n.imp||1)>=3?' hi':''}">${imp(n.imp||1)}${IMPW[n.imp||1]}</span></div>
  <b class="ne-n">${nmK(n.name)}</b><div class="ne-v">${[['پێشوو',n.prev],['پێشبینی',n.fc],['ئەنجام',n.act]].map((x,k)=>`<div class="${k==2&&x[1]?'a':''}${String(x[1]||'').length>7?' sm':''}"><small>${x[0]}</small><b class="ltr">${esc(x[1]||'—')}</b></div>`).join('')}</div>${rd?`<div class="rd">${rd}</div>`:''}${predH}</div>`}
 function accStats(days){const since=days?Date.now()-days*864e5:0;
  const a=D.analyses.filter(x=>x.outcome&&Date.parse(x.created_at)>=since),n=D.news.filter(x=>x.result&&Date.parse(x.at)>=since);
@@ -987,7 +1011,7 @@ function rexoSay(){const now=Date.now(),hr=+iq(now).hour,greet=hr<12?'بەیان
 function rexoCard(k,t,d,cta){return `<${cta?'a href="#rexo"':'div'} class="rxc card an"${d?` style="animation-delay:${d}s"`:''}><img src="img/rx-${k}.webp" alt="ڕێکسۆ"><div class="rxb"><small class="rxnm">ڕێکسۆ<i></i></small><p>${t}</p>${cta?`<span class="rxcta">${ic('chat',14,2)}پرسیارت هەیە؟ لێرە بنووسە</span>`:''}</div></${cta?'a':'div'}>`}
 function vHome(){const l=light(),st=trackStats(),ring=st.pct==null?0:st.pct;
  return `<div class="hhd"><span class="hav"><img src="logo.png" alt="BYREX"><i class="${/کراوە/.test(l[1])?'on':''}"></i></span><div class="hnm" style="flex:1"><b class="ltr">BYREX</b><small id="light">${l[1]}</small></div>
- ${ADMIN?`<a class="ib" href="#admin" aria-label="بەڕێوەبردن">${ic('gear',19,1.7)}</a>`:''}<a class="ib bell" href="#inbox" aria-label="ئاگادارییەکان">${ic('bell',20,1.7)}<i id="bdot" hidden></i></a><button type="button" class="ib" data-menu aria-label="مێنیو">${ic('menu',20,1.7)}</button></div>${renewBar()}
+ <button type="button" class="ib lgb" data-lgm aria-label="زمان" data-nt>${({ku:'KU',ar:'ع',en:'EN'})[LANG]}</button>${ADMIN?`<a class="ib" href="#admin" aria-label="بەڕێوەبردن">${ic('gear',19,1.7)}</a>`:''}<a class="ib bell" href="#inbox" aria-label="ئاگادارییەکان">${ic('bell',20,1.7)}<i id="bdot" hidden></i></a><button type="button" class="ib" data-menu aria-label="مێنیو">${ic('menu',20,1.7)}</button></div>${renewBar()}
  <div class="bal an"><span class="lbl">نرخی زێڕ · ئۆنسە</span><div class="v ltr" id="hgv">—</div><span class="chg" id="hgc" style="visibility:hidden"></span></div>
  ${(r=>rexoCard(r[0],r[1],.04,1))(rexoSay())}
  ${sec('جووڵەی زێڕ','#chart','هەمووی')}
@@ -1014,17 +1038,23 @@ function mkChips(){const L=D.markets.slice(0,8);if(!L.length)return '';
 function vMarkets(){const syms=[...new Set(D.markets.map(a=>a.sym))],L=D.markets.filter(a=>!MF||a.sym===MF);
  return `${syms.length>1?`<div class="mkf">${[['','هەمووی'],...syms.map(x=>[x,NAME[x]||x])].map(x=>`<button type="button" data-mf="${esc(x[0])}" aria-pressed="${MF===x[0]}">${esc(x[1])}</button>`).join('')}</div>`:''}
  ${L.length?L.map(a=>`<div style="margin-bottom:12px">${anaCard(a,!!a.locked)}</div>`).join(''):'<div class="panel empty">کە شیکاری بۆ بازاڕەکانی تر دانرا، لێرە دەردەکەوێ</div>'}`}
-function vAnalysis(){const t=D.teaser,la=latest(),dn=D.done,hist=D.analyses.filter(x=>x!==dn);
- const seg=`<div class="seg2" role="group" aria-label="بازاڕ"><button type="button" data-as="gold" aria-pressed="${AS==='gold'}">زێڕ</button><button type="button" data-as="mk" aria-pressed="${AS==='mk'}">بازاڕەکانی تر${D.markets.length?` <span class="ltr">${D.markets.length}</span>`:''}</button></div>`;
- if(AS==='mk')return `${topBar('شیکاری')}${seg}${vMarkets()}${notesBlock()}`;
- const live=la||t,say=live?rexoCard('think','زێڕ بەرەو کوێ ئەچێت؟ ئاستە گرنگەکانمان لێرە دانا'):dn&&dn.outcome==='hit'?rexoCard('win','شیکارییەکەمان گەیشتە ئامانج. ئێستا چاوەڕێی دەرفەتی نوێین'):rexoCard('think','ئێستا چاوەڕێی دەرفەتی نوێین. کە شیکاری نوێ دانرا ئاگادارت دەکەینەوە');
- return `${topBar('شیکاری')}${seg}${say}
- ${live?`${sec('شیکاری کراوە')}${la?anaCard(la,false):anaCard({...t,body:''},true)}`:`<div class="wait"><span class="wait-d"><i></i><i></i><i></i></span><b>شیکاری نوێ بەم زووانە</b><small>بازاڕ دەخوێنینەوە و کە دەرفەتێکی ڕوون هات، لێرە دایدەنێین</small></div>`}
- ${dn?`${sec('ئەنجامی دوایین شیکاری')}${doneCard(dn)}`:''}
- <div style="margin-top:14px">${stmtCard()}</div>
- ${notesBlock()}
- ${sec('شیکارییە پێشووەکان')}
- ${hist.length?hist.map(a=>{const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome];return `<details class="lrd"><summary class="lr"><span class="lri g"><img src="img/goldbar.webp" alt=""></span><div class="lrt"><b>${NAME[a.sym]||esc(a.sym)} · ${b[0]}</b><small>${a.tf?`<span class="ltr">${esc(a.tf)}</span> · `:''}${esc(fDate(a.created_at))}</small></div>${o?`<span class="badge ${o[1]}">${o[0]}</span>`:`<span class="badge op">کراوەیە</span>`}<i class="lrc">${ic('back',16,2)}</i></summary>${a.outcome?doneCard(a,1):anaCard(a,!!a.locked)}</details>`}).join(''):'<div class="panel empty">کە شیکارییەک تەواو بوو، لێرە دەمێنێتەوە</div>'}`}
+const CATS=[['mt','کانزا','Au'],['fx','دراو','$'],['cr','کریپتۆ','₿'],['st','ستۆک','']];
+const CATOF=sym=>({XAUUSD:'mt',XAGUSD:'mt',USOIL:'mt',BTCUSD:'cr',ETHUSD:'cr',NAS100:'st',US30:'st',SPX500:'st'})[sym]||'fx';
+const NCAT=n=>{const t=n._tk||n.title||'';return /بیتکۆین|ئیسیریۆم|ئیسریۆم|کریپتۆ|BTC|ETH/i.test(t)?'cr':/نازداک|داو جۆنز|S&P|ستۆک|پشک|NAS|US30|SPX/i.test(t)?'st':/دۆلار|یۆرۆ|فرانک|پاوەند|DXY|EUR|GBP|JPY|CHF|CAD|AUD/i.test(t)?'fx':'mt'};
+let AC='mt';
+const allAna=()=>[D.latestFull,...D.analyses,...D.markets].filter(Boolean);
+function anaRow(a){const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome];
+ return `<details class="lrd"><summary class="lr">${coinH(a.sym)}<div class="lrt"><b>${NAME[a.sym]||esc(a.sym)} · ${b[0]}</b><small>${a.tf?`<span class="ltr">${esc(a.tf)}</span> · `:''}${esc(fDate(a.created_at))}</small></div>${o?`<span class="badge ${o[1]}">${o[0]}</span>`:`<span class="badge op">کراوەیە</span>`}<i class="lrc">${ic('back',16,2)}</i></summary>${a.outcome?doneCard(a,1):anaCard(a,!!a.locked)}</details>`}
+function vAnalysis(){const all=allAna().sort((x,y)=>Date.parse(y.updated_at||y.created_at)-Date.parse(x.updated_at||x.created_at)),opn=c=>all.filter(a=>CATOF(a.sym)===c&&!a.outcome).length;
+ const L=all.filter(a=>CATOF(a.sym)===AC),open=L.filter(a=>!a.outcome),done=L.filter(a=>a.outcome).sort((x,y)=>Date.parse(y.outcome_at||y.created_at)-Date.parse(x.outcome_at||x.created_at)),cat=CATS.find(c=>c[0]===AC);
+ const tabs=`<div class="acat" role="group" aria-label="بازاڕ">${CATS.map(c=>`<button type="button" data-ac="${c[0]}" aria-pressed="${AC===c[0]}"><span class="acat-i c-${c[0]}">${c[0]==='st'?ic('chart',17,2.2):c[2]}</span><b>${c[1]}</b>${opn(c[0])?`<em class="ltr">${opn(c[0])}</em>`:''}</button>`).join('')}</div>`;
+ const notes=D.notes.filter(n=>NCAT(n)===AC);
+ const empty=`<div class="wait rx"><img src="img/rx-think.webp" alt=""><div><b>${done.length?'ئێستا هیچ شیکارییەکی کراوە نییە':'هێشتا شیکاریمان بۆ ئەم بەشە نییە'}</b><small>بازاڕ دەخوێنینەوە و کە دەرفەتێکی ڕوون هات، لێرە دایدەنێین و ئاگادارت دەکەینەوە</small></div></div>`;
+ return `${topBar('شیکاری')}${tabs}
+ ${sec('شیکارییە کراوەکان')}${open.length?`${anaCard(open[0],!!open[0].locked)}${open.slice(1).map(anaRow).join('')}`:empty}
+ ${done.length?`${sec('ئەنجامی دوایین شیکاری')}${doneCard(done[0])}`:''}
+ ${done.length>1?`${sec('شیکارییە تەواوبووەکان','#results','هەمووی')}${done.slice(1,6).map(anaRow).join('')}`:''}
+ ${notes.length?`${sec('تێبینییەکانی بازاڕ')}<div class="nts">${notes.slice(0,10).map(noteHTML).join('')}</div>`:''}`}
 // verified trading statement (Myfxbook): "coming soon" until STATEMENT_URL is set
 function stmtCard(){const u=CFG.STATEMENT_URL||'';
  const line=`<svg class="stm-g" viewBox="0 0 300 90" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="stmF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5C66A" stop-opacity=".35"/><stop offset="1" stop-color="#F5C66A" stop-opacity="0"/></linearGradient></defs><path d="M0 78 L25 72 L50 74 L75 60 L100 63 L125 50 L150 54 L175 40 L200 44 L225 28 L250 31 L275 16 L300 10 L300 90 L0 90Z" fill="url(#stmF)"/><path class="stm-p" d="M0 78 L25 72 L50 74 L75 60 L100 63 L125 50 L150 54 L175 40 L200 44 L225 28 L250 31 L275 16 L300 10" fill="none" stroke="#F5C66A" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
@@ -1066,9 +1096,9 @@ function vChart(){const nm=(CSN.find(x=>x[0]===CS)||[])[1]||CS;
  <div class="chwrap" id="chw"><div class="tv tvc" id="tvc"><div class="tvfb">چارت بار ئەبێت...</div></div>
  <button class="fsb" id="fsb" aria-label="شاشەی تەواو">${ic('expand',18,2)}</button><button class="fsx" id="fsx" aria-label="داخستن">${ic('x',20,2.4)}</button></div>
  ${myLv()}${calcHTML()}`}
-function vNews(){const now=Date.now(),list=D.news.filter(n=>Date.parse(n.at)>now-7*864e5);let out='',last='',grp=[];
- const flush=()=>{if(grp.length)out+=`<div class="day">${esc(fDate(grp[0].at))}</div>${grp.map(newsRow).join('')}`;grp=[]};
- list.forEach(n=>{const k=dayKey(n.at);if(k!==last){flush();last=k}grp.push(n)});flush();
+function vNews(){const now=Date.now(),up=D.news.filter(n=>Date.parse(n.at)>now),past=D.news.filter(n=>Date.parse(n.at)<=now&&Date.parse(n.at)>now-10*864e5).reverse();
+ const days=list=>{let o='',last='',grp=[];const flush=()=>{if(grp.length)o+=`<div class="day">${esc(fDate(grp[0].at))}</div>${grp.map(newsRow).join('')}`;grp=[]};list.forEach(n=>{const k=dayKey(n.at);if(k!==last){flush();last=k}grp.push(n)});flush();return o};
+ const out=(up.length?`${sec('داهاتوو')}${days(up)}`:'')+(past.length?`${sec('دەرچووەکان')}<p class="sub" style="margin-top:-8px">هەواڵە دەرچووەکان و ئەنجامی پێشبینییەکانمان</p>${days(past)}`:'');
  const np=D.news.filter(n=>n.pred&&Date.parse(n.at)>now).length;
  const promo=PRO()?'':`<a class="ppro" href="#pro"><div class="ppro-t"><span class="ppro-i">${ic('lock',16,2.2)}</span><b>پێش هەر هەواڵێکی گەورە، پێت دەڵێین زێڕ بەرز دەبێتەوە یان دادەبەزێت</b></div>
   <div class="ppro-ex"><span class="ltr">FOMC · NFP · CPI</span><span class="ppro-b">${ic('lock',13,2.4)}زێڕ بەرز یان نزم؟</span></div>
@@ -1165,9 +1195,9 @@ let ADMIN=false;
 if(CFG.WA_TOKEN&&!window.BYREX_PREVIEW)try{const sc=document.createElement('script');sc.defer=true;sc.src='https://static.cloudflareinsights.com/beacon.min.js';sc.setAttribute('data-cf-beacon',JSON.stringify({token:CFG.WA_TOKEN}));document.head.appendChild(sc)}catch(e){}
 /* ---------- render ---------- */
 const VIEWS={rexo:vRexo,profile:vProfile,settings:vSettings,about:vAbout,terms:vTerms,privacy:vPrivacy,inbox:vInbox,home:vHome,analysis:vAnalysis,chart:vChart,news:vNews,world:vWorld,results:vResults,pro:vPro};
-const TABS=[['home','سەرەکی','home'],['analysis','شیکاری','ana'],['news','هەواڵ','news'],['profile','پڕۆفایل','user']];
-const TI={"home": "<path d=\"M4 10.5 12 4l8 6.5V20h-5v-6h-6v6H4z\"/>", "analysis": "<path d=\"M3 17l6-6 4 4 8-8\"/>", "news": "<rect x=\"4\" y=\"5\" width=\"16\" height=\"15\" rx=\"3\"/><path d=\"M4 10h16M9 3v4M15 3v4\"/>", "profile": "<circle cx=\"12\" cy=\"8\" r=\"4\"/><path d=\"M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6\"/>"};
-const TABOF={rexo:'home',chart:'home',results:'home',inbox:'home',world:'news',settings:'profile',pro:'profile',about:'profile',terms:'profile',privacy:'profile'};
+const TABS=[['home','سەرەکی','home'],['analysis','شیکاری','ana'],['news','هەواڵ','news'],['results','ئەنجامەکان','res'],['profile','پڕۆفایل','user']];
+const TI={"results": "<path d=\"M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z\"/><path d=\"M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3\"/>", "home": "<path d=\"M4 10.5 12 4l8 6.5V20h-5v-6h-6v6H4z\"/>", "analysis": "<path d=\"M3 17l6-6 4 4 8-8\"/>", "news": "<rect x=\"4\" y=\"5\" width=\"16\" height=\"15\" rx=\"3\"/><path d=\"M4 10h16M9 3v4M15 3v4\"/>", "profile": "<circle cx=\"12\" cy=\"8\" r=\"4\"/><path d=\"M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6\"/>"};
+const TABOF={rexo:'home',chart:'home',inbox:'home',world:'news',settings:'profile',pro:'profile',about:'profile',terms:'profile',privacy:'profile'};
 // account gate: the app needs an account once sign in is switched on (server says ready)
 let GATE=(!PREVIEW||window.BYREX_GATE)&&ls.get('byx_gate')==='1'&&!ls.get('byx_sess')?true:null;
 async function gateCheck(){if(PREVIEW&&!window.BYREX_GATE)return;if(ls.get('byx_sess')){GATE=false;return}
@@ -1186,7 +1216,7 @@ function render(){let h=location.hash.slice(1);if(h==='tour'){history.replaceSta
  if(h==='home'||h==='chart'||h==='profile')mountQuotes();if(h==='inbox'){paintInbox();loadInbox()}if(h==='news')mountWorld();if(h==='chart')mountChart();if(h==='analysis'||h==='home')mountAna();if(h==='home')homeWeek();if(h==='rexo')chBind();if(h==='home'&&ls.get('byx_sess')&&!ls.get('byx_tour')&&!PREVIEW)setTimeout(()=>{if(!document.querySelector('.agr'))tour()},900);
  bind(h);tick()}
 function bind(h){setTimeout(runCounts,120);
- document.querySelectorAll('[data-as],[data-mf]').forEach(b=>b.onclick=e=>{if(b.dataset.as)AS=b.dataset.as;if(b.dataset.mf!=null)MF=b.dataset.mf;if(h==='analysis'){e.preventDefault();render();if(b.closest('.mkf'))return;window.scrollTo(0,0)}});
+ document.querySelectorAll('[data-as],[data-mf],[data-ac]').forEach(b=>b.onclick=e=>{if(b.dataset.ac)AC=b.dataset.ac;else if(b.dataset.mf)AC=CATOF(b.dataset.mf);else if(b.dataset.as==='gold')AC='mt';else if(b.dataset.as==='mk'){const c=CATS.map(x=>x[0]).find(c=>c!=='mt'&&D.markets.some(a=>CATOF(a.sym)===c));AC=c||'fx'}if(b.dataset.as)AS=b.dataset.as;if(b.dataset.mf!=null)MF=b.dataset.mf;if(h==='analysis'){e.preventDefault();render();if(b.closest('.mkf')||b.closest('.acat'))return;window.scrollTo(0,0)}});
  document.querySelectorAll('[data-wf]').forEach(b=>b.onclick=()=>{WF=b.dataset.wf;render()});
  document.querySelectorAll('[data-share]').forEach(b=>b.onclick=()=>{const a=[D.latestFull,...D.analyses,...D.markets].find(x=>x&&x.id===b.dataset.share);if(a)shareStory(a)});{const on=$('pOn'),off=$('pOff'),re=()=>{const c=$('pcd');if(c)c.outerHTML=pushCard();bind(h)};if(on)on.onclick=async()=>{on.disabled=true;await pushOn();re()};if(off)off.onclick=async()=>{await pushOff();re()}}
  if(h==='settings'||h==='profile'){document.querySelectorAll('[data-np]').forEach(c=>c.onchange=()=>{const o=npOff().filter(k=>k!==c.dataset.np);if(!c.checked)o.push(c.dataset.np);npSave(o)});
