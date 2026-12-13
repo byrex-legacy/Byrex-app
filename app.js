@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261213l';
+const APPV='20261213m';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -229,6 +229,22 @@ input.in{direction:ltr;text-align:left}
 
 @font-face{font-family:K;src:url(kamaran.woff2) format('woff2');font-weight:100 900;font-display:swap}
 @font-face{font-family:M;src:url(mahan.woff2) format('woff2');font-weight:100 900;font-display:swap}
+.wait{margin-top:14px;padding:26px 18px;border-radius:24px;border:1px dashed rgba(255,255,255,.12);text-align:center;background:rgba(255,255,255,.02)}
+.wait b{display:block;font:400 17px K,sans-serif;margin-top:12px}.wait small{display:block;color:var(--mut);font-size:13px;margin-top:6px;line-height:1.8}
+.wait-d{display:inline-flex;gap:6px}.wait-d i{width:8px;height:8px;border-radius:9px;background:var(--acc,#6462F1);animation:wd 1.2s infinite ease-in-out}.wait-d i:nth-child(2){animation-delay:.15s}.wait-d i:nth-child(3){animation-delay:.3s}
+@keyframes wd{0%,80%,100%{opacity:.25;transform:scale(.8)}40%{opacity:1;transform:scale(1)}}
+.dc{--c:#4ECB8A;position:relative;overflow:hidden;border-radius:24px;padding:16px;background:radial-gradient(120% 90% at 100% 0%,color-mix(in srgb,var(--c) 18%,transparent),transparent 60%),linear-gradient(165deg,#1C1C20,#0F0F12 70%);border:1px solid color-mix(in srgb,var(--c) 35%,transparent)}
+.dc.miss{--c:#F0626E}.dc.part{--c:#2E9FD1}.dc.in{margin:10px 0 4px}
+.dc-h{display:flex;align-items:center;gap:12px}.dc-s{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;background:var(--c);color:#0B0B0D;box-shadow:0 8px 24px color-mix(in srgb,var(--c) 40%,transparent);flex:none}
+.dc-t{flex:1;min-width:0}.dc-t b{display:block;font:400 19px K,sans-serif;color:var(--c)}.dc-t small{display:block;color:var(--mut);font-size:13px;margin-top:2px}
+.dc-p{text-align:center;padding:6px 12px;border-radius:16px;background:color-mix(in srgb,var(--c) 14%,transparent);border:1px solid color-mix(in srgb,var(--c) 30%,transparent)}.dc-p b{display:block;font:400 24px K,sans-serif;color:var(--c);line-height:1.1}.dc-p small{font-size:12px;color:var(--mut)}
+.dc-r{display:flex;align-items:center;gap:10px;margin:16px 2px 4px}.dc-a{font-size:12.5px;color:#ddd;white-space:nowrap;text-align:center}.dc-a small{display:block;color:var(--mut);font-size:11.5px}
+.dc-l{flex:1;height:2px;border-radius:2px;background:linear-gradient(270deg,rgba(255,255,255,.15),var(--c));position:relative}.dc-l em{position:absolute;left:-4px;top:-4px;width:10px;height:10px;border-radius:9px;background:var(--c);box-shadow:0 0 12px var(--c)}
+.dc-n{margin:12px 2px 0;font-size:14px;line-height:1.9;color:#d8d8dc;text-align:start}
+.dc-d{margin-top:10px}.dc-d>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px;height:40px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid var(--ln);font-size:13.5px;color:#ccc}.dc-d>summary::-webkit-details-marker{display:none}
+.dc-d[open]>summary{margin-bottom:10px}.dc-d>summary svg{transform:rotate(-90deg)}
+.badge.op{background:rgba(100,98,241,.15);color:#A9A8FF}
+html[dir=ltr] .dc-l{background:linear-gradient(90deg,rgba(255,255,255,.15),var(--c))}html[dir=ltr] .dc-l em{left:auto;right:-4px}html[dir=ltr] .dc .axtiles b{text-align:left}
 /* ===== BYREX 2 (v6k) ===== */
 :root{--bg:#060608;--s1:#101014;--s2:#16161B;--ln:rgba(255,255,255,.07);--ln2:rgba(255,255,255,.12);--ink:#F3F3F5;--mut:#7E7E8A;--ind:#6462F1;--ind2:#8A88FF;--gold:#D9B45A;--up:#4ECB8A;--dn:#F0626E;--acc:#6462F1;--acc2:#8A88FF;--dim:#62626E}
 html,body{background:#000}
@@ -581,12 +597,12 @@ if(DICT){new MutationObserver(ms=>{for(const m of ms){if(m.type==='characterData
 function setLang(l){try{localStorage.setItem('byx_lang',l)}catch(e){}location.reload()}
 function langPick(){return `<div class="lgp">${[['ku','کوردی'],['ar','العربية'],['en','English']].map(x=>`<button type="button" data-lang="${x[0]}" aria-pressed="${LANG===x[0]}" data-nt>${x[1]}</button>`).join('')}</div>`}
 // content written by the scheduled tasks in three languages: use the reader's language when it exists
-function locData(j){if(LANG==='ku')return j;const S='_'+LANG,F=(o,ks)=>{if(o)for(const k of ks)if(o[k+S])o[k]=o[k+S]};
- for(const a of [...(j.analyses||[]),...(j.markets||[])]){F(a,['body','main','invalid','target_note','outcome_note','title']);(a.levels||[]).forEach(v=>F(v,['l']))}
+function locData(j){for(const a of [...(j.analyses||[]),...(j.markets||[])])a._on=a.outcome_note;if(LANG==='ku')return j;const S='_'+LANG,F=(o,ks)=>{if(o)for(const k of ks)if(o[k+S])o[k]=o[k+S]};
+ for(const a of [...(j.analyses||[]),...(j.markets||[])]){a._on=a.outcome_note;(a.levels||[]).forEach(v=>{v.lk=v.l});F(a,['body','main','invalid','target_note','outcome_note','title']);(a.levels||[]).forEach(v=>F(v,['l']))}
  (j.notes||[]).forEach(n=>F(n,['title','text']));(j.news||[]).forEach(n=>F(n,['name','pred_note','note']));return j}
 function useData(j){j=locData(j);try{j=JSON.parse(JSON.stringify(j).replace(/ڕاست دەرچوون/g,'سەرکەوتوو بوون').replace(/ڕاست دەرچوو/g,'سەرکەوتوو بوو'))}catch(e){}const an=(j.analyses||[]).slice().sort((x,y)=>Date.parse(y.created_at)-Date.parse(x.created_at));D.cpro=j.pro;
- D.latestFull=an[0]||null;D.teaser=an[0]?{sym:an[0].sym,bias:an[0].bias,tf:an[0].tf,created_at:an[0].created_at,has:an[0].has||hasOf(an[0])}:null;D.analyses=an.slice(1);D.markets=(j.markets||[]).slice().sort((x,y)=>Date.parse(y.updated_at||y.created_at)-Date.parse(x.updated_at||x.created_at));D.notes=(j.notes||[]).slice().sort((x,y)=>Date.parse(y.at)-Date.parse(x.at));D.news=(j.news||[]).slice().sort((x,y)=>Date.parse(x.at)-Date.parse(y.at))}
-const hasOf=a=>{const L=a.levels||[];return a.levels?{tg:(a.path||[]).length>1,buy:L.some(x=>!x.inv&&/کڕین|فرۆشتن/.test(x.l||'')),stp:L.some(x=>x.inv),lv:L.length>0}:null};
+ const act=an.filter(x=>!x.outcome),fin=an.filter(x=>x.outcome);D.done=fin[0]||null;D.latestFull=act[0]||null;D.teaser=act[0]?{sym:act[0].sym,bias:act[0].bias,tf:act[0].tf,created_at:act[0].created_at,has:act[0].has||hasOf(act[0])}:null;D.analyses=[...act.slice(1),...fin];D.markets=(j.markets||[]).slice().sort((x,y)=>Date.parse(y.updated_at||y.created_at)-Date.parse(x.updated_at||x.created_at));D.notes=(j.notes||[]).slice().sort((x,y)=>Date.parse(y.at)-Date.parse(x.at));D.news=(j.news||[]).slice().sort((x,y)=>Date.parse(x.at)-Date.parse(y.at))}
+const hasOf=a=>{const L=a.levels||[];return a.levels?{tg:(a.path||[]).length>1,buy:L.some(x=>!x.inv&&/کڕین|فرۆشتن/.test(x.lk||x.l||'')),stp:L.some(x=>x.inv),lv:L.length>0}:null};
 async function reloadData(){try{useData(await getData());render()}catch(e){}}
 const PRO=()=>!!D.pro;
 const latest=()=>PRO()&&D.latestFull&&!D.latestFull.locked?D.latestFull:null;
@@ -884,7 +900,7 @@ function anaCard(a,lock,full){const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome],
  ${lock?`<a class="unlock shine" href="#pro">${ic('lock',18,2)}شیکارییەکە بخوێنەوە</a>`:`<p class="${full?'':'clamp'}">${esc(a.body)}</p>`}
  ${!lock&&o?`<div style="margin-top:10px"><span class="badge ${o[1]}">${o[0]}</span></div>`:''}</div>`;
  const L=a.levels||[],pp=(a.path||[]).map(Number),P=+a.price||null,F=v=>Number(v).toLocaleString('en-US',{maximumFractionDigits:DG(a.sym)}),
-  tg=pp.length>1?pp[pp.length-1]:null,stp=L.find(x=>x.inv),buy=L.find(x=>!x.inv&&/کڕین|فرۆشتن/.test(x.l||'')),tg2=L.filter(x=>/ئامانج/.test(x.l||'')&&tg!=null&&(a.bias==='down'?+x.p<tg:+x.p>tg)).sort((x,y)=>Math.abs(x.p-tg)-Math.abs(y.p-tg))[0];
+  tg=pp.length>1?pp[pp.length-1]:null,stp=L.find(x=>x.inv),buy=L.find(x=>!x.inv&&/کڕین|فرۆشتن/.test(x.lk||x.l||'')),tg2=L.filter(x=>/ئامانج/.test(x.lk||x.l||'')&&tg!=null&&(a.bias==='down'?+x.p<tg:+x.p>tg)).sort((x,y)=>Math.abs(x.p-tg)-Math.abs(y.p-tg))[0];
  const tfK={'4D':'4 ڕۆژی','1D':'ڕۆژانە','D':'ڕۆژانە','1W':'هەفتانە','W':'هەفتانە','4H':'4 کاتژمێری','1H':'1 کاتژمێری'};
  const hd=`<div class="axh"><div class="row1">${coinH(a.sym)}<div><b class="axt">${NAME[a.sym]||esc(a.sym)}</b><small class="axs">${a.tf?esc(tfK[a.tf]||a.tf)+' · ':''}${esc(fDate(a.created_at))}</small></div></div><span class="pill ${b[1]}">${ic(b[2],14,2.4)}${b[0]}</span></div>`;
  if(lock)return `<div class="ax">${hd}${KSYM[a.sym]?`<div class="axc axlk" data-sym="${esc(a.sym)}" data-tf="${esc(a.tf||'1D')}">${candleSvg({sym:a.sym,tf:a.tf,levels:[]},null)}<a class="axlock" href="#pro"><span>${ic('lock',22,2)}</span><b>${a.has&&!a.has.tg?'ئاستەکان و ڕوونکردنەوەکە بۆ ئەندامانی پڕۆیە':'ئاستەکان و ئامانج بۆ ئەندامانی پڕۆیە'}</b></a></div>${(()=>{const h=a.has||{tg:1,buy:1,stp:1},t=[h.tg&&'ئامانج',h.buy&&(a.bias==='down'?'ناوچەی فرۆشتن':'ناوچەی کڕین'),h.stp&&'هەڵوەشانەوە',!h.tg&&!h.buy&&!h.stp&&h.lv&&'ئاستە گرنگەکان'].filter(Boolean);return t.length?`<div class="axtiles blur">${t.map(x=>`<div><small>${x}</small><b class="ltr">0,000</b></div>`).join('')}</div>`:''})()}`:''}<a class="unlock shine" href="#pro">${ic('lock',18,2)}پڕۆ بکەرەوە بۆ بینینی شیکارییەکە</a></div>`;
@@ -985,14 +1001,28 @@ function mkChips(){const L=D.markets.slice(0,8);if(!L.length)return '';
 function vMarkets(){const syms=[...new Set(D.markets.map(a=>a.sym))],L=D.markets.filter(a=>!MF||a.sym===MF);
  return `${syms.length>1?`<div class="mkf">${[['','هەمووی'],...syms.map(x=>[x,NAME[x]||x])].map(x=>`<button type="button" data-mf="${esc(x[0])}" aria-pressed="${MF===x[0]}">${esc(x[1])}</button>`).join('')}</div>`:''}
  ${L.length?L.map(a=>`<div style="margin-bottom:12px">${anaCard(a,!!a.locked)}</div>`).join(''):'<div class="panel empty">کە شیکاری بۆ بازاڕەکانی تر دانرا، لێرە دەردەکەوێ</div>'}`}
-function vAnalysis(){const t=D.teaser,la=latest(),hist=D.analyses;
+function vAnalysis(){const t=D.teaser,la=latest(),dn=D.done,hist=D.analyses.filter(x=>x!==dn);
  const seg=`<div class="seg2" role="group" aria-label="بازاڕ"><button type="button" data-as="gold" aria-pressed="${AS==='gold'}">زێڕ</button><button type="button" data-as="mk" aria-pressed="${AS==='mk'}">بازاڕەکانی تر${D.markets.length?` <span class="ltr">${D.markets.length}</span>`:''}</button></div>`;
  if(AS==='mk')return `${topBar('شیکاری')}${seg}${vMarkets()}${notesBlock()}`;
- return `${topBar('شیکاری')}${seg}${rexoCard('think','زێڕ بەرەو کوێ ئەچێت؟ ئاستە گرنگەکانمان لێرە دانا')}
- ${la?anaCard(la,false):t?anaCard({...t,body:''},true):'<div class="panel empty">شیکاری نوێ بەم زووانە</div>'}
+ const live=la||t,say=live?rexoCard('think','زێڕ بەرەو کوێ ئەچێت؟ ئاستە گرنگەکانمان لێرە دانا'):dn&&dn.outcome==='hit'?rexoCard('win','شیکارییەکەمان گەیشتە ئامانج. ئێستا چاوەڕێی دەرفەتی نوێین'):rexoCard('think','ئێستا چاوەڕێی دەرفەتی نوێین. کە شیکاری نوێ دانرا ئاگادارت دەکەینەوە');
+ return `${topBar('شیکاری')}${seg}${say}
+ ${live?`${sec('شیکاری کراوە')}${la?anaCard(la,false):anaCard({...t,body:''},true)}`:`<div class="wait"><span class="wait-d"><i></i><i></i><i></i></span><b>شیکاری نوێ بەم زووانە</b><small>بازاڕ دەخوێنینەوە و کە دەرفەتێکی ڕوون هات، لێرە دایدەنێین</small></div>`}
+ ${dn?`${sec('ئەنجامی دوایین شیکاری')}${doneCard(dn)}`:''}
  ${notesBlock()}
- ${sec('شیکارییە کۆنەکان')}<p class="sub" style="margin-top:-8px">کە تەواو بوو بۆ هەمووان ئاشکرا دەبێ</p>
- ${hist.length?hist.map(a=>{const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome];return `<details class="lrd"><summary class="lr"><span class="lri g"><img src="img/goldbar.webp" alt=""></span><div class="lrt"><b>${NAME[a.sym]||esc(a.sym)} · ${b[0]}</b><small>${a.tf?`<span class="ltr">${esc(a.tf)}</span> · `:''}${esc(fDate(a.created_at))}</small></div>${o?`<span class="badge ${o[1]}">${o[0]}</span>`:''}<i class="lrc">${ic('back',16,2)}</i></summary>${anaCard(a,!!a.locked)}</details>`}).join(''):'<div class="panel empty">کە شیکاری نوێ دانرا، ئەوەی پێشوو ئەچێتە ئێرە</div>'}`}
+ ${sec('شیکارییە پێشووەکان')}
+ ${hist.length?hist.map(a=>{const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome];return `<details class="lrd"><summary class="lr"><span class="lri g"><img src="img/goldbar.webp" alt=""></span><div class="lrt"><b>${NAME[a.sym]||esc(a.sym)} · ${b[0]}</b><small>${a.tf?`<span class="ltr">${esc(a.tf)}</span> · `:''}${esc(fDate(a.created_at))}</small></div>${o?`<span class="badge ${o[1]}">${o[0]}</span>`:`<span class="badge op">کراوەیە</span>`}<i class="lrc">${ic('back',16,2)}</i></summary>${a.outcome?doneCard(a,1):anaCard(a,!!a.locked)}</details>`}).join(''):'<div class="panel empty">کە شیکارییەک تەواو بوو، لێرە دەمێنێتەوە</div>'}`}
+// result card of a finished analysis: what we said, where price went, honestly
+function doneCard(a,inner){const o=a.outcome,b=BIAS[a.bias]||BIAS.range,L=a.levels||[],F=v=>Number(v).toLocaleString('en-US',{maximumFractionDigits:DG(a.sym)});
+ const buy=L.find(x=>!x.inv&&/کڕین|فرۆشتن/.test(x.lk||x.l||'')),stp=L.find(x=>x.inv),pp=(a.path||[]).map(Number),tg=pp.length>1?pp[pp.length-1]:null;
+ const pm=a.pips!=null?+a.pips:(m=>m?+m[1].replace(/,/g,''):null)(/([\d,]+)\s*پیپ/.exec(a._on||''));
+ const od=(m=>m?fDate(`${new Date(a.created_at).getUTCFullYear()}-${String(m[2]).padStart(2,'0')}-${String(m[1]).padStart(2,'0')}T12:00:00Z`):'')(/^\s*(\d{1,2})\/(\d{1,2})\s*:/.exec(a._on||''));
+ const st={hit:['گەیشتە ئامانج','check','hit'],miss:['هەڵوەشایەوە','x','miss'],partial:['بەشێکی گەیشت','clock','part']}[o]||['تەواو بوو','check','part'];
+ const tiles=[buy&&[a.bias==='down'?'ناوچەی فرۆشتن':'ناوچەی کڕین',F(buy.p)],tg!=null&&['ئامانج',F(tg)],stp&&['هەڵوەشانەوە',F(stp.p)],!buy&&a.price&&['نرخی کاتی شیکاری',F(a.price)]].filter(Boolean).slice(0,3);
+ return `<div class="dc ${st[2]}${inner?' in':''}"><div class="dc-h"><span class="dc-s">${ic(st[1],22,2.8)}</span><div class="dc-t"><b>${st[0]}</b><small>${NAME[a.sym]||esc(a.sym)}${a.tf?` · <span class="ltr">${esc(a.tf)}</span>`:''} · ${b[0]}</small></div>${pm&&o!=='miss'?`<div class="dc-p"><b class="ltr">+${pm}</b><small>پیپ</small></div>`:''}</div>
+ <div class="dc-r"><span class="dc-a">${esc(fDate(a.created_at))}<small>دانرا</small></span><i class="dc-l"><em></em></i><span class="dc-a">${od?`${esc(od)}`:esc(fDate(a.outcome_at||a.updated_at||a.created_at))}<small>${st[0]}</small></span></div>
+ ${tiles.length?`<div class="axtiles">${tiles.map(x=>`<div><small>${x[0]}</small><b class="ltr">${x[1]}</b></div>`).join('')}</div>`:''}
+ ${a.outcome_note?`<p class="dc-n">${esc(a.outcome_note.replace(/^\s*\d{1,2}\/\d{1,2}\s*:\s*/,''))}</p>`:''}
+ ${inner?'':`<details class="dc-d"><summary>شیکارییەکە ببینە ${ic('back',14,2.4)}</summary>${anaCard(a,!!a.locked)}</details>`}</div>`}
 let CALC='gold';
 function calcHTML(){return `<div class="sec" id="calc"><b>حاسیبە</b></div><div class="seg2" role="group" aria-label="حاسیبە"><button data-calc="gold" aria-pressed="${CALC==='gold'}">نرخی زێڕ</button><button data-calc="lot" aria-pressed="${CALC==='lot'}">قەبارەی Lot</button></div>
  <div class="panel calc">${CALC==='gold'?`<div class="crow"><label>کێش<input class="in ltr" id="cW" inputmode="decimal" value="1"></label><label>یەکە<select class="in" id="cU"><option value="5">مسقاڵ</option><option value="1">گرام</option></select></label><label>عەیار<select class="in" id="cK"><option>21</option><option>24</option><option>22</option><option>18</option></select></label></div><div class="cout" id="cO"></div><small class="cnote">یەک مسقاڵ 5 گرامە. نرخی دووکان جیاوازە و کرێی دروستکردنی تێدا نییە.</small>`
