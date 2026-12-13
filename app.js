@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261213z';
+const APPV='20261214a';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -319,6 +319,7 @@ html[dir=ltr] .stm-g{transform:none}html[dir=rtl] .stm-g{transform:scaleX(1)}
 .ha-r.op{background:rgba(100,98,241,.15)}.ha-r.op b{color:#B3B2FF;font-size:15px}
 .prs{margin-top:10px;font-size:13.5px;line-height:1.8;text-align:center;border-radius:14px}.prs:empty{display:none}.prs.wait{padding:10px;background:rgba(100,98,241,.12);color:#C9C8FF}.prs.no{padding:10px;background:rgba(240,98,110,.12);color:#FF9AA3}.prs.ok{padding:10px;background:rgba(78,203,138,.12);color:#7FE0AE}
 .pill.pb{height:28px;margin-top:0;overflow:visible;border-radius:999px;background:rgba(45,212,160,.12);color:var(--up)}.ha-b .pill.pb{height:22px}
+.tic{position:absolute;top:12px;right:12px;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:800 20px M,sans-serif;color:#1a1a1a;box-shadow:0 10px 18px -6px rgba(0,0,0,.6),inset 0 2px 3px rgba(255,255,255,.6),inset 0 -3px 5px rgba(0,0,0,.25)}.tic.ag{background:radial-gradient(circle at 35% 30%,#fff,#C9CDD3 45%,#8E949C)}.tic.bt{background:radial-gradient(circle at 35% 30%,#FFD9A0,#F7931A 55%,#C76A00);color:#fff;font-size:24px}
 /* ===== BYREX 2 (v6k) ===== */
 :root{--bg:#060608;--s1:#101014;--s2:#16161B;--ln:rgba(255,255,255,.07);--ln2:rgba(255,255,255,.12);--ink:#F3F3F5;--mut:#7E7E8A;--ind:#6462F1;--ind2:#8A88FF;--gold:#D9B45A;--up:#4ECB8A;--dn:#F0626E;--acc:#6462F1;--acc2:#8A88FF;--dim:#62626E}
 html,body{background:#000}
@@ -1127,7 +1128,7 @@ function trackStats(){const a=D.analyses.concat(D.latestFull?[D.latestFull]:[]).
  const all=a.concat(n),h=all.filter(x=>(x.outcome||x.result)==='hit').length;
  return {pct:all.length?Math.round(h/all.length*100):null,ana:k(a),cpi:k(n.filter(x=>x.kind==='CPI')),fomc:k(n.filter(x=>x.kind==='FOMC')),nfp:k(n.filter(x=>x.kind==='NFP'))}}
 function homeQ(){const g=qx('XAUUSD'),z=QD&&QD.iqd,N=v=>Number(v).toLocaleString('en-US');
- {const sp=$('hsp');if(sp&&g&&g.spark){const up=(g.chg||0)>=0,k=g.spark.length+':'+up+':'+g.spark[g.spark.length-1];if(sp.dataset.k!==k){sp.dataset.k=k;sp.innerHTML=sparkSVG(g.spark,up)}}const tk=$('htk');if(tk){const h=tickHTML(),k=h.replace(/<span class="ltr">[^<]*<\/span><em[^>]*>[^<]*<\/em>/g,'');if(tk.dataset.k!==k){tk.dataset.k=k;tk.innerHTML=h}else{const nw=document.createElement('div');nw.innerHTML=h;const a=tk.querySelectorAll('.tk-i'),b=nw.querySelectorAll('.tk-i');a.forEach((x,i)=>{if(b[i]&&x.innerHTML!==b[i].innerHTML)x.innerHTML=b[i].innerHTML})}}const G=QD&&QD.gold_iq;if(G&&G.k21&&$('hk21'))$('hk21').textContent=N(G.k21)}
+ {const sp=$('hsp');if(sp&&g&&g.spark){const up=(g.chg||0)>=0,k=g.spark.length+':'+up+':'+g.spark[g.spark.length-1];if(sp.dataset.k!==k){sp.dataset.k=k;sp.innerHTML=sparkSVG(g.spark,up)}}const tk=$('htk');if(tk){const h=tickHTML(),k=h.replace(/<span class="ltr">[^<]*<\/span><em[^>]*>[^<]*<\/em>/g,'');if(tk.dataset.k!==k){tk.dataset.k=k;tk.innerHTML=h}else{const nw=document.createElement('div');nw.innerHTML=h;const a=tk.querySelectorAll('.tk-i'),b=nw.querySelectorAll('.tk-i');a.forEach((x,i)=>{if(b[i]&&x.innerHTML!==b[i].innerHTML)x.innerHTML=b[i].innerHTML})}}const G=QD&&QD.gold_iq;if(G&&G.k21&&$('hk21'))$('hk21').textContent=N(G.k21);if(G&&G.k18&&$('hk18'))$('hk18').textContent=N(G.k18);const ag=qx('XAGUSD'),bt=qx('BTCUSD');if(ag&&ag.p&&$('hag'))$('hag').textContent=Number(ag.p).toFixed(2);if(bt&&bt.p&&$('hbt'))$('hbt').textContent=N(Math.round(bt.p))}
  if(g&&$('hgv')){const el=$('hgv'),[i,d]=Number(g.p).toFixed(2).split('.'),h=`${N(i)}<span>.${d}</span>`;if(el.innerHTML!==h){el.innerHTML=h;el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}}
  const c=$('hgc');if(c&&g&&g.chg!=null){const u=g.chg>=0;c.style.visibility='';c.className='chg'+(u?'':' dn');c.innerHTML=`<svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor"><path d="${u?'M12 5l8 12H4z':'M12 19L4 7h16z'}"/></svg><span class="ltr">${Math.abs(g.chg).toFixed(2)}%</span>`}
  const t=$('hgt');if(t&&g&&g.chg!=null){t.textContent=(g.chg>=0?'+':'')+Number(g.chg).toFixed(2)+'%';$('hgtd').textContent=g.prev?((g.p-g.prev>=0?'+':'')+(g.p-g.prev).toFixed(2)+' USD'):''}
@@ -1151,8 +1152,9 @@ function vHome(){const l=light(),st=trackStats(),ring=st.pct==null?0:st.pct,nb=n
  <a class="hx an" href="#chart"><div class="hx-t"><span class="hx-s"><img src="img/goldbar.webp" alt=""><b>زێڕ</b><small class="ltr">XAU/USD</small></span><span class="hx-l${/کراوە/.test(l[1])?'':' off'}"><i></i>${/کراوە/.test(l[1])?'زیندوو':'بازاڕ داخراوە'}</span></div>
   <div class="hx-p"><div class="v ltr" id="hgv">—</div><span class="chg" id="hgc" style="visibility:hidden"></span></div>
   <div class="hx-g" id="hsp"></div>
-  <div class="hx-c"><div><small>هەفتانە</small><b class="ltr" id="hwk">—</b></div><div><small>مسقاڵی 21</small><b class="ltr" id="hk21">${G&&G.k21?N(G.k21):'—'}</b></div><div><small>100 دۆلار</small><b class="ltr" id="pdl">${z&&z.p?N(z.p):'—'}</b></div></div></a>
+  <div class="hx-c"><div><small>هەفتانە</small><b class="ltr" id="hwk">—</b></div><div><small>مسقاڵی 21</small><b class="ltr" id="hk21">${G&&G.k21?N(G.k21):'—'}</b></div><div><small>عەیاری 18</small><b class="ltr" id="hk18">${G&&G.k18?N(G.k18):'—'}</b></div></div></a>
  <div class="tk" id="htk" aria-label="بازاڕەکان"></div>
+ <div class="tiles an" style="animation-delay:.06s"><a class="tile card" href="#chart" data-goseg="local"><i class="go">${ic('arl',12,2.2)}</i><img src="img/dollar.webp" alt=""><b class="ltr" id="pdl">${z&&z.p?N(z.p):'—'}</b><small>100 دۆلار</small></a><a class="tile card" href="#chart"><i class="go">${ic('arl',12,2.2)}</i><span class="tic ag">Ag</span><b class="ltr" id="hag">—</b><small>زیو</small></a><a class="tile card" href="#chart"><i class="go">${ic('arl',12,2.2)}</i><span class="tic bt">₿</span><b class="ltr" id="hbt">—</b><small>بیتکۆین</small></a></div>
  ${(r=>rexoCard(r[0],r[1],.04,1))(rexoSay())}
  ${nb?`${sec('هەواڵی گەورەی داهاتوو','#news','هەمووی')}<a class="nx an" href="#news"><div class="nx-i">${ic('clock',22,2.2)}</div><div class="nx-b"><b>${nmK(nb.name)}</b><small>${esc(fDate(nb.at))} · <span class="ltr">${esc(fTime(nb.at))}</span></small></div><div class="nx-c ltr" id="hnc" data-at="${esc(nb.at)}">${cdHTML(nb.at)}</div></a>`:''}
  ${la?`${sec(la.outcome?'دوایین ئەنجام':'دوایین شیکاری','#analysis','شیکارییەکان')}${homeAna(la)}`:''}
@@ -1169,9 +1171,11 @@ function homeAna(a){const b=BIAS[a.bias]||BIAS.range,o=a.outcome,pm=a.pips!=null
  ${o?`<div class="ha-r">${o==='hit'&&pm?`<b class="ltr">+${N0(pm)}</b><small>پیپ</small>`:`<b>${OUT[o][0]}</b>`}</div>`:`<div class="ha-r op"><b>کراوەیە</b><small>${PRO()?'ئاستەکان ببینە':'پڕۆ'}</small></div>`}</a>`}
 const N0=v=>Number(v).toLocaleString('en-US');
 // market ticker (scrolls on its own)
-function tickHTML(){const L=[['XAGUSD','زیو',2],['DXY','دۆلار (DXY)',2],['BTCUSD','بیتکۆین',0],['NAS100','نازداک',0],['EURUSD','EUR/USD',4],['ETHUSD','ئیسیریۆم',0]].map(([s,n,dg])=>{const q=qx(s);if(!q||!q.p)return '';const u=(q.chg||0)>=0;
-  return `<span class="tk-i"><b>${n}</b><span class="ltr">${Number(q.p).toLocaleString('en-US',{minimumFractionDigits:dg,maximumFractionDigits:dg})}</span><em class="ltr ${u?'up':'dn'}">${u?'▲':'▼'} ${Math.abs(q.chg||0).toFixed(2)}%</em></span>`}).join('');
- return L?`<div class="tk-r">${L}${L}</div>`:''}
+function tickHTML(){const z=QD&&QD.iqd,F=(v,dg)=>Number(v).toLocaleString('en-US',{minimumFractionDigits:dg,maximumFractionDigits:dg}),it=[];
+ const one=(n,v,c)=>{const u=(c||0)>=0;return `<span class="tk-i"><b>${n}</b><span class="ltr">${v}</span>${c==null?'':`<em class="ltr ${u?'up':'dn'}">${u?'▲':'▼'} ${Math.abs(c).toFixed(2)}%</em>`}</span>`};
+ if(z&&z.p){const h=z.hist||[],c=h.length>1&&h[0]?(z.p/h[0]-1)*100:null;it.push(one('دۆلار · 100$',F(z.p,0),c))}
+ [['XAGUSD','زیو',2],['XPTUSD','پلاتین',2],['USOIL','نەوت',2],['DXY','دۆلار (DXY)',2],['EURUSD','EUR/USD',4],['GBPUSD','GBP/USD',4],['USDJPY','USD/JPY',2],['BTCUSD','بیتکۆین',0],['ETHUSD','ئیسیریۆم',0],['SOLUSD','سۆلانا',2],['XRPUSD','XRP',4],['NAS100','نازداک',0],['US30','داو جۆنز',0],['SPX500','S&P 500',0],['AAPL','Apple',2],['NVDA','Nvidia',2],['TSLA','Tesla',2]].forEach(([s,n,dg])=>{const q=qx(s);if(q&&q.p)it.push(one(n,F(q.p,dg),q.chg))});
+ const L=it.join('');return L?`<div class="tk-r" style="animation-duration:${Math.max(30,it.length*4.5)}s">${L}${L}</div>`:''}
 function sparkSVG(v,up){if(!v||v.length<3)return '';const W=320,H=70,mx=Math.max(...v),mn=Math.min(...v),r=mx-mn||1,pt=v.map((x,i)=>[i/(v.length-1)*W,4+(mx-x)/r*(H-8)]),d=pt.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join(' '),c=up?'#4ECB8A':'#F0626E',lp=pt[pt.length-1];
  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" width="100%" height="70"><defs><linearGradient id="hspg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c}" stop-opacity=".35"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></linearGradient></defs><path d="${d} L${W} ${H} L0 ${H}Z" fill="url(#hspg)"/><path class="hsp-l" d="${d}" fill="none" stroke="${c}" stroke-width="2.2" stroke-linejoin="round"/><circle cx="${lp[0]-2}" cy="${lp[1]}" r="3.5" fill="${c}"/><circle class="hsp-d" cx="${lp[0]-2}" cy="${lp[1]}" r="9" fill="${c}" fill-opacity=".25"/></svg>`}
 async function homeWeek(){try{const K=await getK('XAUUSD','1D');if(K.length<6||!$('hwk'))return;const a=K[K.length-6].c,b=K[K.length-1].c,d=b-a,pc=d/a*100;
@@ -1182,7 +1186,6 @@ function vProfile(){const acc=ACC(),st=trackStats(),n=proLeft(),la=D.teaser||D.l
  <div class="card uc an" style="margin-top:20px"><div class="ur"><span class="hav"><img src="logo.png" alt=""></span><div class="u"><small>${acc?'بەخێربێیتەوە':'بەخێربێیت'}</small><b>${acc?esc(acc.name||''):pro?'ئەندامی پڕۆ':'بەکارهێنەری BYREX'}</b>${acc&&acc.phone?`<small style="direction:ltr;unicode-bidi:isolate;text-align:right">${esc(acc.phone)}</small>`:''}</div>${acc&&pro?'<span class="prb">پڕۆ</span>':''}</div>${acc?'':`<button type="button" class="btn tgb" data-login style="margin-top:14px">${ic('tg',18,1.9)}چوونەژوورەوە بە تێلێگرام</button>`}
  ${pro?`<div class="lvl"><span class="lbl">پڕۆ · ڕۆژی ماوە</span><span class="ltr">${n==null?'∞':days+' / 30'}</span></div><div class="pb"><i style="width:${n==null?100:Math.min(100,days/30*100)}%"></i></div>`:acc?`<a class="btn pri" href="#pro" style="margin-top:14px">پڕۆ بکەرەوە</a>`:''}</div>
  ${acc?trialCard():''}<div class="hero an" style="animation-delay:.08s"><svg class="rad" viewBox="-100 -100 200 200">${radBars()}</svg><span class="tg">ڕێکسۆ</span><div class="pct"><b class="ltr"${st.pct==null?'':` data-cnt="${st.pct}" data-suf="%"`}>${st.pct==null?'—':st.pct+'%'}</b><small>ڕاستی</small></div><img src="img/rx-stand.webp" alt="ڕێکسۆ"></div>
- <div class="tiles an" style="animation-delay:.16s"><a class="tile card" href="#chart"><i class="go">${ic('arl',12,2.2)}</i><img src="img/goldbar.webp" alt=""><b class="ltr" id="pgl">—</b><small>زێڕ</small></a><a class="tile card" href="#chart"><i class="go">${ic('arl',12,2.2)}</i><img src="img/dollar.webp" alt=""><b class="ltr" id="pdl">—</b><small>100 دۆلار</small></a><a class="tile card" href="#analysis"><i class="go">${ic('arl',12,2.2)}</i><img src="img/candles.webp" alt=""><b class="ltr">${la&&la.tf?esc(la.tf):'—'}</b><small>شیکاری</small></a></div>
  <div id="mstrip" hidden></div>
  <div class="h2"><b>زمان</b></div>${langPick()}${vSettings().replace(/^[\s\S]*?<div class="h2"><b>ئاگادارییەکان<\/b><\/div>/,'<div class="h2"><b>ئاگادارییەکان</b></div>')}`}
 let AS='gold',MF='';

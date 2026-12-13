@@ -29,9 +29,12 @@ def spot(metal):
         return (sp["bid"] + sp["ask"]) / 2
 
 QUOTES = [("XAUUSD", "GC=F"), ("XAGUSD", "SI=F"), ("EURUSD", "EURUSD=X"), ("DXY", "DX-Y.NYB"),
-          ("BTCUSD", "BTC-USD"), ("ETHUSD", "ETH-USD"), ("NAS100", "NQ=F")]
+          ("BTCUSD", "BTC-USD"), ("ETHUSD", "ETH-USD"), ("NAS100", "NQ=F"),
+          ("XPTUSD", "PL=F"), ("USOIL", "CL=F"), ("GBPUSD", "GBPUSD=X"), ("USDJPY", "JPY=X"),
+          ("SOLUSD", "SOL-USD"), ("XRPUSD", "XRP-USD"), ("US30", "YM=F"), ("SPX500", "ES=F"),
+          ("AAPL", "AAPL"), ("NVDA", "NVDA"), ("TSLA", "TSLA")]
 SPOT = {"XAUUSD": "XAU", "XAGUSD": "XAG"}   # Yahoo only has futures for metals: shift them to the live spot price
-DELAYED = {"DXY": 10, "NAS100": 10}          # minutes late on the free source
+DELAYED = {"DXY": 10, "NAS100": 10, "XPTUSD": 10, "USOIL": 10, "US30": 10, "SPX500": 10, "AAPL": 15, "NVDA": 15, "TSLA": 15}          # minutes late on the free source
 status = {"updated": stamp, "errors": {}}
 basis = {}
 quotes = []
