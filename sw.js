@@ -1,7 +1,7 @@
 // BYREX service worker: opens fast and keeps working on weak or no internet.
 // App files and data: try the network first (max 3 s), fall back to the last saved copy.
-const CACHE = 'byrex-v7';
-const SHELL = ['./', 'index.html', 'app.js', 'config.js', 'manifest.json', 'logo.png', 'icon-192.png',
+const CACHE = 'byrex-v8';
+const SHELL = ['./', 'index.html', 'app.js', 'config.js', 'i18n.js', 'manifest.json', 'logo.png', 'icon-192.png',
   'kamaran.woff2', 'mahan.woff2', 'img/rx-stand.webp', 'img/rx-wave.webp', 'img/goldbar.webp', 'img/dollar.webp', 'img/candles.webp', 'data.json', 'world.json'];
 
 self.addEventListener('install', e => {
@@ -50,14 +50,14 @@ self.addEventListener('fetch', e => {
 // Notifications: the push carries no text; ask the server what to show (same text for everyone).
 self.addEventListener('push', e => {
   e.waitUntil((async () => {
-    let m = null;
+    let m = null, nm = 'ڕێکسۆ', lg = '';
     try {
       const sub = await self.registration.pushManager.getSubscription();
-      m = (await (await fetch('/api/push/latest', { method: 'POST', cache: 'no-store', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ ep: sub ? sub.endpoint : '' }) })).json()).m;
+      const r = (await (await fetch('/api/push/latest', { method: 'POST', cache: 'no-store', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ ep: sub ? sub.endpoint : '' }) })).json()); m = r.m; lg = r.lang || ''; nm = ({ ar: 'ريكسو', en: 'Rexo' })[lg] || nm;
     } catch (err) {}
-    const title = m && m.title ? 'ڕێکسۆ · ' + m.title : 'ڕێکسۆ · BYREX';
+    const title = m && m.title ? nm + ' · ' + m.title : nm + ' · BYREX';
     return self.registration.showNotification(title, {
-      body: (m && m.body) || 'شتێکی نوێ لە ئەپەکە هەیە',
+      body: (m && m.body) || ({ ar: 'يوجد جديد في التطبيق', en: 'Something new is in the app' })[lg] || 'شتێکی نوێ لە ئەپەکە هەیە',
       icon: 'img/rx-icon.png', badge: 'icon-192.png', tag: (m && m.id) || 'byrex', dir: 'rtl', lang: 'ckb',
       data: { url: (m && m.url) || '#inbox' }
     });

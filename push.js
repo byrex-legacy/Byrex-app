@@ -68,6 +68,7 @@ async function sendBatch(env) {
 
 const iq = t => new Date(t + 3 * 3600e3);
 const BIAS = { up: 'بەرزبوونەوە', down: 'دابەزین', range: 'جووڵەی ناو مەودا' };
+const BIAS_AR = { up: 'صعود', down: 'هبوط', range: 'حركة ضمن نطاق' }, BIAS_EN = { up: 'up', down: 'down', range: 'moving in a range' };
 
 // called from the 5-minute cron
 export async function pushTick(env, now = Date.now()) {
@@ -76,7 +77,8 @@ export async function pushTick(env, now = Date.now()) {
   if (d.getUTCHours() === 9 && d.getUTCMinutes() < 10) {
     const n = Math.floor(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()) / 864e5);
     const qt = QUOTES[n % QUOTES.length];
-    await addMessage(env, { id: 'quote-' + day, kind: 'quote', title: 'قسەی ئەمڕۆ', body: `«${qt.ku}» ${qt.by}`, url: '#inbox' });
+    await addMessage(env, { id: 'quote-' + day, kind: 'quote', title: 'قسەی ئەمڕۆ', body: `«${qt.ku}» ${qt.by}`, url: '#inbox',
+      i18n: { ar: { title: 'كلمة اليوم', body: `«${qt.ar}» ${qt.by_ar}` }, en: { title: "Today's quote", body: `“${qt.en}” ${qt.by_en}` } } });
   }
   // 2) new analysis and 3) big news in 30 minutes (content written by the scheduled tasks)
   try {
@@ -87,15 +89,19 @@ export async function pushTick(env, now = Date.now()) {
       if (!last) await env.KV.put('push:lastana', an.id); // first run: remember, do not send
       else if (last !== an.id && now - Date.parse(an.created_at) < 12 * 3600e3) {
         await env.KV.put('push:lastana', an.id);
-        await addMessage(env, { id: 'ana-' + an.id, kind: 'analysis', title: 'شیکاری نوێی زێڕ', body: `شیکارییەکی نوێ دانرا (${an.tf || ''}): ${BIAS[an.bias] || ''}. بیکەرەوە و ئاستەکان ببینە`, url: '#analysis' });
+        await addMessage(env, { id: 'ana-' + an.id, kind: 'analysis', title: 'شیکاری نوێی زێڕ', body: `شیکارییەکی نوێ دانرا (${an.tf || ''}): ${BIAS[an.bias] || ''}. بیکەرەوە و ئاستەکان ببینە`, url: '#analysis',
+          i18n: { ar: { title: 'تحليل جديد للذهب', body: `نُشر تحليل جديد (${an.tf || ''}): ${BIAS_AR[an.bias] || ''}. افتحه وشاهد المستويات` }, en: { title: 'New gold analysis', body: `A new analysis is up (${an.tf || ''}): ${BIAS_EN[an.bias] || ''}. Open it to see the levels` } } });
       }
     }
     for (const n of j.news || []) {
       if (!['NFP', 'CPI', 'FOMC'].includes(n.kind)) continue;
       const left = Date.parse(n.at) - now;
       if (left > 25 * 6e4 && left <= 40 * 6e4) {
+        const hp = n.pred || n.has_pred;
         await addMessage(env, { id: 'news-' + n.id, kind: 'news', title: `${n.name} لە نیو کاتژمێری تردا`,
-          body: (n.pred || n.has_pred) ? 'پێشبینیمان بۆ زێڕ ئامادەیە بۆ ئەندامانی پڕۆ. ئامادە بە، بازاڕ دەجووڵێت' : 'ئامادە بە، بازاڕ دەجووڵێت', url: '#news' });
+          body: hp ? 'پێشبینیمان بۆ زێڕ ئامادەیە بۆ ئەندامانی پڕۆ. ئامادە بە، بازاڕ دەجووڵێت' : 'ئامادە بە، بازاڕ دەجووڵێت', url: '#news',
+          i18n: { ar: { title: `${n.name_ar || n.name} بعد نصف ساعة`, body: hp ? 'توقعنا للذهب جاهز لأعضاء برو. استعد، السوق سيتحرك' : 'استعد، السوق سيتحرك' },
+                  en: { title: `${n.name_en || n.name} in 30 minutes`, body: hp ? 'Our gold forecast is ready for Pro members. Get ready, the market will move' : 'Get ready, the market will move' } } });
       }
     }
     // after the news: tell people honestly whether our prediction was right (result is filled by the calendar task)
@@ -104,7 +110,9 @@ export async function pushTick(env, now = Date.now()) {
       if (now - Date.parse(n.at) > 36 * 3600e3) continue;
       // CPI and Core CPI come out together: one message for both
       await addMessage(env, { id: 'review-' + n.kind + '-' + n.at, kind: 'review', title: `${n.name}: ${n.result === 'hit' ? 'پێشبینییەکەمان سەرکەوتوو بوو' : 'ئەمجارە پێشبینییەکەمان هەڵە دەرچوو'}`,
-        body: `${n.act ? (n.kind === 'FOMC' ? `سوود بوو بە ${n.act}. ` : `ژمارەکە ${n.act} هات. `) : ''}وردەکارییەکەی لە بەشی ئەنجامدایە`, url: '#results' });
+        body: `${n.act ? (n.kind === 'FOMC' ? `سوود بوو بە ${n.act}. ` : `ژمارەکە ${n.act} هات. `) : ''}وردەکارییەکەی لە بەشی ئەنجامدایە`, url: '#results',
+        i18n: { ar: { title: `${n.name_ar || n.name}: ${n.result === 'hit' ? 'توقعنا نجح' : 'هذه المرة لم ينجح توقعنا'}`, body: `${n.act ? (n.kind === 'FOMC' ? `أصبحت الفائدة ${n.act}. ` : `جاء الرقم ${n.act}. `) : ''}التفاصيل في قسم النتائج` },
+                en: { title: `${n.name_en || n.name}: ${n.result === 'hit' ? 'our forecast was a hit' : 'this time our forecast missed'}`, body: `${n.act ? (n.kind === 'FOMC' ? `Rates are now ${n.act}. ` : `The figure came in at ${n.act}. `) : ''}Details are in the Results section` } } });
     }
     // 4) weekly summary, Friday 20:00 Iraq time: how our predictions and analyses did this week (hits and misses, honestly)
     if (d.getUTCDay() === 5 && d.getUTCHours() === 20 && d.getUTCMinutes() < 10) {
@@ -117,7 +125,15 @@ export async function pushTick(env, now = Date.now()) {
         const h = anas.filter(a => a.outcome === 'hit').length, p = anas.filter(a => a.outcome === 'partial').length, m = anas.filter(a => a.outcome === 'miss').length;
         parts.push('شیکارییەکان: ' + [h && `${h} ${h > 1 ? 'گەیشتنە' : 'گەیشتە'} ئامانج`, p && `${p} بە بەشێک ${p > 1 ? 'گەیشتن' : 'گەیشت'}`, m && `${m} ${m > 1 ? 'هەڵوەشانەوە' : 'هەڵوەشایەوە'}`].filter(Boolean).join('، '));
       }
-      if (parts.length) await addMessage(env, { id: 'week-' + day, kind: 'week', title: 'کورتەی ئەم هەفتەیە', body: parts.join(' · '), url: '#results' });
+      const pa = [], pe = [];
+      if (preds.length) { const h = preds.filter(n => n.result === 'hit').length; pa.push(`توقعات الأخبار: ${h} من ${preds.length} نجحت`); pe.push(`News forecasts: ${h} of ${preds.length} were hits`); }
+      if (anas.length) {
+        const h = anas.filter(a => a.outcome === 'hit').length, p = anas.filter(a => a.outcome === 'partial').length, m = anas.filter(a => a.outcome === 'miss').length;
+        pa.push('التحليلات: ' + [h && `${h} وصلت الهدف`, p && `${p} وصلت جزئياً`, m && `${m} أُلغيت`].filter(Boolean).join('، '));
+        pe.push('Analyses: ' + [h && `${h} hit the target`, p && `${p} partly`, m && `${m} cancelled`].filter(Boolean).join(', '));
+      }
+      if (parts.length) await addMessage(env, { id: 'week-' + day, kind: 'week', title: 'کورتەی ئەم هەفتەیە', body: parts.join(' · '), url: '#results',
+        i18n: { ar: { title: 'ملخص هذا الأسبوع', body: pa.join(' · ') }, en: { title: 'This week in short', body: pe.join(' · ') } } });
     }
   } catch (e) {}
   // 5) send
@@ -133,8 +149,11 @@ export async function pushApi(env, req, path) {
     if (req.method === 'POST') {
       const b = await req.json().catch(() => ({}));
       if (b && typeof b.ep === 'string' && /^https:\/\//.test(b.ep)) {
-        const sid = await subId(b.ep), pm = await kget(env, 'pm:' + sid, null);
-        if (pm) { await env.KV.delete('pm:' + sid); return json({ ok: true, m: pm }); }
+        const sid = await subId(b.ep), pm = await kget(env, 'pm:' + sid, null), sub = await kget(env, 'ps:' + sid, null);
+        if (pm) { await env.KV.delete('pm:' + sid); return json({ ok: true, m: pm, lang: sub && sub.lang }); }
+        const log = await kget(env, 'push:log', []), m = log[0] || null;
+        const loc = m && sub && sub.lang && m.i18n && m.i18n[sub.lang];
+        return json({ ok: true, m: loc ? { ...m, ...loc, i18n: undefined } : m, lang: sub && sub.lang });
       }
     }
     const log = await kget(env, 'push:log', []); return json({ ok: true, m: log[0] || null });
@@ -149,7 +168,7 @@ export async function pushApi(env, req, path) {
     const off = Array.isArray(b.off) ? b.off.filter(k => KINDS.includes(k)) : null;
     if (path === 'sub') {
       const old = await kget(env, id, {});
-      await kput(env, id, { endpoint: ep, t: Date.now(), off: off || old.off || [], dev: typeof b.dev === 'string' ? b.dev.slice(0, 64) : old.dev });
+      await kput(env, id, { endpoint: ep, t: Date.now(), off: off || old.off || [], dev: typeof b.dev === 'string' ? b.dev.slice(0, 64) : old.dev, lang: ['ar', 'en'].includes(b.lang) ? b.lang : (b.lang === 'ku' ? undefined : old.lang) });
       if (typeof b.dev === 'string' && /^[A-Za-z0-9_-]{16,64}$/.test(b.dev)) await env.KV.put('psd:' + b.dev, id.slice(3));
     }
     else if (path === 'prefs') { const old = await kget(env, id, null); if (old) await kput(env, id, { ...old, off: off || [] }); }

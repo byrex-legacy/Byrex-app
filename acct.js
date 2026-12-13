@@ -35,7 +35,7 @@ export async function acctApi(env, req, sub, makeToken, readToken) {
     if (!validDev(b.dev)) return J({ ok: false, err: 'dev' }, 400);
     const bot = await botName(env); if (!bot) return J({ ok: false, err: 'not_ready' }, 503);
     const t = rnd(12);
-    await putJ(env, 'lg:' + t, { dev: b.dev, st: 'wait', at: Date.now() }, 900);
+    await putJ(env, 'lg:' + t, { dev: b.dev, st: 'wait', at: Date.now(), lang: ['ar', 'en'].includes(b.lang) ? b.lang : 'ku' }, 900);
     return J({ ok: true, token: t, link: `https://t.me/${bot}?start=${t}`, app: `tg://resolve?domain=${bot}&start=${t}` });
   }
   if (sub === 'poll') {
@@ -63,18 +63,21 @@ export async function tgHook(env, req) {
   const up = await req.json().catch(() => null);
   const m = up && up.message; if (!m || !m.from || m.chat.type !== 'private') return new Response('ok');
   const uid = String(m.from.id), say = (text, extra) => tg(env, 'sendMessage', { chat_id: m.chat.id, text, ...extra });
+  let lang = m.from.language_code === 'ar' ? 'ar' : 'ku';
+  const L = o => o[lang] || o.ku;
   const st = /^\/start\s+([a-f0-9]{24})$/.exec(m.text || '');
   if (st) {
-    const s = await getJ(env, 'lg:' + st[1]);
-    if (!s || s.st !== 'wait') { await say('ئەم لینکە بەسەرچووە. لە ئەپەکەوە دووبارە «چوونەژوورەوە بە تێلێگرام» دابگرە.'); return new Response('ok'); }
+    const s = await getJ(env, 'lg:' + st[1]); if (s && s.lang) lang = s.lang;
+    if (!s || s.st !== 'wait') { await say(L({ ku: 'ئەم لینکە بەسەرچووە. لە ئەپەکەوە دووبارە «چوونەژوورەوە بە تێلێگرام» دابگرە.', ar: 'انتهت صلاحية هذا الرابط. اضغط «الدخول عبر تيليجرام» في التطبيق مرة أخرى.', en: 'This link has expired. Tap «Sign in with Telegram» in the app again.' })); return new Response('ok'); }
     await env.KV.put('lgt:' + uid, st[1], { expirationTtl: 900 });
-    await say('بەخێربێیت بۆ BYREX\nبۆ دروستکردنی هەژمارەکەت، دوگمەی خوارەوە دابگرە بۆ ناردنی ژمارەی مۆبایلەکەت.', { reply_markup: { keyboard: [[{ text: 'ناردنی ژمارەکەم', request_contact: true }]], resize_keyboard: true, one_time_keyboard: true } });
+    await say(L({ ku: 'بەخێربێیت بۆ BYREX\nبۆ دروستکردنی هەژمارەکەت، دوگمەی خوارەوە دابگرە بۆ ناردنی ژمارەی مۆبایلەکەت.', ar: 'أهلاً بك في BYREX\nلإنشاء حسابك، اضغط الزر في الأسفل لإرسال رقم هاتفك.', en: 'Welcome to BYREX\nTo create your account, tap the button below to send your phone number.' }), { reply_markup: { keyboard: [[{ text: L({ ku: 'ناردنی ژمارەکەم', ar: 'إرسال رقمي', en: 'Send my number' }), request_contact: true }]], resize_keyboard: true, one_time_keyboard: true } });
     return new Response('ok');
   }
   if (m.contact) {
     const t = await env.KV.get('lgt:' + uid), s = t && await getJ(env, 'lg:' + t), done = { reply_markup: { remove_keyboard: true } };
-    if (!s || s.st !== 'wait') { await say('سەرەتا لە ئەپەکەوە «چوونەژوورەوە بە تێلێگرام» دابگرە.', done); return new Response('ok'); }
-    if (String(m.contact.user_id) !== uid) { await say('تەنها ژمارەی خۆت بنێرە، بە دوگمەی «ناردنی ژمارەکەم».'); return new Response('ok'); }
+    if (s && s.lang) lang = s.lang;
+    if (!s || s.st !== 'wait') { await say(L({ ku: 'سەرەتا لە ئەپەکەوە «چوونەژوورەوە بە تێلێگرام» دابگرە.', ar: 'اضغط أولاً «الدخول عبر تيليجرام» في التطبيق.', en: 'First tap «Sign in with Telegram» in the app.' }), done); return new Response('ok'); }
+    if (String(m.contact.user_id) !== uid) { await say(L({ ku: 'تەنها ژمارەی خۆت بنێرە، بە دوگمەی «ناردنی ژمارەکەم».', ar: 'أرسل رقمك أنت فقط، بزر «إرسال رقمي».', en: 'Send only your own number, with the «Send my number» button.' })); return new Response('ok'); }
     const phone = normPhone(m.contact.phone_number);
     const [pOwner, dOwner, old] = await Promise.all([env.KV.get('up:' + phone), env.KV.get('ud:' + s.dev), getJ(env, 'u:' + uid)]);
     let err = null;
@@ -83,14 +86,14 @@ export async function tgHook(env, req) {
     else if (old && old.banned) err = 'banned';
     if (err) {
       await putJ(env, 'lg:' + t, { ...s, st: err }, 900);
-      await say(err === 'dev_taken' ? 'ئەم مۆبایلە پێشتر هەژمارێکی تری لەسەر دروست کراوە. هەر مۆبایلێک تەنها یەک هەژماری هەیە.' : err === 'phone_taken' ? 'ئەم ژمارەیە پێشتر هەژماری لەسەر دروست کراوە.' : 'ئەم هەژمارە ڕاگیراوە.', done);
+      await say(err === 'dev_taken' ? L({ ku: 'ئەم مۆبایلە پێشتر هەژمارێکی تری لەسەر دروست کراوە. هەر مۆبایلێک تەنها یەک هەژماری هەیە.', ar: 'هذا الهاتف عليه حساب آخر من قبل. لكل هاتف حساب واحد فقط.', en: 'This phone already has another account. Each phone can have only one account.' }) : err === 'phone_taken' ? L({ ku: 'ئەم ژمارەیە پێشتر هەژماری لەسەر دروست کراوە.', ar: 'هذا الرقم مسجّل عليه حساب من قبل.', en: 'This number already has an account.' }) : L({ ku: 'ئەم هەژمارە ڕاگیراوە.', ar: 'هذا الحساب موقوف.', en: 'This account is suspended.' }), done);
       return new Response('ok');
     }
     const name = [m.from.first_name, m.from.last_name].filter(Boolean).join(' ').slice(0, 40) || 'BYREX';
     if (old && old.dev && old.dev !== s.dev) await env.KV.delete('ud:' + old.dev); // moved to a new phone: free the old device
     const u = { id: uid, name, user: m.from.username || '', phone, dev: s.dev, created: old ? old.created : Date.now(), last: Date.now() };
     await Promise.all([putJ(env, 'u:' + uid, u), env.KV.put('up:' + phone, uid), env.KV.put('ud:' + s.dev, uid), putJ(env, 'lg:' + t, { ...s, st: 'ok', uid }, 900), env.KV.delete('lgt:' + uid)]);
-    await say(old ? 'بەخێربێیتەوە. هەژمارەکەت پشتڕاست کرایەوە، بگەڕێوە بۆ ئەپەکە.' : 'هەژمارەکەت دروست کرا. بگەڕێوە بۆ ئەپەکە.', done);
+    await say(old ? L({ ku: 'بەخێربێیتەوە. هەژمارەکەت پشتڕاست کرایەوە، بگەڕێوە بۆ ئەپەکە.', ar: 'أهلاً بعودتك. تم تأكيد حسابك، ارجع إلى التطبيق.', en: 'Welcome back. Your account is confirmed, go back to the app.' }) : L({ ku: 'هەژمارەکەت دروست کرا. بگەڕێوە بۆ ئەپەکە.', ar: 'تم إنشاء حسابك. ارجع إلى التطبيق.', en: 'Your account is created. Go back to the app.' }), done);
     return new Response('ok');
   }
   return new Response('ok');

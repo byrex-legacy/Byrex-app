@@ -16,6 +16,9 @@ from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
 A_PRO = ["levels", "res", "sup", "path", "body", "main", "invalid", "target_note", "src", "img"]
 N_PRO = ["pred", "pred_note"]
+# Arabic and English copies of the Pro texts are Pro too
+A_PRO += [k + l for k in ("body", "main", "invalid", "target_note") for l in ("_ar", "_en")]
+N_PRO += ["pred_note_ar", "pred_note_en"]
 
 
 def key():
