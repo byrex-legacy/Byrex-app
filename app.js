@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261213n';
+const APPV='20261213o';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -429,7 +429,9 @@ input.in,select.in{height:52px;border-radius:18px!important;background:var(--s2)
 
 .rxc{display:flex;align-items:center;gap:12px;margin-top:20px;padding:14px 16px 14px 0!important;min-height:112px;overflow:visible!important;position:relative}
 .rxc img{width:104px;height:132px;object-fit:contain;object-position:bottom;flex:none;margin:-34px 0 -14px 4px;order:2;filter:drop-shadow(0 10px 14px rgba(0,0,0,.45))}
-.rxb{flex:1;min-width:0;padding-inline-start:16px}.rxb small{display:block;font:500 13px K,sans-serif;color:var(--gold)}.rxb p{margin:4px 0 0;font-size:15.5px;line-height:1.8;color:var(--ink)}
+.rxb{flex:1;min-width:0;padding-inline-start:16px}.rxb small{display:block;font:500 13px K,sans-serif;color:var(--gold)}
+.rxb small.rxnm{display:inline-flex;align-items:center;gap:7px;font:400 16px K,sans-serif;color:var(--gold);letter-spacing:.2px}.rxnm i{width:8px;height:8px;border-radius:9px;background:#4ECB8A;box-shadow:0 0 0 3px rgba(78,203,138,.18)}
+.rxb p{margin:4px 0 0;font-size:15.5px;line-height:1.8;color:var(--ink)}
 .hd+.rxc{margin-top:24px}.seg2+.rxc{margin-top:28px}
 
 /* motion */
@@ -982,7 +984,7 @@ function rexoSay(){const now=Date.now(),hr=+iq(now).hour,greet=hr<12?'بەیان
  if(ro&&ro.outcome==='hit')return ['win','شیکارییەکەی ئەم هەفتەمان سەرکەوتوو بوو'];
  if(ro&&ro.outcome==='miss')return ['sorry','شیکارییەکەی ئەم هەفتەمان هەڵە دەرچوو، بەردەوامین'];
  return ['wave',`${greet}، ${light()[1]}`]}
-function rexoCard(k,t,d,cta){return `<${cta?'a href="#rexo"':'div'} class="rxc card an"${d?` style="animation-delay:${d}s"`:''}><img src="img/rx-${k}.webp" alt="ڕێکسۆ"><div class="rxb"><small>ڕێکسۆ</small><p>${t}</p>${cta?`<span class="rxcta">${ic('chat',14,2)}پرسیارت هەیە؟ لێرە بنووسە</span>`:''}</div></${cta?'a':'div'}>`}
+function rexoCard(k,t,d,cta){return `<${cta?'a href="#rexo"':'div'} class="rxc card an"${d?` style="animation-delay:${d}s"`:''}><img src="img/rx-${k}.webp" alt="ڕێکسۆ"><div class="rxb"><small class="rxnm">ڕێکسۆ<i></i></small><p>${t}</p>${cta?`<span class="rxcta">${ic('chat',14,2)}پرسیارت هەیە؟ لێرە بنووسە</span>`:''}</div></${cta?'a':'div'}>`}
 function vHome(){const l=light(),st=trackStats(),ring=st.pct==null?0:st.pct;
  return `<div class="hhd"><span class="hav"><img src="logo.png" alt="BYREX"><i class="${/کراوە/.test(l[1])?'on':''}"></i></span><div class="hnm" style="flex:1"><b class="ltr">BYREX</b><small id="light">${l[1]}</small></div>
  ${ADMIN?`<a class="ib" href="#admin" aria-label="بەڕێوەبردن">${ic('gear',19,1.7)}</a>`:''}<a class="ib bell" href="#inbox" aria-label="ئاگادارییەکان">${ic('bell',20,1.7)}<i id="bdot" hidden></i></a><button type="button" class="ib" data-menu aria-label="مێنیو">${ic('menu',20,1.7)}</button></div>${renewBar()}
