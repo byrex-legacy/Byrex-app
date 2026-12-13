@@ -45,7 +45,7 @@ def parse(page, ch):
 def wanted(p, cfg):
     t = p["text"]
     if cfg.get("all"):
-        return bool(t or p["tg_imgs"] or p["tv"])
+        return bool(t or p.get("tg_imgs", []) or p.get("tv", []))
     gold_only = cfg.get("gold_only")
     if GOLD.search(t):
         return True
@@ -55,7 +55,7 @@ def wanted(p, cfg):
         return False  # clearly about another market only
     # everything else from a gold channel: charts without captions, news comments, trading plans.
     # the analysis task decides what is useful and skips adverts.
-    return bool(t or p["tg_imgs"] or p["tv"])
+    return bool(t or p.get("tg_imgs", []) or p.get("tv", []))
 
 
 def tv_png(link):
@@ -84,7 +84,7 @@ for ch, cfg in CHANNELS.items():
             if p["at"] >= cut and wanted(p, cfg):
                 fresh[(ch, p["id"])] = p
             elif p["at"] >= cut:
-                print(f"  skip {ch}/{p['id']} {p['at']}: {p['text'][:70]!r} imgs={len(p['tg_imgs'])} tv={len(p['tv'])}")
+                print(f"  skip {ch}/{p['id']} {p['at']}: {p['text'][:70]!r} imgs={len(p.get('tg_imgs', []))} tv={len(p.get('tv', []))}")
         if not prev or not posts or min(p["at"] for p in posts) < cut:
             break
         url = "https://t.me" + prev if prev.startswith("/") else prev
@@ -96,12 +96,12 @@ for key, p in {**{k: v for k, v in old.items() if v["at"] >= cut}, **fresh}.item
     files = o.get("files", [])
     if not files:  # download the images once
         n = 0
-        for u in p["tg_imgs"]:
+        for u in p.get("tg_imgs", []):
             try:
                 name = f"img/{p['ch']}_{p['id']}_{n}.jpg"; open(os.path.join(OUT, name), "wb").write(get(u, True)); files.append(name); n += 1
             except Exception as e:
                 errors.append(f"img {p['ch']}/{p['id']}: {e}")
-        for link in p["tv"]:
+        for link in p.get("tv", []):
             try:
                 name = f"img/{p['ch']}_{p['id']}_{n}.png"; open(os.path.join(OUT, name), "wb").write(get(tv_png(link), True)); files.append(name); n += 1
             except Exception as e:
