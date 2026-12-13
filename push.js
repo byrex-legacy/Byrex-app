@@ -103,7 +103,7 @@ export async function pushTick(env, now = Date.now()) {
       if (!['NFP', 'CPI', 'FOMC'].includes(n.kind) || !(n.pred || n.has_pred) || !['hit', 'miss'].includes(n.result)) continue;
       if (now - Date.parse(n.at) > 36 * 3600e3) continue;
       // CPI and Core CPI come out together: one message for both
-      await addMessage(env, { id: 'review-' + n.kind + '-' + n.at, kind: 'review', title: `${n.name}: ${n.result === 'hit' ? 'پێشبینییەکەمان ڕاست دەرچوو' : 'ئەمجارە پێشبینییەکەمان هەڵە دەرچوو'}`,
+      await addMessage(env, { id: 'review-' + n.kind + '-' + n.at, kind: 'review', title: `${n.name}: ${n.result === 'hit' ? 'پێشبینییەکەمان سەرکەوتوو بوو' : 'ئەمجارە پێشبینییەکەمان هەڵە دەرچوو'}`,
         body: `${n.act ? (n.kind === 'FOMC' ? `سوود بوو بە ${n.act}. ` : `ژمارەکە ${n.act} هات. `) : ''}وردەکارییەکەی لە بەشی ئەنجامدایە`, url: '#results' });
     }
     // 4) weekly summary, Friday 20:00 Iraq time: how our predictions and analyses did this week (hits and misses, honestly)
