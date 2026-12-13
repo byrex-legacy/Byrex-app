@@ -1,6 +1,6 @@
 # Publishes real market data for the BYREX app to the "data" branch (run by GitHub Actions).
 # quotes.json: price, daily change and an intraday sparkline for each symbol.
-# candles/XAUUSD.json, candles/XAGUSD.json: daily candles; *_H.json: hourly candles (both shifted to spot).
+# candles/XAUUSD.json, candles/XAGUSD.json: daily candles; *_H.json: hourly candles (real spot prices from Dukascopy).
 # candles/<market>.json and _H.json for the other markets in the app's analyses (NAS100, BTCUSD, EURUSD...).
 # Physical market prices from public Telegram channels: dollar (PMCgroup), gold (nrxuhwall), PAMP silver (YarGold_Co).
 import json, os, sys, urllib.request, datetime as dt
@@ -68,19 +68,43 @@ def candles(ysym, rng, iv, b, fmt, dg=2):
         c.append({"t": dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime(fmt), "o": round(o - b, dg), "h": round(max(o, h, l, cl) - b, dg), "l": round(min(o, h, l, cl) - b, dg), "c": round(cl - b, dg)})  # Yahoo sometimes sends a high below the open
     return c
 
-# daily and hourly candles, shifted by today's futures-spot gap so they line up with spot prices
-for sym, ysym in (("XAUUSD", "GC=F"), ("XAGUSD", "SI=F")):
+# gold and silver candles: real spot prices from Dukascopy (free, no key). The newest hours that Dukascopy
+# has not published yet come from Yahoo futures, shifted by today's futures-spot gap. If Dukascopy fails,
+# everything falls back to the shifted futures candles.
+try:
+    import dukascopy_python as duka
+    from dukascopy_python.instruments import I_XAU_USD, I_XAG_USD
+    DUKA = {"XAUUSD": I_XAU_USD, "XAGUSD": I_XAG_USD}
+except Exception as e:
+    duka = None; status["errors"]["dukascopy import"] = str(e)[:200]
+
+def spot_candles(sym, unit, days, fmt, dg):
+    end = now.replace(tzinfo=None); start = end - dt.timedelta(days=days)
+    out = []
+    for x in duka.fetch_candles(DUKA[sym], 1, unit, duka.OfferSide.BID, start, end):
+        o, h, l, c = float(x.open), float(x.high), float(x.low), float(x.close)
+        out.append({"t": x.timestamp.strftime(fmt), "o": round(o, dg), "h": round(max(o, h, l, c), dg), "l": round(min(o, h, l, c), dg), "c": round(c, dg)})
+    return out
+
+for sym, ysym, dg in (("XAUUSD", "GC=F", 2), ("XAGUSD", "SI=F", 3)):
     b = basis.get(sym, 0.0)
-    try:
-        c = candles(ysym, "1y", "1d", b, "%Y-%m-%d")
-        json.dump({"sym": sym, "src": ysym, "shift": round(-b, 2), "updated": stamp, "d": c[-400:]}, open(os.path.join(out_dir, "candles", sym + ".json"), "w"), separators=(",", ":"))
-    except Exception as e:
-        status["errors"]["candles " + sym] = str(e)[:200]
-    try:
-        c = candles(ysym, "60d", "60m", b, "%Y-%m-%dT%H:%MZ")
-        json.dump({"sym": sym, "src": ysym, "shift": round(-b, 2), "updated": stamp, "d": c[-700:]}, open(os.path.join(out_dir, "candles", sym + "_H.json"), "w"), separators=(",", ":"))
-    except Exception as e:
-        status["errors"]["hourly " + sym] = str(e)[:200]
+    for rng, iv, fmt, suf, keep, unit, days in (("1y", "1d", "%Y-%m-%d", "", 400, "DAY", 400), ("60d", "60m", "%Y-%m-%dT%H:%MZ", "_H", 700, "HOUR", 60)):
+        try:
+            yc = candles(ysym, rng, iv, b, fmt, dg)
+        except Exception as e:
+            yc = []; status["errors"][f"candles {sym}{suf}"] = str(e)[:200]
+        c, src = yc, ysym
+        if duka:
+            try:
+                sc = spot_candles(sym, getattr(duka.TimeUnit, unit), days, fmt, dg)
+                if len(sc) > 20:
+                    c = sc + [y for y in yc if y["t"] > sc[-1]["t"]]; src = "dukascopy"
+            except Exception as e:
+                status["errors"][f"dukascopy {sym}{suf}"] = str(e)[:200]
+        if c:
+            meta = {"sym": sym, "src": src, "updated": stamp, "d": c[-keep:]}
+            if src != "dukascopy": meta["shift"] = round(-b, 2)
+            json.dump(meta, open(os.path.join(out_dir, "candles", sym + suf + ".json"), "w"), separators=(",", ":"))
 # other markets the analysis channels talk about (charts in the app's "other markets" analyses)
 MARKETS = [("NAS100", "^NDX", 2), ("US30", "^DJI", 2), ("SPX500", "^GSPC", 2), ("BTCUSD", "BTC-USD", 2), ("ETHUSD", "ETH-USD", 2),
            ("DXY", "DX-Y.NYB", 3), ("USOIL", "CL=F", 2), ("EURUSD", "EURUSD=X", 5), ("GBPUSD", "GBPUSD=X", 5), ("USDJPY", "JPY=X", 3),

@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261213p';
+const APPV='20261213q';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -278,6 +278,8 @@ html[dir=ltr] .stm-g{transform:none}html[dir=rtl] .stm-g{transform:scaleX(1)}
 .lgs{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.5);display:flex;align-items:flex-start;justify-content:center;padding:84px 20px 0;animation:in .2s both}
 .lgs>div{width:100%;max-width:380px;padding:14px;border-radius:24px;background:#16161B;border:1px solid var(--ln2);box-shadow:0 24px 50px -20px #000}
 .lgs b{display:block;font:400 16px K,sans-serif;margin:2px 4px 12px;text-align:start}
+.dc-sh{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:46px;margin-top:12px;border:0;border-radius:15px;background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 70%,#fff));color:#06120B;font:400 15px K,sans-serif;box-shadow:0 10px 24px -12px var(--c)}
+.dc-sh:disabled{opacity:.7}
 /* ===== BYREX 2 (v6k) ===== */
 :root{--bg:#060608;--s1:#101014;--s2:#16161B;--ln:rgba(255,255,255,.07);--ln2:rgba(255,255,255,.12);--ink:#F3F3F5;--mut:#7E7E8A;--ind:#6462F1;--ind2:#8A88FF;--gold:#D9B45A;--up:#4ECB8A;--dn:#F0626E;--acc:#6462F1;--acc2:#8A88FF;--dim:#62626E}
 html,body{background:#000}
@@ -822,7 +824,7 @@ function tour(){let i=0;const o=document.createElement('div');o.className='agr t
 function openMenu(){const o=document.createElement('div');o.className='agr';const it=(h,i,t,s,c)=>`<a class="mnu-i${c?' '+c:''}" href="${h}"><span>${ic(i,19,2)}</span><div><b>${t}</b><small>${s}</small></div></a>`;
  o.innerHTML=`<div class="agr-s mnu"><i class="mnu-g"></i>${(ACC()||{}).owner?it('/admin','gear','بەڕێوەبردن','کۆدەکان، کڕیاران، ئاگادارییەکان','g'):''}${PRO()?'':it('#pro','star','BYREX پڕۆ','ئاستەکان، ئامانج و پێشبینی بازاڕ','g')}${it('#rexo','chat','قسە لەگەڵ ڕێکسۆ','پرسیار بکە، یان نامە بۆ تیمی بایڕێکس بنێرە')}${it('#settings','sliders','ڕێکخستن','ئاگادارییەکان، پڕۆکەم، هاوڕێکەت بهێنە')}${it('#inbox','bell','ئاگادارییەکان','دوایین ئاگادارییەکان')}${it('https://t.me/byrexsupport','tg','پشتگیری','لە تێلێگرام پرسیار بکە')}${it('#tour','info','ڕێنمایی ئەپەکە','ڕێکسۆ ئەپەکەت پیشان دەدات')}${it('#profile','globe','زمان','کوردی · العربية · English')}${it('#about','info','دەربارەی ئێمە','BYREX کێیە')}</div>`;
  document.body.appendChild(o);o.onclick=e=>{if(e.target===o||e.target.closest('a'))o.remove()};o.querySelectorAll('a[href^="https"]').forEach(a=>{a.target='_blank';a.rel='noopener'})}
-document.addEventListener('click',e=>{if(e.target.closest('[data-menu]'))openMenu();if(e.target.closest('[data-lgm]')){const o=document.createElement('div');o.className='lgs';o.innerHTML=`<div><b>زمان</b>${langPick()}</div>`;o.onclick=ev=>{if(ev.target===o)o.remove()};document.body.appendChild(o)}if(e.target.closest('[data-login]'))accLogin();if(e.target.closest('[data-trial]'))trialStart();const lg=e.target.closest('[data-lang]');if(lg&&lg.dataset.lang!==LANG)setLang(lg.dataset.lang)});
+document.addEventListener('click',e=>{if(e.target.closest('[data-menu]'))openMenu();{const rs=e.target.closest('[data-rshare]');if(rs){const a=allAna().find(x=>x.id===rs.dataset.rshare);if(a)resultStory(a)}}if(e.target.closest('[data-lgm]')){const o=document.createElement('div');o.className='lgs';o.innerHTML=`<div><b>زمان</b>${langPick()}</div>`;o.onclick=ev=>{if(ev.target===o)o.remove()};document.body.appendChild(o)}if(e.target.closest('[data-login]'))accLogin();if(e.target.closest('[data-trial]'))trialStart();const lg=e.target.closest('[data-lang]');if(lg&&lg.dataset.lang!==LANG)setLang(lg.dataset.lang)});
 function topBar(title){return `<div class="hd">${title?`<h1>${title}</h1>`:`<span class="hav"><img src="logo.png" alt="BYREX"></span><div class="hnm" style="flex:1"><b>BYREX</b><small id="greet"></small></div>`}${title?'':`<button type="button" class="ib lgb" data-lgm aria-label="زمان" data-nt>${({ku:'KU',ar:'ع',en:'EN'})[LANG]}</button>`}${ADMIN?`<a class="ib" href="#admin" aria-label="بەڕێوەبردن">${ic('gear',19,1.8)}</a>`:''}<a class="ib bell" href="#inbox" aria-label="ئاگادارییەکان">${ic('bell',20,1.7)}<i id="bdot" hidden></i></a><button type="button" class="ib" data-menu aria-label="مێنیو">${ic('menu',20,1.7)}</button></div>`}
 function sec(t,h,l){return `<div class="sec"><b>${t}</b>${h?`<a class="sl" href="${h}">${l||''}${ic('arl',14,2.2)}</a>`:''}</div>`}
 function lightCard(){const l=light();return `<div class="panel light" id="light"><span class="lamp ${l[0]}"></span><div><b>${l[1]}</b><small>${l[2]}</small></div></div>`}
@@ -927,6 +929,40 @@ async function shareStory(a){const btn=document.querySelector(`[data-share="${a.
   if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]})}catch(e){}}
   else{const u=URL.createObjectURL(blob),l=document.createElement('a');l.href=u;l.download='BYREX-story.png';document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4e3)}
  }catch(e){console.error('story',e);alert0('ببورە، ستۆرییەکە دروست نەبوو. دووبارە هەوڵ بدەرەوە')}
+ if(btn){btn.disabled=false;btn.innerHTML=btn.dataset.t}}
+// result story (1080x1920) for Instagram / TikTok: drawn on a canvas, then shared or downloaded
+async function resultStory(a){const btn=document.querySelector(`[data-rshare="${a.id}"]`);if(btn){btn.disabled=true;btn.dataset.t=btn.innerHTML;btn.textContent=trS('دروست دەکرێ...')}
+ try{await document.fonts.ready;const T=t=>trS(t),W=1080,H=1920,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d'),RTL=LANG!=='en';
+  const hit=a.outcome==='hit',C=hit?'#4ECB8A':'#2E9FD1',L=a.levels||[],F=v=>Number(v).toLocaleString('en-US',{maximumFractionDigits:DG(a.sym)});
+  const buy=L.find(v=>!v.inv&&/کڕین|فرۆشتن/.test(v.lk||v.l||'')),pm=a.pips!=null?+a.pips:(m=>m?+m[1].replace(/,/g,''):null)(/([\d,]+)\s*پیپ/.exec(a._on||''));
+  const od=(m=>m?`${+m[1]}/${+m[2]}`:'')(/^\s*(\d{1,2})\/(\d{1,2})\s*:/.exec(a._on||'')),cd=(o=>`${+o.day}/${+o.month}`)(iq(a.created_at));
+  const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0E1512');g.addColorStop(.5,'#08090B');g.addColorStop(1,'#050607');x.fillStyle=g;x.fillRect(0,0,W,H);
+  const glow=(cx,cy,r,col)=>{const q=x.createRadialGradient(cx,cy,0,cx,cy,r);q.addColorStop(0,col);q.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=q;x.fillRect(0,0,W,H)};
+  glow(W/2,560,720,hit?'rgba(78,203,138,.30)':'rgba(46,159,209,.30)');glow(W*.9,120,520,'rgba(245,198,106,.16)');
+  x.strokeStyle='rgba(255,255,255,.035)';x.lineWidth=2;for(let k=0;k<14;k++){x.beginPath();x.arc(W/2,560,140+k*58,0,Math.PI*2);x.stroke()}
+  const img=s=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=s});
+  x.textAlign='center';const logo=await img('logo.png');x.drawImage(logo,W/2-52,150,104,115);
+  x.fillStyle='#F5D58A';x.font='800 46px K,sans-serif';x.fillText('B Y R E X',W/2,325);
+  x.save();x.shadowColor=C;x.shadowBlur=80;x.fillStyle=C;x.beginPath();x.arc(W/2,500,112,0,Math.PI*2);x.fill();x.restore();
+  x.strokeStyle='#07130D';x.lineWidth=26;x.lineCap='round';x.lineJoin='round';x.beginPath();x.moveTo(W/2-50,502);x.lineTo(W/2-12,540);x.lineTo(W/2+56,462);x.stroke();
+  x.direction=RTL?'rtl':'ltr';x.fillStyle=C;x.font='400 104px K,sans-serif';x.fillText(T(hit?'گەیشتە ئامانج':'بەشێکی گەیشت'),W/2,725);
+  x.fillStyle='#fff';x.font='400 54px K,sans-serif';x.fillText(T(`شیکاری ${NAME[a.sym]||a.sym}`)+(a.tf?` · ${a.tf}`:''),W/2,805);
+  if(pm&&hit){x.fillStyle='rgba(78,203,138,.12)';x.beginPath();x.roundRect(W/2-300,860,600,210,48);x.fill();x.strokeStyle='rgba(78,203,138,.45)';x.lineWidth=3;x.stroke();
+   x.direction='ltr';x.fillStyle=C;x.font='400 150px K,sans-serif';x.fillText(`+${pm}`,W/2,1005);x.direction=RTL?'rtl':'ltr';x.fillStyle='#B8C4BD';x.font='400 40px K,sans-serif';x.fillText(T('پیپ'),W/2,1052)}
+  const y0=pm&&hit?1110:900;
+  const box=(cx,lab,val,col)=>{x.fillStyle='rgba(255,255,255,.05)';x.beginPath();x.roundRect(cx-215,y0,430,170,36);x.fill();x.strokeStyle='rgba(255,255,255,.1)';x.lineWidth=2;x.stroke();
+   x.direction=RTL?'rtl':'ltr';x.fillStyle='#9AA39E';x.font='400 34px K,sans-serif';x.fillText(T(lab),cx,y0+62);x.direction='ltr';x.fillStyle=col;x.font='400 56px K,sans-serif';x.fillText(val,cx,y0+132)};
+  const lx=RTL?W/2+235:W/2-235,rx=RTL?W/2-235:W/2+235;
+  box(lx,'دانرا',cd,'#fff');box(rx,hit?'گەیشتە ئامانج':'بەشێکی گەیشت',od||cd,C);
+  if(buy){x.fillStyle='rgba(245,198,106,.08)';x.beginPath();x.roundRect(W/2-450,y0+200,900,120,32);x.fill();x.direction=RTL?'rtl':'ltr';x.fillStyle='#C9B98F';x.font='400 34px K,sans-serif';x.textAlign=RTL?'right':'left';x.fillText(T(a.bias==='down'?'ناوچەی فرۆشتن':'ناوچەی کڕین'),RTL?W/2+410:W/2-410,y0+272);x.direction='ltr';x.textAlign=RTL?'left':'right';x.fillStyle='#F5C66A';x.font='400 52px K,sans-serif';x.fillText(F(buy.p),RTL?W/2-410:W/2+410,y0+276);x.textAlign='center'}
+  try{const rx_=await img('img/rx-win.webp'),h=400,w=rx_.width*h/rx_.height;x.drawImage(rx_,RTL?60:W-60-w,H-h-70,w,h)}catch(e){}
+  x.direction=RTL?'rtl':'ltr';x.textAlign=RTL?'right':'left';x.fillStyle='#fff';x.font='400 46px K,sans-serif';const tx=RTL?W-80:80;
+  x.fillText(T('ڕاست و هەڵە، هەمووی بە ئاشکرا'),tx,H-300);x.fillStyle='#A9B0AC';x.font='400 34px K,sans-serif';x.fillText(T('شیکاری و پێشبینی زێڕ لە ئەپی بایڕێکس'),tx,H-240);
+  x.direction='ltr';x.fillStyle='#F5C66A';x.font='600 34px M,sans-serif';x.fillText(location.host||'byrex',RTL?W-80:80,H-180);
+  const blob=await new Promise(ok=>c.toBlob(ok,'image/png'));const f=new File([blob],'BYREX-result.png',{type:'image/png'});
+  if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]})}catch(e){}}
+  else{const u=URL.createObjectURL(blob),l=document.createElement('a');l.href=u;l.download='BYREX-result.png';document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4e3)}
+ }catch(e){console.error('rstory',e);alert0(trS('ببورە، ستۆرییەکە دروست نەبوو. دووبارە هەوڵ بدەرەوە'))}
  if(btn){btn.disabled=false;btn.innerHTML=btn.dataset.t}}
 function alert0(m){const t=document.createElement('div');t.className='toast';t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),3e3)}
 function anaCard(a,lock,full){const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome],rich=a.img||(a.levels&&a.levels.length)||KSYM[a.sym];
@@ -1074,7 +1110,7 @@ function doneCard(a,inner){const o=a.outcome,b=BIAS[a.bias]||BIAS.range,L=a.leve
  <div class="dc-r"><span class="dc-a">${esc(fDate(a.created_at))}<small>دانرا</small></span><i class="dc-l"><em></em></i><span class="dc-a">${od?`${esc(od)}`:esc(fDate(a.outcome_at||a.updated_at||a.created_at))}<small>${st[0]}</small></span></div>
  ${tiles.length?`<div class="axtiles">${tiles.map(x=>`<div><small>${x[0]}</small><b class="ltr">${x[1]}</b></div>`).join('')}</div>`:''}
  ${a.outcome_note?`<p class="dc-n">${esc(a.outcome_note.replace(/^\s*\d{1,2}\/\d{1,2}\s*:\s*/,''))}</p>`:''}
- ${inner?'':`<details class="dc-d"><summary>شیکارییەکە ببینە ${ic('back',14,2.4)}</summary>${anaCard(a,!!a.locked)}</details>`}</div>`}
+ ${inner?'':`${o==='hit'||o==='partial'?`<button type="button" class="dc-sh" data-rshare="${esc(a.id)}">${ic('share',17,2.2)}ستۆری بۆ ئینستاگرام و تیکتۆک</button>`:''}<details class="dc-d"><summary>شیکارییەکە ببینە ${ic('back',14,2.4)}</summary>${anaCard(a,!!a.locked)}</details>`}</div>`}
 let CALC='gold';
 function calcHTML(){return `<div class="sec" id="calc"><b>حاسیبە</b></div><div class="seg2" role="group" aria-label="حاسیبە"><button data-calc="gold" aria-pressed="${CALC==='gold'}">نرخی زێڕ</button><button data-calc="lot" aria-pressed="${CALC==='lot'}">قەبارەی Lot</button></div>
  <div class="panel calc">${CALC==='gold'?`<div class="crow"><label>کێش<input class="in ltr" id="cW" inputmode="decimal" value="1"></label><label>یەکە<select class="in" id="cU"><option value="5">مسقاڵ</option><option value="1">گرام</option></select></label><label>عەیار<select class="in" id="cK"><option>21</option><option>24</option><option>22</option><option>18</option></select></label></div><div class="cout" id="cO"></div><small class="cnote">یەک مسقاڵ 5 گرامە. نرخی دووکان جیاوازە و کرێی دروستکردنی تێدا نییە.</small>`

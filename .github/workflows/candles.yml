@@ -18,7 +18,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Fetch candles
-        run: python3 tools/candles.py /tmp/out
+        run: |
+          pip install -q dukascopy-python || true
+          python3 tools/candles.py /tmp/out
       - name: Publish to data branch
         run: |
           cd /tmp/out
