@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261213r';
+const APPV='20261213s';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -643,7 +643,7 @@ if(DICT){new MutationObserver(ms=>{for(const m of ms){if(m.type==='characterData
 function setLang(l){try{localStorage.setItem('byx_lang',l)}catch(e){}location.reload()}
 function langPick(){return `<div class="lgp">${[['ku','کوردی'],['ar','العربية'],['en','English']].map(x=>`<button type="button" data-lang="${x[0]}" aria-pressed="${LANG===x[0]}" data-nt>${x[1]}</button>`).join('')}</div>`}
 // content written by the scheduled tasks in three languages: use the reader's language when it exists
-function locData(j){for(const a of [...(j.analyses||[]),...(j.markets||[])])a._on=a.outcome_note;(j.notes||[]).forEach(n=>{n._tk=n.title});if(LANG==='ku')return j;const S='_'+LANG,F=(o,ks)=>{if(o)for(const k of ks)if(o[k+S])o[k]=o[k+S]};
+function locData(j){for(const a of [...(j.analyses||[]),...(j.markets||[])]){a._on=a.outcome_note;(a.levels||[]).forEach(v=>{for(const k of ['l','l_ar','l_en'])if(v[k])v[k]=v[k].replace(/ئاستی گرنگی (سەرەوە|خوارەوە)/,'ئاستی گرنگ').replace(/مستوى مهم في (الأسفل|الأعلى)/,'مستوى مهم').replace(/Key level (below|above)/,'Key level')})}(j.notes||[]).forEach(n=>{n._tk=n.title});if(LANG==='ku')return j;const S='_'+LANG,F=(o,ks)=>{if(o)for(const k of ks)if(o[k+S])o[k]=o[k+S]};
  for(const a of [...(j.analyses||[]),...(j.markets||[])]){a._on=a.outcome_note;(a.levels||[]).forEach(v=>{v.lk=v.l});F(a,['body','main','invalid','target_note','outcome_note','title']);(a.levels||[]).forEach(v=>F(v,['l']))}
  (j.notes||[]).forEach(n=>F(n,['title','text']));(j.news||[]).forEach(n=>F(n,['name','pred_note','note']));return j}
 function useData(j){j=locData(j);try{j=JSON.parse(JSON.stringify(j).replace(/ڕاست دەرچوون/g,'سەرکەوتوو بوون').replace(/ڕاست دەرچوو/g,'سەرکەوتوو بوو'))}catch(e){}const an=(j.analyses||[]).slice().sort((x,y)=>Date.parse(y.created_at)-Date.parse(x.created_at));D.cpro=j.pro;
@@ -909,7 +909,7 @@ function tvChart(a,KF,opt){opt=opt||{};const L=a.levels||[],pp=(a.path||[]).map(
   const lab=String(x.l||'').replace(/\s*\(.*?\)\s*/g,' ').trim();if(lab)labs.push({y,c,t:lab});
   tags.push({y,c,t:fw(x.p)})});
  // candles
- if(K){const bw=Math.max(2,stp*.66);K.forEach((k,i)=>{const x=X(i),up=k.c>=k.o,c=up?'#0E5A3A':'#D9AE4C',y1=Y(Math.max(k.o,k.c)),y2=Y(Math.min(k.o,k.c));
+ if(K){const bw=Math.max(2,stp*.66);K.forEach((k,i)=>{const x=X(i),up=k.c>=k.o,c=up?'#12A06A':'#E0454F',y1=Y(Math.max(k.o,k.c)),y2=Y(Math.min(k.o,k.c));
   g+=`<line x1="${x}" x2="${x}" y1="${Y(k.h)}" y2="${Y(k.l)}" stroke="${c}" stroke-width="1"/><rect x="${x-bw/2}" y="${y1}" width="${bw}" height="${Math.max(1,y2-y1)}" fill="${c}"/>`})}
  // when the analysis was posted
  if(ci>=0){const x=X(ci);g+=`<line x1="${x}" x2="${x}" y1="${T}" y2="${B}" stroke="#787B86" stroke-dasharray="2 3" stroke-opacity=".7"/>`}
