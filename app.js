@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261213c';
+const APPV='20261213d';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -930,7 +930,7 @@ function vPro(){const BL=CFG.BROKER_LINK||'',MD=CFG.MIN_DEPOSIT||'',MP=CFG.MONTH
   <input class="in" id="accNo" inputmode="numeric" placeholder="ژمارەی هەژمار" aria-label="ژمارەی هەژمار">
   <button type="button" class="btn gh" id="accSend">${ic('tg',18,1.8)}ناردن بۆ پشکنین</button></div></div>`:''}
  <div id="wB"${BL?' hidden':''}><div class="panel form" style="margin-top:${BL?10:16}px">
-  ${MP?`<div style="text-align:center">${SALE?`<span class="sale">داشکاندن تا کۆتایی ساڵ</span>`:''}<small class="mut" style="display:block">مانگانە</small><div class="prp">${SALE?`<s>${esc(MP)}</s>`:''}<b>${esc(SALE?SP:MP)}</b></div><small class="mut" style="font-size:12px">پارەی بەشداربوون ناگەڕێتەوە</small></div>`:''}
+  ${MP?`<div style="text-align:center"><small class="mut" style="display:block">مانگانە</small><div class="prp">${SALE?`<s>${esc(MP)}</s>`:''}<b>${esc(SALE?SP:MP)}</b></div><small class="mut" style="font-size:12px">پارەی بەشداربوون ناگەڕێتەوە</small></div>`:''}
   <div class="stp2"><span class="n">1</span><div><b>ڕێگای پارەدان هەڵبژێرە</b><small>ژمارەی پارەدانت بە تایبەتی لە تێلێگرام بۆ دێت</small></div></div>
   <div class="fg3" style="grid-template-columns:1fr 1fr">${['FIB','Qi Card'].map(m=>`<button type="button" class="btn gh ltr" data-pay="${m}" style="font-size:13px">${m}</button>`).join('')}</div>
   <div class="stp2"><span class="n">2</span><div><b>وێنەی پارەدانەکە لە تێلێگرام بنێرە</b><small>دوای پشکنین کۆدی پڕۆت هەر لەوێ بۆ دێت</small></div></div></div></div>
