@@ -97,7 +97,16 @@ export async function tgHook(env, req) {
 }
 
 // admin: connect the webhook once (needs the worker URL of the request)
-export async function tgSetup(env, origin) {
+export async function tgSetup(env, origin, token) {
+  token = String(token || '').trim().replace(/\s+/g, '');
+  if (token) {
+    // a token pasted on the admin page: check it with Telegram, then keep it in KV
+    if (!/^\d{6,12}:[A-Za-z0-9_-]{30,40}$/.test(token)) return J({ ok: false, err: 'bad_token' });
+    const me = await fetch(`https://api.telegram.org/bot${token}/getMe`).then(r => r.json()).catch(() => ({}));
+    if (!me.ok) return J({ ok: false, err: 'bad_token', desc: me.description || '' });
+    await env.KV.put('sys:tgtoken', token);
+    env = { ...env, TG_BOT_TOKEN: token };
+  }
   if (!env.TG_BOT_TOKEN) return J({ ok: false, err: 'no_token' });
   const r = await tg(env, 'setWebhook', { url: origin + '/api/tg', secret_token: await hookSecret(env), allowed_updates: ['message'], drop_pending_updates: true });
   await env.KV.delete('sys:botname');
@@ -110,4 +119,12 @@ export async function acctOf(env, sess, dev, readToken) {
   if (!t || t.k !== 'acct' || t.dev !== dev) return null;
   const u = await getJ(env, 'u:' + t.u);
   return u && u.dev === dev && !u.banned ? u : null;
+}
+
+// the bot token comes from the TG_BOT_TOKEN secret, or from the admin page (kept in KV)
+let TOKC = { v: null, at: 0 };
+export async function withTok(env) {
+  if (env.TG_BOT_TOKEN || !env.KV) return env;
+  if (Date.now() - TOKC.at > 60e3) TOKC = { v: await env.KV.get('sys:tgtoken'), at: Date.now() };
+  return TOKC.v ? { ...env, TG_BOT_TOKEN: TOKC.v } : env;
 }

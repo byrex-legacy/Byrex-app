@@ -12,7 +12,7 @@ import { PASS_HASH, BUILD_PRO_KEY } from './pass.gen.js';
 import { tick, adminSignals, tdKey } from './signals.js';
 import { liveQuotes } from './quotes.js';
 import { pushTick, pushApi, pushStats } from './push.js';
-import { acctApi, tgHook, tgSetup, acctOf } from './acct.js';
+import { acctApi, tgHook, tgSetup, acctOf, withTok } from './acct.js';
 
 const MAX_DEVICES = 2;
 const enc = new TextEncoder();
@@ -278,7 +278,7 @@ async function admin(env, req, path) {
 
   if (path === 'login') return json({ ok: true, month: curMonth() });
 
-  if (path === 'tgsetup') return await tgSetup(env, new URL(req.url).origin);
+  if (path === 'tgsetup') return await tgSetup(env, new URL(req.url).origin, body.token);
 
   if (path === 'signals') return json({ ok: true, ...(await adminSignals(env)), push: await pushStats(env), proKey: !!BUILD_PRO_KEY });
 
@@ -364,6 +364,7 @@ export default {
     if (p.startsWith('/api/')) {
       if (!env.KV) return json({ ok: false, err: 'not_configured' }, 500);
       try {
+        env = await withTok(env);
         if (p === '/api/activate' && req.method === 'POST') return await activate(env, req);
         if (p === '/api/check' && req.method === 'POST') return await check(env, req);
         if (p === '/api/agree' && req.method === 'POST') return await agreeApi(env, req);
