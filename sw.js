@@ -2,7 +2,7 @@
 // App files and data: try the network first (max 3 s), fall back to the last saved copy.
 const CACHE = 'byrex-v4';
 const SHELL = ['./', 'index.html', 'app.js', 'config.js', 'manifest.json', 'logo.png', 'icon-192.png',
-  'kamaran.woff2', 'mahan.woff2', 'img/bull.webp', 'img/goldbar.webp', 'img/dollar.webp', 'img/candles.webp', 'data.json', 'world.json'];
+  'kamaran.woff2', 'mahan.woff2', 'img/rx-stand.webp', 'img/rx-wave.webp', 'img/goldbar.webp', 'img/dollar.webp', 'img/candles.webp', 'data.json', 'world.json'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));

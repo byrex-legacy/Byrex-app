@@ -399,6 +399,11 @@ input.in,select.in{height:52px;border-radius:18px!important;background:var(--s2)
 .trc-i{width:44px;height:44px;border-radius:50%;flex:none;display:grid;place-items:center;background:rgba(217,180,90,.14);color:var(--gold)}
 .trc div{flex:1;min-width:0}.trc b{display:block;font:600 16px K,sans-serif}.trc small{display:block;font-size:13px;color:#A9A8D0;line-height:1.6}
 .trc-b{flex:none;height:36px;padding:0 14px;border-radius:999px;display:grid;place-items:center;background:var(--ind);color:#fff;font:500 14px K,sans-serif;box-shadow:0 8px 22px -8px rgba(100,98,241,.9)}
+
+.rxc{display:flex;align-items:center;gap:12px;margin-top:20px;padding:14px 16px 14px 0!important;min-height:112px;overflow:visible!important;position:relative}
+.rxc img{width:104px;height:132px;object-fit:contain;object-position:bottom;flex:none;margin:-34px 0 -14px 4px;order:2;filter:drop-shadow(0 10px 14px rgba(0,0,0,.45))}
+.rxb{flex:1;min-width:0;padding-inline-start:16px}.rxb small{display:block;font:500 13px K,sans-serif;color:var(--gold)}.rxb p{margin:4px 0 0;font-size:15.5px;line-height:1.8;color:var(--ink)}
+.hd+.rxc{margin-top:24px}.seg2+.rxc{margin-top:28px}
 `;
 document.head.insertAdjacentHTML('beforeend','<style>'+CSS+'</style>');
 
@@ -799,10 +804,19 @@ function homeQ(){const g=qx('XAUUSD'),z=QD&&QD.iqd,N=v=>Number(v).toLocaleString
  const t=$('hgt');if(t&&g&&g.chg!=null){t.textContent=(g.chg>=0?'+':'')+Number(g.chg).toFixed(2)+'%';$('hgtd').textContent=g.prev?((g.p-g.prev>=0?'+':'')+(g.p-g.prev).toFixed(2)+' USD'):''}
  if(z&&z.p&&$('pdl'))$('pdl').textContent=N(z.p);
  if(g&&$('pgl'))$('pgl').textContent=Number(g.p).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function rexoSay(){const now=Date.now(),hr=+iq(now).hour,greet=hr<12?'بەیانیت باش':hr<18?'ڕۆژت باش':'ئێوارەت باش',today=dayKey(new Date(now).toISOString());
+ const nx=D.news.filter(n=>{const t=Date.parse(n.at);return t>now&&dayKey(n.at)===today&&(n.imp||0)>=3}).sort((a,b)=>Date.parse(a.at)-Date.parse(b.at))[0];
+ if(nx)return ['alert',`ئاگاداربە، ئەمڕۆ کاتژمێر <span class="ltr">${esc(fTime(nx.at))}</span> هەواڵی ${nmK(nx.name)} دەردەچێت`];
+ const ro=D.analyses.concat(D.latestFull?[D.latestFull]:[]).filter(a=>a.outcome&&now-Date.parse(a.created_at)<7*864e5).sort((a,b)=>Date.parse(b.created_at)-Date.parse(a.created_at))[0];
+ if(ro&&ro.outcome==='hit')return ['win','شیکارییەکەی ئەم هەفتەمان ڕاست دەرچوو'];
+ if(ro&&ro.outcome==='miss')return ['sorry','شیکارییەکەی ئەم هەفتەمان هەڵە دەرچوو، بەردەوامین'];
+ return ['wave',`${greet}، ${light()[1]}`]}
+function rexoCard(k,t,d){return `<div class="rxc card an"${d?` style="animation-delay:${d}s"`:''}><img src="img/rx-${k}.webp" alt="ڕێکسۆ"><div class="rxb"><small>ڕێکسۆ</small><p>${t}</p></div></div>`}
 function vHome(){const l=light(),st=trackStats(),ring=st.pct==null?0:st.pct;
  return `<div class="hhd"><span class="hav"><img src="logo.png" alt="BYREX"><i class="${/کراوە/.test(l[1])?'on':''}"></i></span><div class="hnm" style="flex:1"><b class="ltr">BYREX</b><small id="light">${l[1]}</small></div>
  ${ADMIN?`<a class="ib" href="#admin" aria-label="بەڕێوەبردن">${ic('gear',19,1.7)}</a>`:''}<a class="ib bell" href="#inbox" aria-label="ئاگادارییەکان">${ic('bell',20,1.7)}<i id="bdot" hidden></i></a><button type="button" class="ib" data-menu aria-label="مێنیو">${ic('menu',20,1.7)}</button></div>${renewBar()}
  <div class="bal an"><span class="lbl">نرخی زێڕ · ئۆنسە</span><div class="v ltr" id="hgv">—</div><span class="chg" id="hgc" style="visibility:hidden"></span></div>
+ ${(r=>rexoCard(r[0],r[1],.04))(rexoSay())}
  ${sec('جووڵەی زێڕ','#chart','هەمووی')}
  <div class="flw"><a class="fc w an" href="#chart"><span class="lbl">هەفتانە</span><span class="dot"><svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></svg></span><b class="ltr" id="hwk">—</b><div class="d ltr" id="hwkd"></div></a>
  <a class="fc t an" href="#chart" style="animation-delay:.08s"><span class="lbl">ئەمڕۆ</span><b class="ltr" id="hgt">—</b><div class="d ltr" id="hgtd"></div></a></div>
@@ -817,7 +831,7 @@ function vProfile(){const acc=ACC(),st=trackStats(),n=proLeft(),la=D.teaser||D.l
  return `<div class="hd"><h1>پڕۆفایل</h1><a class="ib bell" href="#inbox" aria-label="ئاگادارییەکان">${ic('bell',20,1.7)}<i id="bdot" hidden></i></a><button type="button" class="ib" data-menu aria-label="مێنیو">${ic('menu',20,1.7)}</button></div>
  <div class="card uc an" style="margin-top:20px"><div class="ur"><span class="hav"><img src="logo.png" alt=""></span><div class="u"><small>${acc?'بەخێربێیتەوە':'بەخێربێیت'}</small><b>${acc?esc(acc.name||''):pro?'ئەندامی پڕۆ':'بەکارهێنەری BYREX'}</b>${acc&&acc.phone?`<small style="direction:ltr;unicode-bidi:isolate;text-align:right">${esc(acc.phone)}</small>`:''}</div>${acc&&pro?'<span class="prb">پڕۆ</span>':''}</div>${acc?'':`<button type="button" class="btn tgb" data-login style="margin-top:14px">${ic('tg',18,1.9)}چوونەژوورەوە بە تێلێگرام</button>`}
  ${pro?`<div class="lvl"><span class="lbl">پڕۆ · ڕۆژی ماوە</span><span class="ltr">${n==null?'∞':days+' / 30'}</span></div><div class="pb"><i style="width:${n==null?100:Math.min(100,days/30*100)}%"></i></div>`:acc?`<a class="btn pri" href="#pro" style="margin-top:14px">پڕۆ بکەرەوە</a>`:''}</div>
- ${acc?trialCard():''}<div class="hero an" style="animation-delay:.08s"><svg class="rad" viewBox="-100 -100 200 200">${radBars()}</svg><span class="tg">کارەکتەری BYREX</span><div class="pct"><b class="ltr">${st.pct==null?'—':st.pct+'%'}</b><small>ڕاستی</small></div><img src="img/bull.webp" alt=""></div>
+ ${acc?trialCard():''}<div class="hero an" style="animation-delay:.08s"><svg class="rad" viewBox="-100 -100 200 200">${radBars()}</svg><span class="tg">ڕێکسۆ</span><div class="pct"><b class="ltr">${st.pct==null?'—':st.pct+'%'}</b><small>ڕاستی</small></div><img src="img/rx-stand.webp" alt="ڕێکسۆ"></div>
  <div class="tiles an" style="animation-delay:.16s"><a class="tile card" href="#chart"><img src="img/goldbar.webp" alt=""><b class="ltr" id="pgl">—</b><small>زێڕ</small></a><a class="tile card" href="#chart"><img src="img/dollar.webp" alt=""><b class="ltr" id="pdl">—</b><small>100 دۆلار</small></a><a class="tile card" href="#analysis"><img src="img/candles.webp" alt=""><b class="ltr">${la&&la.tf?esc(la.tf):'—'}</b><small>شیکاری</small></a></div>
  <div id="mstrip" hidden></div>
  ${vSettings().replace(/^[\s\S]*?<div class="h2"><b>ئاگادارییەکان<\/b><\/div>/,'<div class="h2"><b>ئاگادارییەکان</b></div>')}`}
@@ -830,7 +844,7 @@ function vMarkets(){const syms=[...new Set(D.markets.map(a=>a.sym))],L=D.markets
 function vAnalysis(){const t=D.teaser,la=latest(),hist=D.analyses;
  const seg=`<div class="seg2" role="group" aria-label="بازاڕ"><button type="button" data-as="gold" aria-pressed="${AS==='gold'}">زێڕ</button><button type="button" data-as="mk" aria-pressed="${AS==='mk'}">بازاڕەکانی تر${D.markets.length?` <span class="ltr">${D.markets.length}</span>`:''}</button></div>`;
  if(AS==='mk')return `${topBar('شیکاری')}${seg}${vMarkets()}${notesBlock()}`;
- return `${topBar('شیکاری')}${seg}<p class="sub">زێڕ بەرەو کوێ ئەچێت؟ ئاستە گرنگەکان لێرەن</p>
+ return `${topBar('شیکاری')}${seg}${rexoCard('think','زێڕ بەرەو کوێ ئەچێت؟ ئاستە گرنگەکانمان لێرە دانا')}
  ${la?anaCard(la,false):t?anaCard({...t,body:''},true):'<div class="panel empty">شیکاری نوێ بەم زووانە</div>'}
  ${notesBlock()}
  ${sec('شیکارییە کۆنەکان')}<p class="sub" style="margin-top:-8px">کە تەواو بوو بۆ هەمووان ئاشکرا دەبێ</p>
@@ -873,7 +887,7 @@ function vResults(){const na=D.analyses.filter(x=>x.outcome).concat(D.latestFull
  const arcs=segs.map(([v,c])=>{const L=C*v/T;const el=`<circle cx="100" cy="100" r="80" fill="none" stroke="${c}" stroke-width="26" stroke-linecap="round" stroke-dasharray="${Math.max(.01,L-gap-26).toFixed(1)} ${C}" stroke-dashoffset="${(-off-13-gap/2).toFixed(1)}"/>`;off+=L;return el}).join('');
  const lg=[['ana','شیکاری',`${ah}/${na.length}`,'#6462F1'],['news','هەواڵ',`${nh}/${nn.length}`,'#F2C14E'],['clock','بەشێک',String(P),'#2E9FD1'],['x','هەڵە',String(M),'#B8455F']];
  const row=(ico,t,sub,o)=>`<div class="lr">${ico}<div class="lrt"><b>${t}</b><small>${sub}</small></div><span class="badge ${o[1]}">${o[0]}</span></div>`;
- return `${topBar('ئەنجامەکان')}<p class="sub">ڕاست و هەڵە پێکەوە، بە ئاشکرا</p>
+ return `${topBar('ئەنجامەکان')}${pct!=null&&pct>=60?rexoCard('win',`<span class="ltr">${pct}%</span> ـی پێشبینییەکانمان ڕاست دەرچوون. ڕاست و هەڵە، هەمووی بە ئاشکرا`):rexoCard('think','ڕاست و هەڵە پێکەوە، هەمووی بە ئاشکرا')}
  <div class="rsx"><div class="rsx-h"><b>ڕاستی پێشبینییەکان</b><span class="ltr">${pct==null?'—':pct+'%'}</span></div>
  <div class="rsx-b"><div class="dnt"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="80" fill="none" stroke="#1A1A20" stroke-width="26"/><g transform="rotate(-90 100 100)">${T?arcs:''}</g></svg><div class="dnt-c"><div><b class="ltr">${T?`${ah+nh}/${T}`:'—'}</b><small>ڕاست دەرچوو</small></div></div></div>
  <div class="lgc">${lg.map(x=>`<div><span style="background:${x[3]}">${ic(x[0],17,2.2,'#fff')}</span><div><b class="ltr">${x[2]}</b><small>${x[1]}</small></div></div>`).join('')}</div></div></div>
@@ -902,7 +916,7 @@ function vSettings(){const st=pushState(),off=npOff(),n=proLeft(),u=+ls.get('byx
  <div style="margin-top:22px">${supportCard()}</div>${legalLinks()}<p class="fine">وەشانی <span class="ltr">${APPV}</span> · ئەپەکە خۆی نوێ دەبێتەوە</p>`}
 function vPro(){const BL=CFG.BROKER_LINK||'',MD=CFG.MIN_DEPOSIT||'',MP=CFG.MONTHLY_PRICE||'',SP=CFG.SALE_PRICE||'',SALE=SP&&Date.now()<Date.parse((CFG.SALE_UNTIL||'2000-01-01')+'T00:00:00+03:00');
  return `<div class="hd"><h1><span class="ltr">BYREX</span> <span class="g">پڕۆ</span></h1><a class="ib" href="#profile" aria-label="داخستن">${ic('x',18,2)}</a></div>
- <div class="phero prhero"><svg viewBox="-100 -100 200 200">${radBars()}</svg><span class="tg">ئاستەکان، ئامانج و پێشبینی بازاڕ</span>${MP?`<div class="pct">${SALE?`<s class="ltr">${esc(MP)}</s>`:''}<b class="ltr">${esc(SALE?SP:MP)}</b><small>مانگانە</small></div>`:''}<img src="img/bull.webp" alt=""></div>
+ <div class="phero prhero"><svg viewBox="-100 -100 200 200">${radBars()}</svg><span class="tg">ئاستەکان، ئامانج و پێشبینی بازاڕ</span>${MP?`<div class="pct">${SALE?`<s class="ltr">${esc(MP)}</s>`:''}<b class="ltr">${esc(SALE?SP:MP)}</b><small>مانگانە</small></div>`:''}<img src="img/rx-win.webp" alt="ڕێکسۆ"></div>
  <p class="sub" style="margin-top:14px">ئاستەکان، ئامانج، پێشبینی ئاڕاستەی زێڕ، و کۆرسی تایبەت</p>
  ${trialCard()}
  <div class="prc"><div class="prc-h"><span></span><b>بێ پڕۆ</b><b class="g">پڕۆ</b></div>${[['نرخەکان و چارتی زیندوو',1],['هەواڵی جیهان و خشتەی هەفتە',1],['مەیلی بازاڕ',1],['شیکارییە کۆنەکان و ئەنجامەکان',1]].map(r=>`<div class="prc-r"><span>${r[0]}</span><i class="y">${ic('check',15,2.6)}</i><i class="y g">${ic('check',15,2.6)}</i></div>`).join('')}
@@ -961,7 +975,7 @@ const TABOF={chart:'home',results:'home',inbox:'home',world:'news',settings:'pro
 let GATE=(!PREVIEW||window.BYREX_GATE)&&ls.get('byx_gate')==='1'&&!ls.get('byx_sess')?true:null;
 async function gateCheck(){if(PREVIEW&&!window.BYREX_GATE)return;if(ls.get('byx_sess')){GATE=false;return}
  const r=await api('acct/ready',{});if(!r.ok)return;const need=!!r.ready;ls.set('byx_gate',need?'1':'');if(need!==GATE){GATE=need;render()}}
-function vGate(){return `<div class="gate"><div class="hero an"><svg class="rad" viewBox="-100 -100 200 200">${radBars()}</svg><img src="img/bull.webp" alt=""></div>
+function vGate(){return `<div class="gate"><div class="hero an"><svg class="rad" viewBox="-100 -100 200 200">${radBars()}</svg><span class="tg">بەخێربێیت بۆ بایڕێکس</span><img src="img/rx-wave.webp" alt="ڕێکسۆ"></div>
  <div class="gt-t an" style="animation-delay:.08s"><b class="ltr">BYREX</b><p>بۆ بەکارهێنانی ئەپەکە هەژمارێک دروست بکە. تەنها بە تێلێگرام، بێ پاسوۆرد و بێ پارە.</p></div>
  <div class="gt-l an" style="animation-delay:.16s"><div><span>${ic('check',15,2.6)}</span>نرخی زێڕ و دۆلار و شیکاری ڕۆژانە</div><div><span>${ic('check',15,2.6)}</span>هەواڵە گرنگەکان و پێشبینییەکانمان</div><div><span>${ic('check',15,2.6)}</span>هەر مۆبایلێک تەنها یەک هەژمار</div></div>
  <button type="button" class="btn tgb an" data-login style="animation-delay:.24s">${ic('tg',18,1.9)}چوونەژوورەوە بە تێلێگرام</button><p class="fine" style="margin-top:12px">بە چوونەژوورەوە ڕازی دەبیت بە <a href="#terms" style="text-decoration:underline">مەرجەکان</a></p></div>`}
