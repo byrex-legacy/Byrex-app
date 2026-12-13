@@ -96,6 +96,7 @@ def spot_candles(sym, unit, days, fmt, dg):
         out.append({"t": x.timestamp.strftime(fmt), "o": round(o, dg), "h": round(max(o, h, l, c), dg), "l": round(min(o, h, l, c), dg), "c": round(c, dg)})
     return out
 
+spot_hourly = {}
 for sym, ysym, dg in (("XAUUSD", "GC=F", 2), ("XAGUSD", "SI=F", 3)):
     b = basis.get(sym, 0.0)
     for rng, iv, fmt, suf, keep, unit, days in (("1y", "1d", "%Y-%m-%d", "", 400, "DAY", 400), ("60d", "60m", "%Y-%m-%dT%H:%MZ", "_H", 700, "HOUR", 60)):
@@ -109,12 +110,36 @@ for sym, ysym, dg in (("XAUUSD", "GC=F", 2), ("XAGUSD", "SI=F", 3)):
                 sc = spot_candles(sym, getattr(duka.TimeUnit, unit), days, fmt, dg)
                 if len(sc) > 20:
                     c = sc + [y for y in yc if y["t"] > sc[-1]["t"]]; src = "dukascopy"
+                    if suf == "_H": spot_hourly[sym] = sc
             except Exception as e:
                 status["errors"][f"dukascopy {sym}{suf}"] = str(e)[:200]
         if c:
             meta = {"sym": sym, "src": src, "updated": stamp, "d": c[-keep:]}
             if src != "dukascopy": meta["shift"] = round(-b, 2)
             json.dump(meta, open(os.path.join(out_dir, "candles", sym + suf + ".json"), "w"), separators=(",", ":"))
+
+# daily change of gold and silver from real spot prices: previous close = last spot price before the current
+# trading day started (17:00 New York, like TradingView). On weekends this shows Friday's change.
+try:
+    from zoneinfo import ZoneInfo
+    NY = ZoneInfo("America/New_York")
+    changed = False
+    for q in quotes:
+        hs = spot_hourly.get(q["sym"])
+        if not hs or not q.get("p"): continue
+        last_t = dt.datetime.strptime(hs[-1]["t"], "%Y-%m-%dT%H:%MZ").replace(tzinfo=dt.timezone.utc)
+        ny = last_t.astimezone(NY)
+        start = ny.replace(hour=17, minute=0, second=0, microsecond=0)
+        if ny < start: start -= dt.timedelta(days=1)
+        start_utc = start.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
+        before = [h for h in hs if h["t"] < start_utc]
+        if before:
+            pc = before[-1]["c"]; q["prev"] = pc; q["chg"] = round((q["p"] / pc - 1) * 100, 3); q["prev_src"] = "dukascopy"; changed = True
+    if changed:
+        json.dump({"updated": stamp, "q": quotes}, open(os.path.join(out_dir, "quotes.json"), "w"), separators=(",", ":"))
+except Exception as e:
+    status["errors"]["spot change"] = str(e)[:200]
+
 # other markets the analysis channels talk about (charts in the app's "other markets" analyses)
 MARKETS = [("NAS100", "^NDX", 2), ("US30", "^DJI", 2), ("SPX500", "^GSPC", 2), ("BTCUSD", "BTC-USD", 2), ("ETHUSD", "ETH-USD", 2),
            ("DXY", "DX-Y.NYB", 3), ("USOIL", "CL=F", 2), ("EURUSD", "EURUSD=X", 5), ("GBPUSD", "GBPUSD=X", 5), ("USDJPY", "JPY=X", 3),
