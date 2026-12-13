@@ -5,10 +5,10 @@ const APPV='20261209k';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
-const PERR={not_found:'ئەم کۆدە هەڵەیە، جارێکی تر بینووسەرەوە',off:'ئەم کۆدە ڕاگیراوە. نامەیەکمان بۆ بنێرە لە پشتگیری، یارمەتیت دەدەین',expired:'ماوەی ئەم کۆدە تەواو بووە',not_yet:'ئەم کۆدە هێشتا کاتی نەهاتووە',used:'ئەم کۆدە پێشتر لەسەر دوو مۆبایل بەکارهاتووە. نامەیەکمان بۆ بنێرە لە پشتگیری، یارمەتیت دەدەین',reset:'کۆدەکەت لەم مۆبایلە لابرا',net:'وا دیارە ئینتەرنێتت نیە، دووبارە هەوڵ بدەرەوە',server:'ببورە، کێشەیەک دروست بوو. دووبارە هەوڵ بدەرەوە'};
+const PERR={login:'سەرەتا بە تێلێگرام بچۆ ژوورەوە',acct:'ئەم کۆدە هی هەژمارێکی ترە',not_found:'ئەم کۆدە هەڵەیە، جارێکی تر بینووسەرەوە',off:'ئەم کۆدە ڕاگیراوە. نامەیەکمان بۆ بنێرە لە پشتگیری، یارمەتیت دەدەین',expired:'ماوەی ئەم کۆدە تەواو بووە',not_yet:'ئەم کۆدە هێشتا کاتی نەهاتووە',used:'ئەم کۆدە پێشتر لەسەر دوو مۆبایل بەکارهاتووە. نامەیەکمان بۆ بنێرە لە پشتگیری، یارمەتیت دەدەین',reset:'کۆدەکەت لەم مۆبایلە لابرا',net:'وا دیارە ئینتەرنێتت نیە، دووبارە هەوڵ بدەرەوە',server:'ببورە، کێشەیەک دروست بوو. دووبارە هەوڵ بدەرەوە'};
 function devId(){let d=ls.get('byx_dev');if(!d||d.length<16){const a=new Uint8Array(16);crypto.getRandomValues(a);d=[...a].map(x=>x.toString(16).padStart(2,'0')).join('');ls.set('byx_dev',d)}return d}
 async function api(path,body){try{const r=await fetch('/api/'+path,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)});const j=await r.json().catch(()=>null);return j||{ok:false,err:'server'}}catch(e){return {ok:false,err:'net'}}}
-async function proActivate(code){const j=await api('activate',{code,dev:devId(),agree:ls.get('byx_agree')||'',ref:ls.get('byx_ref')||''});if(j.ok){ls.del('byx_ended');ls.set('byx_tok',j.token);ls.set('byx_exp',String(j.exp));if(j.until)ls.set('byx_until',String(j.until));else ls.del('byx_until');D.pro=true;return ''}return j.err==='agree'?'agree':(PERR[j.err]||PERR.server)}
+async function proActivate(code){const j=await api('activate',{code,dev:devId(),agree:ls.get('byx_agree')||'',ref:ls.get('byx_ref')||'',sess:ls.get('byx_sess')||''});if(j.ok){ls.del('byx_ended');ls.set('byx_tok',j.token);ls.set('byx_exp',String(j.exp));if(j.until)ls.set('byx_until',String(j.until));else ls.del('byx_until');D.pro=true;return ''}return j.err==='agree'?'agree':(PERR[j.err]||PERR.server)}
 async function proCheck(){const t=ls.get('byx_tok');if(!t)return;const exp=+ls.get('byx_exp')||0;if(exp>Date.now())D.pro=true;
  const j=await api('check',{token:t,dev:devId()});if(j.ok){ls.del('byx_ended');ls.set('byx_tok',j.token);ls.set('byx_exp',String(j.exp));const u0=ls.get('byx_until');if(j.until)ls.set('byx_until',String(j.until));else ls.del('byx_until');if(!D.pro){D.pro=true;render()}else if(String(j.until||'')!==String(u0||''))render()}
  else if(j.err==='expired'){ls.del('byx_exp');ls.set('byx_ended','1');if(D.pro!==null){D.pro=null;render()}} // keep the code: when it is renewed, Pro comes back by itself
@@ -389,6 +389,11 @@ input.in,select.in{height:52px;border-radius:18px!important;background:var(--s2)
 .acs-w{display:flex;align-items:center;justify-content:center;gap:10px;color:var(--mut);font-size:14.5px;margin-bottom:14px}
 .acs-w i{width:16px;height:16px;border-radius:50%;border:2px solid var(--ind2);border-top-color:transparent;animation:acsp .8s linear infinite}@keyframes acsp{to{transform:rotate(360deg)}}
 .acs-e{margin-bottom:14px;padding:12px 14px;border-radius:18px;background:rgba(240,98,110,.1);color:var(--dn);font-size:14.5px;line-height:1.8}
+
+.gate{min-height:calc(100vh - 160px);display:flex;flex-direction:column;justify-content:center;padding-bottom:20px}
+.gate .hero{height:330px;margin-top:0}.gate .hero img{height:300px}
+.gt-t{text-align:center;margin-top:22px}.gt-t b{display:block;font:600 30px K,sans-serif;letter-spacing:.06em}.gt-t p{margin:8px 10px 0;color:var(--mut);font-size:15.5px;line-height:1.9}
+.gt-l{display:flex;flex-direction:column;gap:8px;margin:20px 0}.gt-l div{display:flex;align-items:center;gap:10px;font-size:15px}.gt-l span{width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;background:rgba(100,98,241,.16);color:var(--ind2)}
 `;
 document.head.insertAdjacentHTML('beforeend','<style>'+CSS+'</style>');
 
@@ -595,13 +600,13 @@ async function accLogin(){const j=await api('acct/start',{dev:devId()});if(!j.ok
  document.body.appendChild(o);let live=true;const end=()=>{live=false;o.remove();document.removeEventListener('visibilitychange',vis)};
  o.onclick=e=>{if(e.target===o||e.target.closest('[data-x]'))end()};
  const t0=Date.now();let busy=false;const poll=async()=>{if(!live||busy)return;busy=true;const r=await api('acct/poll',{token:j.token,dev:devId()});busy=false;if(!live)return;
-  if(r.ok&&r.sess){ls.set('byx_sess',r.sess);ls.set('byx_user',JSON.stringify(r.user||{}));end();toast('هەژمارەکەت ئامادەیە');render();return}
+  if(r.ok&&r.sess){ls.set('byx_sess',r.sess);ls.set('byx_user',JSON.stringify(r.user||{}));end();toast('هەژمارەکەت ئامادەیە');GATE=false;$('app').innerHTML='';render();return}
   if(!r.ok&&r.err!=='net'){const e=$('acsE');e.hidden=false;e.textContent=ACCERR[r.err]||ACCERR.server;o.querySelector('.acs-w').hidden=true;live=false;return}
   if(Date.now()-t0>9e5){const e=$('acsE');e.hidden=false;e.textContent=ACCERR.expired;o.querySelector('.acs-w').hidden=true;live=false;return}
   setTimeout(poll,2500)};
  const vis=()=>{if(document.visibilityState==='visible')poll()};document.addEventListener('visibilitychange',vis);setTimeout(poll,2500)}
 async function accCheck(){const s=ls.get('byx_sess');if(!s)return;const last=+ls.get('byx_acc_ck')||0;if(Date.now()-last<864e5)return;
- const j=await api('acct/me',{sess:s,dev:devId()});if(j.ok){ls.set('byx_user',JSON.stringify(j.user));ls.set('byx_acc_ck',String(Date.now()))}else if(j.err==='sess'||j.err==='banned'){ls.set('byx_sess','');ls.set('byx_user','');if(j.err==='banned')toast(ACCERR.banned)}}
+ const j=await api('acct/me',{sess:s,dev:devId()});if(j.ok){ls.set('byx_user',JSON.stringify(j.user));ls.set('byx_acc_ck',String(Date.now()))}else if(j.err==='sess'||j.err==='banned'){ls.set('byx_sess','');ls.set('byx_user','');if(j.err==='banned')toast(ACCERR.banned);GATE=null;gateCheck()}}
 function openMenu(){const o=document.createElement('div');o.className='agr';const it=(h,i,t,s,c)=>`<a class="mnu-i${c?' '+c:''}" href="${h}"><span>${ic(i,19,2)}</span><div><b>${t}</b><small>${s}</small></div></a>`;
  o.innerHTML=`<div class="agr-s mnu"><i class="mnu-g"></i>${PRO()?'':it('#pro','star','BYREX پڕۆ','ئاستەکان، ئامانج و پێشبینی بازاڕ','g')}${it('#settings','sliders','ڕێکخستن','ئاگادارییەکان، پڕۆکەم، هاوڕێکەت بهێنە')}${it('#inbox','bell','ئاگادارییەکان','دوایین ئاگادارییەکان')}${it('https://t.me/byrexsupport','tg','پشتگیری','لە تێلێگرام پرسیار بکە')}${it('#about','info','دەربارەی ئێمە','BYREX کێیە')}</div>`;
  document.body.appendChild(o);o.onclick=e=>{if(e.target===o||e.target.closest('a'))o.remove()};o.querySelectorAll('a[href^="https"]').forEach(a=>{a.target='_blank';a.rel='noopener'})}
@@ -936,7 +941,17 @@ const VIEWS={profile:vProfile,settings:vSettings,about:vAbout,terms:vTerms,priva
 const TABS=[['home','سەرەکی','home'],['analysis','شیکاری','ana'],['news','هەواڵ','news'],['profile','پڕۆفایل','user']];
 const TI={"home": "<path d=\"M4 10.5 12 4l8 6.5V20h-5v-6h-6v6H4z\"/>", "analysis": "<path d=\"M3 17l6-6 4 4 8-8\"/>", "news": "<rect x=\"4\" y=\"5\" width=\"16\" height=\"15\" rx=\"3\"/><path d=\"M4 10h16M9 3v4M15 3v4\"/>", "profile": "<circle cx=\"12\" cy=\"8\" r=\"4\"/><path d=\"M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6\"/>"};
 const TABOF={chart:'home',results:'home',inbox:'home',world:'news',settings:'profile',pro:'profile',about:'profile',terms:'profile',privacy:'profile'};
+// account gate: the app needs an account once sign in is switched on (server says ready)
+let GATE=(!PREVIEW||window.BYREX_GATE)&&ls.get('byx_gate')==='1'&&!ls.get('byx_sess')?true:null;
+async function gateCheck(){if(PREVIEW&&!window.BYREX_GATE)return;if(ls.get('byx_sess')){GATE=false;return}
+ const r=await api('acct/ready',{});if(!r.ok)return;const need=!!r.ready;ls.set('byx_gate',need?'1':'');if(need!==GATE){GATE=need;render()}}
+function vGate(){return `<div class="gate"><div class="hero an"><svg class="rad" viewBox="-100 -100 200 200">${radBars()}</svg><img src="img/bull.webp" alt=""></div>
+ <div class="gt-t an" style="animation-delay:.08s"><b class="ltr">BYREX</b><p>بۆ بەکارهێنانی ئەپەکە هەژمارێک دروست بکە. تەنها بە تێلێگرام، بێ پاسوۆرد و بێ پارە.</p></div>
+ <div class="gt-l an" style="animation-delay:.16s"><div><span>${ic('check',15,2.6)}</span>نرخی زێڕ و دۆلار و شیکاری ڕۆژانە</div><div><span>${ic('check',15,2.6)}</span>هەواڵە گرنگەکان و پێشبینییەکانمان</div><div><span>${ic('check',15,2.6)}</span>هەر مۆبایلێک تەنها یەک هەژمار</div></div>
+ <button type="button" class="btn tgb an" data-login style="animation-delay:.24s">${ic('tg',18,1.9)}چوونەژوورەوە بە تێلێگرام</button><p class="fine" style="margin-top:12px">بە چوونەژوورەوە ڕازی دەبیت بە <a href="#terms" style="text-decoration:underline">مەرجەکان</a></p></div>`}
 function render(){let h=location.hash.slice(1);if(!VIEWS[h])h='home';
+ if(GATE&&!ls.get('byx_sess')&&!['terms','privacy'].includes(h)){$('app').innerHTML=`<section class="view" id="vw">${vGate()}</section>`;return}
+ if(GATE===false&&$('vw')&&!document.querySelector('.tab'))$('app').innerHTML='';
  if(!$('vw'))$('app').innerHTML=`<section class="view" id="vw"></section><nav class="tab" aria-label="بەشەکان">${TABS.map(t=>`<a href="#${t[0]}" data-t="${t[0]}" aria-label="${t[1]}"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${TI[t[0]]}</svg></span></a>`).join('')}</nav><div id="obw"></div>`;
  const vw=$('vw');vw.classList.remove('enter');vw.innerHTML=VIEWS[h]();void vw.offsetWidth;vw.classList.add('enter');
  document.querySelectorAll('.tab a').forEach(a=>{if(a.dataset.t===(TABOF[h]||h))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
@@ -976,7 +991,7 @@ function tick(){const el=$('cdn');if(el){const n=nextBig();
 setInterval(tick,1000);
 // Auto update: when a newer version is published, the app reloads itself once (no button needed)
 async function verCheck(){try{const j=await (await fetch('/version.json?t='+Date.now(),{cache:'no-store'})).json();if(j&&j.v&&j.v!==APPV&&sessionStorage.getItem('byx_rl')!==j.v){sessionStorage.setItem('byx_rl',j.v);location.reload()}}catch(e){}}
-setTimeout(verCheck,4000);setTimeout(accCheck,5000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)verCheck()});
+setTimeout(verCheck,4000);setTimeout(accCheck,5000);gateCheck();document.addEventListener('visibilitychange',()=>{if(!document.hidden)verCheck()});
 setInterval(()=>{const lt=$('light');if(lt){const l=light();lt.innerHTML=`<i class="${l[0]}"></i>${l[1]}`}},30000);
 setInterval(()=>{if($('mq')||$('mstrip'))mountQuotes(true)},300000);
 setInterval(()=>{if(($('mq')||$('mstrip'))&&!document.hidden)liveQ()},30000);

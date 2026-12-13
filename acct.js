@@ -28,6 +28,7 @@ const pubUser = u => u && { name: u.name, phone: mask(u.phone), since: u.created
 
 // app side
 export async function acctApi(env, req, sub, makeToken, readToken) {
+  if (sub === 'ready') return J({ ok: true, ready: !!env.TG_BOT_TOKEN });
   if (!env.TG_BOT_TOKEN) return J({ ok: false, err: 'not_ready' }, 503);
   const b = await req.json().catch(() => ({}));
   if (sub === 'start') {
@@ -101,4 +102,12 @@ export async function tgSetup(env, origin) {
   const r = await tg(env, 'setWebhook', { url: origin + '/api/tg', secret_token: await hookSecret(env), allowed_updates: ['message'], drop_pending_updates: true });
   await env.KV.delete('sys:botname');
   return J({ ok: !!r.ok, bot: await botName(env), desc: r.description || '' });
+}
+
+// account id of a valid session on this device, or null
+export async function acctOf(env, sess, dev, readToken) {
+  const t = await readToken(env, sess);
+  if (!t || t.k !== 'acct' || t.dev !== dev) return null;
+  const u = await getJ(env, 'u:' + t.u);
+  return u && u.dev === dev && !u.banned ? u : null;
 }

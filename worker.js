@@ -12,7 +12,7 @@ import { PASS_HASH, BUILD_PRO_KEY } from './pass.gen.js';
 import { tick, adminSignals, tdKey } from './signals.js';
 import { liveQuotes } from './quotes.js';
 import { pushTick, pushApi, pushStats } from './push.js';
-import { acctApi, tgHook, tgSetup } from './acct.js';
+import { acctApi, tgHook, tgSetup, acctOf } from './acct.js';
 
 const MAX_DEVICES = 2;
 const enc = new TextEncoder();
@@ -140,12 +140,19 @@ async function agreeApi(env, req) {
 }
 
 async function activate(env, req) {
-  const { code: raw, dev, agree, ref } = await req.json().catch(() => ({}));
+  const { code: raw, dev, agree, ref, sess } = await req.json().catch(() => ({}));
   const code = normCode(raw);
   if (!/^BYX-(VIP|PRO|\d{4})-[A-Z0-9]{5}$/.test(code) || !validDev(dev)) return json({ ok: false, err: 'not_found' });
   const rec = await getRec(env, code);
   const bad = codeProblem(rec);
   if (bad) return json({ ok: false, err: bad });
+  // accounts are required once the Telegram bot is set: a code belongs to one account
+  if (env.TG_BOT_TOKEN) {
+    const u = await acctOf(env, sess, dev, readToken);
+    if (!u) return json({ ok: false, err: 'login' });
+    if (rec.acct && rec.acct !== u.id) return json({ ok: false, err: 'acct' });
+    if (!rec.acct) { rec.acct = u.id; rec.acctName = u.name; rec.acctPhone = u.phone; await putRec(env, code, rec); }
+  }
   rec.devs = rec.devs || [];
   if (!rec.devs.includes(dev)) {
     if (rec.devs.length >= MAX_DEVICES) return json({ ok: false, err: 'used' });
