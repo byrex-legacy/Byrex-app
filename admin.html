@@ -58,6 +58,7 @@ label{display:block;font-size:12.5px;color:var(--mut);margin:8px 0 4px}
 .chm{display:flex;flex-direction:column;gap:8px;margin-top:10px;max-height:55vh;overflow:auto}.chm div{padding:8px 12px;border-radius:14px;font-size:14px;white-space:pre-wrap;max-width:85%}.chm .u{background:var(--s2);align-self:flex-start}.chm .rx{background:rgba(124,92,255,.15);align-self:flex-end}.chm .team{background:rgba(245,198,106,.14);align-self:flex-end}.chm small{display:block;font-size:11px;color:var(--mut)}
 .sl{display:flex;flex-direction:column;gap:2px;padding:10px;border-bottom:1px solid var(--ln);cursor:pointer}.sl:last-child{border-bottom:0}.sl .ct{justify-content:space-between}
 [hidden]{display:none!important}
+.prq{padding:12px 0;border-top:1px solid rgba(255,255,255,.08)}.prq:first-child{border-top:0}
 </style>
 </head>
 <body>
@@ -70,7 +71,8 @@ label{display:block;font-size:12.5px;color:var(--mut);margin:8px 0 4px}
     <div class="msg" id="lm" role="status"></div>
   </div>
 
-  <div class="seg" id="tabs" hidden><button data-t="codes" aria-pressed="true">کۆدەکان</button><button data-t="sig" aria-pressed="false">سیگناڵ (تاقیکردنەوە)</button><button data-t="sup" aria-pressed="false">پشتگیری <span id="supn"></span></button></div>
+  <div class="seg" id="tabs" hidden><button data-t="codes" aria-pressed="true">کۆدەکان</button><button data-t="sig" aria-pressed="false">سیگناڵ (تاقیکردنەوە)</button><button data-t="sup" aria-pressed="false">پشتگیری <span id="supn"></span></button><button data-t="pay" aria-pressed="false">پارەدان <span id="payn"></span></button></div>
+  <div id="payv" hidden><div class="card"><div class="hd"><b>داواکارییەکانی پڕۆ</b><button class="btn gh sm" id="payr">نوێکردنەوە</button></div><div class="sub">پێش قبووڵکردن، لە ئەپی FIB یان Qi Card ـەکەت دڵنیا بە پارەکە گەیشتووە.</div><div id="payl"><div class="empty">...</div></div></div></div>
 
   <div id="supv" hidden>
     <div class="card"><div class="hd"><b>نامەکانی کڕیاران</b><button class="btn gh sm" id="aik">کلیلی AI ـی ڕێکسۆ</button></div><div class="sub" id="aist"></div><div id="supl"><div class="empty">...</div></div></div>
@@ -145,9 +147,21 @@ $('lf').onsubmit=async e=>{e.preventDefault();PW=$('pw').value;$('lm').className
   try{const j=await call('login');if(j.ok){try{sessionStorage.setItem('byx_adm',PW)}catch(e){}start(j.month)}}catch(e){}};
 function monthName(m){return '20'+m.slice(0,2)+'/'+m.slice(2)}
 let TAB='codes';
-function showTab(t){TAB=t;$('main').hidden=t!=='codes';$('sigv').hidden=t!=='sig';$('supv').hidden=t!=='sup';if(t==='sup')loadSup();
+function showTab(t){TAB=t;$('main').hidden=t!=='codes';$('sigv').hidden=t!=='sig';$('supv').hidden=t!=='sup';$('payv').hidden=t!=='pay';if(t==='sup')loadSup();if(t==='pay')loadPay();
   $('tabs').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t));if(t==='sig')loadSig()}
 $('tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>showTab(b.dataset.t));
+// Pro requests sent from the app with a payment screenshot
+async function loadPay(){const el=$('payl');el.innerHTML='<div class="empty">...</div>';let j;try{j=await call('payreqs')}catch(e){return}
+ if(!j.ok){el.innerHTML='<div class="empty">هەڵە</div>';return}const W=j.list.filter(r=>r.st==='wait'),D=j.list.filter(r=>r.st!=='wait').slice(0,20);$('payn').textContent=W.length?'('+W.length+')':'';
+ const dt=t=>new Date(t).toLocaleString('en-GB',{timeZone:'Asia/Baghdad',day:'numeric',month:'numeric',hour:'2-digit',minute:'2-digit'});
+ el.innerHTML=(W.length?W.map(r=>`<div class="prq" data-id="${r.id}"><div class="hd"><b>${esc(r.name)}</b><span class="sub" dir="ltr">${esc(r.phone||'')}</span></div><div class="sub">${esc(r.method)} · ${dt(r.at)}${r.user?' · @'+esc(r.user):''}</div><a href="${r.img}" target="_blank" rel="noopener"><img src="${r.img}" alt="" style="width:100%;max-height:420px;object-fit:contain;border-radius:12px;margin:8px 0;background:#000"></a>
+  <div class="row"><select class="in" data-days style="flex:none;width:110px"><option value="30">30 ڕۆژ</option><option value="60">60 ڕۆژ</option><option value="90">90 ڕۆژ</option><option value="365">ساڵێک</option></select><button class="btn" data-ok>قبووڵ</button><button class="btn gh" data-no>ڕەتکردنەوە</button></div></div>`).join(''):'<div class="empty">هیچ داواکارییەکی چاوەڕوان نییە</div>')
+  +(D.length?'<div class="sub" style="margin-top:14px">پێشووەکان</div>'+D.map(r=>`<div class="sub" style="padding:6px 0;border-top:1px solid rgba(255,255,255,.06)">${r.st==='ok'?'✅':'❌'} ${esc(r.name)} · ${esc(r.method)} · ${dt(r.done||r.at)}${r.st==='ok'?' · '+r.days+' ڕۆژ':''}${r.why?' · '+esc(r.why):''}</div>`).join(''):'');
+ el.querySelectorAll('.prq').forEach(c=>{const id=c.dataset.id;
+  c.querySelector('[data-ok]').onclick=async e=>{const d=+c.querySelector('[data-days]').value;if(!confirm('پڕۆی '+d+' ڕۆژ بۆ ئەم کەسە چالاک بکرێت؟'))return;e.target.disabled=true;const j=await call('payok',{id,days:d}).catch(()=>null);if(j&&j.ok)loadPay();else{alert('هەڵە');e.target.disabled=false}};
+  c.querySelector('[data-no]').onclick=async e=>{const why=prompt('هۆکاری ڕەتکردنەوە (کڕیار دەیبینێت):','پارەکەمان پێ نەگەیشتووە');if(why===null)return;e.target.disabled=true;const j=await call('payno',{id,why}).catch(()=>null);if(j&&j.ok)loadPay();else{alert('هەڵە');e.target.disabled=false}}})}
+$('payr').onclick=loadPay;
+
 const iq=t=>{const d=new Date(t+3*3600e3);return d.toISOString().slice(5,16).replace('T',' · ').replace('-','/')};
 const fx=v=>v==null?'-':(+v).toFixed(2);
 const ST={open:['کراوەیە','t-m'],tp1:['TP1 گەیشت · نیوە داخرا · ستۆپ لەسەر Entry','t-vip'],tp2:['TP2 گەیشت · 75% داخرا','t-vip'],win:['TP3 گەیشت · تەواو','t-used'],be:['TP1 و پاشان Entry','t-free'],be2:['TP2 و پاشان Entry','t-used'],loss:['ستۆپ','t-off'],timeout:['24 کاتژمێر تەواو بوو','t-exp']};
@@ -204,7 +218,7 @@ $('sups').onclick=async()=>{const t=$('supr').value.trim();if(!t||!SUPU)return;$
 $('supd').onclick=async()=>{if(!SUPU)return;await call('chatdone',{u:SUPU});$('supt').hidden=true;loadSup()};
 $('supx').onclick=()=>{$('supt').hidden=true};
 $('aik').onclick=async()=>{const k=prompt('کلیلی API ـی Anthropic لێرە دابنێ (بۆ لابردن بەتاڵی بهێڵە):');if(k===null)return;const j=await call('aikey',{key:k}).catch(()=>({}));alert(j.ok?(j.off?'AI لابرا':'کلیلەکە کار دەکات ✓ ڕێکسۆ ئێستا بە AI وەڵام دەداتەوە'):'کلیلەکە کار ناکات: '+(j.desc||j.err||''));loadSup()};
-function start(m){CUR=m;$('login').hidden=true;$('tabs').hidden=false;showTab(location.hash==='#sup'?'sup':TAB);call('chats').then(j=>{if(j.ok){const n=j.list.filter(r=>r.open).length;$('supn').textContent=n?'('+n+')':''}}).catch(()=>{});
+function start(m){CUR=m;$('login').hidden=true;$('tabs').hidden=false;showTab(location.hash==='#sup'?'sup':location.hash==='#pay'?'pay':TAB);call('payreqs').then(j=>{if(j.ok){const n=j.list.filter(r=>r.st==='wait').length;$('payn').textContent=n?'('+n+')':''}}).catch(()=>{});call('chats').then(j=>{if(j.ok){const n=j.list.filter(r=>r.open).length;$('supn').textContent=n?'('+n+')':''}}).catch(()=>{});
   const mo=$('mo');mo.innerHTML='';let y=+m.slice(0,2),mm=+m.slice(2);
   for(let i=0;i<4;i++){const v=String(y).padStart(2,'0')+String(mm).padStart(2,'0');mo.innerHTML+=`<option value="${v}">${monthName(v)}${i===0?' (ئەم مانگە)':''}</option>`;mm++;if(mm>12){mm=1;y++}}
   load()}

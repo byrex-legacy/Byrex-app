@@ -11,7 +11,7 @@
 import { PASS_HASH, BUILD_PRO_KEY } from './pass.gen.js';
 import { tick, adminSignals, tdKey } from './signals.js';
 import { liveQuotes } from './quotes.js';
-import { pushTick, pushApi, pushStats } from './push.js';
+import { pushTick, pushApi, pushStats, pushTo } from './push.js';
 import { acctApi, tgHook, tgSetup, acctOf, withTok } from './acct.js';
 import { chatApi, chatAdmin } from './chat.js';
 
@@ -316,6 +316,72 @@ async function isAdmin(env, req) {
 const ALPH = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 const randPart = () => Array.from(crypto.getRandomValues(new Uint8Array(5)), b => ALPH[b % ALPH.length]).join('');
 
+
+// ---------- Pro by payment screenshot: the buyer sends it from the app, the owner approves with one tap ----------
+const PR_DAYS = 30;
+async function payReq(env, req, sub) {
+  const b = await req.json().catch(() => ({}));
+  if (!validDev(b.dev)) return json({ ok: false, err: 'login' });
+  const u = await acctOf(env, b.sess, b.dev, readToken);
+  if (!u) return json({ ok: false, err: 'login' });
+  const cur = await env.KV.get('pru:' + u.id), pr = cur ? JSON.parse(await env.KV.get('pr:' + cur) || 'null') : null;
+  if (sub === 'status') {
+    if (!pr) return json({ ok: true, st: 'none' });
+    if (pr.st === 'ok' && pr.code) {
+      const rec = await getRec(env, pr.code);
+      if (!rec || codeProblem(rec)) return json({ ok: true, st: 'none' });
+      if (!(rec.devs || []).includes(b.dev)) return json({ ok: true, st: 'ok_other' });
+      const exp = expiryFor(rec);
+      return json({ ok: true, st: 'ok', token: await makeToken(env, { c: pr.code, d: b.dev, e: exp }), exp, until: rec.until || null });
+    }
+    return json({ ok: true, st: pr.st, why: pr.why || '' });
+  }
+  if (sub !== 'send') return json({ ok: false, err: 'unknown' }, 404);
+  const img = String(b.img || '');
+  if (!/^data:image\/(jpeg|png|webp);base64,/.test(img) || img.length > 900000) return json({ ok: false, err: 'img' });
+  if (pr && pr.st === 'wait') return json({ ok: false, err: 'pending' });
+  const ag = await getAg(env, b.agree);
+  if (!ag || ag.dev !== b.dev) return json({ ok: false, err: 'agree' });
+  const day = new Date().toISOString().slice(0, 10), ck = 'prc:' + u.id + ':' + day, n = +(await env.KV.get(ck) || 0);
+  if (n >= 3) return json({ ok: false, err: 'limit' });
+  const id = 'P' + Date.now().toString(36) + randPart().slice(0, 4);
+  const rec = { id, uid: u.id, name: u.name, user: u.user || '', phone: u.phone, method: ['FIB', 'Qi Card'].includes(b.method) ? b.method : 'FIB', img, at: Date.now(), st: 'wait', dev: b.dev, agree: ag.id, lang: ['ar', 'en'].includes(b.lang) ? b.lang : 'ku' };
+  const list = JSON.parse(await env.KV.get('prl') || '[]'); list.unshift(id);
+  await Promise.all([env.KV.put('pr:' + id, JSON.stringify(rec), { expirationTtl: 60 * 864e2 }), env.KV.put('pru:' + u.id, id, { expirationTtl: 60 * 864e2 }), env.KV.put('prl', JSON.stringify(list.slice(0, 200))), env.KV.put(ck, String(n + 1), { expirationTtl: 2 * 864e2 })]);
+  const oid = await env.KV.get('sys:owner'), o = oid && JSON.parse(await env.KV.get('u:' + oid) || 'null');
+  if (o && o.dev) await pushTo(env, o.dev, { id: 'pay-' + id, kind: 'support', title: 'داواکاری پڕۆی نوێ', body: u.name + ' · ' + rec.method, url: 'admin#pay' }).catch(() => {});
+  return json({ ok: true, st: 'wait' });
+}
+async function payAdmin(env, path, b) {
+  if (path === 'payreqs') {
+    const ids = JSON.parse(await env.KV.get('prl') || '[]').slice(0, 60);
+    const all = (await Promise.all(ids.map(i => env.KV.get('pr:' + i)))).map(x => x && JSON.parse(x)).filter(Boolean);
+    return json({ ok: true, list: all.map(r => ({ ...r, img: r.st === 'wait' ? r.img : '' })) });
+  }
+  const pr = b.id && JSON.parse(await env.KV.get('pr:' + b.id) || 'null');
+  if (!pr) return json({ ok: false, err: 'not_found' });
+  if (pr.st !== 'wait') return json({ ok: false, err: 'done' });
+  const msg = { ku: ['پڕۆکەت چالاک کرا ✓', 'ئەپەکە بکەرەوە و سوود لە پڕۆ وەربگرە'], ar: ['تم تفعيل برو ✓', 'افتح التطبيق واستفد من برو'], en: ['Your Pro is active ✓', 'Open the app and enjoy Pro'] };
+  const no = { ku: ['داواکاری پڕۆکەت قبووڵ نەکرا', 'تکایە لە ئەپەکە سەیری هۆکارەکەی بکە'], ar: ['لم يُقبل طلب برو', 'افتح التطبيق لمعرفة السبب'], en: ['Your Pro request was not accepted', 'Open the app to see why'] };
+  if (path === 'payok') {
+    const days = Math.max(1, Math.min(366, +b.days || PR_DAYS)), now = Date.now();
+    let code; do { code = `BYX-PRO-${randPart()}`; } while (await env.KV.get('c:' + code));
+    const rec = { t: 'days', m: null, days, until: now + days * 864e5, note: 'پارەدان ' + pr.method + ' · ' + pr.name, devs: [pr.dev], agree: { [pr.dev]: pr.agree }, first: now, off: false, created: now, acct: pr.uid, acctName: pr.name, acctPhone: pr.phone, paid: pr.method };
+    await putRec(env, code, rec);
+    pr.st = 'ok'; pr.code = code; pr.days = days; pr.done = now; pr.img = '';
+    await Promise.all([env.KV.put('pr:' + pr.id, JSON.stringify(pr), { expirationTtl: 400 * 864e2 }), env.KV.put('pd:' + pr.dev, code)]);
+    const m = msg[pr.lang] || msg.ku; await pushTo(env, pr.dev, { id: 'payok-' + pr.id, kind: 'support', title: m[0], body: m[1], url: '#pro' }).catch(() => {});
+    return json({ ok: true, code });
+  }
+  if (path === 'payno') {
+    pr.st = 'no'; pr.why = String(b.why || '').slice(0, 200); pr.done = Date.now(); pr.img = '';
+    await env.KV.put('pr:' + pr.id, JSON.stringify(pr), { expirationTtl: 60 * 864e2 });
+    const m = no[pr.lang] || no.ku; await pushTo(env, pr.dev, { id: 'payno-' + pr.id, kind: 'support', title: m[0], body: m[1], url: '#pro' }).catch(() => {});
+    return json({ ok: true });
+  }
+  return json({ ok: false, err: 'unknown' }, 404);
+}
+
 async function admin(env, req, path) {
   const a = await isAdmin(env, req);
   if (a === 'locked') return json({ ok: false, err: 'locked' }, 429);
@@ -328,6 +394,7 @@ async function admin(env, req, path) {
 
   if (['chats', 'chat', 'chatreply', 'chatdone', 'aikey'].includes(path)) return await chatAdmin(env, path, body);
 
+  if (['payreqs', 'payok', 'payno'].includes(path)) return await payAdmin(env, path, path === 'payreqs' ? {} : body);
   if (path === 'owner') {
     // marks the account signed in on this phone as the owner (admin page opened in the same browser as the app)
     const u = await acctOf(env, body.sess, body.dev, readToken);
@@ -428,6 +495,7 @@ export default {
         if (p === '/api/check' && req.method === 'POST') return await check(env, req);
         if (p === '/api/trial' && req.method === 'POST') return await trialApi(env, req);
         if (p === '/api/owner' && req.method === 'POST') return await ownerPro(env, req);
+        if (p.startsWith('/api/payreq/') && req.method === 'POST') return await payReq(env, req, p.slice(12));
         if (p.startsWith('/api/chat/') && req.method === 'POST') return await chatApi(env, req, p.slice(10), readToken);
         if (p === '/api/agree' && req.method === 'POST') return await agreeApi(env, req);
         if (p === '/api/ref' && req.method === 'POST') return await refApi(env, req);
