@@ -1,8 +1,8 @@
 // BYREX service worker: opens fast and keeps working on weak or no internet.
 // App files and data: try the network first (max 3 s), fall back to the last saved copy.
-const CACHE = 'byrex-v3';
+const CACHE = 'byrex-v4';
 const SHELL = ['./', 'index.html', 'app.js', 'config.js', 'manifest.json', 'logo.png', 'icon-192.png',
-  'kufi-400.woff2', 'kufi-600.woff2', 'kufi-700.woff2', 'data.json', 'world.json'];
+  'kamaran.woff2', 'mahan.woff2', 'img/bull.webp', 'img/goldbar.webp', 'img/dollar.webp', 'img/candles.webp', 'data.json', 'world.json'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
