@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261213j';
+const APPV='20261213k';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -715,8 +715,8 @@ function chBind(){const f=$('cin');if(!f)return;f.onsubmit=e=>{e.preventDefault(
   if(e.target.closest('[data-bot]')){const j=await api('chat/bot',{sess:ls.get('byx_sess'),dev:devId()});if(j.ok){CH.m=j.m;CH.mode=j.mode;chPaint()}}};
  chPaint(false);chLoad();clearInterval(CH.poll);CH.poll=setInterval(()=>{if(location.hash!=='#rexo'){clearInterval(CH.poll);return}if(document.visibilityState==='visible')chLoad()},8000)}
 async function pushDev(){if(ls.get('byx_psd')||!('serviceWorker' in navigator))return;try{const r=await navigator.serviceWorker.ready;const sub=await r.pushManager.getSubscription();if(sub){await fetch('/api/push/sub',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({sub,dev:devId()})});ls.set('byx_psd','1')}}catch(e){}}
-function rxFab(h){let f=$('rxfab');const show=ls.get('byx_sess')&&!['rexo','pro','terms','privacy'].includes(h)&&!(GATE&&!ls.get('byx_sess'));
- if(!f){f=document.createElement('a');f.id='rxfab';f.className='rxfab';f.href='#rexo';f.setAttribute('aria-label','قسە لەگەڵ ڕێکسۆ');f.innerHTML='<img src="img/rx-av.png" alt=""><i id="rxdot" hidden></i>';document.body.appendChild(f);
+function rxFab(h){let f=$('rxfab');const show=h!=='rexo';
+ if(!f){f=document.createElement('a');f.id='rxfab';f.className='rxfab';f.href='#rexo';f.setAttribute('aria-label','قسە لەگەڵ ڕێکسۆ');f.innerHTML='<img src="img/rx-av.png" alt=""><i id="rxdot" hidden></i>';f.onclick=e=>{if(!ls.get('byx_sess')){e.preventDefault();accLogin()}};document.body.appendChild(f);
   if(!ls.get('byx_fabtip')){const t=document.createElement('span');t.className='rxtip';t.textContent='پرسیارت هەیە؟';f.appendChild(t);ls.set('byx_fabtip','1');setTimeout(()=>t.remove(),6000)}}
  f.hidden=!show;document.body.classList.toggle('chat',h==='rexo')}
 async function chPeek(){if(!ls.get('byx_sess'))return;const j=await api('chat/peek',{sess:ls.get('byx_sess'),dev:devId()});if(j.ok&&j.n){const d=$('rxdot');if(d)d.hidden=false;toast('تیمی بایڕێکس وەڵامی دایتەوە، ڕێکسۆ بکەرەوە')}}
