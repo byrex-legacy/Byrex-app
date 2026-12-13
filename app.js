@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261214e';
+const APPV='20261214f';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -393,7 +393,7 @@ html[dir=ltr] .stm-g{transform:none}html[dir=rtl] .stm-g{transform:scaleX(1)}
 .zsc-k{display:inline-flex;align-items:center;gap:4px;font-size:12px;padding:3px 9px;border-radius:99px;background:rgba(138,136,255,.18);color:#C9C8FF}.zsc.up .zsc-k{background:rgba(78,203,138,.18);color:#5FDC9A}.zsc.down .zsc-k{background:rgba(240,98,110,.18);color:#F58A93}
 .zsc p{margin:8px 0 0;font-size:14.5px;line-height:1.95;color:#E4E4EA}
 .zmo{margin-top:8px}.zmo summary{list-style:none;display:flex;align-items:center;justify-content:center;gap:6px;padding:9px;border-radius:12px;font-size:13px;color:#B3B2FF;cursor:pointer}.zmo summary::-webkit-details-marker{display:none}.zmo summary svg{transform:rotate(-90deg);transition:transform .2s}.zmo[open] summary svg{transform:rotate(90deg)}
-.dc-c{margin-top:12px}
+.dc-c{margin-top:12px}.zl.zz i{width:12px;height:12px;border-radius:4px;opacity:.85}.zl.zz small{color:#D7D7DE;font-size:12px}
 .shr{height:44px!important;margin-top:10px!important;font-size:14px!important}
 /* ===== BYREX 2 (v6k) ===== */
 :root{--bg:#060608;--s1:#101014;--s2:#16161B;--ln:rgba(255,255,255,.07);--ln2:rgba(255,255,255,.12);--ink:#F3F3F5;--mut:#7E7E8A;--ind:#6462F1;--ind2:#8A88FF;--gold:#D9B45A;--up:#4ECB8A;--dn:#F0626E;--acc:#6462F1;--acc2:#8A88FF;--dim:#62626E}
@@ -729,7 +729,7 @@ async function load(){try{const r=new URLSearchParams(location.search).get('r');
 async function getData(){
  if(!PREVIEW)try{const r=await fetch('/api/content',{headers:{'x-pro':ls.get('byx_tok')||'','x-dev':devId()},cache:'no-store'});if(r.ok){const j=await r.json();if(Array.isArray(j.analyses))return j}}catch(e){}
  const j=await getJ('data.json'),lk=!!j.sealed||!PRO(),now=Date.now();j.pro=null;
- if(lk)[...(j.analyses||[]),...(j.markets||[])].forEach(a=>{if(j.sealed||(!a.outcome&&now-Date.parse(a.created_at)<7*864e5)){a.has=hasOf(a);['levels','res','sup','path','body','main','invalid','target_note','img','body_ar','body_en','main_ar','main_en','invalid_ar','invalid_en','target_note_ar','target_note_en'].forEach(k=>delete a[k]);a.locked=true}});
+ if(lk)[...(j.analyses||[]),...(j.markets||[])].forEach(a=>{if(j.sealed||(!a.outcome&&now-Date.parse(a.created_at)<7*864e5)){a.has=hasOf(a);['levels','zones','res','sup','path','body','main','invalid','target_note','img','body_ar','body_en','main_ar','main_en','invalid_ar','invalid_en','target_note_ar','target_note_en'].forEach(k=>delete a[k]);a.locked=true}});
  if(lk)(j.news||[]).forEach(n=>{if((n.pred||n.has_pred)&&(j.sealed||Date.parse(n.at)>now)){n.pred='locked';delete n.pred_note}});
  return j}
 // ---------- languages: Kurdish (source), Arabic, English ----------
@@ -752,7 +752,7 @@ function langPick(){return `<div class="lgp">${[['ku','کوردی'],['ar','ال�
 // content written by the scheduled tasks in three languages: use the reader's language when it exists
 const TGT=t=>typeof t==='string'?t.replace(/ئامانجی ژمارەدار(ی)? (لەسەر چارتەکە )?(دیاری نەکراوە|نییە|نیە)/g,'تارگێت هێشتا دانەنراوە').replace(/(لم يُ?حدَّ?د|لا يوجد|ليس هناك) (على الرسم )?هدف (رقمي|محدد|بالأرقام)( على الرسم)?/g,'لم يُحدَّد الهدف بعد').replace(/\b(there is )?no (numbered|numeric|specific|written) target( (is )?(marked|written|set) on the chart)?/gi,'target not set yet'):t;
 function locData(j){for(const a of [...(j.analyses||[]),...(j.markets||[])]){for(const k of ['target_note','target_note_ar','target_note_en','main','main_ar','main_en','body','body_ar','body_en'])if(a[k])a[k]=TGT(a[k]);a._on=a.outcome_note;(a.levels||[]).forEach(v=>{for(const k of ['l','l_ar','l_en'])if(v[k])v[k]=v[k].replace(/ئاستی گرنگی (سەرەوە|خوارەوە)/,'ئاستی گرنگ').replace(/مستوى مهم في (الأعلى|الأسفل)/,'مستوى مهم').replace(/Key level (above|below)/,'Key level').replace(/مستوى مهم في (الأسفل|الأعلى)/,'مستوى مهم').replace(/Key level (below|above)/,'Key level')})}(j.notes||[]).forEach(n=>{n._tk=n.title});if(LANG==='ku')return j;const S='_'+LANG,F=(o,ks)=>{if(o)for(const k of ks)if(o[k+S])o[k]=o[k+S]};
- for(const a of [...(j.analyses||[]),...(j.markets||[])]){a._on=a.outcome_note;(a.levels||[]).forEach(v=>{v.lk=v.l});F(a,['body','main','invalid','target_note','outcome_note','title']);(a.levels||[]).forEach(v=>F(v,['l']))}
+ for(const a of [...(j.analyses||[]),...(j.markets||[])]){a._on=a.outcome_note;(a.levels||[]).forEach(v=>{v.lk=v.l});F(a,['body','main','invalid','target_note','outcome_note','title']);(a.levels||[]).forEach(v=>F(v,['l']));(a.zones||[]).forEach(z=>F(z,['l']))}
  (j.notes||[]).forEach(n=>F(n,['title','text']));(j.news||[]).forEach(n=>F(n,['name','pred_note','note']));return j}
 function useData(j){j=locData(j);try{j=JSON.parse(JSON.stringify(j).replace(/ڕاست دەرچوون/g,'سەرکەوتوو بوون').replace(/ڕاست دەرچوو/g,'سەرکەوتوو بوو'))}catch(e){}const OLD=x=>!x.outcome&&Date.now()-Date.parse(x.created_at)>7*864e5;const an=(j.analyses||[]).filter(x=>!OLD(x)).sort((x,y)=>Date.parse(y.created_at)-Date.parse(x.created_at));D.cpro=j.pro;
  const act=an.filter(x=>!x.outcome),fin=an.filter(x=>x.outcome);D.done=fin[0]||null;D.latestFull=act[0]||null;D.teaser=act[0]?{sym:act[0].sym,bias:act[0].bias,tf:act[0].tf,created_at:act[0].created_at,has:act[0].has||hasOf(act[0])}:null;D.analyses=[...act.slice(1),...fin];D.markets=(j.markets||[]).filter(x=>!OLD(x)).sort((x,y)=>Date.parse(y.updated_at||y.created_at)-Date.parse(x.updated_at||x.created_at));D.notes=(j.notes||[]).slice().sort((x,y)=>Date.parse(y.at)-Date.parse(x.at));D.news=(j.news||[]).slice().sort((x,y)=>Date.parse(x.at)-Date.parse(y.at))}
@@ -1004,6 +1004,7 @@ async function getK(sym,tf){const k=sym+tf;if(KCACHE[k])return KCACHE[k];if(!KSY
 const KFULL={};
 // TradingView-style chart of an analysis: real candles, price axis, level lines with price tags, projected arrow
 const TVN={XAUUSD:'Gold Spot / U.S. Dollar',XAGUSD:'Silver / U.S. Dollar',BTCUSD:'Bitcoin / U.S. Dollar',ETHUSD:'Ethereum / U.S. Dollar',NAS100:'Nasdaq 100',US30:'Dow Jones 30',SPX500:'S&P 500',DXY:'U.S. Dollar Index',USOIL:'Crude Oil'};
+const ZCOL={buy:'#089981',sell:'#E0454F',liq:'#C62828',imb:'#7E57C2',fvg:'#7E57C2',ob:'#E8890C',range:'#2962FF'};
 function tvChart(a,KF,opt){opt=opt||{};const L=a.levels||[],pp=(a.path||[]).map(Number),dg=DG(a.sym),f=v=>Number(v).toLocaleString('en-US',{minimumFractionDigits:dg,maximumFractionDigits:dg}),fw=v=>{const d=Math.max(dg,(String(v).split('.')[1]||'').length);return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})};
  const W=opt.w||360,H=330,AX=64,X1=W-AX,T=26,B=H-24,done=!!a.outcome,NK=Math.round((/^H\d+$/i.test(a.tf||'')?48:34)*(W/360)*.8+((W/360)>1?0:(/^H\d+$/i.test(a.tf||'')?48:34)*.2));
  let K=null,ci=-1,oi=-1;
@@ -1012,7 +1013,7 @@ function tvChart(a,KF,opt){opt=opt||{};const L=a.levels||[],pp=(a.path||[]).map(
   const st=Math.max(0,end-NK);K=KF.slice(st,end);ci=ix(a.created_at)-st;if(ci<0||ci>=K.length)ci=-1}
  const n=K?K.length:0,FUT=done?0.06:0.2,px0=4,px1=X1-(X1*FUT),stp=n?(px1-px0)/n:0;
  const P=done?+a.price:(K&&n?K[n-1].c:+a.price);
- const vals=[...L.map(x=>+x.p),...pp,...(P?[P]:[]),...(K?K.flatMap(x=>[x.h,x.l]):[])].filter(v=>isFinite(v));if(!vals.length)return '';
+ const ZN=(a.zones||[]).filter(z=>isFinite(+z.lo)&&isFinite(+z.hi));const vals=[...L.map(x=>+x.p),...ZN.flatMap(z=>[+z.lo,+z.hi]),...pp,...(P?[P]:[]),...(K?K.flatMap(x=>[x.h,x.l]):[])].filter(v=>isFinite(v));if(!vals.length)return '';
  let mx=Math.max(...vals),mn=Math.min(...vals);const pad=(mx-mn)*.08||Math.abs(mx)*.002||1;mx+=pad;mn-=pad;
  const Y=v=>T+(mx-v)/(mx-mn)*(B-T),X=i=>px0+stp*i+stp/2;
  let g='',tags=[],labs=[];
@@ -1029,6 +1030,9 @@ function tvChart(a,KF,opt){opt=opt||{};const L=a.levels||[],pp=(a.path||[]).map(
   g+=`<line x1="0" x2="${X1}" y1="${y}" y2="${y}" stroke="${c}" stroke-width="${lq?1:.9}" ${lq?'':'stroke-dasharray="3 3"'} stroke-opacity=".85"/>`;
   const lab=String(x.l||'').replace(/\s*\(.*?\)\s*/g,' ').trim();if(lab)labs.push({y,c,t:lab});
   tags.push({y,c,t:fw(x.p)})});
+ // zones drawn on the source chart without a written price: shown as shaded areas, never as numbers
+ {const zx0=ci>=0?Math.max(px0,X(ci)-stp*6):px0;ZN.forEach(z=>{const y1=Y(Math.max(+z.lo,+z.hi)),y2=Y(Math.min(+z.lo,+z.hi)),c=ZCOL[z.k]||'#2962FF',h=Math.max(3,y2-y1);
+  g+=`<rect x="${zx0}" y="${y1}" width="${X1-zx0}" height="${h}" fill="${c}" fill-opacity=".13" stroke="${c}" stroke-opacity=".55" stroke-dasharray="4 3"/>`;const lab=String(z.l||'').replace(/\s*\(.*?\)\s*/g,' ').trim();if(lab)labs.push({y:(y1+y2)/2,c,t:lab})})}
  // candles
  if(K){const bw=Math.max(2,stp*.66);K.forEach((k,i)=>{const x=X(i),up=k.c>=k.o,c=up?'#12A06A':'#E0454F',y1=Y(Math.max(k.o,k.c)),y2=Y(Math.min(k.o,k.c));
   g+=`<line x1="${x}" x2="${x}" y1="${Y(k.h)}" y2="${Y(k.l)}" stroke="${c}" stroke-width="1"/><rect x="${x-bw/2}" y="${y1}" width="${bw}" height="${Math.max(1,y2-y1)}" fill="${c}"/>`})}
@@ -1169,6 +1173,7 @@ function anaCard(a,lock,full){const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome],
   <div class="axtiles">${tg!=null?`<div class="gt"><small>ئامانج</small><b class="ltr">${F(tg)}</b></div>`:''}${buy?`<div><small>${a.bias==='down'?'ناوچەی فرۆشتن':'ناوچەی کڕین'}</small><b class="ltr" style="color:var(--up)">${F(buy.p)}</b></div>`:''}${stp?`<div><small>هەڵوەشانەوە</small><b class="ltr" style="color:var(--dn)">${F(stp.p)}</b></div>`:''}</div>
   ${(()=>{const mids=pp.slice(1,-1).filter(v=>a.bias==='down'?v<pp[0]:v>pp[0]);return a.target_note||tg2||mids.length?`<div class="axnote">${a.target_note?`<span>${esc(a.target_note)}</span>`:''}${mids.length?`<span>ئامانجەکانی پێشتر <b class="ltr">${mids.map(F).join(' · ')}</b></span>`:''}${tg2?`<span>ئامانجی دواتر <b class="ltr">${F(tg2.p)}</b></span>`:''}</div>`:''})()}
   ${L.length?`<div class="zlv">${L.slice().sort((x,y)=>y.p-x.p).map(v=>{const t=v.lk||v.l||'',c=v.inv?'st':/ئامانج/.test(t)?'tg':/کڕین|فرۆشتن/.test(t)?'en':v.t==='r'?'rs':'sp';return `<span class="zl ${c}"><small>${esc(v.l||t)}</small><b class="ltr">${F(v.p)}</b></span>`}).join('')}</div>`:''}
+  ${(a.zones||[]).length?`<div class="zlv">${a.zones.map(z=>`<span class="zl zz"><i style="background:${ZCOL[z.k]||'#2962FF'}"></i><small>${esc(z.l||'')}</small></span>`).join('')}</div>`:''}
   ${a.main||a.body?`<div class="zsc ${a.bias||'range'}"><span class="zsc-k">${ic(b[2],13,2.6)}سیناریۆ</span><p>${esc(a.main||a.body)}</p></div>`:''}
   ${(a.body&&a.main)||a.invalid?`<details class="zmo"><summary><span>ڕوونکردنەوەی تەواو</span>${ic('back',14,2.4)}</summary><div class="axrows">${a.body&&a.main?`<div class="axrow"><span class="axk k0">چارت</span><span>${esc(a.body)}</span></div>`:''}${a.invalid?`<div class="axrow"><span class="axk k2">ئاگاداری</span><span>${esc(a.invalid)}</span></div>`:''}</div></details>`:''}
   <button type="button" class="btn gh shr" data-share="${esc(a.id||'')}">${ic('share',18,2)}هاوبەشکردن وەک ستۆری</button>

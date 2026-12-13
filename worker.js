@@ -231,7 +231,7 @@ async function check(env, req) {
 
 // ---------- content (Pro parts only for Pro users) ----------
 const RAWC = 'https://raw.githubusercontent.com/byrex-legacy/Byrex-app/content/';
-const A_PRO = ['levels', 'res', 'sup', 'path', 'body', 'main', 'invalid', 'target_note', 'src', 'img', ...['body', 'main', 'invalid', 'target_note'].flatMap(k => [k + '_ar', k + '_en'])];
+const A_PRO = ['levels', 'zones', 'res', 'sup', 'path', 'body', 'main', 'invalid', 'target_note', 'src', 'img', ...['body', 'main', 'invalid', 'target_note'].flatMap(k => [k + '_ar', k + '_en'])];
 
 async function unseal(d) {
   if (!d.sealed) return d;
