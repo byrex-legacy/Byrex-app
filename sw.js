@@ -1,6 +1,6 @@
 // BYREX service worker: opens fast and keeps working on weak or no internet.
 // App files and data: try the network first (max 3 s), fall back to the last saved copy.
-const CACHE = 'byrex-v5';
+const CACHE = 'byrex-v6';
 const SHELL = ['./', 'index.html', 'app.js', 'config.js', 'manifest.json', 'logo.png', 'icon-192.png',
   'kamaran.woff2', 'mahan.woff2', 'img/rx-stand.webp', 'img/rx-wave.webp', 'img/goldbar.webp', 'img/dollar.webp', 'img/candles.webp', 'data.json', 'world.json'];
 
@@ -52,10 +52,10 @@ self.addEventListener('push', e => {
   e.waitUntil((async () => {
     let m = null;
     try { m = (await (await fetch('/api/push/latest', { cache: 'no-store' })).json()).m; } catch (err) {}
-    const title = (m && m.title) || 'BYREX';
+    const title = m && m.title ? 'ڕێکسۆ · ' + m.title : 'ڕێکسۆ · BYREX';
     return self.registration.showNotification(title, {
       body: (m && m.body) || 'شتێکی نوێ لە ئەپەکە هەیە',
-      icon: 'icon-192.png', badge: 'icon-192.png', tag: (m && m.id) || 'byrex', dir: 'rtl', lang: 'ckb',
+      icon: 'img/rx-icon.png', badge: 'icon-192.png', tag: (m && m.id) || 'byrex', dir: 'rtl', lang: 'ckb',
       data: { url: (m && m.url) || '#inbox' }
     });
   })());
