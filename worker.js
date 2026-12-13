@@ -13,6 +13,7 @@ import { tick, adminSignals, tdKey } from './signals.js';
 import { liveQuotes } from './quotes.js';
 import { pushTick, pushApi, pushStats } from './push.js';
 import { acctApi, tgHook, tgSetup, acctOf, withTok } from './acct.js';
+import { chatApi, chatAdmin } from './chat.js';
 
 const MAX_DEVICES = 2;
 const enc = new TextEncoder();
@@ -325,6 +326,8 @@ async function admin(env, req, path) {
 
   if (path === 'tgsetup') return await tgSetup(env, new URL(req.url).origin, body.token);
 
+  if (['chats', 'chat', 'chatreply', 'chatdone', 'aikey'].includes(path)) return await chatAdmin(env, path, body);
+
   if (path === 'owner') {
     // marks the account signed in on this phone as the owner (admin page opened in the same browser as the app)
     const u = await acctOf(env, body.sess, body.dev, readToken);
@@ -425,6 +428,7 @@ export default {
         if (p === '/api/check' && req.method === 'POST') return await check(env, req);
         if (p === '/api/trial' && req.method === 'POST') return await trialApi(env, req);
         if (p === '/api/owner' && req.method === 'POST') return await ownerPro(env, req);
+        if (p.startsWith('/api/chat/') && req.method === 'POST') return await chatApi(env, req, p.slice(10), readToken);
         if (p === '/api/agree' && req.method === 'POST') return await agreeApi(env, req);
         if (p === '/api/ref' && req.method === 'POST') return await refApi(env, req);
         if (p.startsWith('/api/push/')) return await pushApi(env, req, p.slice(10));

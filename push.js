@@ -128,7 +128,17 @@ export async function pushTick(env, now = Date.now()) {
 export async function pushApi(env, req, path) {
   const json = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
   if (path === 'key') return json({ ok: true, key: (await vapid(env)).pub });
-  if (path === 'latest') { const log = await kget(env, 'push:log', []); return json({ ok: true, m: log[0] || null }); }
+  if (path === 'latest') {
+    // a personal message for this phone (support replies) comes first, then the shared one
+    if (req.method === 'POST') {
+      const b = await req.json().catch(() => ({}));
+      if (b && typeof b.ep === 'string' && /^https:\/\//.test(b.ep)) {
+        const sid = await subId(b.ep), pm = await kget(env, 'pm:' + sid, null);
+        if (pm) { await env.KV.delete('pm:' + sid); return json({ ok: true, m: pm }); }
+      }
+    }
+    const log = await kget(env, 'push:log', []); return json({ ok: true, m: log[0] || null });
+  }
   if (path === 'list') { const log = await kget(env, 'push:log', []); return json({ ok: true, list: log.slice(0, 30) }); }
   if ((path === 'sub' || path === 'unsub' || path === 'prefs') && req.method === 'POST') {
     const b = await req.json().catch(() => ({}));
@@ -137,7 +147,11 @@ export async function pushApi(env, req, path) {
     const id = 'ps:' + await subId(ep);
     const KINDS = ['quote', 'analysis', 'news', 'review'];
     const off = Array.isArray(b.off) ? b.off.filter(k => KINDS.includes(k)) : null;
-    if (path === 'sub') { const old = await kget(env, id, {}); await kput(env, id, { endpoint: ep, t: Date.now(), off: off || old.off || [] }); }
+    if (path === 'sub') {
+      const old = await kget(env, id, {});
+      await kput(env, id, { endpoint: ep, t: Date.now(), off: off || old.off || [], dev: typeof b.dev === 'string' ? b.dev.slice(0, 64) : old.dev });
+      if (typeof b.dev === 'string' && /^[A-Za-z0-9_-]{16,64}$/.test(b.dev)) await env.KV.put('psd:' + b.dev, id.slice(3));
+    }
     else if (path === 'prefs') { const old = await kget(env, id, null); if (old) await kput(env, id, { ...old, off: off || [] }); }
     else await env.KV.delete(id);
     return json({ ok: true });
@@ -148,4 +162,17 @@ export async function pushApi(env, req, path) {
 export async function pushStats(env) {
   const page = await env.KV.list({ prefix: 'ps:', limit: 1000 });
   return { subs: page.keys.length + (page.list_complete ? 0 : 1000), log: (await kget(env, 'push:log', [])).slice(0, 5), queue: (await kget(env, 'push:q', [])).length };
+}
+
+// a push for one phone only (e.g. a support reply); returns false when that phone has no notifications
+export async function pushTo(env, dev, m) {
+  const sid = dev && await env.KV.get('psd:' + dev);
+  const sub = sid && await kget(env, 'ps:' + sid, null);
+  if (!sub) return false;
+  await env.KV.put('pm:' + sid, JSON.stringify({ ...m, at: new Date().toISOString() }), { expirationTtl: 86400 });
+  try {
+    const r = await fetch(sub.endpoint, { method: 'POST', headers: { TTL: '86400', Urgency: 'high', Authorization: await vapidHeader(env, sub.endpoint), 'Content-Length': '0' } });
+    if (r.status === 404 || r.status === 410) { await env.KV.delete('ps:' + sid); return false; }
+    return r.ok;
+  } catch (e) { return false; }
 }

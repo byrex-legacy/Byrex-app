@@ -55,6 +55,8 @@ label{display:block;font-size:12.5px;color:var(--mut);margin:8px 0 4px}
 .pips{font:800 16px Inter;direction:ltr}.up{color:var(--up)}.dn{color:var(--dn)}
 .t-buy{background:rgba(45,212,160,.14);color:var(--up)}.t-sell{background:rgba(240,80,110,.15);color:var(--dn)}
 .rules{font-size:12.5px;color:var(--mut);line-height:1.9;margin:0;padding-inline-start:18px}
+.chm{display:flex;flex-direction:column;gap:8px;margin-top:10px;max-height:55vh;overflow:auto}.chm div{padding:8px 12px;border-radius:14px;font-size:14px;white-space:pre-wrap;max-width:85%}.chm .u{background:var(--s2);align-self:flex-start}.chm .rx{background:rgba(124,92,255,.15);align-self:flex-end}.chm .team{background:rgba(245,198,106,.14);align-self:flex-end}.chm small{display:block;font-size:11px;color:var(--mut)}
+.sl{display:flex;flex-direction:column;gap:2px;padding:10px;border-bottom:1px solid var(--ln);cursor:pointer}.sl:last-child{border-bottom:0}.sl .ct{justify-content:space-between}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -68,7 +70,14 @@ label{display:block;font-size:12.5px;color:var(--mut);margin:8px 0 4px}
     <div class="msg" id="lm" role="status"></div>
   </div>
 
-  <div class="seg" id="tabs" hidden><button data-t="codes" aria-pressed="true">کۆدەکان</button><button data-t="sig" aria-pressed="false">سیگناڵ (تاقیکردنەوە)</button></div>
+  <div class="seg" id="tabs" hidden><button data-t="codes" aria-pressed="true">کۆدەکان</button><button data-t="sig" aria-pressed="false">سیگناڵ (تاقیکردنەوە)</button><button data-t="sup" aria-pressed="false">پشتگیری <span id="supn"></span></button></div>
+
+  <div id="supv" hidden>
+    <div class="card"><div class="hd"><b>نامەکانی کڕیاران</b><button class="btn gh sm" id="aik">کلیلی AI ـی ڕێکسۆ</button></div><div class="sub" id="aist"></div><div id="supl"><div class="empty">...</div></div></div>
+    <div class="card" id="supt" hidden><div class="hd"><b id="supnm"></b><button class="btn gh sm" id="supx">داخستن</button></div><div class="sub" id="supph" dir="ltr" style="text-align:right"></div><div id="supm" class="chm"></div>
+      <textarea class="in" id="supr" rows="3" style="height:auto;padding:10px;margin-top:10px" placeholder="وەڵامەکەت بنووسە..."></textarea>
+      <div class="row" style="margin-top:8px"><button class="btn" id="sups">ناردن</button><button class="btn gh" id="supd">تەواو بوو</button></div></div>
+  </div>
 
   <div id="sigv" hidden>
     <div class="card">
@@ -136,7 +145,7 @@ $('lf').onsubmit=async e=>{e.preventDefault();PW=$('pw').value;$('lm').className
   try{const j=await call('login');if(j.ok){try{sessionStorage.setItem('byx_adm',PW)}catch(e){}start(j.month)}}catch(e){}};
 function monthName(m){return '20'+m.slice(0,2)+'/'+m.slice(2)}
 let TAB='codes';
-function showTab(t){TAB=t;$('main').hidden=t!=='codes';$('sigv').hidden=t!=='sig';
+function showTab(t){TAB=t;$('main').hidden=t!=='codes';$('sigv').hidden=t!=='sig';$('supv').hidden=t!=='sup';if(t==='sup')loadSup();
   $('tabs').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t));if(t==='sig')loadSig()}
 $('tabs').querySelectorAll('button').forEach(b=>b.onclick=()=>showTab(b.dataset.t));
 const iq=t=>{const d=new Date(t+3*3600e3);return d.toISOString().slice(5,16).replace('T',' · ').replace('-','/')};
@@ -180,7 +189,22 @@ $('tgs').onclick=async e=>{const b=e.target,o=b.textContent;b.disabled=true;b.te
 $('own').onclick=async e=>{let ss='',dv='';try{ss=localStorage.getItem('byx_sess')||'';dv=localStorage.getItem('byx_dev')||''}catch(x){}
   if(!ss){alert('سەرەتا لە هەمان وێبگەڕ بە تێلێگرام بچۆ ژوورەوەی ئەپەکە، پاشان ئەم پەڕەیە بکەرەوە');return}
   try{const j=await call('owner',{sess:ss,dev:dv});alert(j.ok?'هەژماری '+j.name+' بوو بە خاوەن ✓\nئەپەکە دابخە و بیکەرەوە':'سەرەتا بە تێلێگرام بچۆ ژوورەوەی ئەپەکە')}catch(x){}};
-function start(m){CUR=m;$('login').hidden=true;$('tabs').hidden=false;showTab(TAB);
+// ---------- support (Rexo chat threads) ----------
+let SUPU='';
+const escH=x=>String(x==null?'':x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function loadSup(){const j=await call('chats');if(!j.ok)return;
+  $('aist').textContent=j.ai?'ڕێکسۆ بە AI وەڵام دەداتەوە ✓':'ڕێکسۆ ئێستا تەنها وەڵامی ئامادەی هەیە. بۆ AI کلیلی Anthropic دابنێ.';
+  const open=j.list.filter(r=>r.open).length;$('supn').textContent=open?'('+open+')':'';
+  $('supl').innerHTML=j.list.length?j.list.map(r=>`<div class="sl" data-u="${escH(r.u)}"><div class="ct"><b>${escH(r.n)}</b>${r.open?'<span class="tag t-off">چاوەڕێی وەڵامە</span>':'<span class="tag t-used">وەڵام دراوە</span>'}</div><span class="note">${escH(r.last)}</span><span class="sub">${iq(Date.parse(r.at))}</span></div>`).join(''):'<div class="empty">هێشتا هیچ نامەیەک نییە</div>';
+  $('supl').querySelectorAll('[data-u]').forEach(d=>d.onclick=()=>openSup(d.dataset.u))}
+async function openSup(u){SUPU=u;const j=await call('chat',{u});if(!j.ok)return;$('supt').hidden=false;$('supnm').textContent=j.name||'';$('supph').textContent=j.phone||'';
+  const who={u:'کڕیار',rx:'ڕێکسۆ',team:'تۆ'};
+  $('supm').innerHTML=j.m.map(m=>`<div class="${m.f}"><small>${who[m.f]||''} · ${iq(Date.parse(m.at))}</small>${escH(m.x)}</div>`).join('');$('supm').scrollTop=1e6;$('supt').scrollIntoView({behavior:'smooth'})}
+$('sups').onclick=async()=>{const t=$('supr').value.trim();if(!t||!SUPU)return;$('sups').disabled=true;const j=await call('chatreply',{u:SUPU,text:t}).catch(()=>({}));$('sups').disabled=false;if(j.ok){$('supr').value='';openSup(SUPU);loadSup()}};
+$('supd').onclick=async()=>{if(!SUPU)return;await call('chatdone',{u:SUPU});$('supt').hidden=true;loadSup()};
+$('supx').onclick=()=>{$('supt').hidden=true};
+$('aik').onclick=async()=>{const k=prompt('کلیلی API ـی Anthropic لێرە دابنێ (بۆ لابردن بەتاڵی بهێڵە):');if(k===null)return;const j=await call('aikey',{key:k}).catch(()=>({}));alert(j.ok?(j.off?'AI لابرا':'کلیلەکە کار دەکات ✓ ڕێکسۆ ئێستا بە AI وەڵام دەداتەوە'):'کلیلەکە کار ناکات: '+(j.desc||j.err||''));loadSup()};
+function start(m){CUR=m;$('login').hidden=true;$('tabs').hidden=false;showTab(location.hash==='#sup'?'sup':TAB);call('chats').then(j=>{if(j.ok){const n=j.list.filter(r=>r.open).length;$('supn').textContent=n?'('+n+')':''}}).catch(()=>{});
   const mo=$('mo');mo.innerHTML='';let y=+m.slice(0,2),mm=+m.slice(2);
   for(let i=0;i<4;i++){const v=String(y).padStart(2,'0')+String(mm).padStart(2,'0');mo.innerHTML+=`<option value="${v}">${monthName(v)}${i===0?' (ئەم مانگە)':''}</option>`;mm++;if(mm>12){mm=1;y++}}
   load()}
