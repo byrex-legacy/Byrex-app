@@ -377,6 +377,18 @@ input.in,select.in{height:52px;border-radius:18px!important;background:var(--s2)
 .mnu-i{border-radius:22px!important;background:var(--s1)!important;border:1px solid var(--ln)!important}
 .mnu-i>span{border-radius:50%!important;background:var(--s2)!important}
 .mnu-i.g{background:linear-gradient(160deg,#1E1D45,#141331 70%)!important}.mnu-i.g b{color:#fff!important}
+
+.tst{position:fixed;left:24px;right:24px;top:calc(env(safe-area-inset-top,0px) + 16px);z-index:99;padding:14px 18px;border-radius:20px;background:rgba(24,24,30,.92);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border:1px solid var(--ln2);color:var(--ink);font-size:15px;text-align:center;box-shadow:0 20px 40px -20px #000;transform:translateY(-20px);opacity:0;transition:.35s cubic-bezier(.2,.8,.2,1)}.tst.on{transform:none;opacity:1}
+.btn.tgb{width:100%;display:flex;align-items:center;justify-content:center;gap:8px;background:#229ED9!important;color:#fff!important;border:0!important;box-shadow:0 8px 22px -10px rgba(34,158,217,.9)!important}
+.prb{margin-inline-start:auto;height:28px;padding:0 12px;border-radius:999px;display:grid;place-items:center;font:500 13.5px K,sans-serif;color:var(--gold);background:rgba(217,180,90,.12)}
+.acs{text-align:center;padding:10px 20px 22px}.acs>b{display:block;font:600 19px K,sans-serif;margin-top:12px}
+.acs-i{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;margin:14px auto 0;background:#229ED9;color:#fff;box-shadow:0 12px 26px -12px rgba(34,158,217,.9)}
+.acs-st{display:flex;flex-direction:column;gap:8px;margin:18px 0 14px;text-align:right}
+.acs-st>div{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:18px;background:var(--s2);border:1px solid var(--ln);font-size:15px}
+.acs-st span{width:28px;height:28px;border-radius:50%;flex:none;display:grid;place-items:center;background:var(--ind);color:#fff;font:500 14px K,sans-serif}
+.acs-w{display:flex;align-items:center;justify-content:center;gap:10px;color:var(--mut);font-size:14.5px;margin-bottom:14px}
+.acs-w i{width:16px;height:16px;border-radius:50%;border:2px solid var(--ind2);border-top-color:transparent;animation:acsp .8s linear infinite}@keyframes acsp{to{transform:rotate(360deg)}}
+.acs-e{margin-bottom:14px;padding:12px 14px;border-radius:18px;background:rgba(240,98,110,.1);color:var(--dn);font-size:14.5px;line-height:1.8}
 `;
 document.head.insertAdjacentHTML('beforeend','<style>'+CSS+'</style>');
 
@@ -570,10 +582,30 @@ function myLv(){const a=D.latestFull,t=D.teaser,sym=(a||t||{}).sym;if(sym!==CS)r
 
 /* ---------- components ---------- */
 // one menu button in the top bar: Settings, Pro, notifications, support, about
+function toast(t){const e=document.createElement('div');e.className='tst';e.textContent=t;document.body.appendChild(e);setTimeout(()=>e.classList.add('on'),20);setTimeout(()=>{e.classList.remove('on');setTimeout(()=>e.remove(),400)},3200)}
+// ---------- account: sign in with Telegram (acct.js on the server) ----------
+const ACC=()=>{try{return JSON.parse(ls.get('byx_user')||'null')}catch(e){return null}};
+const ACCERR={not_ready:'چوونەژوورەوە بەم زووانە کار دەکات',dev_taken:'ئەم مۆبایلە پێشتر هەژمارێکی تری لەسەر دروست کراوە. هەر مۆبایلێک تەنها یەک هەژماری هەیە.',phone_taken:'ئەم ژمارەیە پێشتر هەژماری لەسەر دروست کراوە.',banned:'ئەم هەژمارە ڕاگیراوە.',expired:'کاتەکەی تەواو بوو، دووبارە هەوڵ بدەرەوە.',net:'ئینتەرنێتەکەت بپشکنە.',server:'هەڵەیەک ڕوویدا، دووبارە هەوڵ بدەرەوە.'};
+async function accLogin(){const j=await api('acct/start',{dev:devId()});if(!j.ok){toast(ACCERR[j.err]||ACCERR.server);return}
+ window.open(j.link,'_blank','noopener');
+ const o=document.createElement('div');o.className='agr';o.innerHTML=`<div class="agr-s acs"><i class="mnu-g"></i><span class="acs-i">${ic('tg',26,1.9)}</span><b>لە تێلێگرام هەژمارەکەت دروست بکە</b>
+ <div class="acs-st"><div><span class="ltr">1</span>لە بۆتەکە <b class="ltr">START</b> دابگرە</div><div><span class="ltr">2</span>دوگمەی «ناردنی ژمارەکەم» دابگرە</div><div><span class="ltr">3</span>بگەڕێوە بۆ ئێرە، خۆکارانە دەچیتە ژوورەوە</div></div>
+ <div class="acs-w"><i></i>چاوەڕێین...</div><div class="acs-e" id="acsE" hidden></div>
+ <a class="btn pri" href="${j.link}" target="_blank" rel="noopener">${ic('tg',18,1.9)}کردنەوەی تێلێگرام</a><button type="button" class="btn gh" data-x style="margin-top:8px">داخستن</button></div>`;
+ document.body.appendChild(o);let live=true;const end=()=>{live=false;o.remove();document.removeEventListener('visibilitychange',vis)};
+ o.onclick=e=>{if(e.target===o||e.target.closest('[data-x]'))end()};
+ const t0=Date.now();let busy=false;const poll=async()=>{if(!live||busy)return;busy=true;const r=await api('acct/poll',{token:j.token,dev:devId()});busy=false;if(!live)return;
+  if(r.ok&&r.sess){ls.set('byx_sess',r.sess);ls.set('byx_user',JSON.stringify(r.user||{}));end();toast('هەژمارەکەت ئامادەیە');render();return}
+  if(!r.ok&&r.err!=='net'){const e=$('acsE');e.hidden=false;e.textContent=ACCERR[r.err]||ACCERR.server;o.querySelector('.acs-w').hidden=true;live=false;return}
+  if(Date.now()-t0>9e5){const e=$('acsE');e.hidden=false;e.textContent=ACCERR.expired;o.querySelector('.acs-w').hidden=true;live=false;return}
+  setTimeout(poll,2500)};
+ const vis=()=>{if(document.visibilityState==='visible')poll()};document.addEventListener('visibilitychange',vis);setTimeout(poll,2500)}
+async function accCheck(){const s=ls.get('byx_sess');if(!s)return;const last=+ls.get('byx_acc_ck')||0;if(Date.now()-last<864e5)return;
+ const j=await api('acct/me',{sess:s,dev:devId()});if(j.ok){ls.set('byx_user',JSON.stringify(j.user));ls.set('byx_acc_ck',String(Date.now()))}else if(j.err==='sess'||j.err==='banned'){ls.set('byx_sess','');ls.set('byx_user','');if(j.err==='banned')toast(ACCERR.banned)}}
 function openMenu(){const o=document.createElement('div');o.className='agr';const it=(h,i,t,s,c)=>`<a class="mnu-i${c?' '+c:''}" href="${h}"><span>${ic(i,19,2)}</span><div><b>${t}</b><small>${s}</small></div></a>`;
  o.innerHTML=`<div class="agr-s mnu"><i class="mnu-g"></i>${PRO()?'':it('#pro','star','BYREX پڕۆ','ئاستەکان، ئامانج و پێشبینی بازاڕ','g')}${it('#settings','sliders','ڕێکخستن','ئاگادارییەکان، پڕۆکەم، هاوڕێکەت بهێنە')}${it('#inbox','bell','ئاگادارییەکان','دوایین ئاگادارییەکان')}${it('https://t.me/byrexsupport','tg','پشتگیری','لە تێلێگرام پرسیار بکە')}${it('#about','info','دەربارەی ئێمە','BYREX کێیە')}</div>`;
  document.body.appendChild(o);o.onclick=e=>{if(e.target===o||e.target.closest('a'))o.remove()};o.querySelectorAll('a[href^="https"]').forEach(a=>{a.target='_blank';a.rel='noopener'})}
-document.addEventListener('click',e=>{if(e.target.closest('[data-menu]'))openMenu()});
+document.addEventListener('click',e=>{if(e.target.closest('[data-menu]'))openMenu();if(e.target.closest('[data-login]'))accLogin()});
 function topBar(title){return `<div class="hd">${title?`<h1>${title}</h1>`:`<span class="hav"><img src="logo.png" alt="BYREX"></span><div class="hnm" style="flex:1"><b>BYREX</b><small id="greet"></small></div>`}${ADMIN?`<a class="ib" href="#admin" aria-label="بەڕێوەبردن">${ic('gear',19,1.8)}</a>`:''}<a class="ib bell" href="#inbox" aria-label="ئاگادارییەکان">${ic('bell',20,1.7)}<i id="bdot" hidden></i></a><button type="button" class="ib" data-menu aria-label="مێنیو">${ic('menu',20,1.7)}</button></div>`}
 function sec(t,h,l){return `<div class="sec"><b>${t}</b>${h?`<a href="${h}">${l||''}</a>`:''}</div>`}
 function lightCard(){const l=light();return `<div class="panel light" id="light"><span class="lamp ${l[0]}"></span><div><b>${l[1]}</b><small>${l[2]}</small></div></div>`}
@@ -761,10 +793,10 @@ function vHome(){const l=light(),st=trackStats(),ring=st.pct==null?0:st.pct;
 async function homeWeek(){try{const K=await getK('XAUUSD','1D');if(K.length<6||!$('hwk'))return;const a=K[K.length-6].c,b=K[K.length-1].c,d=b-a,pc=d/a*100;
  $('hwk').textContent=(pc>=0?'+':'')+pc.toFixed(2)+'%';const dt=document.querySelector('.fc .dot path');if(dt)dt.setAttribute('d',pc>=0?'M7 17L17 7M9 7h8v8':'M7 7l10 10M17 9v8H9');$('hwkd').textContent=(d>=0?'+':'')+d.toFixed(2)+' USD'}catch(e){}}
 function radBars(){let h='';for(let i=0;i<60;i++){const a0=i/60*2*Math.PI,a1=(i+.55)/60*2*Math.PI,ri=52,ro=64+((i*37)%9)*3.2,p=(a,r)=>[Math.cos(a)*r,Math.sin(a)*r].map(v=>v.toFixed(1)).join(',');h+=`<path d="M${p(a0,ri)} L${p(a0,ro)} A${ro},${ro} 0 0 1 ${p(a1,ro)} L${p(a1,ri)} A${ri},${ri} 0 0 0 ${p(a0,ri)}Z" fill="rgba(200,200,255,.22)"/>`}return h}
-function vProfile(){const st=trackStats(),n=proLeft(),la=D.teaser||D.latestFull;const pro=PRO(),days=n==null?30:Math.max(0,n);
+function vProfile(){const acc=ACC(),st=trackStats(),n=proLeft(),la=D.teaser||D.latestFull;const pro=PRO(),days=n==null?30:Math.max(0,n);
  return `<div class="hd"><h1>پڕۆفایل</h1><a class="ib bell" href="#inbox" aria-label="ئاگادارییەکان">${ic('bell',20,1.7)}<i id="bdot" hidden></i></a><button type="button" class="ib" data-menu aria-label="مێنیو">${ic('menu',20,1.7)}</button></div>
- <div class="card uc an" style="margin-top:20px"><div class="ur"><span class="hav"><img src="logo.png" alt=""></span><div class="u"><small>بەخێربێیتەوە</small><b>${pro?'ئەندامی پڕۆ':'بەکارهێنەری BYREX'}</b></div></div>
- ${pro?`<div class="lvl"><span class="lbl">پڕۆ · ڕۆژی ماوە</span><span class="ltr">${n==null?'∞':days+' / 30'}</span></div><div class="pb"><i style="width:${n==null?100:Math.min(100,days/30*100)}%"></i></div>`:`<a class="btn pri" href="#pro" style="margin-top:14px">پڕۆ بکەرەوە</a>`}</div>
+ <div class="card uc an" style="margin-top:20px"><div class="ur"><span class="hav"><img src="logo.png" alt=""></span><div class="u"><small>${acc?'بەخێربێیتەوە':'بەخێربێیت'}</small><b>${acc?esc(acc.name||''):pro?'ئەندامی پڕۆ':'بەکارهێنەری BYREX'}</b>${acc&&acc.phone?`<small style="direction:ltr;unicode-bidi:isolate;text-align:right">${esc(acc.phone)}</small>`:''}</div>${acc&&pro?'<span class="prb">پڕۆ</span>':''}</div>${acc?'':`<button type="button" class="btn tgb" data-login style="margin-top:14px">${ic('tg',18,1.9)}چوونەژوورەوە بە تێلێگرام</button>`}
+ ${pro?`<div class="lvl"><span class="lbl">پڕۆ · ڕۆژی ماوە</span><span class="ltr">${n==null?'∞':days+' / 30'}</span></div><div class="pb"><i style="width:${n==null?100:Math.min(100,days/30*100)}%"></i></div>`:acc?`<a class="btn pri" href="#pro" style="margin-top:14px">پڕۆ بکەرەوە</a>`:''}</div>
  <div class="hero an" style="animation-delay:.08s"><svg class="rad" viewBox="-100 -100 200 200">${radBars()}</svg><span class="tg">کارەکتەری BYREX</span><div class="pct"><b class="ltr">${st.pct==null?'—':st.pct+'%'}</b><small>ڕاستی</small></div><img src="img/bull.webp" alt=""></div>
  <div class="tiles an" style="animation-delay:.16s"><a class="tile card" href="#chart"><img src="img/goldbar.webp" alt=""><b class="ltr" id="pgl">—</b><small>زێڕ</small></a><a class="tile card" href="#chart"><img src="img/dollar.webp" alt=""><b class="ltr" id="pdl">—</b><small>100 دۆلار</small></a><a class="tile card" href="#analysis"><img src="img/candles.webp" alt=""><b class="ltr">${la&&la.tf?esc(la.tf):'—'}</b><small>شیکاری</small></a></div>
  <div id="mstrip" hidden></div>
@@ -944,7 +976,7 @@ function tick(){const el=$('cdn');if(el){const n=nextBig();
 setInterval(tick,1000);
 // Auto update: when a newer version is published, the app reloads itself once (no button needed)
 async function verCheck(){try{const j=await (await fetch('/version.json?t='+Date.now(),{cache:'no-store'})).json();if(j&&j.v&&j.v!==APPV&&sessionStorage.getItem('byx_rl')!==j.v){sessionStorage.setItem('byx_rl',j.v);location.reload()}}catch(e){}}
-setTimeout(verCheck,4000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)verCheck()});
+setTimeout(verCheck,4000);setTimeout(accCheck,5000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)verCheck()});
 setInterval(()=>{const lt=$('light');if(lt){const l=light();lt.innerHTML=`<i class="${l[0]}"></i>${l[1]}`}},30000);
 setInterval(()=>{if($('mq')||$('mstrip'))mountQuotes(true)},300000);
 setInterval(()=>{if(($('mq')||$('mstrip'))&&!document.hidden)liveQ()},30000);

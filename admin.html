@@ -72,7 +72,7 @@ label{display:block;font-size:12.5px;color:var(--mut);margin:8px 0 4px}
 
   <div id="sigv" hidden>
     <div class="card">
-      <div class="hd"><b id="hsT">...</b><button class="btn gh sm" id="tk">پشکنینی کلیل</button></div>
+      <div class="hd"><b id="hsT">...</b><button class="btn gh sm" id="tk">پشکنینی کلیل</button><button class="btn gh sm" id="tgs">بەستنەوەی بۆتی تێلێگرام</button></div>
       <div class="sub" id="hsS"></div>
     </div>
     <div class="card" id="dyA"></div>
@@ -171,6 +171,9 @@ function drawSig(j){
 }
 $('tk').onclick=async e=>{const b=e.target,o=b.textContent;b.disabled=true;b.textContent='...';
   try{const j=await call('signals-test');alert(j.ok?'کلیلەکە کار دەکات ✓\nنرخی زێڕ: '+j.price+'\n'+j.at+' UTC':(j.err==='no_key'?'کلیلی TD_KEY دانەنراوە':'هەڵە: '+(j.msg||j.err)))}catch(e){}
+  b.disabled=false;b.textContent=o};
+$('tgs').onclick=async e=>{const b=e.target,o=b.textContent;b.disabled=true;b.textContent='...';
+  try{const j=await call('tgsetup');alert(j.ok?'بۆتەکە بەسترایەوە ✓\n@'+j.bot:(j.err==='no_token'?'کلیلی TG_BOT_TOKEN دانەنراوە':'هەڵە: '+(j.desc||j.err)))}catch(e){}
   b.disabled=false;b.textContent=o};
 function start(m){CUR=m;$('login').hidden=true;$('tabs').hidden=false;showTab(TAB);
   const mo=$('mo');mo.innerHTML='';let y=+m.slice(0,2),mm=+m.slice(2);

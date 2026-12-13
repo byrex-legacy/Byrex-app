@@ -1,0 +1,104 @@
+// BYREX accounts: sign in with Telegram. One account per Telegram user, per phone number and per device.
+// Flow: app POST /api/acct/start -> link t.me/<bot>?start=<token>; the user presses Start and shares
+// their own contact in the bot; the webhook saves the account; the app polls /api/acct/poll and gets a session.
+// Needs the TG_BOT_TOKEN secret. Set the webhook once from the admin page (/api/admin/tgsetup).
+
+const enc = new TextEncoder();
+const J = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
+const validDev = d => typeof d === 'string' && /^[A-Za-z0-9_-]{16,64}$/.test(d);
+const rnd = n => [...crypto.getRandomValues(new Uint8Array(n))].map(x => x.toString(16).padStart(2, '0')).join('');
+const getJ = async (env, k) => { const v = await env.KV.get(k); return v ? JSON.parse(v) : null; };
+const putJ = (env, k, v, ttl) => env.KV.put(k, JSON.stringify(v), ttl ? { expirationTtl: ttl } : undefined);
+const normPhone = p => { let d = String(p || '').replace(/\D/g, ''); if (d.startsWith('00')) d = d.slice(2); if (d.startsWith('0') && d.length === 11) d = '964' + d.slice(1); return d; };
+const mask = p => p ? '+' + p.slice(0, 3) + ' ••• ••' + p.slice(-3) : '';
+
+async function sha(s) { return [...new Uint8Array(await crypto.subtle.digest('SHA-256', enc.encode(s)))].map(x => x.toString(16).padStart(2, '0')).join(''); }
+const hookSecret = async env => (await sha('byrex-hook:' + env.TG_BOT_TOKEN)).slice(0, 48);
+
+async function tg(env, method, body) {
+  const r = await fetch(`https://api.telegram.org/bot${env.TG_BOT_TOKEN}/${method}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
+  return r.json().catch(() => ({ ok: false }));
+}
+async function botName(env) {
+  let n = await env.KV.get('sys:botname');
+  if (!n) { const r = await tg(env, 'getMe', {}); n = r.ok && r.result.username; if (n) await env.KV.put('sys:botname', n); }
+  return n || null;
+}
+const pubUser = u => u && { name: u.name, phone: mask(u.phone), since: u.created };
+
+// app side
+export async function acctApi(env, req, sub, makeToken, readToken) {
+  if (!env.TG_BOT_TOKEN) return J({ ok: false, err: 'not_ready' }, 503);
+  const b = await req.json().catch(() => ({}));
+  if (sub === 'start') {
+    if (!validDev(b.dev)) return J({ ok: false, err: 'dev' }, 400);
+    const bot = await botName(env); if (!bot) return J({ ok: false, err: 'not_ready' }, 503);
+    const t = rnd(12);
+    await putJ(env, 'lg:' + t, { dev: b.dev, st: 'wait', at: Date.now() }, 900);
+    return J({ ok: true, token: t, link: `https://t.me/${bot}?start=${t}`, app: `tg://resolve?domain=${bot}&start=${t}` });
+  }
+  if (sub === 'poll') {
+    const s = /^[a-f0-9]{24}$/.test(b.token || '') && await getJ(env, 'lg:' + b.token);
+    if (!s || s.dev !== b.dev) return J({ ok: false, err: 'expired' });
+    if (s.st === 'wait') return J({ ok: true, wait: true });
+    if (s.st !== 'ok') return J({ ok: false, err: s.st });
+    const u = await getJ(env, 'u:' + s.uid);
+    await env.KV.delete('lg:' + b.token);
+    return J({ ok: true, sess: await makeToken(env, { k: 'acct', u: s.uid, dev: s.dev, t: Date.now() }), user: pubUser(u) });
+  }
+  if (sub === 'me') {
+    const t = await readToken(env, b.sess);
+    if (!t || t.k !== 'acct' || t.dev !== b.dev) return J({ ok: false, err: 'sess' });
+    const u = await getJ(env, 'u:' + t.u);
+    if (!u || u.dev !== b.dev || u.banned) return J({ ok: false, err: u && u.banned ? 'banned' : 'sess' });
+    return J({ ok: true, user: pubUser(u) });
+  }
+  return J({ ok: false, err: 'unknown' }, 404);
+}
+
+// Telegram webhook
+export async function tgHook(env, req) {
+  if (!env.TG_BOT_TOKEN || req.headers.get('x-telegram-bot-api-secret-token') !== await hookSecret(env)) return new Response('no', { status: 403 });
+  const up = await req.json().catch(() => null);
+  const m = up && up.message; if (!m || !m.from || m.chat.type !== 'private') return new Response('ok');
+  const uid = String(m.from.id), say = (text, extra) => tg(env, 'sendMessage', { chat_id: m.chat.id, text, ...extra });
+  const st = /^\/start\s+([a-f0-9]{24})$/.exec(m.text || '');
+  if (st) {
+    const s = await getJ(env, 'lg:' + st[1]);
+    if (!s || s.st !== 'wait') { await say('ئەم لینکە بەسەرچووە. لە ئەپەکەوە دووبارە «چوونەژوورەوە بە تێلێگرام» دابگرە.'); return new Response('ok'); }
+    await env.KV.put('lgt:' + uid, st[1], { expirationTtl: 900 });
+    await say('بەخێربێیت بۆ BYREX\nبۆ دروستکردنی هەژمارەکەت، دوگمەی خوارەوە دابگرە بۆ ناردنی ژمارەی مۆبایلەکەت.', { reply_markup: { keyboard: [[{ text: 'ناردنی ژمارەکەم', request_contact: true }]], resize_keyboard: true, one_time_keyboard: true } });
+    return new Response('ok');
+  }
+  if (m.contact) {
+    const t = await env.KV.get('lgt:' + uid), s = t && await getJ(env, 'lg:' + t), done = { reply_markup: { remove_keyboard: true } };
+    if (!s || s.st !== 'wait') { await say('سەرەتا لە ئەپەکەوە «چوونەژوورەوە بە تێلێگرام» دابگرە.', done); return new Response('ok'); }
+    if (String(m.contact.user_id) !== uid) { await say('تەنها ژمارەی خۆت بنێرە، بە دوگمەی «ناردنی ژمارەکەم».'); return new Response('ok'); }
+    const phone = normPhone(m.contact.phone_number);
+    const [pOwner, dOwner, old] = await Promise.all([env.KV.get('up:' + phone), env.KV.get('ud:' + s.dev), getJ(env, 'u:' + uid)]);
+    let err = null;
+    if (pOwner && pOwner !== uid) err = 'phone_taken';
+    else if (dOwner && dOwner !== uid) err = 'dev_taken';
+    else if (old && old.banned) err = 'banned';
+    if (err) {
+      await putJ(env, 'lg:' + t, { ...s, st: err }, 900);
+      await say(err === 'dev_taken' ? 'ئەم مۆبایلە پێشتر هەژمارێکی تری لەسەر دروست کراوە. هەر مۆبایلێک تەنها یەک هەژماری هەیە.' : err === 'phone_taken' ? 'ئەم ژمارەیە پێشتر هەژماری لەسەر دروست کراوە.' : 'ئەم هەژمارە ڕاگیراوە.', done);
+      return new Response('ok');
+    }
+    const name = [m.from.first_name, m.from.last_name].filter(Boolean).join(' ').slice(0, 40) || 'BYREX';
+    if (old && old.dev && old.dev !== s.dev) await env.KV.delete('ud:' + old.dev); // moved to a new phone: free the old device
+    const u = { id: uid, name, user: m.from.username || '', phone, dev: s.dev, created: old ? old.created : Date.now(), last: Date.now() };
+    await Promise.all([putJ(env, 'u:' + uid, u), env.KV.put('up:' + phone, uid), env.KV.put('ud:' + s.dev, uid), putJ(env, 'lg:' + t, { ...s, st: 'ok', uid }, 900), env.KV.delete('lgt:' + uid)]);
+    await say(old ? 'بەخێربێیتەوە. هەژمارەکەت پشتڕاست کرایەوە، بگەڕێوە بۆ ئەپەکە.' : 'هەژمارەکەت دروست کرا. بگەڕێوە بۆ ئەپەکە.', done);
+    return new Response('ok');
+  }
+  return new Response('ok');
+}
+
+// admin: connect the webhook once (needs the worker URL of the request)
+export async function tgSetup(env, origin) {
+  if (!env.TG_BOT_TOKEN) return J({ ok: false, err: 'no_token' });
+  const r = await tg(env, 'setWebhook', { url: origin + '/api/tg', secret_token: await hookSecret(env), allowed_updates: ['message'], drop_pending_updates: true });
+  await env.KV.delete('sys:botname');
+  return J({ ok: !!r.ok, bot: await botName(env), desc: r.description || '' });
+}

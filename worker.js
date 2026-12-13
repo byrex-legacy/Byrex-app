@@ -4,6 +4,7 @@
 // - /api/admin/*: code management for the owner, protected by the ADMIN_PASS secret.
 // - /api/quotes: live world prices (quotes.js), cached 30 seconds.
 // - /api/push/*: notifications (push.js): daily quote 09:00, new analysis, 30 minutes before big news.
+// - /api/acct/*, /api/tg: accounts, sign in with Telegram (acct.js).
 // - cron every 5 minutes: private gold signal forward test (signals.js), visible only on the admin page.
 // Everything else is served from the static files.
 
@@ -11,6 +12,7 @@ import { PASS_HASH, BUILD_PRO_KEY } from './pass.gen.js';
 import { tick, adminSignals, tdKey } from './signals.js';
 import { liveQuotes } from './quotes.js';
 import { pushTick, pushApi, pushStats } from './push.js';
+import { acctApi, tgHook, tgSetup } from './acct.js';
 
 const MAX_DEVICES = 2;
 const enc = new TextEncoder();
@@ -269,6 +271,8 @@ async function admin(env, req, path) {
 
   if (path === 'login') return json({ ok: true, month: curMonth() });
 
+  if (path === 'tgsetup') return await tgSetup(env, new URL(req.url).origin);
+
   if (path === 'signals') return json({ ok: true, ...(await adminSignals(env)), push: await pushStats(env), proKey: !!BUILD_PRO_KEY });
 
   if (path === 'signals-test') {
@@ -359,6 +363,8 @@ export default {
         if (p === '/api/ref' && req.method === 'POST') return await refApi(env, req);
         if (p.startsWith('/api/push/')) return await pushApi(env, req, p.slice(10));
         if (p === '/api/content') return await content(env, req, ctx);
+        if (p.startsWith('/api/acct/') && req.method === 'POST') return await acctApi(env, req, p.slice(10), makeToken, readToken);
+        if (p === '/api/tg' && req.method === 'POST') return await tgHook(env, req);
         if (p.startsWith('/api/admin/')) return await admin(env, req, p.slice(11));
         return json({ ok: false, err: 'unknown' }, 404);
       } catch (e) {
