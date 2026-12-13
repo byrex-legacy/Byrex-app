@@ -6,5 +6,6 @@ window.BYREX_CONFIG = {
   MONTHLY_PRICE:'45$', /* monthly Pro price */
   SALE_PRICE:'25$', /* discounted price shown until SALE_UNTIL; leave '' for no discount */
   SALE_UNTIL: '2099-01-01', /* the discount ends at midnight (Iraq time) at the start of this day */
+  STATEMENT_URL: '',   /* public Myfxbook link of the verified statement; while empty the app shows "coming soon" */
   WA_TOKEN: ''          /* Cloudflare Web Analytics token (visitor stats, no cookies); leave '' to turn off */
 };

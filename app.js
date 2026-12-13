@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261213m';
+const APPV='20261213n';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -245,6 +245,17 @@ input.in{direction:ltr;text-align:left}
 .dc-d[open]>summary{margin-bottom:10px}.dc-d>summary svg{transform:rotate(-90deg)}
 .badge.op{background:rgba(100,98,241,.15);color:#A9A8FF}
 html[dir=ltr] .dc-l{background:linear-gradient(90deg,rgba(255,255,255,.15),var(--c))}html[dir=ltr] .dc-l em{left:auto;right:-4px}html[dir=ltr] .dc .axtiles b{text-align:left}
+.stm{display:block;position:relative;overflow:hidden;border-radius:24px;padding:16px;background:radial-gradient(110% 80% at 0% 0%,rgba(245,198,106,.16),transparent 60%),linear-gradient(165deg,#1E1C18,#0F0F12 70%);border:1px solid rgba(245,198,106,.28);color:inherit;text-decoration:none}
+.stm-top{display:flex;align-items:center;justify-content:space-between}.stm-b{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 11px;border-radius:99px;background:rgba(245,198,106,.12);color:#F5C66A;font:600 12.5px M,sans-serif;direction:ltr}
+.stm-s{height:28px;line-height:28px;padding:0 12px;border-radius:99px;font-size:12.5px;color:#0B0B0D;background:#F5C66A;animation:stmP 2.4s ease-in-out infinite}.stm-s.on{animation:none}
+@keyframes stmP{0%,100%{box-shadow:0 0 0 0 rgba(245,198,106,.45)}50%{box-shadow:0 0 0 8px rgba(245,198,106,0)}}
+.stm-t{display:block;font:400 20px K,sans-serif;margin-top:14px;color:#fff}.stm-d{margin:6px 0 0;font-size:13.5px;line-height:1.9;color:#c9c9ce;text-align:start}
+.stm-c{position:relative;margin-top:12px;height:86px;border-radius:16px;background:rgba(255,255,255,.025);border:1px solid var(--ln);overflow:hidden}.stm-g{position:absolute;inset:8px 0 0;width:100%;height:calc(100% - 8px)}
+.stm-p{stroke-dasharray:420;stroke-dashoffset:420;animation:stmD 2.2s .3s ease-out forwards}@keyframes stmD{to{stroke-dashoffset:0}}
+.stm-l{position:absolute;inset:0;display:grid;place-items:center;backdrop-filter:blur(2.5px);-webkit-backdrop-filter:blur(2.5px);color:#F5C66A;background:rgba(11,11,13,.25)}
+.stm-l svg{width:38px;height:38px;padding:10px;border-radius:14px;background:rgba(11,11,13,.7);border:1px solid rgba(245,198,106,.35);box-sizing:border-box}
+.stm-f{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}.stm-f span{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:5px;height:32px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid var(--ln);font-size:12px;color:#ddd;white-space:nowrap;padding:0 6px}.stm-f svg{color:#4ECB8A;flex:none}
+html[dir=ltr] .stm-g{transform:none}html[dir=rtl] .stm-g{transform:scaleX(1)}
 /* ===== BYREX 2 (v6k) ===== */
 :root{--bg:#060608;--s1:#101014;--s2:#16161B;--ln:rgba(255,255,255,.07);--ln2:rgba(255,255,255,.12);--ink:#F3F3F5;--mut:#7E7E8A;--ind:#6462F1;--ind2:#8A88FF;--gold:#D9B45A;--up:#4ECB8A;--dn:#F0626E;--acc:#6462F1;--acc2:#8A88FF;--dim:#62626E}
 html,body{background:#000}
@@ -1008,9 +1019,18 @@ function vAnalysis(){const t=D.teaser,la=latest(),dn=D.done,hist=D.analyses.filt
  return `${topBar('شیکاری')}${seg}${say}
  ${live?`${sec('شیکاری کراوە')}${la?anaCard(la,false):anaCard({...t,body:''},true)}`:`<div class="wait"><span class="wait-d"><i></i><i></i><i></i></span><b>شیکاری نوێ بەم زووانە</b><small>بازاڕ دەخوێنینەوە و کە دەرفەتێکی ڕوون هات، لێرە دایدەنێین</small></div>`}
  ${dn?`${sec('ئەنجامی دوایین شیکاری')}${doneCard(dn)}`:''}
+ <div style="margin-top:14px">${stmtCard()}</div>
  ${notesBlock()}
  ${sec('شیکارییە پێشووەکان')}
  ${hist.length?hist.map(a=>{const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome];return `<details class="lrd"><summary class="lr"><span class="lri g"><img src="img/goldbar.webp" alt=""></span><div class="lrt"><b>${NAME[a.sym]||esc(a.sym)} · ${b[0]}</b><small>${a.tf?`<span class="ltr">${esc(a.tf)}</span> · `:''}${esc(fDate(a.created_at))}</small></div>${o?`<span class="badge ${o[1]}">${o[0]}</span>`:`<span class="badge op">کراوەیە</span>`}<i class="lrc">${ic('back',16,2)}</i></summary>${a.outcome?doneCard(a,1):anaCard(a,!!a.locked)}</details>`}).join(''):'<div class="panel empty">کە شیکارییەک تەواو بوو، لێرە دەمێنێتەوە</div>'}`}
+// verified trading statement (Myfxbook): "coming soon" until STATEMENT_URL is set
+function stmtCard(){const u=CFG.STATEMENT_URL||'';
+ const line=`<svg class="stm-g" viewBox="0 0 300 90" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="stmF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5C66A" stop-opacity=".35"/><stop offset="1" stop-color="#F5C66A" stop-opacity="0"/></linearGradient></defs><path d="M0 78 L25 72 L50 74 L75 60 L100 63 L125 50 L150 54 L175 40 L200 44 L225 28 L250 31 L275 16 L300 10 L300 90 L0 90Z" fill="url(#stmF)"/><path class="stm-p" d="M0 78 L25 72 L50 74 L75 60 L100 63 L125 50 L150 54 L175 40 L200 44 L225 28 L250 31 L275 16 L300 10" fill="none" stroke="#F5C66A" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
+ const pts=[['check','هەموو مامەڵەکان'],['chart','قازانج و زەرەر'],['shield','پشتڕاستکراو']];
+ return `<${u?`a href="${esc(u)}" target="_blank" rel="noopener"`:'div'} class="stm"><div class="stm-top"><span class="stm-b">${ic('shield',14,2.4)}Myfxbook</span><span class="stm-s${u?' on':''}">${u?'ببینە':'بەم زووانە'}</span></div>
+ <b class="stm-t">ستەیتمێنتی پشتڕاستکراو</b><p class="stm-d">${u?'هەموو مامەڵەکانمان بە ئاشکرا، پشتڕاستکراو لە لایەن Myfxbook. قازانج و زەرەر، هیچ شتێک نەشاردراوەتەوە.':'بەم زووانە هەموو مامەڵەکانمان بە ئاشکرا دەبینیت، پشتڕاستکراو لە لایەن Myfxbook. قازانج و زەرەر، هیچ شتێک ناشارینەوە.'}</p>
+ <div class="stm-c">${line}${u?'':'<span class="stm-l">'+ic('lock',16,2.2)+'</span>'}</div>
+ <div class="stm-f">${pts.map(x=>`<span>${ic(x[0],14,2.4)}${x[1]}</span>`).join('')}</div></${u?'a':'div'}>`}
 // result card of a finished analysis: what we said, where price went, honestly
 function doneCard(a,inner){const o=a.outcome,b=BIAS[a.bias]||BIAS.range,L=a.levels||[],F=v=>Number(v).toLocaleString('en-US',{maximumFractionDigits:DG(a.sym)});
  const buy=L.find(x=>!x.inv&&/کڕین|فرۆشتن/.test(x.lk||x.l||'')),stp=L.find(x=>x.inv),pp=(a.path||[]).map(Number),tg=pp.length>1?pp[pp.length-1]:null;
@@ -1065,6 +1085,7 @@ function vResults(){const na=D.analyses.filter(x=>x.outcome).concat(D.latestFull
  <div class="rsx"><div class="rsx-h"><b>ڕاستی پێشبینییەکان</b><span class="ltr"${pct==null?'':` data-cnt="${pct}" data-suf="%"`}>${pct==null?'—':pct+'%'}</span></div>
  <div class="rsx-b"><div class="dnt"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="80" fill="none" stroke="#1A1A20" stroke-width="26"/><g transform="rotate(-90 100 100)">${T?arcs:''}</g></svg><div class="dnt-c"><div><b class="ltr">${T?`${ah+nh}/${T}`:'—'}</b><small>سەرکەوتوو بوو</small></div></div></div>
  <div class="lgc">${lg.map(x=>`<div><span style="background:${x[3]}">${ic(x[0],17,2.2,'#fff')}</span><div><b class="ltr">${x[2]}</b><small>${x[1]}</small></div></div>`).join('')}</div></div></div>
+ <div style="margin-top:14px">${stmtCard()}</div>
  ${sec('پێشبینی هەواڵەکان')}${nn.length?nn.map(n=>{const pr=PRED[n.pred],r=OUT[n.result];return row(`<span class="lri ${r[1]}">${n.result==='hit'?ic('check',18,2.6):ic('x',18,2.6)}</span>`,nmK(n.name),`${esc(fDate(n.at))}${pr?' · '+pr[0]:''}${n.act?` · ئەنجام <span class="ltr">${esc(n.act)}</span>`:''}`,r)}).join(''):'<div class="panel empty">دوای دەرچوونی هەواڵەکان، ئەنجامی پێشبینییەکان لێرە دەردەکەون</div>'}
  ${sec('شیکارییەکان')}${na.length?na.map(a=>{const r=OUT[a.outcome],b=BIAS[a.bias]||BIAS.range;return row(`<span class="lri g"><img src="img/goldbar.webp" alt=""></span>`,`${NAME[a.sym]||esc(a.sym)} · ${b[0]}`,`${esc(fDate(a.created_at))}${a.outcome_note?' · '+esc(a.outcome_note):''}`,r)}).join(''):'<div class="panel empty">کە شیکارییەک گەیشتە ئامانج یان هەڵوەشایەوە، لێرە دەردەکەوێ</div>'}
  <p class="fine">ئەم ئەپە بۆ خوێندنەوە و فێربوونە. ئامۆژگاری کڕین و فرۆشتن نیە.</p>${legalLinks()}`}
