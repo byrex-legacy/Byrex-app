@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261213g';
+const APPV='20261213h';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -620,12 +620,12 @@ function toast(t){const e=document.createElement('div');e.className='tst';e.text
 const ACC=()=>{try{return JSON.parse(ls.get('byx_user')||'null')}catch(e){return null}};
 const ACCERR={not_ready:'چوونەژوورەوە بەم زووانە کار دەکات',dev_taken:'ئەم مۆبایلە پێشتر هەژمارێکی تری لەسەر دروست کراوە. هەر مۆبایلێک تەنها یەک هەژماری هەیە.',phone_taken:'ئەم ژمارەیە پێشتر هەژماری لەسەر دروست کراوە.',banned:'ئەم هەژمارە ڕاگیراوە.',expired:'کاتەکەی تەواو بوو، دووبارە هەوڵ بدەرەوە.',net:'ئینتەرنێتەکەت بپشکنە.',server:'هەڵەیەک ڕوویدا، دووبارە هەوڵ بدەرەوە.'};
 async function accLogin(){const j=await api('acct/start',{dev:devId()});if(!j.ok){toast(ACCERR[j.err]||ACCERR.server);return}
- window.open(j.link,'_blank','noopener');
+ const openTg=()=>{let gone=false;const v=()=>{if(document.visibilityState==='hidden')gone=true};document.addEventListener('visibilitychange',v);location.href=j.app;setTimeout(()=>{document.removeEventListener('visibilitychange',v);if(!gone&&document.visibilityState==='visible')location.href=j.link},1600)};openTg();
  const o=document.createElement('div');o.className='agr';o.innerHTML=`<div class="agr-s acs"><i class="mnu-g"></i><span class="acs-i">${ic('tg',26,1.9)}</span><b>لە تێلێگرام هەژمارەکەت دروست بکە</b>
  <div class="acs-st"><div><span class="ltr">1</span>لە بۆتەکە <b class="ltr">START</b> دابگرە</div><div><span class="ltr">2</span>دوگمەی «ناردنی ژمارەکەم» دابگرە</div><div><span class="ltr">3</span>بگەڕێوە بۆ ئێرە، خۆکارانە دەچیتە ژوورەوە</div></div>
  <div class="acs-w"><i></i>چاوەڕێین...</div><div class="acs-e" id="acsE" hidden></div>
- <a class="btn pri" href="${j.link}" target="_blank" rel="noopener">${ic('tg',18,1.9)}کردنەوەی تێلێگرام</a><button type="button" class="btn gh" data-x style="margin-top:8px">داخستن</button></div>`;
- document.body.appendChild(o);let live=true;const end=()=>{live=false;o.remove();document.removeEventListener('visibilitychange',vis)};
+ <button type="button" class="btn pri" data-tgo>${ic('tg',18,1.9)}کردنەوەی تێلێگرام</button><button type="button" class="btn gh" data-x style="margin-top:8px">داخستن</button></div>`;
+ document.body.appendChild(o);o.querySelector('[data-tgo]').onclick=openTg;let live=true;const end=()=>{live=false;o.remove();document.removeEventListener('visibilitychange',vis)};
  o.onclick=e=>{if(e.target===o||e.target.closest('[data-x]'))end()};
  const t0=Date.now();let busy=false;const poll=async()=>{if(!live||busy)return;busy=true;const r=await api('acct/poll',{token:j.token,dev:devId()});busy=false;if(!live)return;
   if(r.ok&&r.sess){ls.set('byx_sess',r.sess);ls.set('byx_user',JSON.stringify(r.user||{}));end();toast('هەژمارەکەت ئامادەیە');GATE=false;$('app').innerHTML='';render();ownerPro();return}
