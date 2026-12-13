@@ -174,6 +174,25 @@ async function activate(env, req) {
   return json({ ok: true, token: await makeToken(env, { c: code, d: dev, e: exp }), exp, type: rec.t, month: rec.m || null, until: rec.until || null });
 }
 
+// ---------- owner: Pro forever, without a code ----------
+async function ownerPro(env, req) {
+  const { sess, dev } = await req.json().catch(() => ({}));
+  if (!validDev(dev)) return json({ ok: false, err: 'login' });
+  const u = await acctOf(env, sess, dev, readToken);
+  if (!u || !u.owner || u.id !== await env.KV.get('sys:owner')) return json({ ok: false, err: 'not_owner' });
+  let code = u.ownerCode, rec = code && await getRec(env, code);
+  if (!rec) {
+    do { code = `BYX-VIP-${randPart()}`; } while (await env.KV.get('c:' + code));
+    rec = { t: 'vip', m: null, days: null, until: null, note: 'خاوەن', owner: true, devs: [], off: false, created: Date.now(), acct: u.id, acctName: u.name, acctPhone: u.phone };
+    u.ownerCode = code; await env.KV.put('u:' + u.id, JSON.stringify(u));
+  }
+  rec.off = false;
+  if (!rec.devs.includes(dev)) rec.devs = [dev];
+  await putRec(env, code, rec);
+  const exp = expiryFor(rec);
+  return json({ ok: true, token: await makeToken(env, { c: code, d: dev, e: exp }), exp, type: rec.t });
+}
+
 // ---------- free 3-day trial: once per account, phone and device ----------
 const TRIAL_DAYS = 3;
 async function trialApi(env, req) {
@@ -282,6 +301,9 @@ async function isAdmin(env, req) {
   const ip = req.headers.get('cf-connecting-ip') || '?';
   const f = fails.get(ip) || { n: 0, t: 0 };
   if (f.n >= 8 && Date.now() - f.t < 15 * 60e3) return 'locked';
+  // the owner's own account (signed in on this phone) also opens the admin page
+  const os = req.headers.get('x-sess'), od = req.headers.get('x-dev');
+  if (os && od) { const u = await acctOf(env, os, od, readToken); if (u && u.owner && u.id === await env.KV.get('sys:owner')) return 'yes'; }
   const pass = req.headers.get('x-admin') || '';
   // password from the runtime secret, or from the build secret (stored only as a hash)
   const ok = pass.length >= 8 && ((env.ADMIN_PASS && pass === env.ADMIN_PASS) || (PASS_HASH && (await sha256(pass)) === PASS_HASH));
@@ -302,6 +324,17 @@ async function admin(env, req, path) {
   if (path === 'login') return json({ ok: true, month: curMonth() });
 
   if (path === 'tgsetup') return await tgSetup(env, new URL(req.url).origin, body.token);
+
+  if (path === 'owner') {
+    // marks the account signed in on this phone as the owner (admin page opened in the same browser as the app)
+    const u = await acctOf(env, body.sess, body.dev, readToken);
+    if (!u) return json({ ok: false, err: 'login' });
+    const old = await env.KV.get('sys:owner');
+    if (old && old !== u.id) { const ou = JSON.parse(await env.KV.get('u:' + old) || 'null'); if (ou) { delete ou.owner; await env.KV.put('u:' + old, JSON.stringify(ou)); } }
+    u.owner = true;
+    await Promise.all([env.KV.put('u:' + u.id, JSON.stringify(u)), env.KV.put('sys:owner', u.id)]);
+    return json({ ok: true, name: u.name });
+  }
 
   if (path === 'signals') return json({ ok: true, ...(await adminSignals(env)), push: await pushStats(env), proKey: !!BUILD_PRO_KEY });
 
@@ -391,6 +424,7 @@ export default {
         if (p === '/api/activate' && req.method === 'POST') return await activate(env, req);
         if (p === '/api/check' && req.method === 'POST') return await check(env, req);
         if (p === '/api/trial' && req.method === 'POST') return await trialApi(env, req);
+        if (p === '/api/owner' && req.method === 'POST') return await ownerPro(env, req);
         if (p === '/api/agree' && req.method === 'POST') return await agreeApi(env, req);
         if (p === '/api/ref' && req.method === 'POST') return await refApi(env, req);
         if (p.startsWith('/api/push/')) return await pushApi(env, req, p.slice(10));

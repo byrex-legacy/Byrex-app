@@ -24,7 +24,7 @@ async function botName(env) {
   if (!n) { const r = await tg(env, 'getMe', {}); n = r.ok && r.result.username; if (n) await env.KV.put('sys:botname', n); }
   return n || null;
 }
-const pubUser = u => u && { name: u.name, phone: mask(u.phone), since: u.created };
+const pubUser = u => u && { name: u.name, phone: mask(u.phone), since: u.created, owner: !!u.owner };
 
 // app side
 export async function acctApi(env, req, sub, makeToken, readToken) {

@@ -72,7 +72,7 @@ label{display:block;font-size:12.5px;color:var(--mut);margin:8px 0 4px}
 
   <div id="sigv" hidden>
     <div class="card">
-      <div class="hd"><b id="hsT">...</b><button class="btn gh sm" id="tk">پشکنینی کلیل</button><button class="btn gh sm" id="tgs">بەستنەوەی بۆتی تێلێگرام</button></div>
+      <div class="hd"><b id="hsT">...</b><button class="btn gh sm" id="tk">پشکنینی کلیل</button><button class="btn gh sm" id="tgs">بەستنەوەی بۆتی تێلێگرام</button><button class="btn gh sm" id="own">ئەم مۆبایلە بکە بە خاوەن</button></div>
       <div class="sub" id="hsS"></div>
     </div>
     <div class="card" id="dyA"></div>
@@ -125,7 +125,8 @@ let PW='',ALL=[],CUR='',F='all';
 try{PW=sessionStorage.getItem('byx_adm')||''}catch(e){}
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 async function call(path,body){
-  const r=await fetch('/api/admin/'+path,{method:body?'POST':'GET',headers:{'x-admin':PW,'content-type':'application/json'},body:body?JSON.stringify(body):undefined});
+  const H={'x-admin':PW,'content-type':'application/json'};try{const ss=localStorage.getItem('byx_sess'),dv=localStorage.getItem('byx_dev');if(ss&&dv){H['x-sess']=ss;H['x-dev']=dv}}catch(e){}
+  const r=await fetch('/api/admin/'+path,{method:body?'POST':'GET',headers:H,body:body?JSON.stringify(body):undefined});
   const j=await r.json().catch(()=>({ok:false,err:'server'}));
   if(j.err==='auth'||j.err==='locked'){logout(j.err==='locked'?'زۆر هەوڵی هەڵە درا. 15 خولەک چاوەڕێ بکە':'پاسوۆرد هەڵەیە');throw 0}
   return j;
@@ -176,6 +177,9 @@ $('tgs').onclick=async e=>{const b=e.target,o=b.textContent;b.disabled=true;b.te
   const tk=prompt('کلیلی بۆتەکە لە BotFather لێرە دابنێ:');if(tk===null){b.disabled=false;b.textContent=o;return}
   try{const j=await call('tgsetup',{token:tk});alert(j.ok?'بۆتەکە بەسترایەوە ✓\n@'+j.bot:(j.err==='bad_token'?'ئەم کلیلە هەڵەیە یان ناتەواوە، دووبارە لە BotFather کۆپی بکە':j.err==='no_token'?'کلیلەکە دابنێ':'هەڵە: '+(j.desc||j.err)))}catch(e){}
   b.disabled=false;b.textContent=o};
+$('own').onclick=async e=>{let ss='',dv='';try{ss=localStorage.getItem('byx_sess')||'';dv=localStorage.getItem('byx_dev')||''}catch(x){}
+  if(!ss){alert('سەرەتا لە هەمان وێبگەڕ بە تێلێگرام بچۆ ژوورەوەی ئەپەکە، پاشان ئەم پەڕەیە بکەرەوە');return}
+  try{const j=await call('owner',{sess:ss,dev:dv});alert(j.ok?'هەژماری '+j.name+' بوو بە خاوەن ✓\nئەپەکە دابخە و بیکەرەوە':'سەرەتا بە تێلێگرام بچۆ ژوورەوەی ئەپەکە')}catch(x){}};
 function start(m){CUR=m;$('login').hidden=true;$('tabs').hidden=false;showTab(TAB);
   const mo=$('mo');mo.innerHTML='';let y=+m.slice(0,2),mm=+m.slice(2);
   for(let i=0;i<4;i++){const v=String(y).padStart(2,'0')+String(mm).padStart(2,'0');mo.innerHTML+=`<option value="${v}">${monthName(v)}${i===0?' (ئەم مانگە)':''}</option>`;mm++;if(mm>12){mm=1;y++}}
@@ -239,7 +243,7 @@ $('mk').onclick=async()=>{const b=$('mk');b.disabled=true;
     if(j.ok){$('out').innerHTML=`<div class="new">${j.codes.map(esc).join('\n')}</div><div class="row" style="margin-top:8px"><button class="btn gh sm" id="cpAll">کۆپیکردنی کۆدەکان</button>${j.codes.length===1?'<button class="btn gh sm" id="cpMsg">کۆپیکردنی نامە بۆ کڕیار</button>':''}</div>`;
       $('cpAll').onclick=e=>copy(j.codes.join('\n'),e.target);if($('cpMsg'))$('cpMsg').onclick=e=>copy(custMsg(j.codes[0]),e.target);$('nt').value='';load()}}catch(e){}
   b.disabled=false};
-if(PW)call('login').then(j=>{if(j.ok)start(j.month)}).catch(()=>{});
+(async()=>{try{const j=await call('login');if(j.ok)start(j.month)}catch(e){}})();
 </script>
 </body>
 </html>
