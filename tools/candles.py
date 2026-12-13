@@ -38,9 +38,19 @@ quotes = []
 for sym, ysym in QUOTES:
     try:
         r = chart(ysym, "1d", "5m"); m = r["meta"]
-        closes = [c for c in r["indicators"]["quote"][0]["close"] if c is not None]
+        closes = [c for c in r["indicators"]["quote"][0].get("close") or [] if c is not None]
         price = m.get("regularMarketPrice") or (closes[-1] if closes else None)
         prev = m.get("chartPreviousClose") or m.get("previousClose")
+        if not closes:
+            # weekend or holiday: the 1-day window is empty, so show the last trading day (like TradingView)
+            r5 = chart(ysym, "5d", "15m"); q5 = r5["indicators"]["quote"][0].get("close") or []
+            pts = [(dt.datetime.fromtimestamp(t, dt.timezone.utc).date(), c) for t, c in zip(r5.get("timestamp") or [], q5) if c is not None]
+            if pts:
+                last_day = pts[-1][0]
+                closes = [c for d0, c in pts if d0 == last_day]
+                before = [c for d0, c in pts if d0 < last_day]
+                price = closes[-1]
+                prev = before[-1] if before else prev
         src = ysym
         if sym in SPOT and price:
             try:
