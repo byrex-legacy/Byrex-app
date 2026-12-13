@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261213y';
+const APPV='20261213z';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -305,7 +305,7 @@ html[dir=ltr] .stm-g{transform:none}html[dir=rtl] .stm-g{transform:scaleX(1)}
 .hx-p{display:flex;align-items:center;gap:10px;margin-top:10px}.hx-p .v{font:400 44px K,sans-serif;line-height:1.05;color:#fff;letter-spacing:-.5px}.hx-p .v span{color:rgba(255,255,255,.45);font-size:30px}
 .hx-g{margin:8px -16px 0;height:70px}.hx-g .hsp-l{stroke-dasharray:900;stroke-dashoffset:900;animation:hsl 1.6s .2s ease-out forwards}@keyframes hsl{to{stroke-dashoffset:0}}.hx-g .hsp-d{animation:hxd 1.8s infinite}@keyframes hxd{50%{r:13;fill-opacity:.05}}
 .hx-c{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.hx-c>div{padding:9px 8px;border-radius:14px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.06);text-align:center}.hx-c small{display:block;font-size:11.5px;color:var(--mut)}.hx-c b{display:block;font:400 15.5px K,sans-serif;margin-top:3px;color:#F5D58A}
-.tk{margin:12px -18px 0;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}.tk:empty{display:none}
+.tk{margin:12px -18px 0;overflow:hidden;direction:ltr;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}.tk:empty{display:none}
 .tk-r{display:flex;width:max-content;gap:8px;animation:tkm 38s linear infinite;direction:ltr}@keyframes tkm{to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){.tk-r{animation:tkm 60s linear infinite!important}}
 .tk-i{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border-radius:14px;background:var(--s1);border:1px solid var(--ln);white-space:nowrap;font-size:13px}.tk-i b{font:400 13px K,sans-serif;color:#ddd}.tk-i em{font-style:normal;font-size:12px}.tk-i em.up{color:var(--up)}.tk-i em.dn{color:var(--dn)}
 .hx-l.off i{background:#77777F;animation:none}
