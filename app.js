@@ -281,7 +281,7 @@ html[dir=ltr] .stm-g{transform:none}html[dir=rtl] .stm-g{transform:scaleX(1)}
 .dc-sh{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:46px;margin-top:12px;border:0;border-radius:15px;background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 70%,#fff));color:#06120B;font:400 15px K,sans-serif;box-shadow:0 10px 24px -12px var(--c)}
 .dc-sh:disabled{opacity:.7}
 .axc.tv{background:#fff!important;border-radius:16px;margin:14px -4px 0;overflow:hidden;position:relative}
-.tvw{position:relative;direction:ltr}.tvw svg{display:block}.tvw text{font-family:-apple-system,BlinkMacSystemFont,'Trebuchet MS',Roboto,Ubuntu,sans-serif}
+.tvw{position:relative;direction:ltr}.tvw svg{display:block}.tvw text{font-family:-apple-system,BlinkMacSystemFont,'Trebuchet MS',Roboto,Ubuntu,sans-serif}.tvw text[font-family^=K]{font-family:K,sans-serif}
 .tvfs{position:absolute;left:8px;bottom:30px;width:30px;height:30px;border-radius:8px;border:1px solid #E0E3EB;background:rgba(255,255,255,.9);color:#131722;display:grid;place-items:center}
 .tvo{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.85);display:grid;place-items:center;animation:in .2s both}
 .tvo-b{width:96vw;max-width:1000px;border-radius:12px;overflow:hidden;background:#fff}.tvo-b svg{display:block;width:100%;height:auto}
@@ -894,7 +894,7 @@ function tvChart(a,KF,opt){opt=opt||{};const L=a.levels||[],pp=(a.path||[]).map(
  const vals=[...L.map(x=>+x.p),...pp,...(P?[P]:[]),...(K?K.flatMap(x=>[x.h,x.l]):[])].filter(v=>isFinite(v));if(!vals.length)return '';
  let mx=Math.max(...vals),mn=Math.min(...vals);const pad=(mx-mn)*.08||Math.abs(mx)*.002||1;mx+=pad;mn-=pad;
  const Y=v=>T+(mx-v)/(mx-mn)*(B-T),X=i=>px0+stp*i+stp/2;
- let g='',tags=[];
+ let g='',tags=[],labs=[];
  // grid + price axis
  const raw=(mx-mn)/6,mag=Math.pow(10,Math.floor(Math.log10(raw))),step=[1,2,2.5,5,10].map(m=>m*mag).find(m=>m>=raw)||raw;
  for(let v=Math.ceil(mn/step)*step;v<mx;v+=step){const y=Y(v);g+=`<line x1="0" x2="${X1}" y1="${y}" y2="${y}" stroke="#F0F3FA"/><text x="${X1+6}" y="${y+3.5}" fill="#131722" font-size="9.5">${f(v)}</text>`}
@@ -906,7 +906,7 @@ function tvChart(a,KF,opt){opt=opt||{};const L=a.levels||[],pp=(a.path||[]).map(
  const tg=pp.length>1?pp[pp.length-1]:null;
  L.forEach(x=>{const y=Y(+x.p),lq=/Liquidity|کۆبوونەوەی ستۆپ/.test(x.lk||x.l||''),isT=/ئامانج/.test(x.lk||x.l||''),c=lq||x.inv?'#C62828':isT?'#089981':'#2962FF';
   g+=`<line x1="0" x2="${X1}" y1="${y}" y2="${y}" stroke="${c}" stroke-width="${lq?1:.9}" ${lq?'':'stroke-dasharray="3 3"'} stroke-opacity=".85"/>`;
-  const lab=String(x.l||'').replace(/\s*\(.*?\)\s*/g,' ').trim();if(lab)g+=`<text x="${X1-4}" y="${y-3}" fill="${c}" font-size="8.5" text-anchor="end" font-family="K,sans-serif">${esc(lab.length>20?lab.slice(0,20)+'…':lab)}</text>`;
+  const lab=String(x.l||'').replace(/\s*\(.*?\)\s*/g,' ').trim();if(lab)labs.push({y,c,t:lab});
   tags.push({y,c,t:fw(x.p)})});
  // candles
  if(K){const bw=Math.max(2,stp*.66);K.forEach((k,i)=>{const x=X(i),up=k.c>=k.o,c=up?'#4F7BD9':'#E26D6D',y1=Y(Math.max(k.o,k.c)),y2=Y(Math.min(k.o,k.c));
@@ -924,12 +924,17 @@ function tvChart(a,KF,opt){opt=opt||{};const L=a.levels||[],pp=(a.path||[]).map(
    g+=`<path d="${d}" fill="none" stroke="#787B86" stroke-width="1.3"/><path d="M${x2-4.5} ${y2-6*dir} L${x2} ${y2} L${x2+4.5} ${y2-6*dir}" fill="none" stroke="#787B86" stroke-width="1.3"/>`}}
  // current / analysis price
  if(P){const y=Y(P);g+=`<line x1="0" x2="${X1}" y1="${y}" y2="${y}" stroke="#787B86" stroke-dasharray="1 2" stroke-opacity=".8"/>`;tags.push({y,c:'#5D606B',t:done?fw(P):f(P)})}
+ labs.sort((p,q)=>p.y-q.y);for(let i=1;i<labs.length;i++){const a0=labs[i-1].y2??labs[i-1].y;if(labs[i].y-a0<21)labs[i].y2=a0+21}
+ labs.forEach(l=>{const y=l.y2??l.y,w=Math.min(X1*.62,tvMeasure(l.t)+16),x0=6,tip=x0+w;
+  if(y!==l.y)g+=`<path d="M${tip+6} ${y} L${tip+14} ${l.y}" stroke="${l.c}" stroke-width="1"/>`;
+  g+=`<rect x="${x0}" y="${y-9}" width="${w}" height="18" rx="5" fill="#fff" stroke="${l.c}" stroke-width="1.1"/><path d="M${tip} ${y-4.5} L${tip+6} ${y} L${tip} ${y+4.5}Z" fill="${l.c}"/><text x="${x0+w/2}" y="${y+3.8}" fill="${l.c}" font-size="10.5" font-weight="700" text-anchor="middle" font-family="K,sans-serif"${LANG==='en'?'':' direction="rtl"'}>${esc(l.t)}</text>`});
  tags.sort((p,q)=>p.y-q.y);for(let i=1;i<tags.length;i++){const a0=tags[i-1].y2??tags[i-1].y;if(tags[i].y-a0<15)tags[i].y2=a0+15}
  tags.forEach(t=>{const y=t.y2??t.y;g+=`<rect x="${X1+1}" y="${y-7.5}" width="${AX-2}" height="15" rx="2" fill="${t.c}"/><text x="${X1+AX/2}" y="${y+3.4}" fill="#fff" font-size="9.5" font-weight="700" text-anchor="middle">${t.t}</text>`});
  const head=`BYREX · ${esc(symL(a.sym))}${a.tf?' · '+esc(a.tf):''} · ${esc(new Date(a.created_at).toLocaleString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'}))}`;
  return `<div class="tvw"><svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="چارت"><rect width="${W}" height="${H}" fill="#fff"/>${g}
  <line x1="${X1}" x2="${X1}" y1="0" y2="${H}" stroke="#E0E3EB"/><line x1="0" x2="${W}" y1="${B}" y2="${B}" stroke="#E0E3EB"/>
  <text x="6" y="14" fill="#131722" font-size="9.5" font-weight="500">${head}</text></svg><button type="button" class="tvfs" aria-label="شاشەی تەواو">${ic('expand',15,2)}</button></div>`}
+let TVC=null;function tvMeasure(t){try{TVC=TVC||document.createElement('canvas').getContext('2d');TVC.font='700 10.5px K,sans-serif';return TVC.measureText(t).width}catch(e){return t.length*5}}
 function tvFull(el){const box=el.closest('.axc');if(!box)return;const a=box.dataset.aid?allAna().find(x=>x.id===box.dataset.aid):{sym:box.dataset.sym,tf:box.dataset.tf,levels:[],created_at:new Date().toISOString(),price:null};if(!a)return;const KF=KFULL[a.sym+KTF(a.tf)];const o=document.createElement('div');o.className='tvo';o.innerHTML=`<div class="tvo-b">${tvChart(a,KF,{w:700}).replace(/<button[^]*?<\/button>/,'')}</div><button type="button" class="tvo-x" aria-label="داخستن">${ic('x',20,2.4)}</button>`;o.onclick=e=>{if(e.target===o||e.target.closest('.tvo-x'))o.remove()};document.body.appendChild(o)}
 function candleSvg(a,K){const L=a.levels||[],pp=(a.path||[]).map(Number),f=v=>Number(v).toLocaleString('en-US',{maximumFractionDigits:DG(a.sym)});
  const live=K&&K.length?K[K.length-1].c:null,P=live||+a.price||null;
