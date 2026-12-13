@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261214c';
+const APPV='20261214d';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -623,7 +623,7 @@ const coinH=sym=>{if(sym==='XAUUSD')return '<span class="coin cimg"><img src="im
 const imp=n=>`<span class="imp" aria-label="گرنگی ${n} لە 3">${[1,2,3].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')}</span>`;
 const IMPW=['','لاواز','مامناوەند','بەهێز'];
 const BIAS={up:['بەرزبوونەوە','pb','up'],down:['دابەزین','ps','down'],range:['لە مەودادا','pn','flat']};
-const PRED={up:['زێڕ بەرز ئەبێتەوە','pb','up'],down:['زێڕ دائەبەزێت','ps','down'],flat:['جووڵەی کەم','pn','flat']};
+const PRED={up:['زێڕ بەرز دەبێتەوە','pb','up'],down:['زێڕ دادەبەزێ','ps','down'],flat:['جووڵەی کەم','pn','flat']};
 const OUT={hit:['سەرکەوتوو بوو','hit'],miss:['هەڵە دەرچوو','miss'],partial:['بەشێکی ڕاست بوو','part']};
 const KIND={NFP:'NFP',CPI:'CPI',FOMC:'FOMC',other:'هیتر'};
 
@@ -700,11 +700,11 @@ function setLang(l){try{localStorage.setItem('byx_lang',l)}catch(e){}location.re
 function langPick(){return `<div class="lgp">${[['ku','کوردی'],['ar','العربية'],['en','English']].map(x=>`<button type="button" data-lang="${x[0]}" aria-pressed="${LANG===x[0]}" data-nt>${x[1]}</button>`).join('')}</div>`}
 // content written by the scheduled tasks in three languages: use the reader's language when it exists
 const TGT=t=>typeof t==='string'?t.replace(/ئامانجی ژمارەدار(ی)? (لەسەر چارتەکە )?(دیاری نەکراوە|نییە|نیە)/g,'تارگێت هێشتا دانەنراوە').replace(/(لم يُ?حدَّ?د|لا يوجد|ليس هناك) (على الرسم )?هدف (رقمي|محدد|بالأرقام)( على الرسم)?/g,'لم يُحدَّد الهدف بعد').replace(/\b(there is )?no (numbered|numeric|specific|written) target( (is )?(marked|written|set) on the chart)?/gi,'target not set yet'):t;
-function locData(j){for(const a of [...(j.analyses||[]),...(j.markets||[])]){for(const k of ['target_note','target_note_ar','target_note_en','main','main_ar','main_en','body','body_ar','body_en'])if(a[k])a[k]=TGT(a[k]);a._on=a.outcome_note;(a.levels||[]).forEach(v=>{for(const k of ['l','l_ar','l_en'])if(v[k])v[k]=v[k].replace(/ئاستی گرنگی (سەرەوە|خوارەوە)/,'ئاستی گرنگ').replace(/مستوى مهم في (الأسفل|الأعلى)/,'مستوى مهم').replace(/Key level (below|above)/,'Key level')})}(j.notes||[]).forEach(n=>{n._tk=n.title});if(LANG==='ku')return j;const S='_'+LANG,F=(o,ks)=>{if(o)for(const k of ks)if(o[k+S])o[k]=o[k+S]};
+function locData(j){for(const a of [...(j.analyses||[]),...(j.markets||[])]){for(const k of ['target_note','target_note_ar','target_note_en','main','main_ar','main_en','body','body_ar','body_en'])if(a[k])a[k]=TGT(a[k]);a._on=a.outcome_note;(a.levels||[]).forEach(v=>{for(const k of ['l','l_ar','l_en'])if(v[k])v[k]=v[k].replace(/ئاستی گرنگی (سەرەوە|خوارەوە)/,'ئاستی گرنگ').replace(/مستوى مهم في (الأعلى|الأسفل)/,'مستوى مهم').replace(/Key level (above|below)/,'Key level').replace(/مستوى مهم في (الأسفل|الأعلى)/,'مستوى مهم').replace(/Key level (below|above)/,'Key level')})}(j.notes||[]).forEach(n=>{n._tk=n.title});if(LANG==='ku')return j;const S='_'+LANG,F=(o,ks)=>{if(o)for(const k of ks)if(o[k+S])o[k]=o[k+S]};
  for(const a of [...(j.analyses||[]),...(j.markets||[])]){a._on=a.outcome_note;(a.levels||[]).forEach(v=>{v.lk=v.l});F(a,['body','main','invalid','target_note','outcome_note','title']);(a.levels||[]).forEach(v=>F(v,['l']))}
  (j.notes||[]).forEach(n=>F(n,['title','text']));(j.news||[]).forEach(n=>F(n,['name','pred_note','note']));return j}
-function useData(j){j=locData(j);try{j=JSON.parse(JSON.stringify(j).replace(/ڕاست دەرچوون/g,'سەرکەوتوو بوون').replace(/ڕاست دەرچوو/g,'سەرکەوتوو بوو'))}catch(e){}const an=(j.analyses||[]).slice().sort((x,y)=>Date.parse(y.created_at)-Date.parse(x.created_at));D.cpro=j.pro;
- const act=an.filter(x=>!x.outcome),fin=an.filter(x=>x.outcome);D.done=fin[0]||null;D.latestFull=act[0]||null;D.teaser=act[0]?{sym:act[0].sym,bias:act[0].bias,tf:act[0].tf,created_at:act[0].created_at,has:act[0].has||hasOf(act[0])}:null;D.analyses=[...act.slice(1),...fin];D.markets=(j.markets||[]).slice().sort((x,y)=>Date.parse(y.updated_at||y.created_at)-Date.parse(x.updated_at||x.created_at));D.notes=(j.notes||[]).slice().sort((x,y)=>Date.parse(y.at)-Date.parse(x.at));D.news=(j.news||[]).slice().sort((x,y)=>Date.parse(x.at)-Date.parse(y.at))}
+function useData(j){j=locData(j);try{j=JSON.parse(JSON.stringify(j).replace(/ڕاست دەرچوون/g,'سەرکەوتوو بوون').replace(/ڕاست دەرچوو/g,'سەرکەوتوو بوو'))}catch(e){}const OLD=x=>!x.outcome&&Date.now()-Date.parse(x.created_at)>7*864e5;const an=(j.analyses||[]).filter(x=>!OLD(x)).sort((x,y)=>Date.parse(y.created_at)-Date.parse(x.created_at));D.cpro=j.pro;
+ const act=an.filter(x=>!x.outcome),fin=an.filter(x=>x.outcome);D.done=fin[0]||null;D.latestFull=act[0]||null;D.teaser=act[0]?{sym:act[0].sym,bias:act[0].bias,tf:act[0].tf,created_at:act[0].created_at,has:act[0].has||hasOf(act[0])}:null;D.analyses=[...act.slice(1),...fin];D.markets=(j.markets||[]).filter(x=>!OLD(x)).sort((x,y)=>Date.parse(y.updated_at||y.created_at)-Date.parse(x.updated_at||x.created_at));D.notes=(j.notes||[]).slice().sort((x,y)=>Date.parse(y.at)-Date.parse(x.at));D.news=(j.news||[]).slice().sort((x,y)=>Date.parse(x.at)-Date.parse(y.at))}
 const hasOf=a=>{const L=a.levels||[];return a.levels?{tg:(a.path||[]).length>1,buy:L.some(x=>!x.inv&&/کڕین|فرۆشتن/.test(x.lk||x.l||'')),stp:L.some(x=>x.inv),lv:L.length>0}:null};
 async function reloadData(){try{useData(await getData());render()}catch(e){}}
 const PRO=()=>!!D.pro;
@@ -725,8 +725,8 @@ function light(){const d=new Date(),ny=zp(d,'America/New_York');
 /* ---------- news reading (after release) ---------- */
 function reading(n){if(!n.act)return '';const a=num(n.act),f=num(n.fc);if(a==null||f==null)return '';
  const k=n.kind,hi=a>f,eq=a===f;
- if(k==='FOMC'){if(eq)return 'وەک پێشبینی بوو. زۆرجار جووڵەی ڕاستەقینە لە قسەکانی سەرۆکی فیدراڵەوە دێت.';return hi?'سوود لە پێشبینی زیاتر بەرز کرایەوە. زۆرجار دۆلار بەهێز ئەبێت و فشار ئەکەوێتە سەر زێڕ.':'سوود لە پێشبینی کەمتر بوو. زۆرجار دۆلار لاواز ئەبێت و زێڕ سوودمەند ئەبێت.'}
- if(k==='NFP'||k==='CPI'){if(eq)return 'وەک پێشبینی دەرچوو. زۆرجار کاریگەرییەکی گەورەی نابێت.';const w=k==='NFP'?'بازاڕی کار':'هەڵاوسان';return hi?`${w} لە پێشبینی بەهێزتر بوو. زۆرجار دۆلار بەهێز ئەبێت و زێڕ دائەبەزێت.`:`${w} لە پێشبینی لاوازتر بوو. زۆرجار دۆلار لاواز ئەبێت و زێڕ بەرز ئەبێتەوە.`}
+ if(k==='FOMC'){if(eq)return 'وەک پێشبینی بوو. زۆرجار جووڵەی ڕاستەقینە لە قسەکانی سەرۆکی فیدراڵەوە دێ.';return hi?'سوود لە پێشبینی زیاتر بەرز کرایەوە. زۆرجار دۆلار بەهێز دەبێ و فشار دەکەوێتە سەر زێڕ.':'سوود لە پێشبینی کەمتر بوو. زۆرجار دۆلار لاواز دەبێ و زێڕ سوودمەند دەبێ.'}
+ if(k==='NFP'||k==='CPI'){if(eq)return 'وەک پێشبینی دەرچوو. زۆرجار کاریگەرییەکی گەورەی نابێ.';const w=k==='NFP'?'بازاڕی کار':'هەڵاوسان';return hi?`${w} لە پێشبینی بەهێزتر بوو. زۆرجار دۆلار بەهێز دەبێ و زێڕ دادەبەزێ.`:`${w} لە پێشبینی لاوازتر بوو. زۆرجار دۆلار لاواز دەبێ و زێڕ بەرز دەبێتەوە.`}
  return eq?'وەک پێشبینی دەرچوو.':hi?'لە پێشبینی بەرزتر دەرچوو.':'لە پێشبینی نزمتر دەرچوو.'}
 
 /* ---------- TradingView ---------- */
@@ -1286,7 +1286,7 @@ function vChart(){const nm=(CSN.find(x=>x[0]===CS)||[])[1]||CS;
  <div class="sec" id="chs"><b>چارتی زیندوو</b></div><div class="symchips" role="group" aria-label="جووت">${CSN.map(x=>`<button data-cs="${x[0]}" aria-pressed="${CS===x[0]}">${x[1]}</button>`).join('')}</div>
  <div class="panel qhead"><div class="qtop"><b>${nm}</b><span class="live"><i></i>زیندوو</span></div><div id="tvq" class="tvq"></div></div>
  <div class="tfchips" role="group" aria-label="کات">${TFS.map(x=>`<button data-tf="${x[0]}" aria-pressed="${TF===x[0]}">${x[1]}</button>`).join('')}</div>
- <div class="chwrap" id="chw"><div class="tv tvc" id="tvc"><div class="tvfb">چارت بار ئەبێت...</div></div>
+ <div class="chwrap" id="chw"><div class="tv tvc" id="tvc"><div class="tvfb">چارت بار دەبێ...</div></div>
  <button class="fsb" id="fsb" aria-label="شاشەی تەواو">${ic('expand',18,2)}</button><button class="fsx" id="fsx" aria-label="داخستن">${ic('x',20,2.4)}</button></div>
  ${myLv()}${calcHTML()}`}
 function vNews(){const now=Date.now(),up=D.news.filter(n=>Date.parse(n.at)>now),past=D.news.filter(n=>Date.parse(n.at)<=now&&Date.parse(n.at)>now-10*864e5).reverse();
