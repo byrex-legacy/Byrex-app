@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261213v';
+const APPV='20261213w';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -306,7 +306,7 @@ html[dir=ltr] .stm-g{transform:none}html[dir=rtl] .stm-g{transform:scaleX(1)}
 .hx-g{margin:8px -16px 0;height:70px}.hx-g .hsp-l{stroke-dasharray:900;stroke-dashoffset:900;animation:hsl 1.6s .2s ease-out forwards}@keyframes hsl{to{stroke-dashoffset:0}}.hx-g .hsp-d{animation:hxd 1.8s infinite}@keyframes hxd{50%{r:13;fill-opacity:.05}}
 .hx-c{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}.hx-c>div{padding:9px 8px;border-radius:14px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.06);text-align:center}.hx-c small{display:block;font-size:11.5px;color:var(--mut)}.hx-c b{display:block;font:400 15.5px K,sans-serif;margin-top:3px;color:#F5D58A}
 .tk{margin:12px -18px 0;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}.tk:empty{display:none}
-.tk-r{display:flex;width:max-content;gap:8px;animation:tkm 38s linear infinite;direction:ltr}@keyframes tkm{to{transform:translateX(-50%)}}
+.tk-r{display:flex;width:max-content;gap:8px;animation:tkm 38s linear infinite;direction:ltr}@keyframes tkm{to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){.tk-r{animation:tkm 60s linear infinite!important}}
 .tk-i{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border-radius:14px;background:var(--s1);border:1px solid var(--ln);white-space:nowrap;font-size:13px}.tk-i b{font:400 13px K,sans-serif;color:#ddd}.tk-i em{font-style:normal;font-size:12px}.tk-i em.up{color:var(--up)}.tk-i em.dn{color:var(--dn)}
 .hx-l.off i{background:#77777F;animation:none}
 .nx{display:flex;align-items:center;gap:12px;padding:14px;border-radius:22px;color:inherit;background:linear-gradient(135deg,rgba(240,98,110,.16),rgba(240,98,110,.03) 60%),var(--s1);border:1px solid rgba(240,98,110,.3)}
@@ -1117,13 +1117,15 @@ function vWorld(){const list=(D.world||[]).filter(w=>WF==='all'||w.cat===WF);
 const SUP='byrexsupport',SUPT=[['lock','کێشەم لە کۆدی پڕۆ هەیە','سڵاو، کێشەم لە کۆدی پڕۆ هەیە.'],['card','پرسیارم لە سەر پارەدان هەیە','سڵاو، پرسیارم لە سەر پارەدان هەیە.'],['ana','پرسیارم لە سەر شیکارییەک هەیە','سڵاو، پرسیارم لە سەر شیکارییەک هەیە.'],['tg','شتێکی تر','سڵاو، پرسیارێکم هەیە.']];
 function supportCard(){return `<div class="sup"><div class="suph"><span class="supi">${ic('tg',22,1.9)}</span><div><b>پشتگیری</b><small>پرسیارت هەیە یان کێشەیەک؟ بابەتەکە هەڵبژێرە، نامەکەت بۆ ئامادە دەکەین لە تێلێگرام</small></div></div>
  <div class="supl">${SUPT.map(t=>`<a href="https://t.me/${SUP}?text=${encodeURIComponent(t[2])}" target="_blank" rel="noopener"><span>${ic(t[0],17,2)}</span>${t[1]}<i>${ic('back',16,2)}</i></a>`).join('')}</div></div>`}
-function qx(sym){const L=QL&&Date.now()-QLT<9e4&&QL.q.find(x=>x.sym===sym);return L||((QD&&QD.q)||[]).find(x=>x.sym===sym)||null}
+function qx(sym){const L=QL&&Date.now()-QLT<9e4&&QL.q.find(x=>x.sym===sym),Q=((QD&&QD.q)||[]).find(x=>x.sym===sym);if(!L)return Q||null;if(!Q)return L;
+ // live price, but the previous close and the chart line from the market-data file when it has better ones (real spot close, weekends)
+ const prev=Q.prev_src?Q.prev:(L.prev||Q.prev),p=L.p||Q.p;return {...L,p,prev,chg:prev?+((p/prev-1)*100).toFixed(3):(L.chg??Q.chg),spark:(L.spark&&L.spark.length>=3)?L.spark:Q.spark}}
 function trackStats(){const a=D.analyses.concat(D.latestFull?[D.latestFull]:[]).filter(x=>x.outcome),n=D.news.filter(x=>x.result&&x.pred);
  const k=(L)=>({h:L.filter(x=>(x.outcome||x.result)==='hit').length,n:L.length});
  const all=a.concat(n),h=all.filter(x=>(x.outcome||x.result)==='hit').length;
  return {pct:all.length?Math.round(h/all.length*100):null,ana:k(a),cpi:k(n.filter(x=>x.kind==='CPI')),fomc:k(n.filter(x=>x.kind==='FOMC')),nfp:k(n.filter(x=>x.kind==='NFP'))}}
 function homeQ(){const g=qx('XAUUSD'),z=QD&&QD.iqd,N=v=>Number(v).toLocaleString('en-US');
- {const sp=$('hsp');if(sp&&g&&g.spark){const up=(g.chg||0)>=0,k=g.spark.length+':'+up+':'+g.spark[g.spark.length-1];if(sp.dataset.k!==k){sp.dataset.k=k;sp.innerHTML=sparkSVG(g.spark,up)}}const tk=$('htk');if(tk){const h=tickHTML();if(tk.dataset.h!==h){tk.dataset.h=h;tk.innerHTML=h}}const G=QD&&QD.gold_iq;if(G&&G.k21&&$('hk21'))$('hk21').textContent=N(G.k21)}
+ {const sp=$('hsp');if(sp&&g&&g.spark){const up=(g.chg||0)>=0,k=g.spark.length+':'+up+':'+g.spark[g.spark.length-1];if(sp.dataset.k!==k){sp.dataset.k=k;sp.innerHTML=sparkSVG(g.spark,up)}}const tk=$('htk');if(tk){const h=tickHTML(),k=h.replace(/<span class="ltr">[^<]*<\/span><em[^>]*>[^<]*<\/em>/g,'');if(tk.dataset.k!==k){tk.dataset.k=k;tk.innerHTML=h}else{const nw=document.createElement('div');nw.innerHTML=h;const a=tk.querySelectorAll('.tk-i'),b=nw.querySelectorAll('.tk-i');a.forEach((x,i)=>{if(b[i]&&x.innerHTML!==b[i].innerHTML)x.innerHTML=b[i].innerHTML})}}const G=QD&&QD.gold_iq;if(G&&G.k21&&$('hk21'))$('hk21').textContent=N(G.k21)}
  if(g&&$('hgv')){const el=$('hgv'),[i,d]=Number(g.p).toFixed(2).split('.'),h=`${N(i)}<span>.${d}</span>`;if(el.innerHTML!==h){el.innerHTML=h;el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}}
  const c=$('hgc');if(c&&g&&g.chg!=null){const u=g.chg>=0;c.style.visibility='';c.className='chg'+(u?'':' dn');c.innerHTML=`<svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor"><path d="${u?'M12 5l8 12H4z':'M12 19L4 7h16z'}"/></svg><span class="ltr">${Math.abs(g.chg).toFixed(2)}%</span>`}
  const t=$('hgt');if(t&&g&&g.chg!=null){t.textContent=(g.chg>=0?'+':'')+Number(g.chg).toFixed(2)+'%';$('hgtd').textContent=g.prev?((g.p-g.prev>=0?'+':'')+(g.p-g.prev).toFixed(2)+' USD'):''}
