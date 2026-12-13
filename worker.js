@@ -174,6 +174,29 @@ async function activate(env, req) {
   return json({ ok: true, token: await makeToken(env, { c: code, d: dev, e: exp }), exp, type: rec.t, month: rec.m || null, until: rec.until || null });
 }
 
+// ---------- free 3-day trial: once per account, phone and device ----------
+const TRIAL_DAYS = 3;
+async function trialApi(env, req) {
+  const { sess, dev, agree } = await req.json().catch(() => ({}));
+  if (!env.TG_BOT_TOKEN) return json({ ok: false, err: 'not_ready' });
+  if (!validDev(dev)) return json({ ok: false, err: 'login' });
+  const u = await acctOf(env, sess, dev, readToken);
+  if (!u) return json({ ok: false, err: 'login' });
+  if (u.trial || await env.KV.get('tr:' + u.phone) || await env.KV.get('trd:' + dev)) return json({ ok: false, err: 'trial_used' });
+  if (await env.KV.get('pd:' + dev)) return json({ ok: false, err: 'trial_used' }); // this phone had Pro before
+  const ag = await getAg(env, agree);
+  if (!ag || ag.dev !== dev) return json({ ok: false, err: 'agree' });
+  let code;
+  do { code = `BYX-PRO-${randPart()}`; } while (await env.KV.get('c:' + code));
+  const now = Date.now();
+  const rec = { t: 'days', m: null, days: TRIAL_DAYS, until: now + TRIAL_DAYS * 864e5, note: 'تاقیکردنەوە ' + u.name, trial: true, devs: [dev], agree: { [dev]: ag.id }, first: now, off: false, created: now, acct: u.id, acctName: u.name, acctPhone: u.phone };
+  await putRec(env, code, rec);
+  u.trial = code;
+  await Promise.all([env.KV.put('u:' + u.id, JSON.stringify(u)), env.KV.put('tr:' + u.phone, code), env.KV.put('trd:' + dev, code), env.KV.put('pd:' + dev, code)]);
+  const exp = expiryFor(rec);
+  return json({ ok: true, token: await makeToken(env, { c: code, d: dev, e: exp }), exp, type: rec.t, until: rec.until });
+}
+
 async function check(env, req) {
   const { token, dev } = await req.json().catch(() => ({}));
   const p = await readToken(env, token);
@@ -367,6 +390,7 @@ export default {
         env = await withTok(env);
         if (p === '/api/activate' && req.method === 'POST') return await activate(env, req);
         if (p === '/api/check' && req.method === 'POST') return await check(env, req);
+        if (p === '/api/trial' && req.method === 'POST') return await trialApi(env, req);
         if (p === '/api/agree' && req.method === 'POST') return await agreeApi(env, req);
         if (p === '/api/ref' && req.method === 'POST') return await refApi(env, req);
         if (p.startsWith('/api/push/')) return await pushApi(env, req, p.slice(10));

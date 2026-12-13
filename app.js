@@ -394,6 +394,11 @@ input.in,select.in{height:52px;border-radius:18px!important;background:var(--s2)
 .gate .hero{height:330px;margin-top:0}.gate .hero img{height:300px}
 .gt-t{text-align:center;margin-top:22px}.gt-t b{display:block;font:600 30px K,sans-serif;letter-spacing:.06em}.gt-t p{margin:8px 10px 0;color:var(--mut);font-size:15.5px;line-height:1.9}
 .gt-l{display:flex;flex-direction:column;gap:8px;margin:20px 0}.gt-l div{display:flex;align-items:center;gap:10px;font-size:15px}.gt-l span{width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;background:rgba(100,98,241,.16);color:var(--ind2)}
+
+.trc{width:100%;display:flex;align-items:center;gap:12px;padding:14px 16px!important;margin-top:12px;text-align:right;color:var(--ink);background:linear-gradient(160deg,#1E1D45,#141331 70%)!important;border:1px solid rgba(138,136,255,.25)!important}
+.trc-i{width:44px;height:44px;border-radius:50%;flex:none;display:grid;place-items:center;background:rgba(217,180,90,.14);color:var(--gold)}
+.trc div{flex:1;min-width:0}.trc b{display:block;font:600 16px K,sans-serif}.trc small{display:block;font-size:13px;color:#A9A8D0;line-height:1.6}
+.trc-b{flex:none;height:36px;padding:0 14px;border-radius:999px;display:grid;place-items:center;background:var(--ind);color:#fff;font:500 14px K,sans-serif;box-shadow:0 8px 22px -8px rgba(100,98,241,.9)}
 `;
 document.head.insertAdjacentHTML('beforeend','<style>'+CSS+'</style>');
 
@@ -607,10 +612,20 @@ async function accLogin(){const j=await api('acct/start',{dev:devId()});if(!j.ok
  const vis=()=>{if(document.visibilityState==='visible')poll()};document.addEventListener('visibilitychange',vis);setTimeout(poll,2500)}
 async function accCheck(){const s=ls.get('byx_sess');if(!s)return;const last=+ls.get('byx_acc_ck')||0;if(Date.now()-last<864e5)return;
  const j=await api('acct/me',{sess:s,dev:devId()});if(j.ok){ls.set('byx_user',JSON.stringify(j.user));ls.set('byx_acc_ck',String(Date.now()))}else if(j.err==='sess'||j.err==='banned'){ls.set('byx_sess','');ls.set('byx_user','');if(j.err==='banned')toast(ACCERR.banned);GATE=null;gateCheck()}}
+async function trialStart(){if(!ls.get('byx_sess')){accLogin();return}
+ const run=async()=>{const j=await api('trial',{sess:ls.get('byx_sess'),dev:devId(),agree:ls.get('byx_agree')||''});
+  if(j.ok){ls.set('byx_trial','1');ls.del('byx_ended');ls.set('byx_tok',j.token);ls.set('byx_exp',String(j.exp));ls.set('byx_until',String(j.until));D.pro=true;toast('3 ڕۆژ پڕۆت بۆ کرایەوە');await reloadData();location.hash='#analysis';render();return}
+  if(j.err==='agree'){ls.del('byx_agree');agree(()=>run());return}
+  if(j.err==='trial_used'){ls.set('byx_trial','1');toast('تاقیکردنەوەی خۆڕایی تەنها یەک جارە و پێشتر بەکارهاتووە');render();return}
+  if(j.err==='login'){accLogin();return}
+  toast(ACCERR[j.err]||ACCERR.server)};
+ if(!ls.get('byx_agree'))agree(()=>run());else run()}
+const TRIALOK=()=>!PRO()&&!ls.get('byx_trial');
+function trialCard(){return TRIALOK()?`<button type="button" class="trc card an" data-trial><span class="trc-i">${ic('star',20,2)}</span><div><b>3 ڕۆژ پڕۆ بە خۆڕایی</b><small>ئاستەکان، ئامانج و پێشبینییەکان تاقی بکەرەوە</small></div><span class="trc-b">دەستپێکردن</span></button>`:''}
 function openMenu(){const o=document.createElement('div');o.className='agr';const it=(h,i,t,s,c)=>`<a class="mnu-i${c?' '+c:''}" href="${h}"><span>${ic(i,19,2)}</span><div><b>${t}</b><small>${s}</small></div></a>`;
  o.innerHTML=`<div class="agr-s mnu"><i class="mnu-g"></i>${PRO()?'':it('#pro','star','BYREX پڕۆ','ئاستەکان، ئامانج و پێشبینی بازاڕ','g')}${it('#settings','sliders','ڕێکخستن','ئاگادارییەکان، پڕۆکەم، هاوڕێکەت بهێنە')}${it('#inbox','bell','ئاگادارییەکان','دوایین ئاگادارییەکان')}${it('https://t.me/byrexsupport','tg','پشتگیری','لە تێلێگرام پرسیار بکە')}${it('#about','info','دەربارەی ئێمە','BYREX کێیە')}</div>`;
  document.body.appendChild(o);o.onclick=e=>{if(e.target===o||e.target.closest('a'))o.remove()};o.querySelectorAll('a[href^="https"]').forEach(a=>{a.target='_blank';a.rel='noopener'})}
-document.addEventListener('click',e=>{if(e.target.closest('[data-menu]'))openMenu();if(e.target.closest('[data-login]'))accLogin()});
+document.addEventListener('click',e=>{if(e.target.closest('[data-menu]'))openMenu();if(e.target.closest('[data-login]'))accLogin();if(e.target.closest('[data-trial]'))trialStart()});
 function topBar(title){return `<div class="hd">${title?`<h1>${title}</h1>`:`<span class="hav"><img src="logo.png" alt="BYREX"></span><div class="hnm" style="flex:1"><b>BYREX</b><small id="greet"></small></div>`}${ADMIN?`<a class="ib" href="#admin" aria-label="بەڕێوەبردن">${ic('gear',19,1.8)}</a>`:''}<a class="ib bell" href="#inbox" aria-label="ئاگادارییەکان">${ic('bell',20,1.7)}<i id="bdot" hidden></i></a><button type="button" class="ib" data-menu aria-label="مێنیو">${ic('menu',20,1.7)}</button></div>`}
 function sec(t,h,l){return `<div class="sec"><b>${t}</b>${h?`<a href="${h}">${l||''}</a>`:''}</div>`}
 function lightCard(){const l=light();return `<div class="panel light" id="light"><span class="lamp ${l[0]}"></span><div><b>${l[1]}</b><small>${l[2]}</small></div></div>`}
@@ -802,7 +817,7 @@ function vProfile(){const acc=ACC(),st=trackStats(),n=proLeft(),la=D.teaser||D.l
  return `<div class="hd"><h1>پڕۆفایل</h1><a class="ib bell" href="#inbox" aria-label="ئاگادارییەکان">${ic('bell',20,1.7)}<i id="bdot" hidden></i></a><button type="button" class="ib" data-menu aria-label="مێنیو">${ic('menu',20,1.7)}</button></div>
  <div class="card uc an" style="margin-top:20px"><div class="ur"><span class="hav"><img src="logo.png" alt=""></span><div class="u"><small>${acc?'بەخێربێیتەوە':'بەخێربێیت'}</small><b>${acc?esc(acc.name||''):pro?'ئەندامی پڕۆ':'بەکارهێنەری BYREX'}</b>${acc&&acc.phone?`<small style="direction:ltr;unicode-bidi:isolate;text-align:right">${esc(acc.phone)}</small>`:''}</div>${acc&&pro?'<span class="prb">پڕۆ</span>':''}</div>${acc?'':`<button type="button" class="btn tgb" data-login style="margin-top:14px">${ic('tg',18,1.9)}چوونەژوورەوە بە تێلێگرام</button>`}
  ${pro?`<div class="lvl"><span class="lbl">پڕۆ · ڕۆژی ماوە</span><span class="ltr">${n==null?'∞':days+' / 30'}</span></div><div class="pb"><i style="width:${n==null?100:Math.min(100,days/30*100)}%"></i></div>`:acc?`<a class="btn pri" href="#pro" style="margin-top:14px">پڕۆ بکەرەوە</a>`:''}</div>
- <div class="hero an" style="animation-delay:.08s"><svg class="rad" viewBox="-100 -100 200 200">${radBars()}</svg><span class="tg">کارەکتەری BYREX</span><div class="pct"><b class="ltr">${st.pct==null?'—':st.pct+'%'}</b><small>ڕاستی</small></div><img src="img/bull.webp" alt=""></div>
+ ${acc?trialCard():''}<div class="hero an" style="animation-delay:.08s"><svg class="rad" viewBox="-100 -100 200 200">${radBars()}</svg><span class="tg">کارەکتەری BYREX</span><div class="pct"><b class="ltr">${st.pct==null?'—':st.pct+'%'}</b><small>ڕاستی</small></div><img src="img/bull.webp" alt=""></div>
  <div class="tiles an" style="animation-delay:.16s"><a class="tile card" href="#chart"><img src="img/goldbar.webp" alt=""><b class="ltr" id="pgl">—</b><small>زێڕ</small></a><a class="tile card" href="#chart"><img src="img/dollar.webp" alt=""><b class="ltr" id="pdl">—</b><small>100 دۆلار</small></a><a class="tile card" href="#analysis"><img src="img/candles.webp" alt=""><b class="ltr">${la&&la.tf?esc(la.tf):'—'}</b><small>شیکاری</small></a></div>
  <div id="mstrip" hidden></div>
  ${vSettings().replace(/^[\s\S]*?<div class="h2"><b>ئاگادارییەکان<\/b><\/div>/,'<div class="h2"><b>ئاگادارییەکان</b></div>')}`}
@@ -889,6 +904,7 @@ function vPro(){const BL=CFG.BROKER_LINK||'',MD=CFG.MIN_DEPOSIT||'',MP=CFG.MONTH
  return `<div class="hd"><h1><span class="ltr">BYREX</span> <span class="g">پڕۆ</span></h1><a class="ib" href="#profile" aria-label="داخستن">${ic('x',18,2)}</a></div>
  <div class="phero prhero"><svg viewBox="-100 -100 200 200">${radBars()}</svg><span class="tg">ئاستەکان، ئامانج و پێشبینی بازاڕ</span>${MP?`<div class="pct">${SALE?`<s class="ltr">${esc(MP)}</s>`:''}<b class="ltr">${esc(SALE?SP:MP)}</b><small>مانگانە</small></div>`:''}<img src="img/bull.webp" alt=""></div>
  <p class="sub" style="margin-top:14px">ئاستەکان، ئامانج، پێشبینی ئاڕاستەی زێڕ، و کۆرسی تایبەت</p>
+ ${trialCard()}
  <div class="prc"><div class="prc-h"><span></span><b>بێ پڕۆ</b><b class="g">پڕۆ</b></div>${[['نرخەکان و چارتی زیندوو',1],['هەواڵی جیهان و خشتەی هەفتە',1],['مەیلی بازاڕ',1],['شیکارییە کۆنەکان و ئەنجامەکان',1]].map(r=>`<div class="prc-r"><span>${r[0]}</span><i class="y">${ic('check',15,2.6)}</i><i class="y g">${ic('check',15,2.6)}</i></div>`).join('')}
  <div class="prx-h"><span>${ic('star',13,2.2)}تەنها بۆ پڕۆ</span></div>${[['ana','ئاستەکان و ئامانجی شیکاری','ئاست و ئامانجەکان بە ژمارە'],['news','پێشبینی ئاڕاستەی زێڕ','پێش NFP، CPI و FOMC'],['star','کۆرسی تایبەت','بەم زووانە','course']].map((r,k)=>`<div class="prc-r prx"${r[3]?' data-course role="button" tabindex="0"':''} style="animation-delay:${k*.12}s"><span><em>${ic(r[0],16,2)}</em><span><b>${r[1]}</b><small>${r[3]?`<span class="soon">${r[2]}</span>`:r[2].replace(/(NFP|CPI|FOMC)/g,'<span class="ltr">$1</span>')}</small></span></span><i class="n">${ic('x',14,2.4)}</i><i class="y g">${ic('check',15,2.6)}</i></div>`).join('')}</div>
   ${PRO()?`<div class="panel" style="padding:16px;margin-top:12px;text-align:center"><b class="up">پڕۆ چالاکە</b>${(()=>{const n=proLeft(),u=+ls.get('byx_until')||0;if(n==null)return '';const d=iq(new Date(u).toISOString());return `<div class="mut" style="margin-top:6px;font-size:14px">${n>0?`<span class="ltr">${n}</span> ڕۆژی ماوە · تا <span class="ltr">${+d.day}/${+d.month}</span>`:'ئەمڕۆ تەواو دەبێت'}</div>${n<=7?`<a class="btn pri" href="${RENEW}" target="_blank" rel="noopener" style="margin-top:12px">${ic('tg',18,1.8)}تازەکردنەوەی پڕۆ</a>`:''}`})()}</div>`:`
