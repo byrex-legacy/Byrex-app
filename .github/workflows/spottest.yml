@@ -1,0 +1,12 @@
+name: Spot test
+on:
+  push:
+    branches: [spot-test]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install dukascopy-python
+      - run: python3 tools/spot_test.py
