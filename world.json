@@ -1,5 +1,60 @@
 [
   {
+    "cat": "security",
+    "country": "ئێران",
+    "at": "2026-12-14T10:53:00Z",
+    "title": "هێزی دەریایی ئێران: 4 تانکەر لە هورمز ئاگریان گرت",
+    "body": "هێزی دەریایی ئێران دەڵێت 4 تانکەری نەوت لە ڕۆژهەڵاتی گەرووی هورمز بەر مین کەوتن و ئاگریان گرت. دەشڵێت گەرووەکە هێشتا مینڕێژکراوە و بۆ ئەو کەشتیانەی سنووردارکردنەکانی پێشێل دەکەن داخراوە. ئەم بانگەشەیە هێشتا پشتڕاست نەکراوەتەوە.",
+    "title_ar": "البحرية الإيرانية: اشتعال النيران في 4 ناقلات بمضيق هرمز",
+    "body_ar": "قالت البحرية الإيرانية إن 4 ناقلات نفط اصطدمت بألغام بحرية شرقي مضيق هرمز واشتعلت فيها النيران. وأضافت أن المضيق لا يزال ملغوماً ومغلقاً أمام السفن التي تخالف قيودها. ولم يتأكد هذا الادعاء بعد.",
+    "title_en": "Iran's navy says 4 tankers ablaze in Hormuz",
+    "body_en": "Iran's navy says 4 oil tankers hit naval mines in the eastern Strait of Hormuz and caught fire. It says the strait remains mined and closed to ships that break its rules. The claim is not yet confirmed."
+  },
+  {
+    "cat": "economy",
+    "country": "جیهان",
+    "at": "2026-12-14T10:13:00Z",
+    "title": "زێڕ 0.8% دابەزی بۆ 3,713 دۆلار",
+    "body": "نرخی زێڕ (گرێبەستی فێبریوەری) 0.8% دابەزی بۆ 3,713 دۆلار بۆ هەر ئۆنسەیەک. زیو 1.6% دابەزی و ئیندێکسی دۆلار بەرزبووەوە بۆ 105.74. بازاڕ چاوەڕێی بڕیاری بانکە ناوەندییەکانی ئەم هەفتەیە دەکات.",
+    "title_ar": "الذهب يتراجع 0.8% إلى 3,713 دولاراً",
+    "body_ar": "تراجعت عقود الذهب لشهر فبراير بنسبة 0.8% إلى 3,713 دولاراً للأونصة. وانخفضت الفضة 1.6%، فيما ارتفع مؤشر الدولار إلى 105.74. وتترقب الأسواق قرارات البنوك المركزية الكبرى هذا الأسبوع.",
+    "title_en": "Gold slips 0.8% to $3,713",
+    "body_en": "February gold futures fell 0.8% to $3,713 an ounce. Silver dropped 1.6% and the dollar index rose to 105.74. Markets are waiting for major central bank decisions this week."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-14T08:00:00Z",
+    "title": "دابەشکردنی مووچەی نۆڤەمبەر لە هەرێم دەستی پێکرد",
+    "body": "وەزارەتی دارایی هەرێم دەڵێت مووچەی مانگی نۆڤەمبەر لە دووشەممە تا پێنجشەممە دابەش دەکرێت. مووچە لە کاتژمێر 11ی بەیانی دووشەممەوە لە ئەی تی ئێمەکان بەردەستە. بەغدا ڕۆژی یەکشەممە 834 ملیار دینار بۆ هەرێم ناردبوو.",
+    "title_ar": "بدء صرف رواتب نوفمبر في إقليم كوردستان",
+    "body_ar": "أعلنت وزارة المالية في إقليم كوردستان صرف رواتب شهر نوفمبر من الاثنين حتى الخميس. وتتوفر الرواتب في أجهزة الصراف الآلي اعتباراً من الساعة 11 صباح الاثنين. وكانت بغداد قد حوّلت 834 مليار دينار إلى الإقليم يوم الأحد.",
+    "title_en": "Kurdistan Region starts paying November salaries",
+    "body_en": "The KRG finance ministry says November salaries will be paid from Monday to Thursday. Money is available at ATMs from 11 a.m. on Monday. Baghdad sent 834 billion dinars to the Region on Sunday."
+  },
+  {
+    "cat": "security",
+    "country": "کوێت",
+    "at": "2026-12-14T07:10:00Z",
+    "title": "ئێران هێرشی درۆنی کردە سەر بنکەیەکی ئاسمانی لە کوێت",
+    "body": "سوپای پاسداران دەڵێت سەنتەرێکی کۆنترۆڵی درۆنی ئەمریکای لە بنکەی ئاسمانی عەلی ئەلسالم لە کوێت لەناوبرد. کوێت هێرشەکەی ئیدانە کرد و دەڵێت بەرگری ئاسمانی درۆنەکانی ڕاگرت. زیان و قوربانی ڕانەگەیەندراوە و بانگەشەی ئێران هێشتا پشتڕاست نەکراوەتەوە.",
+    "title_ar": "إيران تهاجم بالمسيّرات قاعدة جوية في الكويت",
+    "body_ar": "قال الحرس الثوري إنه دمّر مركزاً للتحكم بالمسيّرات الأمريكية في قاعدة علي السالم الجوية بالكويت. ودانت الكويت الهجوم، مؤكدة أن دفاعاتها الجوية تصدّت للمسيّرات. ولم يُعلن عن أضرار أو إصابات، ولم يتأكد الادعاء الإيراني بعد.",
+    "title_en": "Iran launches drone attack on Kuwait air base",
+    "body_en": "Iran's Revolutionary Guards say they destroyed a US drone control center at Ali Al Salem Air Base in Kuwait. Kuwait condemned the attack and said its air defenses intercepted the drones. No damage or casualties were reported, and Iran's claim is not yet confirmed."
+  },
+  {
+    "cat": "politics",
+    "country": "ئەمریکا",
+    "at": "2026-12-14T04:41:00Z",
+    "title": "لووتکەی G20 لە میامی دەستی پێکرد",
+    "body": "ترەمپ لووتکەی G20 لە میامی بە بەشداری 34 شاند کردەوە. بازرگانی، جەنگی ئێران و ئاسایشی وزە لە سەرەوەی بابەتەکانن. ترەمپ ڕۆژی سێشەممە لەگەڵ شی جین پینگ نانی ئێوارە دەخوات.",
+    "title_ar": "انطلاق قمة مجموعة العشرين في ميامي",
+    "body_ar": "افتتح ترامب قمة مجموعة العشرين في ميامي بمشاركة 34 وفداً. وتتصدر التجارة والحرب على إيران وأمن الطاقة جدول الأعمال. ومن المقرر أن يتناول ترامب العشاء مع الرئيس الصيني شي جين بينغ يوم الثلاثاء.",
+    "title_en": "G20 summit opens in Miami",
+    "body_en": "Trump opened the G20 summit in Miami with 34 delegations taking part. Trade, the Iran war and energy security top the agenda. Trump is due to have dinner with Chinese President Xi Jinping on Tuesday."
+  },
+  {
     "cat": "economy",
     "country": "جیهان",
     "at": "2026-12-14T03:30:00Z",
@@ -187,6 +242,17 @@
     "body_en": "The second round of talks was held in Baghdad with Zaidi, Masrour Barzani, Bafel Talabani and US envoy Tom Barrack. No agreement was reached on sending federal forces to the Kurdistan Region's border crossings. No date has been set for another round."
   },
   {
+    "cat": "tech",
+    "country": "ئەمریکا",
+    "at": "2026-12-12T01:00:00Z",
+    "title": "ئەنسڕۆپیک دەچێتە ناو نازداک 100، کۆرویڤ دەردەچێت",
+    "body": "نازداک ڕایگەیاند ئەنسڕۆپیک، جەنەڕاڵ مۆتۆرز و هیلتن دەچنە ناو ئیندێکسی نازداک 100. کۆرویڤ و 4 کۆمپانیای تر لە ئیندێکسەکە دەردەکرێن. گۆڕانکارییەکە لە 21ی دیسەمبەر جێبەجێ دەکرێت.",
+    "title_ar": "أنثروبيك تنضم إلى ناسداك 100 وكورويف تخرج",
+    "body_ar": "أعلنت ناسداك انضمام أنثروبيك وجنرال موتورز وهيلتون إلى مؤشر ناسداك 100. وستخرج كورويف و4 شركات أخرى من المؤشر. ويسري التغيير في 21 ديسمبر.",
+    "title_en": "Anthropic joins Nasdaq 100, CoreWeave out",
+    "body_en": "Nasdaq said Anthropic, General Motors and Hilton will join the Nasdaq 100 index. CoreWeave and 4 other companies will leave the index. The change takes effect on December 21."
+  },
+  {
     "cat": "politics",
     "country": "ئەمریکا",
     "at": "2026-12-11T22:00:00Z",
@@ -372,71 +438,5 @@
     "body_ar": "التقى رئيس إقليم كوردستان الرئيس الفرنسي إيمانويل ماكرون في قصر الإليزيه. وأكد الجانبان أن خلافات أربيل وبغداد يجب حلها بالحوار وعلى أساس الدستور. ومنحه ماكرون وسام جوقة الشرف الفرنسي.",
     "title_en": "Nechirvan Barzani meets Macron in Paris",
     "body_en": "The Kurdistan Region President met Emmanuel Macron at the Elysee Palace. Both sides said Erbil-Baghdad disputes must be solved through dialogue and based on the constitution. Macron awarded him France's Legion of Honour."
-  },
-  {
-    "cat": "politics",
-    "country": "ئێران",
-    "at": "2026-12-07T17:00:00Z",
-    "title": "سەردانی عەراقچی بۆ عێراق دواخرا بۆ چوارشەممە",
-    "body": "وتەبێژی وەزارەتی دەرەوەی ئێران ئیسماعیل بەقایی ڕایگەیاند عەراقچی چوارشەممە سەردانی بەغدا دەکات. سەرچاوەیەک لە کونسوڵخانەی ئێران لە هەولێر دەڵێ سەردانی هەولێریش دەکات و لەگەڵ بەرپرسانی کورد کۆدەبێتەوە. پێشتر وترابوو سەردانەکە سێشەممە دەبێت.",
-    "title_ar": "تأجيل زيارة عراقجي إلى العراق إلى الأربعاء",
-    "body_ar": "أعلن المتحدث باسم الخارجية الإيرانية إسماعيل بقائي أن عراقجي سيزور بغداد يوم الأربعاء. ويقول مصدر في القنصلية الإيرانية في أربيل إنه سيزور أربيل أيضاً ويلتقي مسؤولين كورداً. وكان قد أُعلن سابقاً أن الزيارة ستكون يوم الثلاثاء.",
-    "title_en": "Araghchi's Iraq visit moved to Wednesday",
-    "body_en": "Iranian Foreign Ministry spokesman Esmaeil Baghaei said Araghchi will visit Baghdad on Wednesday. A source at Iran's consulate in Erbil says he will also visit Erbil and meet Kurdish officials. The visit was earlier said to be on Tuesday."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-07T15:00:00Z",
-    "title": "فیدان و زەیدی باسی پرۆژەی ڕێگای گەشەپێدانیان کرد",
-    "body": "وەزیری دەرەوەی تورکیا دوێنێ لە بەغدا لەگەڵ سەرۆک وەزیران عەلی زەیدی و سەرۆک کۆمار نیزار ئامێدی کۆبووەوە. هەردوولا پلان دادەنێن بەردی بناغەی پرۆژەی ڕێگای گەشەپێدان بە بەهای 17 ملیار دۆلار لە سەرەتای 2027 دابنێن. لایەنەکان داوای ئارامکردنەوەی گرژییەکانی نێوان هەولێر و بەغدایان کرد.",
-    "title_ar": "فيدان والزيدي يبحثان مشروع طريق التنمية",
-    "body_ar": "التقى وزير الخارجية التركي أمس في بغداد رئيس الوزراء علي الزيدي ورئيس الجمهورية نزار آميدي. ويخطط الجانبان لوضع حجر الأساس لمشروع طريق التنمية بقيمة 17 مليار دولار في بداية 2027. ودعا الطرفان إلى تهدئة التوتر بين أربيل وبغداد.",
-    "title_en": "Fidan and Zaidi discuss Development Road project",
-    "body_en": "Turkey's foreign minister met Prime Minister Ali al-Zaidi and President Nizar Amedi in Baghdad yesterday. The two sides plan to lay the foundation stone of the $17 billion Development Road project in early 2027. They called for easing Erbil-Baghdad tension."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-07T14:00:00Z",
-    "title": "فیدراڵ چاوەڕێ دەکرێ چوارشەممە سوود بەرز بکاتەوە",
-    "body": "بە پێی CME FedWatch، نزیکەی 95% ی بازاڕ چاوەڕێی بەرزکردنەوەی 0.25% دەکا، کە سوود دەگەیەنێتە 4.00% بۆ 4.25%. هۆکارەکەی بەرزی هەڵاوسانە. بڕیارەکە شەوی چوارشەممە کاتژمێر 10 بە کاتی عێراق دەردەچێ.",
-    "title_ar": "توقعات برفع الفيدرالي الفائدة يوم الأربعاء",
-    "body_ar": "وفق أداة CME FedWatch، يتوقع نحو 95% من السوق رفعاً بمقدار 0.25%، ما يرفع الفائدة إلى نطاق 4.00% و4.25%. والسبب هو ارتفاع التضخم. ويصدر القرار مساء الأربعاء الساعة 10 بتوقيت العراق.",
-    "title_en": "Fed expected to raise rates on Wednesday",
-    "body_en": "According to CME FedWatch, about 95% of the market expects a 0.25% hike, taking rates to 4.00% to 4.25%. The reason is high inflation. The decision comes on Wednesday at 10 pm Iraq time."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-07T12:00:00Z",
-    "title": "نرخی نەوت بۆ ڕۆژی سێیەم لە سەر یەک دابەزی",
-    "body": "نەوتی برێنت گەیشتە نزیکەی 91.60 دۆلار و WTI نزیکەی 83.10 دۆلار. بەرهەمی زۆری ئەمریکا بەشێک لەو کەمییەی پڕ کردەوە کە داخستنی گەرووی هورمز دروستی کردووە.",
-    "title_ar": "أسعار النفط تتراجع لليوم الثالث على التوالي",
-    "body_ar": "وصل برنت إلى نحو 91.60 دولار وWTI إلى نحو 83.10 دولار. وعوّض الإنتاج الأمريكي المرتفع جزءاً من النقص الناجم عن إغلاق مضيق هرمز.",
-    "title_en": "Oil prices fall for third day in a row",
-    "body_en": "Brent reached about $91.60 and WTI about $83.10. High US output has filled part of the gap caused by the closure of the Strait of Hormuz."
-  },
-  {
-    "cat": "economy",
-    "country": "ئێران",
-    "at": "2026-12-07T10:00:00Z",
-    "title": "ڕیاڵی ئێران گەیشتە نزمترین ئاستی مێژووی",
-    "body": "نرخی کاڵاکان لە ئێران بە خێرایی بەرز دەبنەوە. ئێران دەڵێ سزا نوێیەکانی ئەمریکا هیچ لە دانوستانەکان ناگۆڕن، و کردنەوەی هورمز بەستراوە بە لابردنی سزاکانی نەوت و گەمارۆی دەریایی.",
-    "title_ar": "الريال الإيراني يسجل أدنى مستوى في تاريخه",
-    "body_ar": "ترتفع أسعار السلع في إيران بسرعة. وتقول إيران إن العقوبات الأمريكية الجديدة لا تغير شيئاً في المفاوضات، وإن فتح هرمز مرتبط برفع العقوبات النفطية والحصار البحري.",
-    "title_en": "Iranian rial hits record low",
-    "body_en": "Prices of goods in Iran are rising fast. Iran says new US sanctions change nothing in the talks, and that reopening Hormuz depends on lifting oil sanctions and the naval blockade."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-07T09:00:00Z",
-    "title": "عەراقچی سێشەممە سەردانی عێراق دەکا",
-    "body": "عەباس عەراقچی، وەزیری دەرەوەی ئێران، ڕۆژی سێشەممە 8 ی 12 سەردانی عێراق دەکا، لە کاتێکدا جەنگی ئێران و گرژی ناوچەکە بەردەوامن.",
-    "title_ar": "عراقجي يزور العراق يوم الثلاثاء",
-    "body_ar": "يزور وزير الخارجية الإيراني عباس عراقجي العراق يوم الثلاثاء 8 ديسمبر، في ظل استمرار الحرب على إيران والتوتر في المنطقة.",
-    "title_en": "Araghchi to visit Iraq on Tuesday",
-    "body_en": "Iranian Foreign Minister Abbas Araghchi visits Iraq on Tuesday, December 8, as the Iran war and regional tension continue."
   }
 ]
