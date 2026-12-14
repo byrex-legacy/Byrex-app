@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261214f';
+const APPV='20261214g';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -395,6 +395,17 @@ html[dir=ltr] .stm-g{transform:none}html[dir=rtl] .stm-g{transform:scaleX(1)}
 .zmo{margin-top:8px}.zmo summary{list-style:none;display:flex;align-items:center;justify-content:center;gap:6px;padding:9px;border-radius:12px;font-size:13px;color:#B3B2FF;cursor:pointer}.zmo summary::-webkit-details-marker{display:none}.zmo summary svg{transform:rotate(-90deg);transition:transform .2s}.zmo[open] summary svg{transform:rotate(90deg)}
 .dc-c{margin-top:12px}.zl.zz i{width:12px;height:12px;border-radius:4px;opacity:.85}.zl.zz small{color:#D7D7DE;font-size:12px}
 .shr{height:44px!important;margin-top:10px!important;font-size:14px!important}
+.ztr{margin-top:12px;padding:14px;border-radius:20px;background:linear-gradient(160deg,#16161D,#0E0E12);border:1px solid rgba(138,136,255,.25)}
+.ztr-h{display:flex;align-items:center;justify-content:space-between;gap:8px}.ztr-h b{display:inline-flex;align-items:center;gap:6px;font:400 15px K,sans-serif;color:#E4E4FF}
+.ztr-st{display:inline-flex;align-items:center;gap:5px;font-size:12px;padding:4px 10px;border-radius:99px}.ztr-st.w{background:rgba(245,198,106,.14);color:#F5C66A}.ztr-st.ok{background:rgba(78,203,138,.16);color:#5FDC9A}.ztr-st.on{background:rgba(124,200,240,.14);color:#9ED8F5}.ztr-st.on i{width:7px;height:7px;border-radius:50%;background:#9ED8F5;box-shadow:0 0 8px #9ED8F5;animation:pl 1.6s infinite}
+.ztr-g{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.ztr-g>div,.ztr-t>div{position:relative;padding:10px 8px;border-radius:14px;text-align:center}.ztr small{display:block;font-size:11.5px;color:var(--mut)}.ztr b{display:block;margin-top:2px;font:400 17px K,sans-serif}.ztr i{display:block;font-style:normal;font-size:11px;margin-top:2px}
+.ztr-g .e{background:rgba(41,98,255,.12);border:1px solid rgba(90,140,255,.35)}.ztr-g .e b{color:#8FB2FF}.ztr-g .e i{color:#8FB2FF;opacity:.8}
+.ztr-g .s{background:rgba(240,98,110,.1);border:1px solid rgba(240,98,110,.35)}.ztr-g .s b,.ztr-g .s i{color:#F58A93}
+.ztr-t{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}.ztr-t>div{background:rgba(78,203,138,.08);border:1px solid rgba(78,203,138,.28)}.ztr-t b,.ztr-t i{color:#5FDC9A}.ztr-t b{font-size:15.5px}
+.ztr-t .ok{background:rgba(78,203,138,.2);border-color:#4ECB8A;box-shadow:0 0 18px -6px #4ECB8A}.ztr-t em{position:absolute;top:-7px;left:-5px;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;background:#4ECB8A;color:#0B0B0D}
+.ztr-n{margin:10px 0 0;font-size:12.5px;color:var(--mut);text-align:center}
+.ztr-r{display:flex;align-items:center;gap:8px;margin-top:10px;padding:10px 12px;border-radius:14px;background:rgba(245,198,106,.1);border:1px solid rgba(245,198,106,.3);color:#FFE3A1;font-size:13px;line-height:1.8}.ztr-r svg{flex:none}.ztr-r b{display:inline;font-size:13px;margin:0;color:#FFD27A}
+@keyframes pl{50%{opacity:.35}}
 /* ===== BYREX 2 (v6k) ===== */
 :root{--bg:#060608;--s1:#101014;--s2:#16161B;--ln:rgba(255,255,255,.07);--ln2:rgba(255,255,255,.12);--ink:#F3F3F5;--mut:#7E7E8A;--ind:#6462F1;--ind2:#8A88FF;--gold:#D9B45A;--up:#4ECB8A;--dn:#F0626E;--acc:#6462F1;--acc2:#8A88FF;--dim:#62626E}
 html,body{background:#000}
@@ -729,7 +740,7 @@ async function load(){try{const r=new URLSearchParams(location.search).get('r');
 async function getData(){
  if(!PREVIEW)try{const r=await fetch('/api/content',{headers:{'x-pro':ls.get('byx_tok')||'','x-dev':devId()},cache:'no-store'});if(r.ok){const j=await r.json();if(Array.isArray(j.analyses))return j}}catch(e){}
  const j=await getJ('data.json'),lk=!!j.sealed||!PRO(),now=Date.now();j.pro=null;
- if(lk)[...(j.analyses||[]),...(j.markets||[])].forEach(a=>{if(j.sealed||(!a.outcome&&now-Date.parse(a.created_at)<7*864e5)){a.has=hasOf(a);['levels','zones','res','sup','path','body','main','invalid','target_note','img','body_ar','body_en','main_ar','main_en','invalid_ar','invalid_en','target_note_ar','target_note_en'].forEach(k=>delete a[k]);a.locked=true}});
+ if(lk)[...(j.analyses||[]),...(j.markets||[])].forEach(a=>{if(j.sealed||(!a.outcome&&now-Date.parse(a.created_at)<7*864e5)){a.has=hasOf(a);['levels','zones','trade','res','sup','path','body','main','invalid','target_note','img','body_ar','body_en','main_ar','main_en','invalid_ar','invalid_en','target_note_ar','target_note_en'].forEach(k=>delete a[k]);a.locked=true}});
  if(lk)(j.news||[]).forEach(n=>{if((n.pred||n.has_pred)&&(j.sealed||Date.parse(n.at)>now)){n.pred='locked';delete n.pred_note}});
  return j}
 // ---------- languages: Kurdish (source), Arabic, English ----------
@@ -995,7 +1006,7 @@ function viz(a){const L=a.levels||[];if(!L.length)return '';
   <image href="logo.png" x="${W/2-90}" y="${H/2-100}" width="180" height="200" opacity=".045"/>
   <text x="14" y="26" fill="#8D96BC" font-size="12" font-weight="600" font-family="K,sans-serif" letter-spacing="2.5">${esc(symL(a.sym))}${a.tf?' · '+esc(a.tf):''}</text>
   ${g}</svg></div>`}
-const KSYM=Object.fromEntries(Object.keys(NAME).map(k=>[k,1])),KCACHE={},KTF=tf=>/^H\d+$/i.test(tf||'')||/^(1D|D|2D|3D|4D|1W|W)$/i.test(tf||'')?tf:'1D',KURL='https://raw.githubusercontent.com/byrex-legacy/Byrex-app/data/candles/';
+const KSYM=Object.fromEntries(Object.keys(NAME).map(k=>[k,1])),KCACHE={},KTF=tf=>/session|دانیشتن/i.test(tf||'')?'H1':/^H\d+$/i.test(tf||'')||/^(1D|D|2D|3D|4D|1W|W)$/i.test(tf||'')?tf:'1D',KURL='https://raw.githubusercontent.com/byrex-legacy/Byrex-app/data/candles/';
 async function getK(sym,tf){const k=sym+tf;if(KCACHE[k])return KCACHE[k];if(!KSYM[sym])throw 0;const hr=/^H(\d+)$/i.exec(tf||'');
  const r=await fetch(KURL+sym+(hr?'_H':'')+'.json?v='+Math.floor(Date.now()/6e5));if(!r.ok)throw 0;const j=await r.json(),d=(j.d||[]).map(x=>({t:x.t,o:+x.o,h:+x.h,l:+x.l,c:+x.c}));if(!d.length)throw 0;
  const grp=hr?Math.max(1,+hr[1]):tf==='4D'?4:tf==='3D'?3:tf==='2D'?2:tf==='1W'||tf==='W'?5:1,out=[];
@@ -1005,7 +1016,7 @@ const KFULL={};
 // TradingView-style chart of an analysis: real candles, price axis, level lines with price tags, projected arrow
 const TVN={XAUUSD:'Gold Spot / U.S. Dollar',XAGUSD:'Silver / U.S. Dollar',BTCUSD:'Bitcoin / U.S. Dollar',ETHUSD:'Ethereum / U.S. Dollar',NAS100:'Nasdaq 100',US30:'Dow Jones 30',SPX500:'S&P 500',DXY:'U.S. Dollar Index',USOIL:'Crude Oil'};
 const ZCOL={buy:'#089981',sell:'#E0454F',liq:'#C62828',imb:'#7E57C2',fvg:'#7E57C2',ob:'#E8890C',range:'#2962FF'};
-function tvChart(a,KF,opt){opt=opt||{};const L=a.levels||[],pp=(a.path||[]).map(Number),dg=DG(a.sym),f=v=>Number(v).toLocaleString('en-US',{minimumFractionDigits:dg,maximumFractionDigits:dg}),fw=v=>{const d=Math.max(dg,(String(v).split('.')[1]||'').length);return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})};
+function tvChart(a,KF,opt){opt=opt||{};const TRD=a.trade,L=TRD?[...(a.levels||[]).map(x=>({...x,wr:1})),{p:TRD.entry,l:'ئینتری',en:1},{p:TRD.sl,l:'ستۆپ',inv:true},...TRD.tp.map((v,k)=>({p:v,l:'ئامانجی '+(k+1),tp:1}))]:(a.levels||[]),pp=(TRD?[]:(a.path||[])).map(Number),dg=DG(a.sym),f=v=>Number(v).toLocaleString('en-US',{minimumFractionDigits:dg,maximumFractionDigits:dg}),fw=v=>{const d=Math.max(dg,(String(v).split('.')[1]||'').length);return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})};
  const W=opt.w||360,H=330,AX=64,X1=W-AX,T=26,B=H-24,done=!!a.outcome,NK=Math.round((/^H\d+$/i.test(a.tf||'')?48:34)*(W/360)*.8+((W/360)>1?0:(/^H\d+$/i.test(a.tf||'')?48:34)*.2));
  let K=null,ci=-1,oi=-1;
  if(KF&&KF.length){const ix=ts=>{const t=Date.parse(ts);let i=KF.findIndex(k=>Date.parse(k.t.length<11?k.t+'T23:59:59Z':k.t)>=t);return i<0?KF.length-1:i};
@@ -1026,7 +1037,7 @@ function tvChart(a,KF,opt){opt=opt||{};const L=a.levels||[],pp=(a.path||[]).map(
  g+=`<text x="${(px0+X1)/2}" y="${(T+B)/2+8}" fill="#131722" fill-opacity=".045" font-size="24" font-weight="700" text-anchor="middle">${esc(TVN[a.sym]||symL(a.sym))}</text>`;
  // levels
  const tg=pp.length>1?pp[pp.length-1]:null;
- L.forEach(x=>{const y=Y(+x.p),lq=/Liquidity|کۆبوونەوەی ستۆپ/.test(x.lk||x.l||''),isT=/ئامانج/.test(x.lk||x.l||''),c=lq||x.inv?'#C62828':isT?'#089981':'#2962FF';
+ L.forEach(x=>{const y=Y(+x.p),lq=/Liquidity|کۆبوونەوەی ستۆپ/.test(x.lk||x.l||''),isT=x.tp||(!x.wr&&/ئامانج/.test(x.lk||x.l||'')),c=x.wr?'#9598A1':lq||x.inv?'#C62828':isT?'#089981':'#2962FF';if(x.wr){g+=`<line x1="0" x2="${X1}" y1="${y}" y2="${y}" stroke="${c}" stroke-width=".8" stroke-dasharray="2 3"/>`;tags.push({y,c,t:fw(x.p)});return}
   g+=`<line x1="0" x2="${X1}" y1="${y}" y2="${y}" stroke="${c}" stroke-width="${lq?1:.9}" ${lq?'':'stroke-dasharray="3 3"'} stroke-opacity=".85"/>`;
   const lab=String(x.l||'').replace(/\s*\(.*?\)\s*/g,' ').trim();if(lab)labs.push({y,c,t:lab});
   tags.push({y,c,t:fw(x.p)})});
@@ -1154,6 +1165,13 @@ async function resultStory(a){const btn=document.querySelector(`[data-rshare="${
  }catch(e){console.error('rstory',e);alert0(trS('ببورە، ستۆرییەکە دروست نەبوو. دووبارە هەوڵ بدەرەوە'))}
  if(btn){btn.disabled=false;btn.innerHTML=btn.dataset.t}}
 function alert0(m){const t=document.createElement('div');t.className='toast';t.textContent=m;document.body.appendChild(t);setTimeout(()=>t.remove(),3e3)}
+function tradeBox(a,F){const t=a.trade,P=({XAUUSD:.1,XAGUSD:.01,DXY:.01,USOIL:.01,NAS100:1,US30:1,SPX500:1,BTCUSD:1,ETHUSD:1})[a.sym]||(/JPY$/.test(a.sym)?.01:.0001),tps=t.tps||[80,150,300],slp=Math.round(Math.abs(t.entry-t.sl)/P),st=t.state||(t.pend?'wait':'open'),reached=+((/^tp(\d)$/.exec(st)||[])[1]||0),buy=t.dir==='buy';
+ const stt=a.outcome?'':st==='wait'?`<span class="ztr-st w">چاوەڕێی ئینتری</span>`:reached?`<span class="ztr-st ok">${ic('check',12,3)}گەیشتە ئامانجی ${reached}</span>`:`<span class="ztr-st on"><i></i>کراوەیە</span>`;
+ return `<div class="ztr"><div class="ztr-h"><b>${ic('chart',16,2.2)}پلانی مامەڵە · ${buy?'کڕین':'فرۆشتن'}</b>${stt}</div>
+ <div class="ztr-g"><div class="e"><small>ئینتری</small><b class="ltr">${F(t.entry)}</b><i>${t.pend?'کاتێک نرخ دەگاتە ئێرە':'نرخی بازاڕ'}</i></div><div class="s"><small>ستۆپ</small><b class="ltr">${F(t.sl)}</b><i class="ltr">-${slp} پیپ</i></div></div>
+ <div class="ztr-t">${t.tp.map((v,k)=>`<div class="${reached>k?'ok':''}"><small>ئامانجی ${k+1}</small><b class="ltr">${F(v)}</b><i class="ltr">+${tps[k]} پیپ</i>${reached>k?`<em>${ic('check',11,3.2)}</em>`:''}</div>`).join('')}</div>
+ <p class="ztr-n">دوای گەیشتن بە ئامانجی 1، ستۆپ دەبەینە سەر ئینتری.</p>
+ <div class="ztr-r">${ic('shield',16,2.2)}<span>ستۆپەکانمان گەورەن، بۆیە لە هەر مامەڵەیەکدا تەنها <b class="ltr">1%</b> ی سەرمایەکەت بخەرە مەترسییەوە.</span></div></div>`}
 function anaCard(a,lock,full){const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome],rich=a.img||(a.levels&&a.levels.length)||KSYM[a.sym];
  const head=`<div class="row1">${coinH(a.sym)}<div style="flex:1"><b style="font-size:15.5px">${NAME[a.sym]||esc(a.sym)}</b>${a.tf?` <span class="tfc ltr">${esc(a.tf)}</span>`:''}<div class="mut" style="font-size:13px">${esc(fDate(a.created_at))}</div></div><span class="pill ${b[1]}">${ic(b[2],14,2.4)}${b[0]}</span></div>`;
  if(!rich)return `<div class="panel ana">${head}
@@ -1164,15 +1182,15 @@ function anaCard(a,lock,full){const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome],
   tg=pp.length>1?pp[pp.length-1]:null,stp=L.find(x=>x.inv),buy=L.find(x=>!x.inv&&/کڕین|فرۆشتن/.test(x.lk||x.l||'')),tg2=L.filter(x=>/ئامانج/.test(x.lk||x.l||'')&&tg!=null&&(a.bias==='down'?+x.p<tg:+x.p>tg)).sort((x,y)=>Math.abs(x.p-tg)-Math.abs(y.p-tg))[0];
  const tfK={'4D':'4 ڕۆژی','1D':'ڕۆژانە','D':'ڕۆژانە','1W':'هەفتانە','W':'هەفتانە','4H':'4 کاتژمێری','1H':'1 کاتژمێری'};
  const hd=`<div class="axh"><div class="row1">${coinH(a.sym)}<div><b class="axt">${NAME[a.sym]||esc(a.sym)}</b><small class="axs">${a.tf?esc(tfK[a.tf]||a.tf)+' · ':''}${esc(fDate(a.created_at))}</small></div></div><span class="pill ${b[1]}">${ic(b[2],14,2.4)}${b[0]}</span></div>`;
- if(lock)return `<div class="ax">${hd}${KSYM[a.sym]?`<div class="axc axlk tv" data-sym="${esc(a.sym)}" data-tf="${esc(a.tf||'1D')}">${tvChart({sym:a.sym,tf:a.tf,levels:[],created_at:a.created_at,price:null},null)}<a class="axlock" href="#pro"><span>${ic('lock',22,2)}</span><b>${a.has&&!a.has.tg?'ئاستەکان و ڕوونکردنەوەکە بۆ ئەندامانی پڕۆیە':'ئاستەکان و ئامانج بۆ ئەندامانی پڕۆیە'}</b></a></div>${(()=>{const h=a.has||{tg:1,buy:1,stp:1},t=[h.tg&&'ئامانج',h.buy&&(a.bias==='down'?'ناوچەی فرۆشتن':'ناوچەی کڕین'),h.stp&&'هەڵوەشانەوە',!h.tg&&!h.buy&&!h.stp&&h.lv&&'ئاستە گرنگەکان'].filter(Boolean);return t.length?`<div class="axtiles blur">${t.map(x=>`<div><small>${x}</small><b class="ltr">0,000</b></div>`).join('')}</div>`:''})()}`:''}<a class="unlock shine" href="#pro">${ic('lock',18,2)}پڕۆ بکەرەوە بۆ بینینی شیکارییەکە</a></div>`;
- let bar='';if(stp&&tg!=null){const lo=Math.min(+stp.p,tg),hi=Math.max(+stp.p,tg),pos=v=>Math.max(0,Math.min(100,(v-lo)/(hi-lo)*100)),dn=+stp.p>tg;
+ if(lock)return `<div class="ax">${hd}${KSYM[a.sym]?`<div class="axc axlk tv" data-sym="${esc(a.sym)}" data-tf="${esc(a.tf||'1D')}">${tvChart({sym:a.sym,tf:a.tf,levels:[],created_at:a.created_at,price:null},null)}<a class="axlock" href="#pro"><span>${ic('lock',22,2)}</span><b>${a.has&&!a.has.tg?'ئاستەکان و ڕوونکردنەوەکە بۆ ئەندامانی پڕۆیە':'ئاستەکان و ئامانج بۆ ئەندامانی پڕۆیە'}</b></a></div>${(()=>{const h=a.has||{tg:1,buy:1,stp:1},t=h.tr?['ئینتری','ستۆپ','ئامانجی 1، 2 و 3']:[h.tg&&'ئامانج',h.buy&&(a.bias==='down'?'ناوچەی فرۆشتن':'ناوچەی کڕین'),h.stp&&'هەڵوەشانەوە',!h.tg&&!h.buy&&!h.stp&&h.lv&&'ئاستە گرنگەکان'].filter(Boolean);return t.length?`<div class="axtiles blur">${t.map(x=>`<div><small>${x}</small><b class="ltr">0,000</b></div>`).join('')}</div>`:''})()}`:''}<a class="unlock shine" href="#pro">${ic('lock',18,2)}پڕۆ بکەرەوە بۆ بینینی شیکارییەکە</a></div>`;
+ let bar='';if(!a.trade&&stp&&tg!=null){const lo=Math.min(+stp.p,tg),hi=Math.max(+stp.p,tg),pos=v=>Math.max(0,Math.min(100,(v-lo)/(hi-lo)*100)),dn=+stp.p>tg;
   bar=`<div class="axr" dir="ltr"><div class="axbar${dn?' rev':''}"></div>${buy?`<div class="axm" style="left:${pos(+buy.p)}%"><span>${a.bias==='down'?'فرۆشتن':'کڕین'}</span><i></i></div>`:''}${P?`<div class="axn" style="left:${pos(P)}%"><em></em><span>${F(P)}</span></div>`:''}</div>
   <div class="axe" dir="ltr"><span style="color:${dn?'#F5C66A':'var(--dn)'}">${dn?F(tg)+' ئامانج':F(stp.p)+' ستۆپ'}</span><span style="color:${dn?'var(--dn)':'#F5C66A'}">${dn?F(stp.p)+' ستۆپ':F(tg)+' ئامانج'}</span></div>`}
  return `<div class="ax b-${a.bias||'range'}"><img class="axw" src="logo.png" alt="">${hd}
   <div class="axc tv" data-aid="${esc(a.id||'')}">${tvChart(a,null)}</div>
-  <div class="axtiles">${tg!=null?`<div class="gt"><small>ئامانج</small><b class="ltr">${F(tg)}</b></div>`:''}${buy?`<div><small>${a.bias==='down'?'ناوچەی فرۆشتن':'ناوچەی کڕین'}</small><b class="ltr" style="color:var(--up)">${F(buy.p)}</b></div>`:''}${stp?`<div><small>هەڵوەشانەوە</small><b class="ltr" style="color:var(--dn)">${F(stp.p)}</b></div>`:''}</div>
+  ${a.trade?tradeBox(a,F):''}<div class="axtiles"${a.trade?' hidden':''}>${tg!=null?`<div class="gt"><small>ئامانج</small><b class="ltr">${F(tg)}</b></div>`:''}${buy?`<div><small>${a.bias==='down'?'ناوچەی فرۆشتن':'ناوچەی کڕین'}</small><b class="ltr" style="color:var(--up)">${F(buy.p)}</b></div>`:''}${stp?`<div><small>هەڵوەشانەوە</small><b class="ltr" style="color:var(--dn)">${F(stp.p)}</b></div>`:''}</div>
   ${(()=>{const mids=pp.slice(1,-1).filter(v=>a.bias==='down'?v<pp[0]:v>pp[0]);return a.target_note||tg2||mids.length?`<div class="axnote">${a.target_note?`<span>${esc(a.target_note)}</span>`:''}${mids.length?`<span>ئامانجەکانی پێشتر <b class="ltr">${mids.map(F).join(' · ')}</b></span>`:''}${tg2?`<span>ئامانجی دواتر <b class="ltr">${F(tg2.p)}</b></span>`:''}</div>`:''})()}
-  ${L.length?`<div class="zlv">${L.slice().sort((x,y)=>y.p-x.p).map(v=>{const t=v.lk||v.l||'',c=v.inv?'st':/ئامانج/.test(t)?'tg':/کڕین|فرۆشتن/.test(t)?'en':v.t==='r'?'rs':'sp';return `<span class="zl ${c}"><small>${esc(v.l||t)}</small><b class="ltr">${F(v.p)}</b></span>`}).join('')}</div>`:''}
+  ${L.length&&!a.trade?`<div class="zlv">${L.slice().sort((x,y)=>y.p-x.p).map(v=>{const t=v.lk||v.l||'',c=v.inv?'st':/ئامانج/.test(t)?'tg':/کڕین|فرۆشتن/.test(t)?'en':v.t==='r'?'rs':'sp';return `<span class="zl ${c}"><small>${esc(v.l||t)}</small><b class="ltr">${F(v.p)}</b></span>`}).join('')}</div>`:''}
   ${(a.zones||[]).length?`<div class="zlv">${a.zones.map(z=>`<span class="zl zz"><i style="background:${ZCOL[z.k]||'#2962FF'}"></i><small>${esc(z.l||'')}</small></span>`).join('')}</div>`:''}
   ${a.main||a.body?`<div class="zsc ${a.bias||'range'}"><span class="zsc-k">${ic(b[2],13,2.6)}سیناریۆ</span><p>${esc(a.main||a.body)}</p></div>`:''}
   ${(a.body&&a.main)||a.invalid?`<details class="zmo"><summary><span>ڕوونکردنەوەی تەواو</span>${ic('back',14,2.4)}</summary><div class="axrows">${a.body&&a.main?`<div class="axrow"><span class="axk k0">چارت</span><span>${esc(a.body)}</span></div>`:''}${a.invalid?`<div class="axrow"><span class="axk k2">ئاگاداری</span><span>${esc(a.invalid)}</span></div>`:''}</div></details>`:''}

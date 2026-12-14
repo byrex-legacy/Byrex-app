@@ -231,7 +231,7 @@ async function check(env, req) {
 
 // ---------- content (Pro parts only for Pro users) ----------
 const RAWC = 'https://raw.githubusercontent.com/byrex-legacy/Byrex-app/content/';
-const A_PRO = ['levels', 'zones', 'res', 'sup', 'path', 'body', 'main', 'invalid', 'target_note', 'src', 'img', ...['body', 'main', 'invalid', 'target_note'].flatMap(k => [k + '_ar', k + '_en'])];
+const A_PRO = ['levels', 'zones', 'trade', 'res', 'sup', 'path', 'body', 'main', 'invalid', 'target_note', 'src', 'img', ...['body', 'main', 'invalid', 'target_note'].flatMap(k => [k + '_ar', k + '_en'])];
 
 async function unseal(d) {
   if (!d.sealed) return d;
@@ -281,7 +281,7 @@ async function content2(env, req, txt) {
     if (!pro && (active || d.locked_all)) {
       // tell the locked card which parts exist (target, entry zone, stop), without their numbers
       const L = a.levels || [];
-      if (a.levels) a.has = { tg: (a.path || []).length > 1, buy: L.some(x => !x.inv && /کڕین|فرۆشتن/.test(x.l || '')), stp: L.some(x => x.inv), lv: L.length > 0 };
+      if (a.levels || a.trade) a.has = { tg: !!a.trade || (a.path || []).length > 1, buy: !!a.trade || L.some(x => !x.inv && /کڕین|فرۆشتن/.test(x.l || '')), stp: !!a.trade || L.some(x => x.inv), lv: L.length > 0, tr: !!a.trade };
       for (const k of A_PRO) delete a[k]; a.locked = true;
     }
   }
