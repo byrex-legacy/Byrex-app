@@ -97,6 +97,9 @@ def make(a, cdir, entry=None, at=None):
     assert abs(entry - sl) / P < SLMAX + 5
     s = 1 if d == "buy" else -1
     tps = [entry + s * n * P for n in TPS]
+    now = float(start if start is not None else a["price"])
+    if (d == "buy" and tps[0] <= now) or (d == "sell" and tps[0] >= now):
+        return None  # target 1 is already behind the price: the move has happened, no plan
     return {"dir": d, "entry": rnd(sym, entry), "sl": rnd(sym, sl), "tp": [rnd(sym, x) for x in tps],
             "tps": list(TPS), "pend": we is not None and abs(we - float(start if start is not None else a["price"])) / P > 5,
             "at": at.strftime("%Y-%m-%dT%H:%M:%SZ")}
