@@ -37,6 +37,15 @@ async function vapidHeader(env, endpoint) {
 const subId = async endpoint => b64u(await crypto.subtle.digest('SHA-256', enc.encode(endpoint))).slice(0, 22);
 
 // ---------- messages ----------
+// the owner can remove a message from the notifications page (it stays removed)
+export async function pushDel(env, id) {
+  const log = await kget(env, 'push:log', []);
+  await kput(env, 'push:log', log.filter(m => m.id !== id));
+  const q = await kget(env, 'push:q', []);
+  await kput(env, 'push:q', q.filter(m => (m.id || (m.m && m.m.id)) !== id));
+  return { ok: true };
+}
+
 export async function addMessage(env, m) {
   const log = await kget(env, 'push:log', []);
   if (log.some(x => x.id === m.id)) return;

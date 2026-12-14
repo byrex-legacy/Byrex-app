@@ -11,7 +11,7 @@
 import { PASS_HASH, BUILD_PRO_KEY } from './pass.gen.js';
 import { tick, adminSignals, tdKey } from './signals.js';
 import { liveQuotes } from './quotes.js';
-import { pushTick, pushApi, pushStats, pushTo, addMessage } from './push.js';
+import { pushTick, pushApi, pushStats, pushTo, addMessage, pushDel } from './push.js';
 import { acctApi, tgHook, tgSetup, acctOf, withTok } from './acct.js';
 import { chatApi, chatAdmin } from './chat.js';
 
@@ -488,6 +488,8 @@ async function admin(env, req, path) {
   const body = req.method === 'POST' ? await req.json().catch(() => ({})) : {};
 
   if (path === 'login') return json({ ok: true, month: curMonth() });
+
+  if (path === 'pushdel') return json(await pushDel(env, String(body.id || '')));
 
   if (path === 'tgsetup') return await tgSetup(env, new URL(req.url).origin, body.token);
 
