@@ -13,7 +13,7 @@ const enc = new TextEncoder();
 const b64u = buf => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const kget = async (env, k, d) => { const v = await env.KV.get(k); return v ? JSON.parse(v) : d; };
 const kput = (env, k, v) => env.KV.put(k, JSON.stringify(v));
-const PER_RUN = 40;
+const PER_RUN = 30; // the trade watcher also uses a few of the 50 outgoing requests per run
 const CONTENT = 'https://raw.githubusercontent.com/byrex-legacy/Byrex-app/content/data.json';
 
 // ---------- VAPID keys (created once, kept in KV) ----------
@@ -37,7 +37,7 @@ async function vapidHeader(env, endpoint) {
 const subId = async endpoint => b64u(await crypto.subtle.digest('SHA-256', enc.encode(endpoint))).slice(0, 22);
 
 // ---------- messages ----------
-async function addMessage(env, m) {
+export async function addMessage(env, m) {
   const log = await kget(env, 'push:log', []);
   if (log.some(x => x.id === m.id)) return;
   m.at = new Date().toISOString();
@@ -164,7 +164,7 @@ export async function pushApi(env, req, path) {
     const ep = b && b.sub && b.sub.endpoint;
     if (!ep || !/^https:\/\//.test(ep) || ep.length > 800) return json({ ok: false, err: 'bad' }, 400);
     const id = 'ps:' + await subId(ep);
-    const KINDS = ['quote', 'analysis', 'news', 'review'];
+    const KINDS = ['quote', 'analysis', 'news', 'review', 'trade'];
     const off = Array.isArray(b.off) ? b.off.filter(k => KINDS.includes(k)) : null;
     if (path === 'sub') {
       const old = await kget(env, id, {});

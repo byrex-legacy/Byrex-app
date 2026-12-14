@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261214g';
+const APPV='20261214h';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -824,7 +824,7 @@ async function pushOff(){try{const reg=await navigator.serviceWorker.ready,sub=a
 async function loadInbox(){try{const j=await (await fetch('/api/push/list',{cache:'no-store'})).json();INBOX=j.list||[]}catch(e){INBOX=INBOX||[]}
  const d=$('bdot');if(d)d.hidden=!(INBOX[0]&&INBOX[0].at>(ls.get('byx_seen')||''));if(location.hash==='#inbox')paintInbox()}
 const PST={on:['ئاگادارییەکان چالاکن','شیکاری نوێ و هەواڵە گرنگەکان یەکسەر بۆت دێن'],off:['ئاگادارییەکان کوژاوەن','چالاکیان بکە تا هیچ شتێکی گرنگت لە دەست نەچێت'],install:['سەرەتا ئەپەکە بخە سەر شاشەکەت','لە iPhone ئاگادارییەکان تەنها کاتێک کار دەکەن کە ئەپەکە لەسەر شاشەکە دانرابێت'],denied:['ئاگادارییەکان ڕێگری لێکراوە','لە ڕێکخستنەکانی مۆبایلەکەت ڕێگە بە ئاگادارییەکانی BYREX بدە'],nosupport:['ئەم وێبگەڕە پشتگیری ناکات','لە Chrome یان Safari ـی نوێ بیکەرەوە'],error:['کێشەیەک دروست بوو','دووبارە هەوڵ بدەرەوە']};
-const KIN={quote:['quote','قسەی ئەمڕۆ'],analysis:['ana','شیکاری'],news:['news','هەواڵ'],week:['res','کورتەی هەفتە'],review:['news','دوای هەواڵ']};
+const KIN={quote:['quote','قسەی ئەمڕۆ'],analysis:['ana','شیکاری'],news:['news','هەواڵ'],week:['res','کورتەی هەفتە'],review:['news','دوای هەواڵ'],trade:['chart','مامەڵە']};
 function paintInbox(){const el=$('ibl');if(!el)return;const L=INBOX||[];
  el.innerHTML=L.length?L.map(m=>{const k=KIN[m.kind]||['bell','ئاگاداری'];return `<a class="inb k-${esc(m.kind)}" href="${m.url&&m.url!=='#inbox'?esc(m.url):'#inbox'}"><span class="inb-i rx"><img src="img/rx-av.png" alt="ڕێکسۆ"></span><div><div class="nth"><small class="inb-k">ڕێکسۆ · ${k[1]}</small><small class="wago">${ic('clock',13,2.2)}${Date.now()-Date.parse(m.at)<864e5?ago(m.at):(o=>`<span class="ltr">${+o.day}/${+o.month}</span>`)(iq(m.at))}</small></div><b>${esc(m.title)}</b><p>${esc(m.body)}</p></div></a>`}).join(''):'<div class="empty">هێشتا هیچ ئاگادارییەک نەنێردراوە</div>';
  if(L[0])ls.set('byx_seen',L[0].at);const d=$('bdot');if(d)d.hidden=true}
@@ -1016,7 +1016,7 @@ const KFULL={};
 // TradingView-style chart of an analysis: real candles, price axis, level lines with price tags, projected arrow
 const TVN={XAUUSD:'Gold Spot / U.S. Dollar',XAGUSD:'Silver / U.S. Dollar',BTCUSD:'Bitcoin / U.S. Dollar',ETHUSD:'Ethereum / U.S. Dollar',NAS100:'Nasdaq 100',US30:'Dow Jones 30',SPX500:'S&P 500',DXY:'U.S. Dollar Index',USOIL:'Crude Oil'};
 const ZCOL={buy:'#089981',sell:'#E0454F',liq:'#C62828',imb:'#7E57C2',fvg:'#7E57C2',ob:'#E8890C',range:'#2962FF'};
-function tvChart(a,KF,opt){opt=opt||{};const TRD=a.trade,L=TRD?[...(a.levels||[]).map(x=>({...x,wr:1})),{p:TRD.entry,l:'ئینتری',en:1},{p:TRD.sl,l:'ستۆپ',inv:true},...TRD.tp.map((v,k)=>({p:v,l:'ئامانجی '+(k+1),tp:1}))]:(a.levels||[]),pp=(TRD?[]:(a.path||[])).map(Number),dg=DG(a.sym),f=v=>Number(v).toLocaleString('en-US',{minimumFractionDigits:dg,maximumFractionDigits:dg}),fw=v=>{const d=Math.max(dg,(String(v).split('.')[1]||'').length);return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})};
+function tvChart(a,KF,opt){opt=opt||{};const TRD=a.trade,L=TRD?[]:(a.levels||[]),pp=(TRD?[]:(a.path||[])).map(Number),dg=DG(a.sym),f=v=>Number(v).toLocaleString('en-US',{minimumFractionDigits:dg,maximumFractionDigits:dg}),fw=v=>{const d=Math.max(dg,(String(v).split('.')[1]||'').length);return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})};
  const W=opt.w||360,H=330,AX=64,X1=W-AX,T=26,B=H-24,done=!!a.outcome,NK=Math.round((/^H\d+$/i.test(a.tf||'')?48:34)*(W/360)*.8+((W/360)>1?0:(/^H\d+$/i.test(a.tf||'')?48:34)*.2));
  let K=null,ci=-1,oi=-1;
  if(KF&&KF.length){const ix=ts=>{const t=Date.parse(ts);let i=KF.findIndex(k=>Date.parse(k.t.length<11?k.t+'T23:59:59Z':k.t)>=t);return i<0?KF.length-1:i};
@@ -1024,7 +1024,7 @@ function tvChart(a,KF,opt){opt=opt||{};const TRD=a.trade,L=TRD?[...(a.levels||[]
   const st=Math.max(0,end-NK);K=KF.slice(st,end);ci=ix(a.created_at)-st;if(ci<0||ci>=K.length)ci=-1}
  const n=K?K.length:0,FUT=done?0.06:0.2,px0=4,px1=X1-(X1*FUT),stp=n?(px1-px0)/n:0;
  const P=done?+a.price:(K&&n?K[n-1].c:+a.price);
- const ZN=(a.zones||[]).filter(z=>isFinite(+z.lo)&&isFinite(+z.hi));const vals=[...L.map(x=>+x.p),...ZN.flatMap(z=>[+z.lo,+z.hi]),...pp,...(P?[P]:[]),...(K?K.flatMap(x=>[x.h,x.l]):[])].filter(v=>isFinite(v));if(!vals.length)return '';
+ const ZN=(a.zones||[]).filter(z=>isFinite(+z.lo)&&isFinite(+z.hi));const vals=[...L.map(x=>+x.p),...(TRD?[TRD.entry,TRD.sl,...TRD.tp]:ZN.flatMap(z=>[+z.lo,+z.hi])),...pp,...(P?[P]:[]),...(K?K.flatMap(x=>[x.h,x.l]):[])].filter(v=>isFinite(v));if(!vals.length)return '';
  let mx=Math.max(...vals),mn=Math.min(...vals);const pad=(mx-mn)*.08||Math.abs(mx)*.002||1;mx+=pad;mn-=pad;
  const Y=v=>T+(mx-v)/(mx-mn)*(B-T),X=i=>px0+stp*i+stp/2;
  let g='',tags=[],labs=[];
@@ -1032,8 +1032,8 @@ function tvChart(a,KF,opt){opt=opt||{};const TRD=a.trade,L=TRD?[...(a.levels||[]
  const raw=(mx-mn)/6,mag=Math.pow(10,Math.floor(Math.log10(raw))),step=[1,2,2.5,5,10].map(m=>m*mag).find(m=>m>=raw)||raw;
  for(let v=Math.ceil(mn/step)*step;v<mx;v+=step){const y=Y(v);g+=`<line x1="0" x2="${X1}" y1="${y}" y2="${y}" stroke="#F0F3FA"/><text x="${X1+6}" y="${y+3.5}" fill="#131722" font-size="9.5">${f(v)}</text>`}
  // time axis
- if(K){let last='',lx=-99;K.forEach((k,i)=>{const d=new Date(k.t.length<11?k.t+'T00:00:00Z':k.t),day=d.getUTCDate(),mo=d.toLocaleString('en-US',{month:'short',timeZone:'UTC'}),hr=k.t.length>11;
-  const key=hr?k.t.slice(0,10):mo;if((i%Math.max(1,Math.round(n/6))===0||(!hr&&key!==last&&i>0))&&X(i)-lx>30&&X(i)<X1-14){lx=X(i);g+=`<line x1="${X(i)}" x2="${X(i)}" y1="${T}" y2="${B}" stroke="#F5F7FB"/><text x="${X(i)}" y="${B+15}" fill="#131722" font-size="9.5" text-anchor="middle" font-weight="${key!==last&&!hr?700:400}">${key!==last&&!hr?mo:hr?day+' '+mo:day}</text>`}last=key})}
+ if(K){let last='',lx=-99,lday='';K.forEach((k,i)=>{const d=new Date(k.t.length<11?k.t+'T00:00:00Z':k.t),day=d.getUTCDate(),mo=d.toLocaleString('en-US',{month:'short',timeZone:'UTC'}),hr=k.t.length>11;
+  const key=hr?k.t.slice(0,10):mo;if((i%Math.max(1,Math.round(n/6))===0||(!hr&&key!==last&&i>0))&&X(i)-lx>30&&X(i)<X1-14){lx=X(i);g+=`<line x1="${X(i)}" x2="${X(i)}" y1="${T}" y2="${B}" stroke="#F5F7FB"/><text x="${X(i)}" y="${B+15}" fill="#131722" font-size="9.5" text-anchor="middle" font-weight="${(key!==last&&!hr)||(hr&&key!==lday)?700:400}">${key!==last&&!hr?mo:hr?(key!==lday?(lday=key,day+' '+mo):String(d.getUTCHours()+3).padStart(2,'0').replace(/^(\d+)$/,m=>((+m)%24+'').padStart(2,'0'))+':00'):day}</text>`}last=key})}
  g+=`<text x="${(px0+X1)/2}" y="${(T+B)/2+8}" fill="#131722" fill-opacity=".045" font-size="24" font-weight="700" text-anchor="middle">${esc(TVN[a.sym]||symL(a.sym))}</text>`;
  // levels
  const tg=pp.length>1?pp[pp.length-1]:null;
@@ -1042,8 +1042,14 @@ function tvChart(a,KF,opt){opt=opt||{};const TRD=a.trade,L=TRD?[...(a.levels||[]
   const lab=String(x.l||'').replace(/\s*\(.*?\)\s*/g,' ').trim();if(lab)labs.push({y,c,t:lab});
   tags.push({y,c,t:fw(x.p)})});
  // zones drawn on the source chart without a written price: shown as shaded areas, never as numbers
- {const zx0=ci>=0?Math.max(px0,X(ci)-stp*6):px0;ZN.forEach(z=>{const y1=Y(Math.max(+z.lo,+z.hi)),y2=Y(Math.min(+z.lo,+z.hi)),c=ZCOL[z.k]||'#2962FF',h=Math.max(3,y2-y1);
+ {const zx0=ci>=0?Math.max(px0,X(ci)-stp*6):px0;ZN.forEach(z=>{let y1=Y(Math.max(+z.lo,+z.hi)),y2=Y(Math.min(+z.lo,+z.hi));if(TRD){if(y2<T||y1>B)return;y1=Math.max(T,y1);y2=Math.min(B,y2)}const c=ZCOL[z.k]||'#2962FF',h=Math.max(3,y2-y1);if(TRD){g+=`<rect x="${zx0}" y="${y1}" width="${X1-zx0}" height="${h}" fill="${c}" fill-opacity=".07"/>`;return}
   g+=`<rect x="${zx0}" y="${y1}" width="${X1-zx0}" height="${h}" fill="${c}" fill-opacity=".13" stroke="${c}" stroke-opacity=".55" stroke-dasharray="4 3"/>`;const lab=String(z.l||'').replace(/\s*\(.*?\)\s*/g,' ').trim();if(lab)labs.push({y:(y1+y2)/2,c,t:lab})})}
+ // trade plan drawn like a position tool: green = profit side up to target 3, red = risk side down to the stop
+ if(TRD){const bx0=ci>=0?X(ci):Math.max(px0,X(n-1)-stp*4),bw2=X1-bx0,ye=Y(TRD.entry),ys=Y(TRD.sl),yt=Y(TRD.tp[2]),buy=TRD.dir==='buy',tps=TRD.tps||[80,150,300];
+  g+=`<rect x="${bx0}" y="${Math.min(ye,yt)}" width="${bw2}" height="${Math.abs(yt-ye)}" fill="#089981" fill-opacity=".10"/><rect x="${bx0}" y="${Math.min(ye,ys)}" width="${bw2}" height="${Math.abs(ys-ye)}" fill="#E0454F" fill-opacity=".13"/>`;
+  TRD.tp.forEach((v,k)=>{const y=Y(v);g+=`<line x1="${bx0}" x2="${X1}" y1="${y}" y2="${y}" stroke="#089981" stroke-width="${k===2?1.2:.9}" ${k===2?'':'stroke-dasharray="4 3"'}/><text x="${X1-5}" y="${y+(buy?11:-4)}" fill="#089981" font-size="9.5" font-weight="700" text-anchor="end" font-family="K,sans-serif">TP${k+1} +${tps[k]}</text>`;tags.push({y,c:'#089981',t:fw(v)})});
+  g+=`<line x1="${bx0}" x2="${X1}" y1="${ys}" y2="${ys}" stroke="#E0454F" stroke-width="1.2"/><text x="${X1-5}" y="${ys+(buy?11:-4)}" fill="#E0454F" font-size="9.5" font-weight="700" text-anchor="end">SL</text>`;tags.push({y:ys,c:'#E0454F',t:fw(TRD.sl)});
+  g+=`<line x1="${bx0}" x2="${X1}" y1="${ye}" y2="${ye}" stroke="#2962FF" stroke-width="1.4"/><text x="${bx0+5}" y="${ye+(buy?11:-4)}" fill="#2962FF" font-size="9.5" font-weight="700">ENTRY</text>`;tags.push({y:ye,c:'#2962FF',t:fw(TRD.entry)});}
  // candles
  if(K){const bw=Math.max(2,stp*.66);K.forEach((k,i)=>{const x=X(i),up=k.c>=k.o,c=up?'#12A06A':'#E0454F',y1=Y(Math.max(k.o,k.c)),y2=Y(Math.min(k.o,k.c));
   g+=`<line x1="${x}" x2="${x}" y1="${Y(k.h)}" y2="${Y(k.l)}" stroke="${c}" stroke-width="1"/><rect x="${x-bw/2}" y="${y1}" width="${bw}" height="${Math.max(1,y2-y1)}" fill="${c}"/>`})}
@@ -1405,7 +1411,7 @@ function agree(ok){const o=document.createElement('div');o.className='agr';o.inn
  document.body.appendChild(o);const c=o.querySelector('#agrC'),y=o.querySelector('#agrY'),x=()=>o.remove();
  c.onchange=()=>{y.disabled=!c.checked};o.querySelector('#agrN').onclick=x;o.onclick=e=>{if(e.target===o)x()};o.querySelector('a').onclick=x;
  y.onclick=async()=>{y.disabled=true;y.textContent='کەمێک چاوەڕێ بکە...';const j=await api('agree',{dev:devId()});if(!j.ok){y.disabled=false;y.textContent='ڕازیم، بەردەوام بە';const m=o.querySelector('#agrE');m.hidden=false;return}ls.set('byx_agree',j.id);x();ok(j.id)}}
-const NPK=[['quote','وتەی ڕۆژانە','هەموو ڕۆژێک 9ی بەیانی'],['analysis','شیکاری تازەی زێڕ','کاتێک شیکارییەکی تازە دادەنرێت'],['news','پێش هەواڵە گەورەکان','نیو کاتژمێر پێش NFP، CPI و FOMC'],['review','ئەنجامەکان','ئەنجامی پێشبینییەکان و کورتەی هەفتە']];
+const NPK=[['quote','وتەی ڕۆژانە','هەموو ڕۆژێک 9ی بەیانی'],['analysis','شیکاری تازەی زێڕ','کاتێک شیکارییەکی تازە دادەنرێت'],['news','پێش هەواڵە گەورەکان','نیو کاتژمێر پێش NFP، CPI و FOMC'],['review','ئەنجامەکان','ئەنجامی پێشبینییەکان و کورتەی هەفتە'],['trade','ستۆپ و ئامانجەکان','کاتێک مامەڵەیەک دەکرێتەوە، دەگاتە ئامانج یان ستۆپ دەگرێت']];
 const npOff=()=>{try{return JSON.parse(ls.get('byx_npoff')||'[]')}catch(e){return []}};
 async function npSave(off){ls.set('byx_npoff',JSON.stringify(off));try{const reg=await navigator.serviceWorker.ready,sub=await reg.pushManager.getSubscription();if(sub)await fetch('/api/push/prefs',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({sub,off})})}catch(e){}}
 function vSettings(){const st=pushState(),off=npOff(),n=proLeft(),u=+ls.get('byx_until')||0;

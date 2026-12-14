@@ -11,7 +11,7 @@
 import { PASS_HASH, BUILD_PRO_KEY } from './pass.gen.js';
 import { tick, adminSignals, tdKey } from './signals.js';
 import { liveQuotes } from './quotes.js';
-import { pushTick, pushApi, pushStats, pushTo } from './push.js';
+import { pushTick, pushApi, pushStats, pushTo, addMessage } from './push.js';
 import { acctApi, tgHook, tgSetup, acctOf, withTok } from './acct.js';
 import { chatApi, chatAdmin } from './chat.js';
 
@@ -243,6 +243,69 @@ async function unseal(d) {
   for (const a of d.markets || []) Object.assign(a, (box.m || {})[a.id] || {});
   for (const n of d.news || []) Object.assign(n, (box.n || {})[n.id] || {});
   return d;
+}
+
+// ---------- trade watcher: every 5 minutes, follows each open trade plan and sends a notification
+// the moment the entry opens, each target is reached, or the stop is hit (one message per event) ----------
+const TRY = { XAUUSD: 'GC=F', XAGUSD: 'SI=F', NAS100: '^NDX', US30: '^DJI', SPX500: '^GSPC', BTCUSD: 'BTC-USD', ETHUSD: 'ETH-USD', DXY: 'DX-Y.NYB', USOIL: 'CL=F',
+  EURUSD: 'EURUSD=X', GBPUSD: 'GBPUSD=X', USDJPY: 'JPY=X', USDCHF: 'CHF=X', EURCHF: 'EURCHF=X', CADCHF: 'CADCHF=X', AUDUSD: 'AUDUSD=X' };
+const TRN = { XAUUSD: ['زێڕ', 'الذهب', 'Gold'], XAGUSD: ['زیو', 'الفضة', 'Silver'], NAS100: ['نازداک', 'ناسداك', 'Nasdaq'], US30: ['داو جۆنز', 'داو جونز', 'Dow Jones'],
+  SPX500: ['S&P 500', 'S&P 500', 'S&P 500'], BTCUSD: ['بیتکۆین', 'بيتكوين', 'Bitcoin'], ETHUSD: ['ئیسیریۆم', 'إيثريوم', 'Ethereum'], DXY: ['دۆلار (DXY)', 'الدولار (DXY)', 'Dollar (DXY)'], USOIL: ['نەوت', 'النفط', 'Oil'] };
+const trn = s => TRN[s] || [s.slice(0, 3) + '/' + s.slice(3), s.slice(0, 3) + '/' + s.slice(3), s.slice(0, 3) + '/' + s.slice(3)];
+const TRPIP = s => ({ XAUUSD: .1, XAGUSD: .01, DXY: .01, USOIL: .01, NAS100: 1, US30: 1, SPX500: 1, BTCUSD: 1, ETHUSD: 1 })[s] || (/JPY$/.test(s) ? .01 : .0001);
+const UAH = { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36' };
+
+async function bars5(sym) {
+  const r = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(TRY[sym])}?range=2d&interval=5m`, { headers: UAH, signal: AbortSignal.timeout(6000) });
+  const res = (await r.json()).chart.result[0], q = res.indicators.quote[0];
+  let K = (res.timestamp || []).map((t, i) => ({ t: t * 1000, h: q.high[i], l: q.low[i], c: q.close[i] })).filter(k => k.h != null && k.l != null);
+  if ((sym === 'XAUUSD' || sym === 'XAGUSD') && K.length) { // futures shifted onto real spot, like the price page
+    try {
+      const j = await (await fetch('https://api.gold-api.com/price/' + sym.slice(0, 3), { headers: UAH, signal: AbortSignal.timeout(4000) })).json();
+      const b = K[K.length - 1].c - +j.price;
+      if (+j.price > 0 && Math.abs(b) < 0.05 * j.price) K = K.map(k => ({ t: k.t, h: k.h - b, l: k.l - b, c: k.c - b }));
+    } catch (e) {}
+  }
+  return K;
+}
+
+async function tradeTick(env, now = Date.now()) {
+  if (!BUILD_PRO_KEY) return;
+  let d;
+  try { d = await unseal(JSON.parse(await (await fetch(RAWC + 'data.json?v=' + Math.floor(now / 6e4), { cf: { cacheTtl: 0 } })).text())); } catch (e) { return; }
+  const open = [...(d.analyses || []), ...(d.markets || [])].filter(a => a.trade && !a.outcome && TRY[a.sym] && now - Date.parse(a.trade.at) < 7 * 864e5);
+  const bars = {};
+  for (const a of open) {
+    const t = a.trade, k = 'tr:' + a.id, buy = t.dir === 'buy', P = TRPIP(a.sym), tps = t.tps || [80, 150, 300], nm = trn(a.sym);
+    const st = JSON.parse(await env.KV.get(k) || 'null') || { live: !t.pend, best: 0, done: 0, ts: Date.parse(t.at) };
+    if (st.done) continue;
+    try { bars[a.sym] = bars[a.sym] || await bars5(a.sym); } catch (e) { continue; }
+    const say = (ev, ku, ar, en) => addMessage(env, { id: `tr-${a.id}-${ev}`, kind: 'trade', title: ku[0], body: ku[1], url: '#analysis', i18n: { ar: { title: ar[0], body: ar[1] }, en: { title: en[0], body: en[1] } } });
+    const side = buy ? ['کڕین', 'شراء', 'buy'] : ['فرۆشتن', 'بيع', 'sell'];
+    for (const b of bars[a.sym]) {
+      if (b.t < st.ts) continue;
+      st.ts = b.t + 1;
+      if (!st.live) {
+        if (b.l <= t.entry && t.entry <= b.h) { st.live = 1; await say('in', [`${nm[0]}: مامەڵەی ${side[0]} کرایەوە`, 'نرخ گەیشتە ئینتری. ستۆپ و ئامانجەکان لە بەشی شیکاریدان'], [`${nm[1]}: فُتحت صفقة ال${side[1]}`, 'وصل السعر إلى نقطة الدخول. الوقف والأهداف في قسم التحليلات'], [`${nm[2]}: the ${side[2]} trade is open`, 'Price reached the entry. Stop and targets are in Analyses']); }
+        else continue;
+      }
+      const stop = st.best ? t.entry : t.sl;
+      if (buy ? b.l <= stop : b.h >= stop) {
+        st.done = 1;
+        if (st.best) await say('be', [`${nm[0]}: گەڕایەوە سەر ئینتری`, `مامەڵەکە بێ زەرەر داخرا. ئامانجی ${st.best} گیرابوو (+${tps[st.best - 1]} پیپ)`], [`${nm[1]}: عاد إلى نقطة الدخول`, `أُغلقت الصفقة بلا خسارة بعد الوصول إلى الهدف ${st.best} (+${tps[st.best - 1]} نقطة)`], [`${nm[2]}: back to the entry`, `The trade closed with no loss after target ${st.best} (+${tps[st.best - 1]} pips)`]);
+        else { const sp = Math.round(Math.abs(t.entry - t.sl) / P); await say('sl', [`${nm[0]}: ستۆپی گرت`, `ئەمجارە بە زەرەر داخرا (-${sp} پیپ). بۆیە تەنها 1% ی سەرمایە دەخەینە مەترسییەوە`], [`${nm[1]}: ضرب وقف الخسارة`, `أُغلقت هذه المرة بخسارة (-${sp} نقطة). لهذا نخاطر بـ 1% فقط من رأس المال`], [`${nm[2]}: stop hit`, `This one closed at a loss (-${sp} pips). That is why we risk only 1% of capital`]); }
+        break;
+      }
+      for (let i = st.best; i < 3; i++) {
+        if (buy ? b.h >= t.tp[i] : b.l <= t.tp[i]) {
+          st.best = i + 1;
+          await say('tp' + (i + 1), [`${nm[0]}: گەیشتە ئامانجی ${i + 1} ✅`, `+${tps[i]} پیپ قازانج.${i === 0 ? ' ستۆپ دەبەینە سەر ئینتری' : ''}`], [`${nm[1]}: وصل إلى الهدف ${i + 1} ✅`, `ربح +${tps[i]} نقطة.${i === 0 ? ' ننقل الوقف إلى نقطة الدخول' : ''}`], [`${nm[2]}: target ${i + 1} reached ✅`, `+${tps[i]} pips.${i === 0 ? ' We move the stop to the entry' : ''}`]);
+        }
+      }
+      if (st.best === 3) { st.done = 1; break; }
+    }
+    await env.KV.put(k, JSON.stringify(st), { expirationTtl: 14 * 864e5 });
+  }
 }
 
 async function isPro(env, req) {
@@ -512,6 +575,6 @@ export default {
     return env.ASSETS.fetch(req);
   },
   async scheduled(event, env, ctx) {
-    if (env.KV) ctx.waitUntil(Promise.allSettled([tick(env, event.scheduledTime), pushTick(env, event.scheduledTime)]));
+    if (env.KV) ctx.waitUntil(Promise.allSettled([tick(env, event.scheduledTime), tradeTick(env, event.scheduledTime).then(() => pushTick(env, event.scheduledTime))]));
   }
 };
