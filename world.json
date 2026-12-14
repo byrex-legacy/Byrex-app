@@ -1,5 +1,49 @@
 [
   {
+    "cat": "economy",
+    "country": "ئەمریکا",
+    "at": "2026-12-14T17:39:00Z",
+    "title": "وۆڵ ستریت دابەزی، پشکی بانکەکان لە پێشەوە",
+    "body": "پێوەری S&P 500 لە نیوەی ڕۆژدا 0.4% دابەزی و داو جۆنز 245 خاڵ کەمی کرد. پشکی بانکەکان زۆرترین دابەزینیان هەبوو و JPMorgan 2.4% دابەزی. سوودی بۆندی 10 ساڵەی ئەمریکا دابەزی بۆ 4.84%.",
+    "title_ar": "وول ستريت تتراجع بضغط من أسهم البنوك",
+    "body_ar": "تراجع مؤشر S&P 500 بنسبة 0.4% في منتصف الجلسة، وخسر داو جونز 245 نقطة. وتصدّرت أسهم البنوك الخسائر، إذ هبط سهم JPMorgan بنسبة 2.4%. وانخفض عائد سندات الخزانة الأمريكية لأجل 10 سنوات إلى 4.84%.",
+    "title_en": "Wall Street slips as bank stocks lead losses",
+    "body_en": "The S&P 500 was down 0.4% at midday and the Dow lost 245 points. Bank stocks led the losses, with JPMorgan down 2.4%. The 10-year US Treasury yield fell to 4.84%."
+  },
+  {
+    "cat": "economy",
+    "country": "جیهان",
+    "at": "2026-12-14T13:40:00Z",
+    "title": "زێڕ 1.2% دابەزی بۆ 3,684 دۆلار",
+    "body": "نرخی زێڕ 1.2% دابەزی بۆ 3,684 دۆلار بۆ هەر ئۆنسەیەک. بەرزبوونەوەی نرخی نەوت ترسی هەڵاوسانی زیاد کردووە. بازاڕەکان ئەگەری 83% دەدەن کە فیدڕاڵ لە کانوونی دووەمدا سوود بەرز بکاتەوە.",
+    "title_ar": "الذهب يتراجع 1.2% إلى 3,684 دولاراً",
+    "body_ar": "تراجع سعر الذهب 1.2% إلى 3,684 دولاراً للأوقية، مع صعود أسعار النفط وتزايد المخاوف من التضخم. وتقدّر الأسواق احتمال رفع الاحتياطي الفيدرالي للفائدة في يناير بنسبة 83%.",
+    "title_en": "Gold falls 1.2% to $3,684",
+    "body_en": "Gold fell 1.2% to $3,684 an ounce. Rising oil prices have added to inflation fears. Markets see an 83% chance that the Fed raises rates in January."
+  },
+  {
+    "cat": "security",
+    "country": "ئەمریکا",
+    "at": "2026-12-14T13:00:00Z",
+    "title": "ئەمریکا قسەی ئێران دەربارەی مینەکانی هورمز ڕەت دەکاتەوە",
+    "body": "فەرماندەیی ناوەندی ئەمریکا (سێنتکۆم) گوتی هیچ کەشتییەک لە ڕێڕەوە نێودەوڵەتییەکانی هورمز بەر مین نەکەوتووە. ئەمە وەڵامی ئێرانە کە گوتی 4 تانکەری نەوت بەهۆی مینەوە ئاگریان گرتووە. سێنتکۆم دەڵێت لە هاوینی ڕابردووەوە نزیکەی 4,500 کەشتی بازرگانی بە پاراستنی ئەمریکا تێپەڕیون.",
+    "title_ar": "واشنطن تنفي رواية طهران عن ألغام هرمز",
+    "body_ar": "قالت القيادة المركزية الأمريكية (سنتكوم) إن أي سفينة تعبر الممرات الدولية المعترف بها في مضيق هرمز لم تُصب بلغم بحري. ويأتي ذلك رداً على إعلان البحرية الإيرانية اشتعال النيران في 4 ناقلات نفط بسبب الألغام. وأضافت سنتكوم أن نحو 4,500 سفينة تجارية عبرت المضيق بحماية أمريكية منذ الصيف الماضي.",
+    "title_en": "US denies Iran's Hormuz mine claims",
+    "body_en": "US Central Command said no ship using the recognized international lanes in Hormuz has been hit by a sea mine. It was answering Iran's navy, which said 4 oil tankers caught fire after hitting mines. CENTCOM said about 4,500 commercial ships have crossed under US protection since last summer."
+  },
+  {
+    "cat": "politics",
+    "country": "ئەمریکا",
+    "at": "2026-12-14T12:00:00Z",
+    "title": "ترەمپ داوا لە سعودیە دەکات پەیوەندی لەگەڵ ئیسرائیل ئاسایی بکاتەوە",
+    "body": "ترەمپ لە لووتکەی G20 لە میامی داوای لە سعودیە کرد بچێتە ناو ڕێککەوتنەکانی ئیبراهیم. وەڵامێکی ڕوونی نەدایەوە کە ئایا هاوکاریی ئەتۆمی مەدەنی بەو مەرجە دەبەستێتەوە. سعودیە دەڵێت تەنها لەگەڵ دامەزراندنی دەوڵەتی فەلەستین پەیوەندی ئاسایی دەکاتەوە.",
+    "title_ar": "ترامب يدعو السعودية إلى التطبيع مع إسرائيل",
+    "body_ar": "دعا ترامب على هامش قمة مجموعة العشرين في ميامي السعودية إلى الانضمام إلى اتفاقيات أبراهام. ولم يقدّم جواباً واضحاً بشأن ربط التعاون النووي المدني بهذا الشرط. وتؤكد الرياض أنها لن تطبّع العلاقات إلا مع قيام دولة فلسطينية.",
+    "title_en": "Trump urges Saudi Arabia to normalize ties with Israel",
+    "body_en": "At the G20 summit in Miami, Trump urged Saudi Arabia to join the Abraham Accords. He gave no clear answer on whether civilian nuclear cooperation depends on it. Saudi Arabia says it will only normalize ties if a Palestinian state is created."
+  },
+  {
     "cat": "security",
     "country": "ئێران",
     "at": "2026-12-14T10:53:00Z",
@@ -64,6 +108,17 @@
     "body_ar": "سجّل الذهب نحو 3,743 دولاراً للأونصة في مستهل التداولات الآسيوية، بعد ارتفاعه 1.3% يوم الجمعة. وحقق الدولار مكاسب للأسبوع السابع على التوالي، فيما يتداول مقابل الين الياباني قرب 161.4. وارتفعت العقود الآجلة لمؤشر S&P 500 بنحو 0.4%.",
     "title_en": "Gold near $3,743 as dollar stays strong",
     "body_en": "Gold traded near $3,743 an ounce in early Asian trade, after a 1.3% rise on Friday. The dollar posted its seventh weekly gain in a row and trades near 161.4 yen. S&P 500 futures are up about 0.4%."
+  },
+  {
+    "cat": "politics",
+    "country": "ئەمریکا",
+    "at": "2026-12-14T03:17:00Z",
+    "title": "ترەمپ هەڕەشەی ڤیتۆی یاسای بەرگری دەکات",
+    "body": "ترەمپ گوتی لەوانەیە ڤیتۆی یاسای ڕێپێدانی بەرگری بکات ئەگەر سنووردارکردنی جەنگی ئێرانی تێدا بێت. هەفتەی ڕابردوو ئەنجومەنی نوێنەران بە 213 دەنگ بەرامبەر 208 بڕیارێکی پەسەند کرد بۆ کشانەوەی هێزەکانی ئەمریکا لە جەنگی ئێران بەبێ ڕەزامەندیی کۆنگرێس.",
+    "title_ar": "ترامب يلوّح بالفيتو ضد قانون الدفاع",
+    "body_ar": "قال ترامب إنه قد يستخدم حق النقض ضد قانون تفويض الدفاع إذا تضمّن قيوداً على الحرب مع إيران. وكان مجلس النواب قد أقرّ الأسبوع الماضي بأغلبية 213 صوتاً مقابل 208 قراراً يلزم بسحب القوات الأمريكية من الحرب على إيران ما لم يوافق الكونغرس.",
+    "title_en": "Trump threatens to veto defense bill over Iran limits",
+    "body_en": "Trump said he may veto the defense authorization bill if it includes limits on the Iran war. Last week the House voted 213 to 208 for a resolution to pull US forces out of the Iran war unless Congress approves."
   },
   {
     "cat": "energy",
@@ -383,60 +438,5 @@
     "body_ar": "لم تشارك إيران في اجتماع مجلس الأمن الدولي بشأن برنامجها النووي. وقال رئيس منظمة الطاقة الذرية الإيرانية إن المرشد لم يأذن بعد بمفاوضات نووية.",
     "title_en": "Iran boycotts Security Council meeting",
     "body_en": "Iran did not attend the UN Security Council meeting on its nuclear program. The head of Iran's atomic energy agency said the Supreme Leader has not yet allowed nuclear talks."
-  },
-  {
-    "cat": "security",
-    "country": "ئێران",
-    "at": "2026-12-07T21:50:00Z",
-    "title": "سوپای پاسداران: 3 تانکەری نەوت لە هورمز بەر مین کەوتن",
-    "body": "سوپای پاسداران گوتی 3 تانکەری نەوت دوای بەرکەوتنی مین لە ڕۆژهەڵاتی گەرووی هورمز ئاگریان گرت. ئەم بانگەشەیە هێشتا بە سەربەخۆیی پشتڕاست نەکراوەتەوە. پێشتریش کەشتییەکی گازی شل لە نزیک خەسەبی عومان پێکرا و هەموو کارمەندەکانی سەلامەتن.",
-    "title_ar": "الحرس الثوري: 3 ناقلات نفط اصطدمت بألغام في هرمز",
-    "body_ar": "قال الحرس الثوري إن 3 ناقلات نفط اشتعلت فيها النيران بعد اصطدامها بألغام شرق مضيق هرمز. ولم يتأكد هذا الادعاء بشكل مستقل بعد. وفي وقت سابق أُصيبت سفينة غاز مسال قرب خصب العُمانية، وجميع أفراد طاقمها بخير.",
-    "title_en": "IRGC says 3 oil tankers hit mines in Hormuz",
-    "body_en": "The Revolutionary Guards said 3 oil tankers caught fire after hitting mines in the eastern Strait of Hormuz. The claim is not yet independently confirmed. Earlier an LNG ship was hit near Khasab in Oman, and all its crew are safe."
-  },
-  {
-    "cat": "tech",
-    "country": "ئەمریکا",
-    "at": "2026-12-07T21:30:00Z",
-    "title": "ئێنڤیدیا ڕاپۆرتی چارەکی دواخست و پشکەکەی 5.7% دابەزی",
-    "body": "ئێنڤیدیا ڕایگەیاند لاوازی گەورەی لە چاودێری ناوخۆی ڕاپۆرتە داراییەکانی دۆزیوەتەوە. کۆمپانیاکە دەڵێ تا چوارشەممە ڕاپۆرتەکە پێشکەش دەکات. نازداک دوێنێ 1.5% و S&P 500 بە 1% دابەزین.",
-    "title_ar": "إنفيديا تؤجل تقريرها الفصلي وسهمها يهبط 5.7%",
-    "body_ar": "أعلنت إنفيديا أنها اكتشفت ضعفاً جوهرياً في الرقابة الداخلية على تقاريرها المالية. وتقول الشركة إنها ستقدم التقرير بحلول الأربعاء. وتراجع ناسداك أمس 1.5% وS&P 500 بنسبة 1%.",
-    "title_en": "Nvidia delays quarterly report, shares fall 5.7%",
-    "body_en": "Nvidia said it found a material weakness in internal control over its financial reporting. The company says it will file the report by Wednesday. The Nasdaq fell 1.5% and the S&P 500 1% yesterday."
-  },
-  {
-    "cat": "security",
-    "country": "سعودیە",
-    "at": "2026-12-07T21:15:00Z",
-    "title": "سعودیە مووشەکێکی حوسییەکانی بەرەو ڕیاز تێکشکاند",
-    "body": "هاوپەیمانی سعودیە گوتی مووشەکێکی باڵیستیی حوسییەکانی کە بەرەو ڕیاز هاتبوو تێکشکێنرا، چەند خولەک دوای بیستنی تەقینەوەیەکی بەهێز لە شارەکەدا. ئیندیگۆ گەشتەکانی بۆ ڕیاز و دەمام تا کۆتایی دیسەمبەر ڕاگرت.",
-    "title_ar": "السعودية تعترض صاروخاً حوثياً باتجاه الرياض",
-    "body_ar": "قال التحالف بقيادة السعودية إنه اعترض صاروخاً باليستياً أطلقه الحوثيون نحو الرياض، بعد دقائق من سماع انفجار قوي في المدينة. وعلّقت إنديغو رحلاتها إلى الرياض والدمام حتى نهاية ديسمبر.",
-    "title_en": "Saudi Arabia intercepts Houthi missile aimed at Riyadh",
-    "body_en": "The Saudi-led coalition said it intercepted a Houthi ballistic missile heading for Riyadh, minutes after a loud explosion was heard in the city. IndiGo suspended flights to Riyadh and Dammam until the end of December."
-  },
-  {
-    "cat": "tech",
-    "country": "ئەمریکا",
-    "at": "2026-12-07T21:00:00Z",
-    "title": "دانوستانی یەکگرتنی تێسلا و سپەیس ئێکس هەڵوەشایەوە",
-    "body": "دانوستانی تێسلا و سپەیس ئێکس بۆ یەکگرتن بە هۆی ناکۆکی لە سەر بەها کۆتایی هات. پشکی تێسلا دوێنێ زیاتر لە 10% دابەزی و پشکی سپەیس ئێکس 2.9% دابەزی.",
-    "title_ar": "انهيار محادثات اندماج تسلا وسبيس إكس",
-    "body_ar": "انتهت محادثات الاندماج بين تسلا وسبيس إكس بسبب خلاف على التقييم. وتراجع سهم تسلا أمس أكثر من 10%، وسهم سبيس إكس 2.9%.",
-    "title_en": "Tesla-SpaceX merger talks collapse",
-    "body_en": "Merger talks between Tesla and SpaceX ended over a dispute on valuation. Tesla shares fell more than 10% yesterday and SpaceX shares fell 2.9%."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-07T18:00:00Z",
-    "title": "نێچیرڤان بارزانی لە پاریس ماکرۆنی بینی",
-    "body": "سەرۆکی هەرێمی کوردستان لە کۆشکی ئێلیزێ لەگەڵ ئیمانوێل ماکرۆن کۆبووەوە. هەردوولا جەختیان کردەوە کە کێشەکانی هەولێر و بەغدا دەبێ بە گفتوگۆ و لە سەر بنەمای دەستوور چارەسەر بکرێن. ماکرۆن مەدالیای لیجیۆن دۆنۆری فەرەنسای پێ بەخشی.",
-    "title_ar": "نيجيرفان بارزاني يلتقي ماكرون في باريس",
-    "body_ar": "التقى رئيس إقليم كوردستان الرئيس الفرنسي إيمانويل ماكرون في قصر الإليزيه. وأكد الجانبان أن خلافات أربيل وبغداد يجب حلها بالحوار وعلى أساس الدستور. ومنحه ماكرون وسام جوقة الشرف الفرنسي.",
-    "title_en": "Nechirvan Barzani meets Macron in Paris",
-    "body_en": "The Kurdistan Region President met Emmanuel Macron at the Elysee Palace. Both sides said Erbil-Baghdad disputes must be solved through dialogue and based on the constitution. Macron awarded him France's Legion of Honour."
   }
 ]
