@@ -308,6 +308,42 @@ async function tradeTick(env, now = Date.now()) {
   }
 }
 
+// ---------- chart candles: the history from the "data" branch (gold and silver are real spot there) plus the newest
+// candles straight from Yahoo, so charts are never hours behind when the GitHub job runs late. Cached 60 seconds. ----------
+async function candlesApi(url, ctx) {
+  const sym = (url.searchParams.get('s') || '').toUpperCase(), hr = url.searchParams.get('h') === '1';
+  if (!TRY[sym]) return json({ ok: false, err: 'sym' }, 400);
+  const ck = new Request(`https://byrex.cache/k/${sym}/${hr ? 'h' : 'd'}`), cache = caches.default;
+  const hit = await cache.match(ck);
+  if (hit) return hit;
+  const raw = await fetch(`https://raw.githubusercontent.com/byrex-legacy/Byrex-app/data/candles/${sym}${hr ? '_H' : ''}.json?v=${Math.floor(Date.now() / 6e4)}`);
+  let d = raw.ok ? ((await raw.json()).d || []) : [];
+  try {
+    const r = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(TRY[sym])}?range=${hr ? '5d' : '1mo'}&interval=${hr ? '60m' : '1d'}`, { headers: UAH, signal: AbortSignal.timeout(6000) });
+    const res = (await r.json()).chart.result[0], q = res.indicators.quote[0];
+    let Y = (res.timestamp || []).map((t, i) => ({ t: t * 1000, o: q.open[i], h: q.high[i], l: q.low[i], c: q.close[i] })).filter(k => k.o != null && k.c != null);
+    if ((sym === 'XAUUSD' || sym === 'XAGUSD') && Y.length) {
+      // Yahoo has metal futures: move them onto the real spot price (live spot now)
+      const j = await (await fetch('https://api.gold-api.com/price/' + sym.slice(0, 3), { headers: UAH, signal: AbortSignal.timeout(4000) })).json();
+      const b = Y[Y.length - 1].c - +j.price;
+      Y = +j.price > 0 && Math.abs(b) < 0.05 * j.price ? Y.map(k => ({ t: k.t, o: k.o - b, h: k.h - b, l: k.l - b, c: k.c - b })) : [];
+    }
+    const key = t => { const x = new Date(t).toISOString(); return hr ? x.slice(0, 13) + ':00Z' : x.slice(0, 10); };
+    const r5 = v => +(+v).toFixed(5);
+    if (Y.length) {
+      // keep the branch history up to its last FULL candle, then the newer candles from Yahoo
+      const full = d.filter(k => hr ? /T\d\d:00Z$/.test(k.t) : true);
+      const lastKey = full.length ? full[full.length - 1].t : '';
+      const keep = full.slice(0, -1), cut = lastKey;
+      const add = Y.map(k => ({ t: key(k.t), o: r5(k.o), h: r5(k.h), l: r5(k.l), c: r5(k.c) })).filter(k => !cut || k.t >= cut);
+      if (add.length) d = [...keep.filter(k => k.t < add[0].t), ...add];
+    }
+  } catch (e) {}
+  const out = new Response(JSON.stringify({ d: d.slice(hr ? -720 : -400) }), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=60' } });
+  ctx.waitUntil(cache.put(ck, out.clone()));
+  return out;
+}
+
 async function isPro(env, req) {
   const p = await readToken(env, req.headers.get('x-pro'));
   const dev = req.headers.get('x-dev');
@@ -549,6 +585,9 @@ export default {
     const p = url.pathname;
     if (p === '/api/quotes') {
       try { return await liveQuotes(req, ctx); } catch (e) { return json({ ok: false, err: 'server' }, 500); }
+    }
+    if (p === '/api/k') {
+      try { return await candlesApi(url, ctx); } catch (e) { return json({ ok: false, err: 'server' }, 500); }
     }
     if (p.startsWith('/api/')) {
       if (!env.KV) return json({ ok: false, err: 'not_configured' }, 500);

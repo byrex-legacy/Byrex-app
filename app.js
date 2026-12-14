@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261214i';
+const APPV='20261214j';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -1008,7 +1008,7 @@ function viz(a){const L=a.levels||[];if(!L.length)return '';
   ${g}</svg></div>`}
 const KSYM=Object.fromEntries(Object.keys(NAME).map(k=>[k,1])),KCACHE={},KTF=tf=>/session|دانیشتن/i.test(tf||'')?'H1':/^H\d+$/i.test(tf||'')||/^(1D|D|2D|3D|4D|1W|W)$/i.test(tf||'')?tf:'1D',KURL='https://raw.githubusercontent.com/byrex-legacy/Byrex-app/data/candles/';
 async function getK(sym,tf){const k=sym+tf;if(KCACHE[k])return KCACHE[k];if(!KSYM[sym])throw 0;const hr=/^H(\d+)$/i.exec(tf||'');
- const r=await fetch(KURL+sym+(hr?'_H':'')+'.json?v='+Math.floor(Date.now()/6e5));if(!r.ok)throw 0;const j=await r.json(),d=(j.d||[]).map(x=>({t:x.t,o:+x.o,h:+x.h,l:+x.l,c:+x.c}));if(!d.length)throw 0;
+ let r=await fetch('/api/k?s='+sym+'&h='+(hr?1:0)).catch(()=>null);if(!r||!r.ok)r=await fetch(KURL+sym+(hr?'_H':'')+'.json?v='+Math.floor(Date.now()/6e5));if(!r.ok)throw 0;const j=await r.json(),d=(j.d||[]).map(x=>({t:x.t,o:+x.o,h:+x.h,l:+x.l,c:+x.c}));if(!d.length)throw 0;
  const grp=hr?Math.max(1,+hr[1]):tf==='4D'?4:tf==='3D'?3:tf==='2D'?2:tf==='1W'||tf==='W'?5:1,out=[];
  for(let e=d.length;e>0;e-=grp){const g=d.slice(Math.max(0,e-grp),e);out.unshift({t:g[0].t,o:g[0].o,h:Math.max(...g.map(x=>x.h)),l:Math.min(...g.map(x=>x.l)),c:g[g.length-1].c})}
  KFULL[k]=out;return KCACHE[k]=out.slice(-24)}
