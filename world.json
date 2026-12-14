@@ -1,5 +1,60 @@
 [
   {
+    "cat": "economy",
+    "country": "جیهان",
+    "at": "2026-12-14T03:30:00Z",
+    "title": "زێڕ نزیکی 3,743 دۆلارە و دۆلار بەهێز ماوەتەوە",
+    "body": "لە سەرەتای بازاڕی ئاسیادا زێڕ نزیکەی 3,743 دۆلار بوو بۆ هەر ئۆنسێک، دوای 1.3% بەرزبوونەوەی هەینی. دۆلار حەوتەمین هەفتەی لە سەر یەک بەرز بووەوە و دۆلار بەرامبەر یەنی یابانی نزیکی 161.4 یە. کۆنتراکتی داهاتووی S&P 500 نزیکەی 0.4% بەرزە.",
+    "title_ar": "الذهب قرب 3,743 دولاراً والدولار يحافظ على قوته",
+    "body_ar": "سجّل الذهب نحو 3,743 دولاراً للأونصة في مستهل التداولات الآسيوية، بعد ارتفاعه 1.3% يوم الجمعة. وحقق الدولار مكاسب للأسبوع السابع على التوالي، فيما يتداول مقابل الين الياباني قرب 161.4. وارتفعت العقود الآجلة لمؤشر S&P 500 بنحو 0.4%.",
+    "title_en": "Gold near $3,743 as dollar stays strong",
+    "body_en": "Gold traded near $3,743 an ounce in early Asian trade, after a 1.3% rise on Friday. The dollar posted its seventh weekly gain in a row and trades near 161.4 yen. S&P 500 futures are up about 0.4%."
+  },
+  {
+    "cat": "energy",
+    "country": "جیهان",
+    "at": "2026-12-14T01:10:00Z",
+    "title": "نەوت دوای نزمترین ئاستی 4 مانگ کەمێک بەرز بووەوە",
+    "body": "نەوتی برێنت 0.8% بەرز بووەوە بۆ 85.42 دۆلار و نەوتی ئەمریکی WTI 0.7% بەرز بووەوە بۆ 77.71 دۆلار. هەینی هەردووکیان نزیکەی 6% دابەزیبوون بۆ نزمترین ئاستیان لە مانگی 8 ەوە. ترس لە هێرشی زیاتری حوسییەکان بۆ سەر سعودیە نرخەکەی بەرز کردەوە.",
+    "title_ar": "النفط يرتد من أدنى مستوى في 4 أشهر",
+    "body_ar": "ارتفع خام برنت 0.8% إلى 85.42 دولاراً للبرميل، وصعد خام غرب تكساس الوسيط 0.7% إلى 77.71 دولاراً. وكان الخامان قد تراجعا يوم الجمعة بنحو 6% إلى أدنى مستوى لهما منذ أغسطس. وجاء الارتفاع وسط مخاوف من هجمات حوثية جديدة على السعودية.",
+    "title_en": "Oil rebounds from 4-month low",
+    "body_en": "Brent rose 0.8% to $85.42 a barrel and US WTI rose 0.7% to $77.71. Both fell about 6% on Friday to their lowest since August. Fears of more Houthi attacks on Saudi Arabia lifted prices."
+  },
+  {
+    "cat": "security",
+    "country": "عومان",
+    "at": "2026-12-14T00:05:00Z",
+    "title": "تانکەرێک لە دەرەوەی هورمز بە تەنێکی نەناسراو پێکرا",
+    "body": "UKMTO ی بەریتانی دەڵێ تانکەرێک کاتژمێر 00:05 ی GMT ی دووشەممە، نزیکەی 11 میل باکووری ڕۆژهەڵاتی لیمەی عومان، بە تەنێکی نەناسراو پێکرا و ئاگری گرت. هیچ قوربانییەک ڕانەگەیەندراوە. ناوی تانکەرەکە و لایەنی هێرشبەر هێشتا ئاشکرا نەکراوە.",
+    "title_ar": "إصابة ناقلة بمقذوف مجهول بعد خروجها من هرمز",
+    "body_ar": "أفادت هيئة عمليات التجارة البحرية البريطانية (UKMTO) بأن ناقلة أُصيبت بمقذوف مجهول عند الساعة 00:05 بتوقيت غرينتش يوم الاثنين، على بعد نحو 11 ميلاً بحرياً شمال شرقي ليما في سلطنة عُمان، واندلع فيها حريق. ولم تُسجَّل إصابات. ولم يُكشف بعد عن اسم الناقلة ولا عن الجهة المنفذة.",
+    "title_en": "Tanker hit by unknown projectile after leaving Hormuz",
+    "body_en": "UKMTO says a tanker was hit by an unknown projectile at 00:05 GMT on Monday, about 11 nautical miles north-east of Limah in Oman, and caught fire. No casualties were reported. The ship's name and the attacker have not been disclosed."
+  },
+  {
+    "cat": "security",
+    "country": "ئێران",
+    "at": "2026-12-13T21:15:00Z",
+    "title": "ئێران دەڵێ 5 تانکەر بەر مین کەوتن، ئەمریکا ڕەتی دەکاتەوە",
+    "body": "هێزی دەریایی سوپای پاسداران ڕایگەیاند 5 تانکەر لە گەرووی هورمز بەر مین کەوتوون. فەرماندەیی ناوەندی ئەمریکا (سێنتکۆم) گوتی ئەم قسەیە ڕاست نییە و هیچ کەشتییەک لە ڕێڕەوە نێودەوڵەتییەکان بەر مین نەکەوتووە. ئەم بانگەشەیە بە سەربەخۆیی پشتڕاست نەکراوەتەوە.",
+    "title_ar": "إيران تقول إن 5 ناقلات اصطدمت بألغام وواشنطن تنفي",
+    "body_ar": "أعلنت القوة البحرية للحرس الثوري أن 5 ناقلات اصطدمت بألغام بحرية في مضيق هرمز. في المقابل، وصفت القيادة المركزية الأمريكية (سنتكوم) الرواية بأنها كاذبة، مؤكدة أن أي سفينة لم تصطدم بلغم في ممرات العبور الدولية. ولم يتأكد الادعاء من مصدر مستقل.",
+    "title_en": "Iran says 5 tankers hit mines, US denies",
+    "body_en": "The IRGC navy said 5 tankers struck naval mines in the Strait of Hormuz. US Central Command called the claim false and said no ship has hit a mine in the international transit lanes. The claim has not been independently confirmed."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-13T20:00:00Z",
+    "title": "لیژنەی هاوبەش فڕۆکەخانەکانی هەولێر و سلێمانی دەپشکنێ",
+    "body": "بە گوێرەی کوردستان 24، لیژنەی هاوبەشی بەغدا و هەرێم سەردانی فڕۆکەخانە نێودەوڵەتییەکانی هەولێر و سلێمانی دەکا. لیژنەکە هەروەها دەروازەکانی حاجی ئۆمەران و زێت دەپشکنێ. ئەمە بەشێکە لە پشکنینە مەیدانییەکان دوای ڕێککەوتنی سەرەتای مانگی 12.",
+    "title_ar": "اللجنة المشتركة تتفقد مطاري أربيل والسليمانية",
+    "body_ar": "ذكرت قناة كوردستان 24 أن اللجنة المشتركة بين بغداد وإقليم كوردستان ستزور مطاري أربيل والسليمانية الدوليين. كما ستتفقد اللجنة منفذي حاج عمران وزيت. وتأتي الزيارات ضمن الجولات الميدانية التي انطلقت بعد تفاهمات مطلع ديسمبر.",
+    "title_en": "Joint committee to inspect Erbil and Sulaimani airports",
+    "body_en": "Kurdistan24 reports that the joint Baghdad-Kurdistan Region committee will visit Erbil and Sulaimani international airports. It will also inspect the Haji Omaran and Zait border crossings. The visits are part of field inspections that followed the early December understandings."
+  },
+  {
     "cat": "kurdistan",
     "country": "هەرێمی کوردستان",
     "at": "2026-12-13T15:00:00Z",
@@ -20,6 +75,17 @@
     "body_ar": "أرسلت بغداد بعد ظهر الأحد 834.487 مليار دينار لتمويل رواتب شهر نوفمبر في إقليم كوردستان. وقالت وزارة المالية في الإقليم إن التوزيع يبدأ الاثنين ويستمر حتى الخميس، وتتوفر الرواتب في أجهزة الصراف الآلي من الساعة 11 صباح الاثنين. واحتجزت بغداد 120 مليار دينار حصةً للخزينة الاتحادية من الإيرادات غير النفطية للإقليم.",
     "title_en": "Baghdad sends 834 billion dinars for Kurdistan's November salaries",
     "body_en": "On Sunday afternoon Baghdad sent 834.487 billion dinars for November salaries in the Kurdistan Region. The KRG finance ministry says payments run from Monday to Thursday, with money at ATMs from 11 am on Monday. Baghdad kept back 120 billion dinars as the federal share of the Region's non-oil revenue."
+  },
+  {
+    "cat": "politics",
+    "country": "ئیسرائیل",
+    "at": "2026-12-13T12:00:00Z",
+    "title": "ڕاپۆرت: ئایزنکۆت پلانی هێرشێکی گەورەی سەر ئێرانی ڕەت کردەوە",
+    "body": "ئاژانسی ئیسنای ئێران، بە پشتبەستن بە کەناڵی 14 ی ئیسرائیلی، دەڵێ گادی ئایزنکۆت پلانێکی هێرشی گەورەی سەر ئێرانی ڕەت کردۆتەوە. بە گوێرەی ڕاپۆرتەکە، پلانەکە بە داوای حکوومەتی نەتانیاهۆ ئامادە کرابوو. ئەم هەواڵە هێشتا پشتڕاست نەکراوەتەوە.",
+    "title_ar": "تقرير: آيزنكوت رفض خطة لهجوم واسع على إيران",
+    "body_ar": "نقلت وكالة إيسنا الإيرانية عن القناة 14 الإسرائيلية أن غادي آيزنكوت رفض خطة لشن هجوم عسكري واسع على إيران. وبحسب التقرير، أُعدّت الخطة بطلب من حكومة نتنياهو. ولم يتأكد الخبر بعد.",
+    "title_en": "Report: Eisenkot rejected plan for large attack on Iran",
+    "body_en": "Iran's ISNA agency, citing Israel's Channel 14, says Gadi Eisenkot rejected a plan for a large-scale attack on Iran. According to the report, the plan was prepared at the request of Netanyahu's government. The report is not yet confirmed."
   },
   {
     "cat": "economy",
@@ -97,6 +163,17 @@
     "body_ar": "أغلق مئات المحتجين اليمينيين ليل السبت طريق أيالون في تل أبيب لنحو 5 ساعات. واعتقلت الشرطة نحو 30 شخصاً، وأصيب 5 من عناصرها. وقال نتنياهو يوم الأحد إنه يجب إسقاط الحكومة بسرعة.",
     "title_en": "About 30 arrested in protests against Eisenkot government",
     "body_en": "Hundreds of right-wing protesters blocked Tel Aviv's Ayalon Highway for about 5 hours on Saturday night. Police arrested about 30 people and 5 officers were hurt. On Sunday Netanyahu said the government must be brought down fast."
+  },
+  {
+    "cat": "security",
+    "country": "یەمەن",
+    "at": "2026-12-12T21:00:00Z",
+    "title": "حوسییەکان دەڵێن 5 هێرشیان کردۆتە سەر سعودیە",
+    "body": "حوسییەکان دەڵێن 5 هێرشیان کردووە، لەوانە بۆ سەر بەندەری جەدە و وێستگەیەکی پەمپی بۆری نەوتی ڕۆژهەڵات و ڕۆژئاوای سعودیە. سعودیە هیچ لێدوانێکی نەدا و ڕۆیتەرز نەیتوانی بانگەشەکە پشتڕاست بکاتەوە. پێشتر حوسییەکان گوتیان هێرشی ئاسمانی سعودیە بۆ سەر زیندانێک لە سەعدە لانیکەم 55 کەسی کوشتووە.",
+    "title_ar": "الحوثيون يعلنون تنفيذ 5 هجمات على السعودية",
+    "body_ar": "أعلن الحوثيون تنفيذ 5 عمليات ضد أهداف سعودية، بينها ميناء جدة ومحطة ضخ على خط أنابيب النفط شرق-غرب. ولم تعلّق السعودية، ولم تتمكن رويترز من التحقق من هذه الادعاءات. وكان الحوثيون قد قالوا إن غارات سعودية على منشأة احتجاز في صعدة أسفرت عن مقتل 55 شخصاً على الأقل.",
+    "title_en": "Houthis claim 5 attacks on Saudi Arabia",
+    "body_en": "The Houthis say they carried out 5 attacks, including on Jeddah port and a pumping station on Saudi Arabia's East-West oil pipeline. Saudi Arabia did not comment and Reuters could not verify the claims. Earlier the Houthis said Saudi strikes on a detention site in Saada killed at least 55 people."
   },
   {
     "cat": "kurdistan",
@@ -361,82 +438,5 @@
     "body_ar": "يزور وزير الخارجية الإيراني عباس عراقجي العراق يوم الثلاثاء 8 ديسمبر، في ظل استمرار الحرب على إيران والتوتر في المنطقة.",
     "title_en": "Araghchi to visit Iraq on Tuesday",
     "body_en": "Iranian Foreign Minister Abbas Araghchi visits Iraq on Tuesday, December 8, as the Iran war and regional tension continue."
-  },
-  {
-    "cat": "security",
-    "country": "ئێران",
-    "at": "2026-12-07T08:00:00Z",
-    "title": "تانکەرێکی نەوت لە نزیک گەرووی هورمز تەقییەوە",
-    "body": "هێزی دەریایی سوپای پاسداران دەڵێ تانکەرێک بەر مینێکی دەریایی کەوتووە و تەقیوەتەوە. ئێران دەڵێ گەرووەکە داخراو دەمێنێتەوە تا مەرجەکانی جێبەجێ دەکرێن. ئەم قسانە هێشتا لە لایەنێکی سەربەخۆوە پشتڕاست نەکراونەتەوە.",
-    "title_ar": "انفجار ناقلة نفط قرب مضيق هرمز",
-    "body_ar": "تقول القوة البحرية للحرس الثوري إن ناقلة اصطدمت بلغم بحري وانفجرت. وتقول إيران إن المضيق سيبقى مغلقاً حتى تُنفذ شروطها. ولم تتأكد هذه التصريحات بعد من جهة مستقلة.",
-    "title_en": "Oil tanker explodes near Strait of Hormuz",
-    "body_en": "The Revolutionary Guards navy says a tanker hit a sea mine and exploded. Iran says the strait will stay closed until its conditions are met. These statements are not yet confirmed by an independent party."
-  },
-  {
-    "cat": "politics",
-    "country": "ئیسرائیل",
-    "at": "2026-12-07T06:00:00Z",
-    "title": "ئایزنکۆت حکوومەتی نوێی ئیسرائیلی پێکهێنا",
-    "body": "گادی ئایزنکۆت بە سەرۆکی ئیسرائیلی ڕاگەیاند حکوومەتەکەی پێکهێناوە و دەچێتە بەردەم دەنگدانی متمانەی کنێست. چەند کاتژمێرێک پێش تەواوبوونی ماوە یاساییەکەی ئەمەی ڕاگەیاند.",
-    "title_ar": "آيزنكوت يشكل الحكومة الإسرائيلية الجديدة",
-    "body_ar": "أبلغ غادي آيزنكوت الرئيس الإسرائيلي بأنه شكّل حكومته، وستُعرض على الكنيست لنيل الثقة. وأعلن ذلك قبل ساعات من انتهاء المهلة القانونية.",
-    "title_en": "Eisenkot forms new Israeli government",
-    "body_en": "Gadi Eisenkot told Israel's president he has formed his government, which goes to a Knesset confidence vote. He announced it hours before his legal deadline ran out."
-  },
-  {
-    "cat": "tech",
-    "country": "ئوسترالیا",
-    "at": "2026-12-07T05:00:00Z",
-    "title": "میتا زیاتر لە 1.5 ملیۆن ئەکاونتی خوار 16 ساڵی سڕییەوە",
-    "body": "ئەمە لەو کاتەوەیە کە ئوسترالیا بەکارهێنانی سۆشیاڵ میدیای بۆ خوار 16 ساڵ قەدەغە کرد. ئێستا لێکۆڵینەوە لە میتا و سناپچات و تیکتۆک و یوتیوب دەکرێ.",
-    "title_ar": "ميتا تحذف أكثر من 1.5 مليون حساب لمن هم دون 16 عاماً",
-    "body_ar": "جاء ذلك منذ أن حظرت أستراليا وسائل التواصل الاجتماعي على من هم دون 16 عاماً. ويجري الآن تحقيق مع ميتا وسناب شات وتيك توك ويوتيوب.",
-    "title_en": "Meta removes over 1.5 million under-16 accounts",
-    "body_en": "This followed Australia's ban on social media for under-16s. Meta, Snapchat, TikTok and YouTube are now under investigation."
-  },
-  {
-    "cat": "security",
-    "country": "ئەمریکا",
-    "at": "2026-12-06T20:00:00Z",
-    "title": "ئەمریکا تانکەرێکی لە کەنداوی عومان پەکخست",
-    "body": "سەنتکۆم دەڵێ فڕۆکەیەکی ئەمریکی بە چەکی ورد تانکەری Fogas ی بە ئاڵای ئەنگۆلا پێکا، دوای ئەوەی هەوڵی دا گەمارۆی دەریایی سەر ئێران تێکبشکێنێ. کەس لە ستافی کەشتییەکە بریندار نەبوو. لە مانگی 7 وە ئەمریکا 166 کەشتی گەڕاندۆتەوە و 7 ی تری پەکخستووە.",
-    "title_ar": "أمريكا تعطّل ناقلة في خليج عُمان",
-    "body_ar": "تقول القيادة المركزية الأمريكية إن طائرة أمريكية أصابت الناقلة Fogas التي ترفع علم أنغولا بذخيرة دقيقة، بعد محاولتها كسر الحصار البحري على إيران. ولم يُصب أحد من طاقمها. ومنذ يوليو أعادت أمريكا 166 سفينة وعطّلت 7 أخرى.",
-    "title_en": "US disables tanker in Gulf of Oman",
-    "body_en": "CENTCOM says a US aircraft hit the Angola-flagged tanker Fogas with precision munitions after it tried to break the naval blockade on Iran. None of the crew were hurt. Since July the US has turned back 166 ships and disabled 7 others."
-  },
-  {
-    "cat": "security",
-    "country": "سعودیە",
-    "at": "2026-12-06T19:00:00Z",
-    "title": "حوسییەکان بە درۆن لە تاوەری فەیسەلییەی ڕیاز یان دا",
-    "body": "دەسەڵاتدارانی سعودیە دەڵێن زیانەکە کەم بووە و کەس بریندار نەبووە. حوسییەکان دەڵێن وەڵامی هێرشەکانی سعودیە بووە بۆ سەر یەمەن. ئەمە دووەم هێرشە بۆ سەر باڵەخانەیەکی بەرزی ڕیاز لە ماوەی چەند ڕۆژدا.",
-    "title_ar": "الحوثيون يستهدفون برج الفيصلية في الرياض بمسيّرة",
-    "body_ar": "تقول السلطات السعودية إن الأضرار محدودة ولم يُصب أحد. ويقول الحوثيون إن الهجوم جاء رداً على الهجمات السعودية على اليمن. وهذا ثاني هجوم على مبنى شاهق في الرياض خلال أيام.",
-    "title_en": "Houthis hit Riyadh's Al Faisaliah tower with drone",
-    "body_en": "Saudi authorities say damage was limited and no one was hurt. The Houthis say it was a response to Saudi attacks on Yemen. It is the second attack on a Riyadh high-rise within days."
-  },
-  {
-    "cat": "security",
-    "country": "ئەمریکا",
-    "at": "2026-12-06T16:00:00Z",
-    "title": "فڕۆکەیەکی F-16 ی ئەمریکا بە هەڵە لە لایەن خۆیانەوە خرایە خوارەوە",
-    "body": "فەرماندەیی ناوەندی ئەمریکا دەڵێ لێکۆڵینەوەی سەرەتایی دەریدەخا فڕۆکەیەکی تری ئەمریکی بە هەڵە لێی داوە، لە کاتی ڕووبەڕووبوونەوەی هێرشەکانی ئێران لە نزیک هورمز. فڕۆکەوانەکە ڕزگار کرا.",
-    "title_ar": "إسقاط مقاتلة أمريكية من طراز F-16 بنيران صديقة",
-    "body_ar": "تقول القيادة المركزية الأمريكية إن تحقيقاً أولياً يُظهر أن طائرة أمريكية أخرى أصابتها عن طريق الخطأ أثناء التصدي لهجمات إيرانية قرب هرمز. وتم إنقاذ الطيار.",
-    "title_en": "US F-16 shot down by friendly fire",
-    "body_en": "CENTCOM says an initial review shows another US aircraft hit it by mistake while countering Iranian attacks near Hormuz. The pilot was rescued."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-01T12:00:00Z",
-    "title": "دانوستانی بەغدا و هەولێر لە سەر نەوت و دەروازە سنوورییەکان",
-    "body": "دوای ئەوەی بەغدا بڕیاری دا کێڵگە نەوتییەکان و دەروازە سنوورییەکان بگرێتە دەست، سەرکردایەتی هەرێم و بەغدا لە 1 ی 12 کۆبوونەوە. پارتی و یەکێتی ڕێککەوتن شاندێکی یەکگرتوو بنێرنە بەغدا.",
-    "title_ar": "محادثات بغداد وأربيل بشأن النفط والمنافذ الحدودية",
-    "body_ar": "بعد قرار بغداد تولي إدارة الحقول النفطية والمنافذ الحدودية، اجتمعت قيادة إقليم كوردستان وبغداد في 1 ديسمبر. واتفق الحزب الديمقراطي الكوردستاني والاتحاد الوطني الكوردستاني على إرسال وفد موحد إلى بغداد.",
-    "title_en": "Baghdad-Erbil talks on oil and border crossings",
-    "body_en": "After Baghdad decided to take over oil fields and border crossings, Kurdistan Region and Baghdad leaders met on December 1. The KDP and PUK agreed to send a joint delegation to Baghdad."
   }
 ]
