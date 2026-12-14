@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261214h';
+const APPV='20261214i';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -185,7 +185,7 @@ input.in{direction:ltr;text-align:left}
 .qc.pc .iqt{display:block;margin-top:6px;font-size:11.5px;color:#8D96BC}
 .qc.pc .iqt b{color:#E6E9F5;font:700 12px M,sans-serif}
 .pgrid .qc.pc:nth-child(odd):last-child{grid-column:span 2}
-.nts{padding:4px 14px}
+.ibx{padding:4px 16px}
 .nt{padding:12px 0;border-bottom:1px solid var(--ln)}.nt:last-child{border-bottom:0}
 .nth{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .nth .wago{margin-top:0;white-space:nowrap;flex:none}
@@ -829,7 +829,7 @@ function paintInbox(){const el=$('ibl');if(!el)return;const L=INBOX||[];
  el.innerHTML=L.length?L.map(m=>{const k=KIN[m.kind]||['bell','ئاگاداری'];return `<a class="inb k-${esc(m.kind)}" href="${m.url&&m.url!=='#inbox'?esc(m.url):'#inbox'}"><span class="inb-i rx"><img src="img/rx-av.png" alt="ڕێکسۆ"></span><div><div class="nth"><small class="inb-k">ڕێکسۆ · ${k[1]}</small><small class="wago">${ic('clock',13,2.2)}${Date.now()-Date.parse(m.at)<864e5?ago(m.at):(o=>`<span class="ltr">${+o.day}/${+o.month}</span>`)(iq(m.at))}</small></div><b>${esc(m.title)}</b><p>${esc(m.body)}</p></div></a>`}).join(''):'<div class="empty">هێشتا هیچ ئاگادارییەک نەنێردراوە</div>';
  if(L[0])ls.set('byx_seen',L[0].at);const d=$('bdot');if(d)d.hidden=true}
 function pushCard(){const st=pushState(),t=PST[st]||PST.off;return `<div class="panel pcd ${st}" id="pcd"><span class="pcd-i">${ic('bell',20,2)}</span><div style="flex:1"><b>${t[0]}</b><small>${t[1]}</small></div>${st==='on'?`<button class="btn gh sm" id="pOff">کوژاندنەوە</button>`:st==='install'||st==='off'||st==='error'?`<button class="btn pri sm" id="pOn">${st==='install'?'چۆن؟':'چالاکی بکە'}</button>`:''}</div>`}
-function vInbox(){return `${topBar('ئاگادارییەکان')}${pushCard()}<div class="h2"><b>دوایین ئاگادارییەکان</b></div><div class="panel nts" id="ibl"><div class="empty">...</div></div>`}
+function vInbox(){return `${topBar('ئاگادارییەکان')}${pushCard()}<div class="h2"><b>دوایین ئاگادارییەکان</b></div><div class="panel ibx" id="ibl"><div class="empty">...</div></div>`}
 function stripHTML(){const live=QL&&Date.now()-QLT<9e4,W=s=>(live&&QL.q.find(x=>x.sym===s))||(QD.q||[]).find(x=>x.sym===s),N=v=>Number(v).toLocaleString('en-US'),it=[];
  const one=(o)=>`<a class="sti" href="#chart" data-goseg="${o.seg}"${o.qs?` data-qs="${o.qs}"`:''}><div class="stt">${o.ico}<b>${o.n}</b></div><div class="stv ltr">${o.v}</div>${o.c!=null&&o.c!==0?`<span class="qch ${o.c>0?'u':'d'} ltr">${o.c>0?'▲':'▼'} ${o.cs}</span>`:''}</a>`;
  const dl=(h)=>{h=h||[];return h.length>1?h[h.length-1]-h[h.length-2]:0};
