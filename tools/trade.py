@@ -12,7 +12,8 @@ Works on the OPENED (plain) data file, never on the sealed one.
 Rules (set by Barham):
 - entry: a price written on the chart as an entry / re-entry (label with "کڕین"/"فرۆشتن" or "دەرفەتێکی تری"), else the
   written current price of the chart (market entry at the time of the post).
-- short analyses (sessions, H1 to H4): stop under 100 pips (95 at most), targets 80, 150 and 300 pips.
+- session analyses (Asian, London, NY session charts): no trade plan, they are shown as analyses only.
+- short analyses (H1 to H4): stop under 100 pips (95 at most), targets 80, 150 and 300 pips.
 - longer analyses (H6 and up, daily, 2D, 3D, weekly): stop under 200 pips (195 at most), targets 150, 300 and 600 pips.
 - stop: beyond the nearest swing low (buy) / swing high (sell) of the last 24 hourly candles if that fits under the
   maximum and is not closer than 60% of it, else exactly the maximum.
@@ -69,6 +70,8 @@ def entry_level(a):
 def make(a, cdir, entry=None, at=None):
     sym, bias = a["sym"], a.get("bias")
     if bias not in ("up", "down"):
+        return None
+    if "SESSION" in (a.get("tf") or "").upper():  # session views move too fast: shown as analyses only, no trade plan
         return None
     d = "buy" if bias == "up" else "sell"
     P = pip(sym)
