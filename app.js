@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261214n';
+const APPV='20261215a';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -450,6 +450,12 @@ html[dir=ltr] .stm-g{transform:none}html[dir=rtl] .stm-g{transform:scaleX(1)}
 .cr{display:flex;align-items:center;gap:12px;padding:13px 14px;border-radius:18px;background:linear-gradient(160deg,#16161E,#0F0F14);border:1px solid var(--ln)}
 .cr b{flex:1;font:400 15px K,sans-serif;line-height:1.6;color:#E3E3EE}
 .cr-n{flex:none;width:32px;height:32px;border-radius:11px;display:grid;place-items:center;font-size:13px;background:color-mix(in srgb,var(--a) 22%,transparent);color:var(--b)}
+.lkx{position:fixed;inset:0;z-index:2147483000;background:radial-gradient(120% 70% at 50% 30%,#1a1640 0%,#08090B 60%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px;gap:14px;color:#fff}
+.lkx img{width:84px;height:auto;filter:drop-shadow(0 0 28px rgba(108,99,255,.55))}
+.lkx .lk-b{font:800 22px K,sans-serif;letter-spacing:8px;color:#F5D58A;direction:ltr}
+.lkx h2{font:400 40px K,sans-serif;margin:10px 0 0}
+.lkx p{font:400 16px M,sans-serif;color:rgba(255,255,255,.62);max-width:300px;line-height:1.8;margin:0}
+body.lk0{overflow:hidden}
 /* ===== BYREX 2 (v6k) ===== */
 :root{--bg:#060608;--s1:#101014;--s2:#16161B;--ln:rgba(255,255,255,.07);--ln2:rgba(255,255,255,.12);--ink:#F3F3F5;--mut:#7E7E8A;--ind:#6462F1;--ind2:#8A88FF;--gold:#D9B45A;--up:#4ECB8A;--dn:#F0626E;--acc:#6462F1;--acc2:#8A88FF;--dim:#62626E}
 html,body{background:#000}
@@ -1558,7 +1564,10 @@ function vGate(){return `${langPick()}<div class="gate"><div class="hero an"><sv
  <div class="gt-t an" style="animation-delay:.08s"><b class="ltr">BYREX</b><p>بۆ بەکارهێنانی ئەپەکە هەژمارێک دروست بکە. تەنها بە تێلێگرام، بێ پاسوۆرد و بێ پارە.</p></div>
  <div class="gt-l an" style="animation-delay:.16s"><div><span>${ic('check',15,2.6)}</span>نرخی زێڕ و دۆلار و شیکاری ڕۆژانە</div><div><span>${ic('check',15,2.6)}</span>هەواڵە گرنگەکان و پێشبینییەکانمان</div><div><span>${ic('check',15,2.6)}</span>هەر مۆبایلێک تەنها یەک هەژمار</div></div>
  <button type="button" class="btn tgb an" data-login style="animation-delay:.24s">${ic('tg',18,1.9)}چوونەژوورەوە بە تێلێگرام</button><p class="fine" style="margin-top:12px">بە چوونەژوورەوە ڕازی دەبیت بە <a href="#terms" style="text-decoration:underline">مەرجەکان</a></p></div>`}
-function render(){let h=location.hash.slice(1);if(h==='tour'){history.replaceState(null,'','#home');h='home';setTimeout(tour,300)}if(!VIEWS[h])h='home';rxFab(h);
+function gate(){const ok=(ACC()||{}).owner;let o=document.getElementById('lkx');if(ok){if(o){o.remove();document.body.classList.remove('lk0')}return}
+ if(o)return;o=document.createElement('div');o.id='lkx';o.className='lkx';o.innerHTML=`<img src="logo.png" alt="" data-lkt><div class="lk-b">B Y R E X</div><h2>${trS('بەم زووانە')}</h2><p>${trS('ئەپەکە ئامادە دەکرێت و بەم زووانە دەکرێتەوە.')}</p>`;document.body.appendChild(o);document.body.classList.add('lk0');
+ let n=0,t0=0;o.querySelector('[data-lkt]').addEventListener('click',()=>{const t=Date.now();n=t-t0<1500?n+1:1;t0=t;if(n>=5){n=0;o.style.zIndex='50';accLogin()}})}
+function render(){gate();let h=location.hash.slice(1);if(h==='tour'){history.replaceState(null,'','#home');h='home';setTimeout(tour,300)}if(!VIEWS[h])h='home';rxFab(h);
  if(GATE&&!ls.get('byx_sess')&&!['terms','privacy'].includes(h)){$('app').innerHTML=`<section class="view" id="vw">${vGate()}</section>`;return}
  if(GATE===false&&$('vw')&&!document.querySelector('.tab'))$('app').innerHTML='';
  if(!$('vw'))$('app').innerHTML=`<section class="view" id="vw"></section><nav class="tab" aria-label="بەشەکان">${TABS.map(t=>`<a href="#${t[0]}" data-t="${t[0]}" aria-label="${t[1]}"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${TI[t[0]]}</svg></span></a>`).join('')}</nav><div id="obw"></div>`;
