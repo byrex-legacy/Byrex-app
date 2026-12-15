@@ -1,5 +1,71 @@
 [
   {
+    "cat": "energy",
+    "country": "جیهان",
+    "at": "2026-12-15T16:57:00Z",
+    "title": "برێنت 2.3% دابەزی بۆ 82.86 دۆلار",
+    "body": "برێنت ئێوارەی سێشەممە 2.3% دابەزی بۆ 82.86 دۆلار و نەوتی ئەمریکا 2.2% دابەزی بۆ 75.81 دۆلار. ئەگەر بەم شێوەیە دابخرێت، نزمترین ئاستی داخستنی برێنت دەبێت لە 6ی مانگی 8ەوە. نیگەرانی لەسەر کەمبوونی خواست لە مەترسییەکانی سەر کەشتییەکان بەهێزتر بوو.",
+    "title_ar": "برنت يهبط 2.3% إلى 82.86 دولاراً",
+    "body_ar": "هبط خام برنت مساء الثلاثاء 2.3% إلى 82.86 دولاراً للبرميل، وتراجع الخام الأمريكي 2.2% إلى 75.81 دولاراً. ويتجه برنت بذلك نحو أدنى إغلاق له منذ 6 أغسطس. وطغت المخاوف من ضعف الطلب على المخاطر التي تهدد الملاحة.",
+    "title_en": "Brent falls 2.3% to $82.86",
+    "body_en": "Brent fell 2.3% to $82.86 a barrel on Tuesday evening and US crude fell 2.2% to $75.81. Brent is heading for its lowest close since August 6. Worries about weak demand outweighed the threats to shipping."
+  },
+  {
+    "cat": "security",
+    "country": "عێراق",
+    "at": "2026-12-15T16:53:00Z",
+    "title": "درۆنێک لە تانکەرێک دا لە نزیک بەندەری نەوتی بەسرە",
+    "body": "سێ بەرپرسی ئەمنی و بەندەر بە Reuters ـیان ڕاگەیاند درۆنێک ڕۆژی سێشەممە لە تانکەری Pure Point داوە لە کاتی بارکردنی سووتەمەنی لە نزیک بەسرە. زیانەکە کەمە و هەموو کارمەندەکانی سەلامەتن. وەزارەتی نەوت هێرشەکەی پشتڕاست کردەوە، بەڵام هێشتا نازانرێت کێ ئەنجامی داوە.",
+    "title_ar": "طائرة مسيّرة تصيب ناقلة قرب ميناء البصرة النفطي",
+    "body_ar": "قال ثلاثة مسؤولين في الأمن والموانئ لوكالة Reuters إن طائرة مسيّرة أصابت الناقلة Pure Point يوم الثلاثاء أثناء تحميلها الوقود قرب البصرة. ولحقت بالناقلة أضرار طفيفة وجميع أفراد طاقمها بخير. وأكدت وزارة النفط الهجوم، لكن الجهة المنفذة لم تُعرف بعد.",
+    "title_en": "Drone hits tanker near Basra oil port",
+    "body_en": "A drone hit the tanker Pure Point on Tuesday while it was loading fuel near Basra, three security and port officials told Reuters. Damage was minor and all crew are safe. Iraq's oil ministry confirmed the attack, but it is not yet known who carried it out."
+  },
+  {
+    "cat": "economy",
+    "country": "ئەمریکا",
+    "at": "2026-12-15T16:50:00Z",
+    "title": "داو جۆنز نزیکەی 1% دابەزی، Oracle زیاتر لە 10% بەرزبووەوە",
+    "body": "نیوەڕۆی سێشەممە بە کاتی نیویۆرک، داو جۆنز نزیکەی 1% و S&P 500 نزیکەی 0.4% دابەزیبوون، بەڵام ناسداک 0.2% بەرزبووبووەوە. پشکی Oracle دوای ئەنجامە داراییەکانی زیاتر لە 10% بەرزبووەوە. بیتکۆین تا 43,641 دۆلار دابەزی و دواتر گەڕایەوە بۆ نزیکی 45,000 دۆلار.",
+    "title_ar": "داو جونز يتراجع نحو 1% وسهم Oracle يقفز أكثر من 10%",
+    "body_ar": "تراجع داو جونز نحو 1% وS&P 500 نحو 0.4% قرب منتصف تعاملات الثلاثاء في نيويورك، بينما ارتفع ناسداك 0.2%. وقفز سهم Oracle أكثر من 10% بعد إعلان نتائجها المالية. وهبطت بيتكوين حتى 43,641 دولاراً قبل أن تعود إلى نحو 45,000 دولار.",
+    "title_en": "Dow down about 1%, Oracle jumps more than 10%",
+    "body_en": "Around midday Tuesday in New York, the Dow was down about 1% and the S&P 500 about 0.4%, while the Nasdaq was up 0.2%. Oracle shares jumped more than 10% after its earnings. Bitcoin fell as low as $43,641, then recovered to around $45,000."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-15T15:58:00Z",
+    "title": "بودجەی 2027 لەسەر مێزی حکومەتی عێراقە، ئەنجام ڕوون نییە",
+    "body": "بڕیار بوو ئەنجومەنی وەزیرانی عێراق کاتژمێر 7ی ئێوارەی سێشەممە لەسەر بودجەی 2027 کۆببێتەوە. بەپێی Kurdistan24، لە کارنامەکەدا تەنیا گفتوگۆ هاتووە، بەڵام سەرچاوەکانی چوارچێوەی هەماهەنگی پشتیوانی لە دەنگدان دەکەن. ئەنجامی کۆبوونەوەکە هێشتا پشتڕاست نەکراوەتەوە.",
+    "title_ar": "موازنة 2027 أمام الحكومة العراقية والنتيجة لم تتضح",
+    "body_ar": "كان من المقرر أن يجتمع مجلس الوزراء العراقي في الساعة 7 مساء الثلاثاء لبحث موازنة 2027. وذكرت Kurdistan24 أن جدول الأعمال ينص على المناقشة فقط، بينما تؤيد مصادر في الإطار التنسيقي إجراء التصويت. ولم تتأكد نتيجة الاجتماع بعد.",
+    "title_en": "Iraq's 2027 budget before cabinet, outcome not yet clear",
+    "body_en": "Iraq's cabinet was due to meet at 7 pm on Tuesday on the 2027 budget. Kurdistan24 reports that the agenda lists only a discussion, while Coordination Framework sources back a vote. The outcome of the meeting is not yet confirmed."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-15T13:53:00Z",
+    "title": "عێراق و Chevron چوارشەممە گرێبەستی نەوت واژۆ دەکەن",
+    "body": "عەلی زەیدی، سەرۆکوەزیرانی عێراق، ڕۆژی سێشەممە لەگەڵ شاندی Chevron کۆبووەوە. بڕیارە وەزارەتی نەوت و کۆمپانیاکە چوارشەممە گرێبەستێک بۆ پەرەپێدانی چەند کێڵگەیەکی نەوت واژۆ بکەن. زەیدی دەڵێت ئامانج گەیاندنی بەرهەمە بە 10 ملیۆن بەرمیل لە ڕۆژێکدا تا 2032.",
+    "title_ar": "العراق وChevron يوقعان عقداً نفطياً الأربعاء",
+    "body_ar": "التقى رئيس الوزراء العراقي علي الزيدي وفداً من شركة Chevron يوم الثلاثاء. ومن المقرر أن توقع وزارة النفط والشركة يوم الأربعاء عقداً لتطوير عدد من الحقول النفطية. وقال الزيدي إن الهدف هو رفع الإنتاج إلى 10 ملايين برميل يومياً بحلول 2032.",
+    "title_en": "Iraq and Chevron due to sign oil contract Wednesday",
+    "body_en": "Iraqi Prime Minister Ali al-Zaidi met a Chevron delegation on Tuesday. The oil ministry and the company are due to sign a contract on Wednesday to develop several oil fields. Zaidi said the goal is to raise output to 10 million barrels a day by 2032."
+  },
+  {
+    "cat": "economy",
+    "country": "ئەمریکا",
+    "at": "2026-12-15T13:30:00Z",
+    "title": "PPI ـی ئەمریکا 0.1% دابەزی، کەمتر لە پێشبینی",
+    "body": "نرخی بەرهەمهێنەران (PPI) لە مانگی 11 بە ڕێژەی 0.1% دابەزی، پێشبینی 0.2% بوو. ڕێژەی ساڵانە 5.7% ـە. بەبێ خۆراک و وزە و خزمەتگوزارییەکانی بازرگانی، نرخەکان 0.4% بەرزبوونەوە. زێڕ دوای داتاکە بە نزیکی 3,701 دۆلار مامەڵەی پێوە کرا.",
+    "title_ar": "مؤشر PPI الأمريكي يتراجع 0.1%، أقل من المتوقع",
+    "body_ar": "تراجعت أسعار المنتجين الأمريكية (PPI) بنسبة 0.1% في نوفمبر، مقابل توقعات بتراجعها 0.2%. وبلغ المعدل السنوي 5.7%. وباستثناء الغذاء والطاقة وخدمات التجارة، ارتفعت الأسعار 0.4%. وجرى تداول الذهب بعد البيانات قرب 3,701 دولار.",
+    "title_en": "US PPI falls 0.1%, less than forecast",
+    "body_en": "US producer prices (PPI) fell 0.1% in November, against a forecast fall of 0.2%. The annual rate was 5.7%. Excluding food, energy and trade services, prices rose 0.4%. Gold traded near $3,701 after the data."
+  },
+  {
     "cat": "kurdistan",
     "country": "عێراق",
     "at": "2026-12-15T11:11:00Z",
@@ -99,6 +165,17 @@
     "body_en": "Brent fell 0.81% to $84.09 a barrel on Tuesday morning and US crude fell 0.71% to $76.97. Traders expect an oil surplus in 2027. OPEC said Saudi output dropped to 9.30 million barrels per day in November from 10.56 million."
   },
   {
+    "cat": "politics",
+    "country": "هیندستان",
+    "at": "2026-12-15T00:50:00Z",
+    "title": "ئەمریکا و هیندستان ڕێککەوتنێکی بازرگانییان ڕاگەیاند",
+    "body": "ترەمپ و مۆدی ڕۆژی دووشەممە لە لووتکەی G20 ڕێککەوتنێکی بازرگانیی کاتییان ڕاگەیاند. هیندستان دەیەوێت لە ماوەی 5 ساڵدا بە بەهای 500 ملیار دۆلار کاڵای ئەمریکی بکڕێت، لەوانە وزە و فڕۆکە. ڕێککەوتنەکە هێشتا نەچووەتە بواری جێبەجێکردنەوە و پێویستی بە واژۆی کۆتایی و ڕێکاری یاسایی هەیە.",
+    "title_ar": "الولايات المتحدة والهند تعلنان اتفاقاً تجارياً",
+    "body_ar": "أعلن ترامب ومودي يوم الاثنين اتفاقاً تجارياً مؤقتاً على هامش قمة G20. وتعتزم الهند شراء منتجات أمريكية بقيمة 500 مليار دولار خلال 5 سنوات، منها الطاقة والطائرات. ولم يدخل الاتفاق حيز التنفيذ بعد، إذ يتطلب توقيع النص النهائي واستكمال الإجراءات القانونية.",
+    "title_en": "US and India announce trade deal",
+    "body_en": "Trump and Modi announced an interim trade deal at the G20 summit on Monday. India intends to buy $500 billion of US goods over 5 years, including energy and aircraft. The deal is not yet in force and still needs a final signed text and legal steps."
+  },
+  {
     "cat": "economy",
     "country": "ئوسترالیا",
     "at": "2026-12-14T23:00:00Z",
@@ -141,6 +218,17 @@
     "body_ar": "قال محسن رضائي، أمين المجلس الأعلى للأمن القومي الإيراني، إن القوات المسلحة تلقت أوامر بضرب السفن الأمريكية إذا اقتربت أكثر من مسافة معينة. ولم يكشف عن هذه المسافة. وكانت واشنطن قد أعادت فرض الحصار في يوليو.",
     "title_en": "Iran says it has ordered forces to break US blockade",
     "body_en": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, said forces have been ordered to strike US ships that come closer than a certain distance. He did not say what the distance is. Washington reimposed the blockade in July."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-14T19:19:00Z",
+    "title": "وەزارەتی نەوت: بۆری کەرکووک-جەیهان نەوەستاوە",
+    "body": "وەزارەتی نەوتی عێراق ئەو هەواڵانەی ڕەت کردەوە کە دەڵێن پەمپکردنی نەوت بە بۆری کەرکووک-جەیهان وەستاوە. وەزارەت دەڵێت کارەکە بە ئاسایی بەردەوامە. پێشتر سەرچاوەیەکی کۆمپانیای نەوتی باکوور باسی لە وەستانی بۆرییەکە کردبوو بەهۆی دزەکردنی نەوت.",
+    "title_ar": "وزارة النفط: خط كركوك-جيهان لم يتوقف",
+    "body_ar": "نفت وزارة النفط العراقية الأنباء عن توقف ضخ النفط عبر خط كركوك-جيهان. وقالت الوزارة إن الضخ مستمر بشكل طبيعي. وكان مصدر في شركة نفط الشمال قد تحدث في وقت سابق عن توقف الخط بسبب تسرب.",
+    "title_en": "Oil ministry says Kirkuk-Ceyhan pipeline has not stopped",
+    "body_en": "Iraq's oil ministry denied reports that oil flow through the Kirkuk-Ceyhan pipeline had stopped. It said pumping continues as normal. A North Oil Company source had earlier said the line was halted because of a leak."
   },
   {
     "cat": "kurdistan",
@@ -350,93 +438,5 @@
     "body_ar": "بعد انتهاء الجولة الثانية من محادثات بغداد وأربيل دون اتفاق، أفادت صحيفة ذا ناشونال بأن الزيدي قد يُدرج شروطه في مشروع موازنة 2027 يوم الثلاثاء. ويُبقي المشروع حصة إقليم كوردستان عند نحو 12.7% من الإنفاق، ويُلزم الإقليم بتسويق 400,000 برميل يومياً على الأقل عبر شركة سومو. ولا يزال المشروع بحاجة إلى موافقة مجلس الوزراء ثم البرلمان.",
     "title_en": "Zaidi may write his Kurdistan conditions into the 2027 budget",
     "body_en": "After the second round of Baghdad-Erbil talks ended without a deal, The National reports that Zaidi may put his conditions into the draft 2027 budget on Tuesday. The draft keeps the Kurdistan Region's share at about 12.7% of spending and requires it to market at least 400,000 barrels per day through SOMO. The draft still needs cabinet and parliament approval."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-13T14:45:00Z",
-    "title": "بەغدا 834 ملیار دیناری بۆ مووچەی مانگی 11 ی هەرێم نارد",
-    "body": "دوانیوەڕۆی یەکشەممە بەغدا 834.487 ملیار دیناری بۆ مووچەی مانگی 11 ی هەرێم نارد. وەزارەتی دارایی هەرێم دەڵێ مووچە لە دووشەممەوە تا پێنجشەممە دابەش دەکرێ و لە کاتژمێر 11 ی بەیانی دووشەممەوە لە ATM بەردەست دەبێ. بەغدا 120 ملیار دیناری وەک پشکی خۆی لە داهاتی نانەوتی هەرێم ڕاگرت.",
-    "title_ar": "بغداد ترسل 834 مليار دينار لرواتب شهر نوفمبر في إقليم كوردستان",
-    "body_ar": "أرسلت بغداد بعد ظهر الأحد 834.487 مليار دينار لتمويل رواتب شهر نوفمبر في إقليم كوردستان. وقالت وزارة المالية في الإقليم إن التوزيع يبدأ الاثنين ويستمر حتى الخميس، وتتوفر الرواتب في أجهزة الصراف الآلي من الساعة 11 صباح الاثنين. واحتجزت بغداد 120 مليار دينار حصةً للخزينة الاتحادية من الإيرادات غير النفطية للإقليم.",
-    "title_en": "Baghdad sends 834 billion dinars for Kurdistan's November salaries",
-    "body_en": "On Sunday afternoon Baghdad sent 834.487 billion dinars for November salaries in the Kurdistan Region. The KRG finance ministry says payments run from Monday to Thursday, with money at ATMs from 11 am on Monday. Baghdad kept back 120 billion dinars as the federal share of the Region's non-oil revenue."
-  },
-  {
-    "cat": "politics",
-    "country": "ئیسرائیل",
-    "at": "2026-12-13T12:00:00Z",
-    "title": "ڕاپۆرت: ئایزنکۆت پلانی هێرشێکی گەورەی سەر ئێرانی ڕەت کردەوە",
-    "body": "ئاژانسی ئیسنای ئێران، بە پشتبەستن بە کەناڵی 14 ی ئیسرائیلی، دەڵێ گادی ئایزنکۆت پلانێکی هێرشی گەورەی سەر ئێرانی ڕەت کردۆتەوە. بە گوێرەی ڕاپۆرتەکە، پلانەکە بە داوای حکوومەتی نەتانیاهۆ ئامادە کرابوو. ئەم هەواڵە هێشتا پشتڕاست نەکراوەتەوە.",
-    "title_ar": "تقرير: آيزنكوت رفض خطة لهجوم واسع على إيران",
-    "body_ar": "نقلت وكالة إيسنا الإيرانية عن القناة 14 الإسرائيلية أن غادي آيزنكوت رفض خطة لشن هجوم عسكري واسع على إيران. وبحسب التقرير، أُعدّت الخطة بطلب من حكومة نتنياهو. ولم يتأكد الخبر بعد.",
-    "title_en": "Report: Eisenkot rejected plan for large attack on Iran",
-    "body_en": "Iran's ISNA agency, citing Israel's Channel 14, says Gadi Eisenkot rejected a plan for a large-scale attack on Iran. According to the report, the plan was prepared at the request of Netanyahu's government. The report is not yet confirmed."
-  },
-  {
-    "cat": "economy",
-    "country": "جیهان",
-    "at": "2026-12-13T12:00:00Z",
-    "title": "هەفتەی بانکە ناوەندییەکان: ئەوروپا و یابان بڕیاری سوود دەدەن",
-    "body": "بانکی ناوەندی ئەوروپا پێنجشەممە 17 ی 12 و بانکی ناوەندی یابان هەینی 18 ی 12 بڕیاری سوود دەدەن. زێڕ هەینی بە 3,730 دۆلار داخرا، بە بەرزبوونەوەی 1.3% دوای نزمترین ئاستی هەفتەیەک لە 3,641 دۆلار. لە کۆی هەفتەکەدا زێڕ نزیکەی 2% دابەزی.",
-    "title_ar": "أسبوع البنوك المركزية: قرارات الفائدة في أوروبا واليابان",
-    "body_ar": "يعلن البنك المركزي الأوروبي قراره بشأن الفائدة يوم الخميس 17 ديسمبر، ويليه بنك اليابان يوم الجمعة 18 ديسمبر. وأغلق الذهب يوم الجمعة عند 3,730 دولار مرتفعاً 1.3% بعد أن لامس أدنى مستوى في أسبوع عند 3,641 دولار. وعلى مدى الأسبوع خسر الذهب نحو 2%.",
-    "title_en": "Central bank week: ECB and Bank of Japan set rates",
-    "body_en": "The European Central Bank decides on rates on Thursday, December 17, and the Bank of Japan on Friday, December 18. Gold closed Friday at $3,730, up 1.3% after a one-week low of $3,641. Over the week gold fell nearly 2%."
-  },
-  {
-    "cat": "security",
-    "country": "ئێران",
-    "at": "2026-12-13T10:00:00Z",
-    "title": "سوپای پاسداران: پاسەوانی ئاسمانی ئەمریکا تانکەرەکانی نەپاراست",
-    "body": "سوپای پاسداران دەڵێ 3 تانکەرەکە سەرەڕای پاسەوانی فڕۆکەی جەنگی ئەمریکا بەر مین کەوتن، و دەڵێ ئەمریکا شەوی ڕابردوو درۆنێکی MQ-9 ی لەدەستداوە. لیستی ئاگادارییەکانی UKMTO تا بەیانی یەکشەممە هیچ ڕووداوێکی نوێی بۆ 12 و 13 ی 12 تێدا نەبوو. سەنتکۆم هێشتا لێدوانی نەداوە و ئەم بانگەشانە پشتڕاست نەکراونەتەوە.",
-    "title_ar": "الحرس الثوري: المرافقة الجوية الأمريكية لم تحمِ الناقلات",
-    "body_ar": "يقول الحرس الثوري إن الناقلات الثلاث اصطدمت بالألغام رغم مرافقة مقاتلات أمريكية لها، ويزعم أن الولايات المتحدة خسرت الليلة الماضية مسيّرة من طراز MQ-9. ولم تتضمن قائمة تنبيهات UKMTO حتى صباح الأحد أي حادث جديد بتاريخ 12 أو 13 ديسمبر. ولم تعلّق القيادة المركزية الأمريكية بعد، ولم تتأكد هذه الادعاءات.",
-    "title_en": "IRGC says US air escort failed to protect tankers",
-    "body_en": "The Revolutionary Guards say the 3 tankers hit mines despite a US fighter jet escort, and claim the US lost an MQ-9 drone overnight. As of Sunday morning, the UKMTO alert list showed no new incidents on December 12 or 13. CENTCOM has not commented and the claims are not yet confirmed."
-  },
-  {
-    "cat": "security",
-    "country": "سعودیە",
-    "at": "2026-12-13T09:00:00Z",
-    "title": "سعودیە درۆنێکی حوسییەکانی بەرەو ڕیاز تێکشکاند",
-    "body": "هاوپەیمانی سعودیە دەڵێ بەیانی یەکشەممە درۆنێکی حوسییەکان کە بەرەو ڕیاز دەهات تێکشکێنرا. لە تەعز شەڕ بۆ ڕۆژی چوارەم بەردەوامە و سوپای یەمەن دەڵێ 68 هێرشی ئاسمانی کردۆتە سەر شوێنەکانی حوسییەکان. حوسییەکان دەڵێن هێرشێکی سعودیە لە سەعدە چەند کەسێکی کوشتووە کە منداڵیشیان تێدایە، بەڵام ئەمە پشتڕاست نەکراوەتەوە.",
-    "title_ar": "السعودية تعترض مسيّرة حوثية باتجاه الرياض",
-    "body_ar": "أعلن التحالف بقيادة السعودية اعتراض مسيّرة حوثية كانت متجهة نحو الرياض صباح الأحد. وتتواصل المعارك في تعز لليوم الرابع، ويقول الجيش اليمني إنه شن 68 غارة جوية على مواقع الحوثيين. ويقول الحوثيون إن غارة سعودية في صعدة قتلت عدة أشخاص بينهم أطفال، لكن ذلك لم يتأكد بعد.",
-    "title_en": "Saudi Arabia downs Houthi drone heading for Riyadh",
-    "body_en": "The Saudi-led coalition says it destroyed a Houthi drone heading toward Riyadh on Sunday morning. Fighting in Taiz is in its fourth day, and Yemen's army says it carried out 68 air strikes on Houthi positions. The Houthis say a Saudi strike in Saada killed several people including children, but this is not yet confirmed."
-  },
-  {
-    "cat": "security",
-    "country": "ئێران",
-    "at": "2026-12-13T08:00:00Z",
-    "title": "سوپای پاسداران: 3 تانکەری تر لە هورمز بەر مین کەوتن",
-    "body": "سوپای پاسداران دەڵێ لە شەوی شەممەوە 3 تانکەر لە گەرووی هورمز بەر مینی دەریایی کەوتوون. ئەم هەواڵە هێشتا لە سەرچاوەی سەربەخۆوە پشتڕاست نەکراوەتەوە.",
-    "title_ar": "الحرس الثوري: 3 ناقلات أخرى اصطدمت بألغام في هرمز",
-    "body_ar": "يقول الحرس الثوري إن 3 ناقلات اصطدمت بألغام بحرية في مضيق هرمز منذ ليلة السبت. ولم يتأكد هذا الخبر بعد من مصادر مستقلة.",
-    "title_en": "IRGC says 3 more tankers hit mines in Hormuz",
-    "body_en": "The Revolutionary Guards say 3 tankers have hit sea mines in the Strait of Hormuz since Saturday night. The report is not yet confirmed by independent sources."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-13T03:00:00Z",
-    "title": "زەیدی 15 ی 12 ی کردە وادە بۆ کشانەوەی کەتائیب حزبوڵڵا",
-    "body": "بە پێی بەرپرسانی ئەمنی، سەرۆک وەزیرانی عێراق عەلی زەیدی داوا دەکا کەتائیب حزبوڵڵا تا 15 ی 12 لە جورف ئەلسەخەر بکشێتەوە. ناوچەکە نزیکەی 60 کیلۆمەتر لە باشووری بەغدایە و گرووپەکە لە 2014 ەوە دەستی بەسەردا گرتووە. سەرچاوەی نزیک لە زەیدی هەواڵی درێژکردنەوەی وادەکەیان ڕەت کردەوە.",
-    "title_ar": "الزيدي يحدد 15 ديسمبر موعداً لانسحاب كتائب حزب الله من جرف الصخر",
-    "body_ar": "قال مسؤولون أمنيون إن رئيس الوزراء العراقي علي الزيدي حدد 15 ديسمبر موعداً نهائياً لانسحاب كتائب حزب الله من جرف الصخر. وتقع المنطقة على بعد نحو 60 كيلومتراً جنوب بغداد، وتسيطر عليها الجماعة منذ عام 2014. ونفت مصادر مقربة من الزيدي تقارير عن تمديد المهلة.",
-    "title_en": "Zaidi sets December 15 deadline for Kataib Hezbollah to leave Jurf al-Sakhar",
-    "body_en": "Security officials say Iraqi Prime Minister Ali al-Zaidi has set December 15 as the deadline for Kataib Hezbollah to leave Jurf al-Sakhar. The area is about 60 km south of Baghdad and the group has held it since 2014. Sources close to Zaidi denied reports that the deadline was extended."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-13T02:00:00Z",
-    "title": "درۆن کەمپێکی حیزبی دیموکراتی کوردستانی ئێرانی لە گردەچاڵ پێکا",
-    "body": "بەرەبەیانی یەکشەممە نزیکەی کاتژمێر 5 درۆنێک کەمپێکی حیزبی دیموکراتی کوردستانی ئێران لە گردەچاڵی پارێزگای هەولێر پێکا. بەرپرسێکی حیزبەکە ئێرانی تاوانبار کرد. هیچ قوربانییەک تۆمار نەکراوە.",
-    "title_ar": "مسيّرة تستهدف مخيماً للحزب الديمقراطي الكردستاني الإيراني في كردجال",
-    "body_ar": "استهدفت مسيّرة فجر الأحد نحو الساعة 5 مخيماً للحزب الديمقراطي الكردستاني الإيراني في كردجال بمحافظة أربيل. واتهم مسؤول في الحزب إيران بالوقوف وراء الهجوم. ولم تُسجل أي إصابات.",
-    "title_en": "Drone hits Iranian Kurdish opposition camp in Girdachal",
-    "body_en": "Around 5 am on Sunday a drone hit a camp of the Kurdistan Democratic Party of Iran in Girdachal, Erbil province. A party official blamed Iran. No casualties were reported."
   }
 ]
