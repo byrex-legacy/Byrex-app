@@ -255,22 +255,33 @@ const trn = s => TRN[s] || [s.slice(0, 3) + '/' + s.slice(3), s.slice(0, 3) + '/
 const TRPIP = s => ({ XAUUSD: .1, XAGUSD: .01, DXY: .01, USOIL: .01, NAS100: 1, US30: 1, SPX500: 1, BTCUSD: 1, ETHUSD: 1 })[s] || (/JPY$/.test(s) ? .01 : .0001);
 const UAH = { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36' };
 
+// real spot hourly candles of gold/silver from the "data" branch (Dukascopy), newest last
+async function spotH(sym) {
+  const r = await fetch(`https://raw.githubusercontent.com/byrex-legacy/Byrex-app/data/candles/${sym}_H.json?v=${Math.floor(Date.now() / 6e4)}`, { cf: { cacheTtl: 0 } });
+  return ((await r.json()).d || []).map(k => ({ T: Date.parse(k.t), o: k.o, h: k.h, l: k.l, c: k.c, full: /T\d\d:00Z$/.test(k.t) }));
+}
+
 async function bars5(sym) {
   const r = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(TRY[sym])}?range=2d&interval=5m`, { headers: UAH, signal: AbortSignal.timeout(6000) });
   const res = (await r.json()).chart.result[0], q = res.indicators.quote[0];
   let K = (res.timestamp || []).map((t, i) => ({ t: t * 1000, h: q.high[i], l: q.low[i], c: q.close[i] })).filter(k => k.h != null && k.l != null);
-  if ((sym === 'XAUUSD' || sym === 'XAGUSD') && K.length) { // futures shifted onto real spot, like the price page
-    // no real spot price this time: skip the tick (futures are about $30 off spot and would fake entries and stops)
-    const j = await (await fetch('https://api.gold-api.com/price/' + sym.slice(0, 3), { headers: UAH, signal: AbortSignal.timeout(4000) })).json();
-    const b = K[K.length - 1].c - +j.price;
-    if (!(+j.price > 0 && Math.abs(b) < 0.05 * j.price)) throw new Error('no spot');
+  if (sym === 'XAUUSD' || sym === 'XAGUSD') {
+    // Yahoo has futures (about $30 off spot). The gap is measured against OUR spot candles at the end of the
+    // newest full hour, not against a live spot site (a stale live price faked a stop on 15/12).
+    const S = (await spotH(sym)).filter(k => k.full);
+    const last = S[S.length - 1], end = last && last.T + 36e5;
+    const f = last && K.filter(k => k.t < end && k.t >= end - 36e5).pop();
+    if (!f) throw new Error('no spot');
+    const b = f.c - last.c;
+    if (!(Math.abs(b) < 0.03 * last.c)) throw new Error('bad gap');
     K = K.map(k => ({ t: k.t, h: k.h - b, l: k.l - b, c: k.c - b }));
+    K.spot = S;
   }
   return K;
 }
 
 // trades whose tracking restarts from the beginning (a wrong stop from unshifted futures on 15/12)
-const TRRESET = { 'xau-h6-20261214-19118': ':2' };
+const TRRESET = { 'xau-h6-20261214-19118': ':3' };
 
 async function tradeTick(env, now = Date.now()) {
   if (!BUILD_PRO_KEY) return;
@@ -294,6 +305,19 @@ async function tradeTick(env, now = Date.now()) {
       }
       const stop = st.best ? t.entry : t.sl;
       if (buy ? b.l <= stop : b.h >= stop) {
+        const S = bars[a.sym].spot;
+        if (S) {
+          // gold/silver: the real spot candles must show the stop too. They come 1-2 h late, so wait up to 4 h,
+          // then treat the touch as a futures-only spike and go on.
+          const sk = S.filter(k => k.T + 36e5 > b.t - 36e5);
+          const seen = sk.some(k => buy ? k.l <= stop : k.h >= stop);
+          if (!seen) {
+            st.hold = st.hold || now;
+            if (now - st.hold < 4 * 36e5) { st.ts = b.t; break; }
+            st.hold = 0; continue;
+          }
+          st.hold = 0;
+        }
         st.done = 1;
         if (st.best) await say('be', [`${nm[0]}: گەڕایەوە سەر ئینتری`, `مامەڵەکە بێ زەرەر داخرا. ئامانجی ${st.best} گیرابوو (+${tps[st.best - 1]} پیپ)`], [`${nm[1]}: عاد إلى نقطة الدخول`, `أُغلقت الصفقة بلا خسارة بعد الوصول إلى الهدف ${st.best} (+${tps[st.best - 1]} نقطة)`], [`${nm[2]}: back to the entry`, `The trade closed with no loss after target ${st.best} (+${tps[st.best - 1]} pips)`]);
         else { const sp = Math.round(Math.abs(t.entry - t.sl) / P); await say('sl', [`${nm[0]}: ستۆپی گرت`, `ئەمجارە بە زەرەر داخرا (-${sp} پیپ). بۆیە تەنها 1% ی سەرمایە دەخەینە مەترسییەوە`], [`${nm[1]}: ضرب وقف الخسارة`, `أُغلقت هذه المرة بخسارة (-${sp} نقطة). لهذا نخاطر بـ 1% فقط من رأس المال`], [`${nm[2]}: stop hit`, `This one closed at a loss (-${sp} pips). That is why we risk only 1% of capital`]); }
