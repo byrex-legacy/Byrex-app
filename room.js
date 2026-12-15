@@ -1,11 +1,11 @@
-// BYREX public chat: signed-in users talk with each other in two rooms (general, gold).
+// BYREX public chat («ترەیدەرانی بایڕێکس»): one room where signed-in users talk with each other.
 // Each room is one KV key with its last messages. The owner can delete a message and mute a user.
 // Rules: 300 characters, one message every 5 seconds, no links or @handles (except the owner).
 import { acctOf } from './acct.js';
 
 const J = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
 const getJ = async (env, k, d) => { const v = await env.KV.get(k); return v ? JSON.parse(v) : d; };
-const ROOMS = ['all', 'gold'], KEEP = 150, MAXLEN = 300, GAP = 5000;
+const ROOMS = ['all'], KEEP = 150, MAXLEN = 300, GAP = 5000;
 const LINK = /(https?:\/\/|www\.|t\.me|telegram\.me|wa\.me|instagram\.com|[a-z0-9-]+\.(com|net|org|io|me|app|krd|xyz)\b|@[a-z0-9_]{4,})/i;
 const last = new Map(); // uid -> time of last message (per worker instance; the room itself is also checked)
 
