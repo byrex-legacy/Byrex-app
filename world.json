@@ -1,5 +1,60 @@
 [
   {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-15T11:11:00Z",
+    "title": "کەتائیب حزبوڵا: جورف سەخر بەجێ ناهێڵین",
+    "body": "کەتائیب حزبوڵا بە AFP ـی ڕاگەیاند لە جورف سەخر دەمێنێتەوە. مۆڵەتی حکومەت بۆ ڕادەستکردنی ناوچەکە ئەمڕۆ سێشەممە کۆتایی هات. سەرچاوەیەکی گرووپەکە دەڵێت هێزەکانی حکومەت تەنیا لە دەوروبەری ناوچەکەن.",
+    "title_ar": "كتائب حزب الله: لن نغادر جرف الصخر",
+    "body_ar": "أكدت كتائب حزب الله لوكالة AFP أنها باقية في جرف الصخر. وانتهت اليوم الثلاثاء المهلة التي حددتها الحكومة لتسليم المنطقة. وقال مصدر في الفصيل إن القوات الحكومية منتشرة على أطراف المنطقة فقط.",
+    "title_en": "Kataib Hezbollah says it will not leave Jurf al-Sakhar",
+    "body_en": "Kataib Hezbollah told AFP it will stay in Jurf al-Sakhar. The government's deadline to hand over the area expired today, Tuesday. A source in the group said government forces are only at the edges of the area."
+  },
+  {
+    "cat": "economy",
+    "country": "جیهان",
+    "at": "2026-12-15T10:09:00Z",
+    "title": "زێڕ گەڕایەوە سەرووی 3,700 دۆلار پێش PPI",
+    "body": "نرخی ئۆنسەیەک زێڕ ئەمڕۆ نزیکەی 0.8% بەرزبووەوە بۆ نزیکی 3,718 دۆلار. ڕۆژی دووشەممە نزیکەی 2% دابەزیبوو. داتای PPI ـی ئەمریکا کاتژمێر 4:30ی ئێوارە بە کاتی بەغدا بڵاو دەبێتەوە.",
+    "title_ar": "الذهب يعود فوق 3,700 دولار قبل بيانات PPI",
+    "body_ar": "ارتفع سعر أونصة الذهب اليوم بنحو 0.8% إلى قرابة 3,718 دولاراً، بعدما تراجع يوم الاثنين بنحو 2%. وتصدر بيانات أسعار المنتجين الأمريكية (PPI) في الساعة 4:30 عصراً بتوقيت بغداد.",
+    "title_en": "Gold back above $3,700 ahead of US PPI",
+    "body_en": "Gold rose about 0.8% today to around $3,718 an ounce. It had fallen nearly 2% on Monday. US producer price data (PPI) is due at 4:30 pm Baghdad time."
+  },
+  {
+    "cat": "security",
+    "country": "قەتەر",
+    "at": "2026-12-15T08:34:00Z",
+    "title": "کەشتییەکی گازی قەتەر لە هورمز لێدرا",
+    "body": "کۆمپانیای Nakilat ـی قەتەر ڕایگەیاند کەشتیی گازی Al Kharsaah ڕۆژی دووشەممە لە گەرووی هورمز تەنێکی نەناسراوی بەرکەوت و کەس بریندار نەبوو. دەزگای UKMTO ـی بەریتانیا دەڵێت کەشتییەکی گاز لە نزیک خەسەبی عومان لێدراوە و ئاگر لە ژووری بزوێنەرەکەی کەوتووەتەوە.",
+    "title_ar": "إصابة ناقلة غاز قطرية في مضيق هرمز",
+    "body_ar": "أعلنت شركة Nakilat القطرية أن ناقلة الغاز Al Kharsaah أصيبت بجسم مجهول أثناء عبورها مضيق هرمز يوم الاثنين، دون إصابات بين الطاقم. وقالت هيئة UKMTO البريطانية إن ناقلة غاز أصيبت قرب خصب العُمانية واندلع حريق في غرفة محركاتها.",
+    "title_en": "Qatari gas carrier hit in Strait of Hormuz",
+    "body_en": "Qatar's Nakilat said its gas carrier Al Kharsaah was hit by an unidentified object in the Strait of Hormuz on Monday, with no crew hurt. Britain's UKMTO said a gas tanker was hit near Khasab, Oman, and a fire broke out in its engine room."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-15T07:50:00Z",
+    "title": "100 دۆلار لە هەولێر بە 168,500 دینارە",
+    "body": "بەیانیی سێشەممە 100 دۆلار لە هەولێر بە 168,500 دینار فرۆشرا و بە 167,500 دینار کڕدرا. لە بەغدا نرخی فرۆشتن 168,750 دینار بوو. نرخی فەرمیی بانکی ناوەندی 152,000 دینارە.",
+    "title_ar": "سعر 100 دولار في أربيل يسجل 168,500 دينار",
+    "body_ar": "سجل سعر 100 دولار في أربيل صباح الثلاثاء 168,500 دينار للبيع و167,500 دينار للشراء. وبلغ سعر البيع في بغداد 168,750 ديناراً. أما السعر الرسمي للبنك المركزي فهو 152,000 دينار.",
+    "title_en": "$100 sells for 168,500 dinars in Erbil",
+    "body_en": "On Tuesday morning, $100 sold for 168,500 dinars in Erbil, with a buying price of 167,500. The selling price in Baghdad was 168,750 dinars. The central bank's official rate is 152,000 dinars."
+  },
+  {
+    "cat": "tech",
+    "country": "ئەمریکا",
+    "at": "2026-12-15T06:52:00Z",
+    "title": "Nvidia ناردنی چیپ بۆ چین ڕادەگرێت",
+    "body": "بەپێی سەرچاوەکانی Reuters، کۆمپانیای Nvidia ناردنی چیپەکانی L20 و RTX Pro 5000 و RTX Pro 6000D بۆ چین ڕاگرتووە. ناردنی RTX Pro 5500 ـیش بۆ مانگی 12 هەڵوەشێنراوەتەوە. ئەم چیپانە لەگەڵ یاساکانی هەناردەی ئەمریکا دەگونجێن و هۆکاری ڕاگرتنەکە ڕوون نییە.",
+    "title_ar": "Nvidia توقف شحن رقائق إلى الصين",
+    "body_ar": "أفادت مصادر لوكالة Reuters بأن شركة Nvidia أوقفت شحن رقائق L20 وRTX Pro 5000 وRTX Pro 6000D إلى الصين. كما ألغت شحنات RTX Pro 5500 المقررة في شهر 12. وتتوافق هذه الرقائق مع قواعد التصدير الأمريكية، ولم يتضح سبب القرار.",
+    "title_en": "Nvidia halts some AI chip shipments to China",
+    "body_en": "Nvidia has paused shipments of its L20, RTX Pro 5000 and RTX Pro 6000D chips to China, sources told Reuters. It also canceled RTX Pro 5500 deliveries planned for December. The chips comply with US export rules, and the reason for the halt is unclear."
+  },
+  {
     "cat": "economy",
     "country": "کۆریای باشوور",
     "at": "2026-12-15T04:22:00Z",
@@ -22,6 +77,17 @@
     "body_en": "Gold fell to about $3,654 on Monday and recovered to around $3,678 early on Tuesday. US producer price data (PPI) is due today at 4:30 pm Baghdad time. Forecasts point to a 0.2% monthly fall, after a 0.3% rise the month before."
   },
   {
+    "cat": "security",
+    "country": "سعودیە",
+    "at": "2026-12-15T01:30:00Z",
+    "title": "سعودیە مووشەکێکی حووسییەکانی بەرەو ڕیاز خستە خوارەوە",
+    "body": "هاوپەیمانیی بە سەرکردایەتیی سعودیە ڕایگەیاند مووشەکێکی بالیستیی حووسییەکانی تێکشکاندووە کە بەرەو ڕیاز هاویشترابوو. بەرەبەیانی سێشەممە دەنگێکی بەهێز لە شارەکە بیسترا. هیچ زیان و قوربانییەک ڕانەگەیەنراوە.",
+    "title_ar": "السعودية تعترض صاروخاً حوثياً أُطلق نحو الرياض",
+    "body_ar": "أعلن التحالف بقيادة السعودية اعتراض وتدمير صاروخ باليستي أطلقه الحوثيون باتجاه الرياض. وسُمع دوي قوي في المدينة فجر الثلاثاء. ولم ترد تقارير عن أضرار أو ضحايا.",
+    "title_en": "Saudi Arabia intercepts Houthi missile fired at Riyadh",
+    "body_en": "The Saudi-led coalition said it destroyed a ballistic missile fired by the Houthis toward Riyadh. A loud boom was heard in the city early on Tuesday. No damage or casualties were reported."
+  },
+  {
     "cat": "energy",
     "country": "جیهان",
     "at": "2026-12-15T01:05:00Z",
@@ -31,6 +97,17 @@
     "body_ar": "تراجع خام برنت صباح الثلاثاء 0.81% إلى 84.09 دولاراً للبرميل، وانخفض الخام الأمريكي 0.71% إلى 76.97 دولاراً. ويتوقع المتعاملون فائضاً في المعروض خلال 2027. وقالت أوبك إن إنتاج السعودية انخفض في نوفمبر إلى 9.30 مليون برميل يومياً من 10.56 مليون.",
     "title_en": "Brent slips to $84.09",
     "body_en": "Brent fell 0.81% to $84.09 a barrel on Tuesday morning and US crude fell 0.71% to $76.97. Traders expect an oil surplus in 2027. OPEC said Saudi output dropped to 9.30 million barrels per day in November from 10.56 million."
+  },
+  {
+    "cat": "economy",
+    "country": "ئوسترالیا",
+    "at": "2026-12-14T23:00:00Z",
+    "title": "بانکی ناوەندیی ئوسترالیا 36 تۆن زێڕی فرۆشت",
+    "body": "بانکی ناوەندیی ئوسترالیا (RBA) ڕایگەیاند نزیکەی 36 تۆن زێڕی فرۆشتووە، کە کەمێک کەمترە لە نیوەی زێڕەکەی. تێکڕای نرخی فرۆشتن 4,140 دۆلار بوو بۆ ئۆنسەیەک. فرۆشتنەکە لە کۆتایی مانگی 9 دەستی پێکرد و تەواو بووە.",
+    "title_ar": "البنك المركزي الأسترالي يبيع 36 طناً من الذهب",
+    "body_ar": "أعلن البنك المركزي الأسترالي (RBA) أنه باع نحو 36 طناً من الذهب، أي أقل بقليل من نصف حيازته. وبلغ متوسط سعر البيع 4,140 دولاراً للأونصة. وبدأت المبيعات في أواخر شهر 9 واكتملت.",
+    "title_en": "Australia's central bank sells 36 tonnes of gold",
+    "body_en": "The Reserve Bank of Australia (RBA) said it sold about 36 tonnes of gold, a little under half its holdings. The average price was $4,140 an ounce. The sales began in late September and are now complete."
   },
   {
     "cat": "kurdistan",
@@ -64,6 +141,17 @@
     "body_ar": "قال محسن رضائي، أمين المجلس الأعلى للأمن القومي الإيراني، إن القوات المسلحة تلقت أوامر بضرب السفن الأمريكية إذا اقتربت أكثر من مسافة معينة. ولم يكشف عن هذه المسافة. وكانت واشنطن قد أعادت فرض الحصار في يوليو.",
     "title_en": "Iran says it has ordered forces to break US blockade",
     "body_en": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, said forces have been ordered to strike US ships that come closer than a certain distance. He did not say what the distance is. Washington reimposed the blockade in July."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-14T18:38:00Z",
+    "title": "هەناردەی نەوتی کەرکووک بۆ جەیهان ڕاگیرا",
+    "body": "ڕۆژی دووشەممە بەهۆی دزەکردنی نەوت لە نزیک فەتحە لە سەڵاحەددین، پەمپکردنی نەوت بە بۆری کەرکووک-جەیهان ڕاگیرا. بۆرییەکە ڕۆژانە نزیکەی 300,000 بەرمیلی دەگواستەوە. سەرچاوەیەکی کۆمپانیای نەوتی باکوور پێشبینی کرد لە چەند کاتژمێرێکدا دەست پێ بکاتەوە، بەڵام ئەوە هێشتا پشتڕاست نەکراوەتەوە.",
+    "title_ar": "توقف ضخ نفط كركوك إلى جيهان",
+    "body_ar": "توقف ضخ النفط عبر خط كركوك-جيهان يوم الاثنين بسبب تسرب قرب الفتحة في صلاح الدين. وكان الخط ينقل نحو 300,000 برميل يومياً. وتوقع مصدر في شركة نفط الشمال استئناف الضخ خلال ساعات، لكن ذلك لم يتأكد بعد.",
+    "title_en": "Kirkuk oil flow to Ceyhan halted after leak",
+    "body_en": "Oil flow through the Kirkuk-Ceyhan pipeline stopped on Monday after a leak near Al-Fatha in Salahaddin. The line was carrying about 300,000 barrels a day. A North Oil Company source expected pumping to resume within hours, but that is not yet confirmed."
   },
   {
     "cat": "economy",
@@ -350,93 +438,5 @@
     "body_ar": "استهدفت مسيّرة فجر الأحد نحو الساعة 5 مخيماً للحزب الديمقراطي الكردستاني الإيراني في كردجال بمحافظة أربيل. واتهم مسؤول في الحزب إيران بالوقوف وراء الهجوم. ولم تُسجل أي إصابات.",
     "title_en": "Drone hits Iranian Kurdish opposition camp in Girdachal",
     "body_en": "Around 5 am on Sunday a drone hit a camp of the Kurdistan Democratic Party of Iran in Girdachal, Erbil province. A party official blamed Iran. No casualties were reported."
-  },
-  {
-    "cat": "politics",
-    "country": "ئیسرائیل",
-    "at": "2026-12-12T23:00:00Z",
-    "title": "نزیکەی 30 کەس لە خۆپیشاندانی دژی حکوومەتی ئایزنکۆت گیران",
-    "body": "شەوی شەممە سەدان خۆپیشاندەری ڕاستڕەو ڕێگای ئەیالۆنی تەل ئەبیبیان بۆ نزیکەی 5 کاتژمێر داخست. پۆلیس نزیکەی 30 کەسی گرت و 5 پۆلیس بریندار بوون. نەتانیاهو یەکشەممە گوتی دەبێ حکوومەتەکە بە خێرایی بڕووخێنرێ.",
-    "title_ar": "اعتقال نحو 30 شخصاً في احتجاجات ضد حكومة آيزنكوت",
-    "body_ar": "أغلق مئات المحتجين اليمينيين ليل السبت طريق أيالون في تل أبيب لنحو 5 ساعات. واعتقلت الشرطة نحو 30 شخصاً، وأصيب 5 من عناصرها. وقال نتنياهو يوم الأحد إنه يجب إسقاط الحكومة بسرعة.",
-    "title_en": "About 30 arrested in protests against Eisenkot government",
-    "body_en": "Hundreds of right-wing protesters blocked Tel Aviv's Ayalon Highway for about 5 hours on Saturday night. Police arrested about 30 people and 5 officers were hurt. On Sunday Netanyahu said the government must be brought down fast."
-  },
-  {
-    "cat": "security",
-    "country": "یەمەن",
-    "at": "2026-12-12T21:00:00Z",
-    "title": "حوسییەکان دەڵێن 5 هێرشیان کردۆتە سەر سعودیە",
-    "body": "حوسییەکان دەڵێن 5 هێرشیان کردووە، لەوانە بۆ سەر بەندەری جەدە و وێستگەیەکی پەمپی بۆری نەوتی ڕۆژهەڵات و ڕۆژئاوای سعودیە. سعودیە هیچ لێدوانێکی نەدا و ڕۆیتەرز نەیتوانی بانگەشەکە پشتڕاست بکاتەوە. پێشتر حوسییەکان گوتیان هێرشی ئاسمانی سعودیە بۆ سەر زیندانێک لە سەعدە لانیکەم 55 کەسی کوشتووە.",
-    "title_ar": "الحوثيون يعلنون تنفيذ 5 هجمات على السعودية",
-    "body_ar": "أعلن الحوثيون تنفيذ 5 عمليات ضد أهداف سعودية، بينها ميناء جدة ومحطة ضخ على خط أنابيب النفط شرق-غرب. ولم تعلّق السعودية، ولم تتمكن رويترز من التحقق من هذه الادعاءات. وكان الحوثيون قد قالوا إن غارات سعودية على منشأة احتجاز في صعدة أسفرت عن مقتل 55 شخصاً على الأقل.",
-    "title_en": "Houthis claim 5 attacks on Saudi Arabia",
-    "body_en": "The Houthis say they carried out 5 attacks, including on Jeddah port and a pumping station on Saudi Arabia's East-West oil pipeline. Saudi Arabia did not comment and Reuters could not verify the claims. Earlier the Houthis said Saudi strikes on a detention site in Saada killed at least 55 people."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-12T16:00:00Z",
-    "title": "گفتوگۆی هەولێر و بەغدا لەسەر ناردنی سوپا بێ ئەنجام کۆتایی هات",
-    "body": "خولی دووەمی گفتوگۆ لە بەغدا بە ئامادەبوونی زەیدی، مەسرور بارزانی، بافڵ تاڵەبانی و تۆم باراک نێردەی ئەمریکا ئەنجامدرا. لەسەر ناردنی هێزی فیدراڵ بۆ دەروازە سنوورییەکانی هەرێم ڕێککەوتن نەکرا. هێشتا وادەی خولێکی تر دیاری نەکراوە.",
-    "title_ar": "محادثات أربيل وبغداد بشأن نشر الجيش تنتهي دون نتيجة",
-    "body_ar": "عُقدت الجولة الثانية من المحادثات في بغداد بحضور الزيدي ومسرور بارزاني وبافل طالباني والمبعوث الأمريكي توم باراك. ولم يتم التوصل إلى اتفاق بشأن نشر القوات الاتحادية على المنافذ الحدودية لإقليم كوردستان. ولم يُحدد بعد موعد لجولة جديدة.",
-    "title_en": "Erbil-Baghdad talks on army deployment end without result",
-    "body_en": "The second round of talks was held in Baghdad with Zaidi, Masrour Barzani, Bafel Talabani and US envoy Tom Barrack. No agreement was reached on sending federal forces to the Kurdistan Region's border crossings. No date has been set for another round."
-  },
-  {
-    "cat": "tech",
-    "country": "ئەمریکا",
-    "at": "2026-12-12T01:00:00Z",
-    "title": "ئەنسڕۆپیک دەچێتە ناو نازداک 100، کۆرویڤ دەردەچێت",
-    "body": "نازداک ڕایگەیاند ئەنسڕۆپیک، جەنەڕاڵ مۆتۆرز و هیلتن دەچنە ناو ئیندێکسی نازداک 100. کۆرویڤ و 4 کۆمپانیای تر لە ئیندێکسەکە دەردەکرێن. گۆڕانکارییەکە لە 21ی دیسەمبەر جێبەجێ دەکرێت.",
-    "title_ar": "أنثروبيك تنضم إلى ناسداك 100 وكورويف تخرج",
-    "body_ar": "أعلنت ناسداك انضمام أنثروبيك وجنرال موتورز وهيلتون إلى مؤشر ناسداك 100. وستخرج كورويف و4 شركات أخرى من المؤشر. ويسري التغيير في 21 ديسمبر.",
-    "title_en": "Anthropic joins Nasdaq 100, CoreWeave out",
-    "body_en": "Nasdaq said Anthropic, General Motors and Hilton will join the Nasdaq 100 index. CoreWeave and 4 other companies will leave the index. The change takes effect on December 21."
-  },
-  {
-    "cat": "politics",
-    "country": "ئەمریکا",
-    "at": "2026-12-11T22:00:00Z",
-    "title": "ئەنجومەنی پیرانی ئەمریکا ڕێگری لە داخستنی حکوومەت کرد",
-    "body": "ئەنجومەنی پیران بە 82 دەنگ بەرامبەر 14 یاسایەکی کاتی پەسەند کرد کە بودجەی حکوومەت تا 19ی مارس درێژ دەکاتەوە. یاساکە نێردرا بۆ ترەمپ بۆ واژۆکردن.",
-    "title_ar": "مجلس الشيوخ الأمريكي يمنع إغلاق الحكومة",
-    "body_ar": "أقر مجلس الشيوخ بأغلبية 82 صوتاً مقابل 14 قانوناً مؤقتاً يمدد تمويل الحكومة حتى 19 مارس. وأُحيل القانون إلى ترامب لتوقيعه.",
-    "title_en": "US Senate averts government shutdown",
-    "body_en": "The Senate voted 82 to 14 for a stopgap bill that funds the government until March 19. The bill goes to Trump for his signature."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-11T19:30:00Z",
-    "title": "نەوتی برێنت 6% دابەزی و گەیشتە 84.77 دۆلار",
-    "body": "هەینی برێنت بە 84.77 دۆلار و نەوتی ئەمریکی بە 77.20 دۆلار داخران، نزمترین ئاست لە ئابەوە. لە هەفتەکەدا برێنت نزیکەی 7.5% دابەزی. هۆکارەکان چاوەڕوانی ئارامبوونەوەی دۆخی ئێران و زیادبوونی کۆگای نەوتی ئەمریکا بوون.",
-    "title_ar": "خام برنت يهبط 6% إلى 84.77 دولار",
-    "body_ar": "أغلق برنت يوم الجمعة عند 84.77 دولار والخام الأمريكي عند 77.20 دولار، وهو أدنى مستوى منذ أغسطس. وتراجع برنت خلال الأسبوع بنحو 7.5%. وجاء ذلك وسط توقعات بتهدئة الوضع مع إيران وارتفاع المخزونات الأمريكية من النفط.",
-    "title_en": "Brent falls 6% to $84.77",
-    "body_en": "On Friday Brent closed at $84.77 and US crude at $77.20, the lowest since August. Brent fell about 7.5% over the week. The drivers were hopes of calm with Iran and rising US oil stocks."
-  },
-  {
-    "cat": "energy",
-    "country": "ئێران",
-    "at": "2026-12-11T12:00:00Z",
-    "title": "ئێران بۆ پاشەکەوتی وزە شەممەی کردە پشوو",
-    "body": "حکوومەتی ئێران شەممەی کردە پشووی گشتی بۆ کەمکردنەوەی بەکارهێنانی گاز و سووتەمەنی. قوتابخانە و زانکۆکان بۆ لانیکەم 10 ڕۆژ داخراون و وانەکان ئۆنلاین دەبن.",
-    "title_ar": "إيران تعلن السبت عطلة لتوفير الطاقة",
-    "body_ar": "أعلنت الحكومة الإيرانية يوم السبت عطلة رسمية لخفض استهلاك الغاز والوقود. وأُغلقت المدارس والجامعات لمدة 10 أيام على الأقل، وستكون الدروس عبر الإنترنت.",
-    "title_en": "Iran makes Saturday a holiday to save energy",
-    "body_en": "The Iranian government made Saturday a public holiday to cut gas and fuel use. Schools and universities are closed for at least 10 days and classes move online."
-  },
-  {
-    "cat": "politics",
-    "country": "ئەمریکا",
-    "at": "2026-12-10T20:00:00Z",
-    "title": "کۆنگرێس دەنگی دا بۆ کۆتایی هێنان بە شەڕی ئێران",
-    "body": "ئەنجومەنی نوێنەران بە 213 دەنگ بەرامبەر 208 بڕیارێکی پەسەند کرد کە داوای کشانەوەی هێزی ئەمریکا لە شەڕی ئێران دەکا بێ ڕەزامەندی کۆنگرێس. بڕیارەکە وادە و میکانیزمی جێبەجێکردنی نییە و کۆشکی سپی دژی وەستاوە.",
-    "title_ar": "الكونغرس يصوت لإنهاء الحرب على إيران",
-    "body_ar": "أقر مجلس النواب بأغلبية 213 صوتاً مقابل 208 قراراً يطالب بسحب القوات الأمريكية من الحرب على إيران ما لم يوافق الكونغرس. ولا يتضمن القرار موعداً أو آلية للتنفيذ، ويعارضه البيت الأبيض.",
-    "title_en": "Congress votes to end the Iran war",
-    "body_en": "The House voted 213 to 208 for a resolution calling for US forces to be pulled out of the Iran war without approval from Congress. The resolution has no deadline or enforcement mechanism, and the White House opposes it."
   }
 ]
