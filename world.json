@@ -1,6 +1,72 @@
 [
   {
     "cat": "economy",
+    "country": "کۆریای باشوور",
+    "at": "2026-12-15T04:22:00Z",
+    "title": "بۆرسەی کۆریای باشوور زیاتر لە 4% دابەزی",
+    "body": "پێوەری KOSPI بەیانیی سێشەممە 4.32% دابەزی بۆ 4,909.36 خاڵ. نیگەرانی لەسەر بەردەوامیی گەشەی زیرەکیی دەستکرد فشاری خستە سەر کۆمپانیاکانی چیپ. پشکی Samsung 3.28% و SK Hynix 5.88% دابەزین.",
+    "title_ar": "بورصة كوريا الجنوبية تهبط أكثر من 4%",
+    "body_ar": "هبط مؤشر KOSPI صباح الثلاثاء 4.32% إلى 4,909.36 نقطة. وضغطت المخاوف بشأن استمرار طفرة الذكاء الاصطناعي على أسهم شركات الرقائق. وتراجع سهم Samsung بنسبة 3.28% وسهم SK Hynix بنسبة 5.88%.",
+    "title_en": "South Korean stocks fall more than 4%",
+    "body_en": "The KOSPI fell 4.32% to 4,909.36 on Tuesday morning. Worries about whether the AI boom can last hit chipmakers. Samsung fell 3.28% and SK Hynix lost 5.88%."
+  },
+  {
+    "cat": "economy",
+    "country": "جیهان",
+    "at": "2026-12-15T02:00:00Z",
+    "title": "زێڕ نزیکی 3,678 دۆلارە، بازاڕ چاوەڕێی PPI ـیە",
+    "body": "زێڕ ڕۆژی دووشەممە تا نزیکی 3,654 دۆلار دابەزی و سەرەتای سێشەممە گەڕایەوە بۆ نزیکی 3,678 دۆلار. ئەمڕۆ کاتژمێر 4:30ی ئێوارە بە کاتی بەغدا داتای نرخی بەرهەمهێنەران (PPI)ی ئەمریکا بڵاو دەبێتەوە. پێشبینی دەکرێت PPI ـی مانگانە 0.2% دابەزێت، دوای بەرزبوونەوەی 0.3% لە مانگی پێشوو.",
+    "title_ar": "الذهب قرب 3,678 دولاراً والأسواق تترقب بيانات PPI",
+    "body_ar": "تراجع الذهب يوم الاثنين إلى نحو 3,654 دولاراً، ثم ارتد في بداية تعاملات الثلاثاء إلى نحو 3,678 دولاراً. وتصدر اليوم في الساعة 4:30 عصراً بتوقيت بغداد بيانات أسعار المنتجين الأمريكية (PPI). وتشير التوقعات إلى انخفاض شهري بنسبة 0.2% بعد ارتفاع بنسبة 0.3% في الشهر السابق.",
+    "title_en": "Gold near $3,678 as markets wait for US PPI",
+    "body_en": "Gold fell to about $3,654 on Monday and recovered to around $3,678 early on Tuesday. US producer price data (PPI) is due today at 4:30 pm Baghdad time. Forecasts point to a 0.2% monthly fall, after a 0.3% rise the month before."
+  },
+  {
+    "cat": "energy",
+    "country": "جیهان",
+    "at": "2026-12-15T01:05:00Z",
+    "title": "برێنت دابەزی بۆ 84.09 دۆلار",
+    "body": "برێنت بەیانیی سێشەممە 0.81% دابەزی بۆ 84.09 دۆلار و نەوتی ئەمریکا 0.71% دابەزی بۆ 76.97 دۆلار. بازاڕ پێشبینی دەکات لە 2027 نەوت زیاتر بێت لە پێویست. ئۆپێک دەڵێت بەرهەمی سعودیە لە مانگی 11 لە 10.56 ملیۆن بەرمیلەوە دابەزیوە بۆ 9.30 ملیۆن بەرمیل لە ڕۆژێکدا.",
+    "title_ar": "برنت يتراجع إلى 84.09 دولاراً",
+    "body_ar": "تراجع خام برنت صباح الثلاثاء 0.81% إلى 84.09 دولاراً للبرميل، وانخفض الخام الأمريكي 0.71% إلى 76.97 دولاراً. ويتوقع المتعاملون فائضاً في المعروض خلال 2027. وقالت أوبك إن إنتاج السعودية انخفض في نوفمبر إلى 9.30 مليون برميل يومياً من 10.56 مليون.",
+    "title_en": "Brent slips to $84.09",
+    "body_en": "Brent fell 0.81% to $84.09 a barrel on Tuesday morning and US crude fell 0.71% to $76.97. Traders expect an oil surplus in 2027. OPEC said Saudi output dropped to 9.30 million barrels per day in November from 10.56 million."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-14T21:01:00Z",
+    "title": "ئەمڕۆ بودجەی 2027 دەخرێتە دەنگدانەوە لە بەغدا",
+    "body": "بڕیارە ئەنجومەنی وەزیرانی عێراق ئەمڕۆ سێشەممە دەنگ لەسەر ڕەشنووسی بودجەی 2027 بدات، هەرچەندە لەگەڵ هەولێر ڕێککەوتن نییە. ڕەشنووسەکە 12.67% بۆ هەرێم دادەنێت، بەڵام حکومەتی هەرێم داوای 14.14% دەکات. پارتی و یەکێتی و یەکگرتوو دژی ڕەشنووسەکەن بەم شێوەیەی ئێستا.",
+    "title_ar": "موازنة 2027 أمام التصويت في بغداد اليوم",
+    "body_ar": "من المقرر أن يصوّت مجلس الوزراء العراقي اليوم الثلاثاء على مشروع موازنة 2027 رغم عدم التوصل إلى اتفاق مع أربيل. ويخصص المشروع 12.67% لإقليم كوردستان، بينما تطالب حكومة الإقليم بنسبة 14.14%. وتعترض كتل الحزب الديمقراطي والاتحاد الوطني والاتحاد الإسلامي على المشروع بصيغته الحالية.",
+    "title_en": "Iraq's 2027 budget up for cabinet vote today",
+    "body_en": "Iraq's cabinet is due to vote today, Tuesday, on the draft 2027 budget, although there is no deal with Erbil. The draft gives the Kurdistan Region 12.67%, while the KRG wants 14.14%. The KDP, PUK and KIU blocs oppose the draft in its current form."
+  },
+  {
+    "cat": "economy",
+    "country": "ئەمریکا",
+    "at": "2026-12-14T21:00:00Z",
+    "title": "وۆڵ ستریت بە دابەزین داخرا، داو 494 خاڵ کەمی کرد",
+    "body": "پێوەری S&P 500 ڕۆژی دووشەممە 1.2% دابەزی بۆ 6,984.58 خاڵ. داو جۆنز 494 خاڵ کەمی کرد و ناسداک 1.2% دابەزی. S&P 500 بەیانی نزیکی 1% بەرز بووبووەوە، بەڵام دواتر هەمووی لەدەست دا.",
+    "title_ar": "وول ستريت تغلق على تراجع وداو جونز يخسر 494 نقطة",
+    "body_ar": "أغلق مؤشر S&P 500 يوم الاثنين منخفضاً 1.2% عند 6,984.58 نقطة. وخسر داو جونز 494 نقطة وتراجع ناسداك 1.2%. وكان S&P 500 قد صعد نحو 1% صباحاً قبل أن يفقد مكاسبه.",
+    "title_en": "Wall Street closes lower, Dow loses 494 points",
+    "body_en": "The S&P 500 closed down 1.2% at 6,984.58 on Monday. The Dow lost 494 points and the Nasdaq fell 1.2%. The S&P 500 had been up nearly 1% in the morning before losing its gains."
+  },
+  {
+    "cat": "security",
+    "country": "ئێران",
+    "at": "2026-12-14T20:16:00Z",
+    "title": "ئێران: فەرمانمان داوە گەمارۆی دەریایی ئەمریکا بشکێنرێت",
+    "body": "موحسین ڕەزایی، سکرتێری ئەنجومەنی باڵای ئاسایشی نیشتمانیی ئێران، دەڵێت فەرمان دراوە بە هێزەکان لە کەشتییەکانی ئەمریکا بدەن ئەگەر لە مەودایەکی دیاریکراو نزیکتر ببنەوە. مەودایەکەی ئاشکرا نەکرد. گەمارۆکە لە مانگی 7ەوە دووبارە سەپێنراوەتەوە.",
+    "title_ar": "إيران: أصدرنا أوامر لكسر الحصار البحري الأمريكي",
+    "body_ar": "قال محسن رضائي، أمين المجلس الأعلى للأمن القومي الإيراني، إن القوات المسلحة تلقت أوامر بضرب السفن الأمريكية إذا اقتربت أكثر من مسافة معينة. ولم يكشف عن هذه المسافة. وكانت واشنطن قد أعادت فرض الحصار في يوليو.",
+    "title_en": "Iran says it has ordered forces to break US blockade",
+    "body_en": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, said forces have been ordered to strike US ships that come closer than a certain distance. He did not say what the distance is. Washington reimposed the blockade in July."
+  },
+  {
+    "cat": "economy",
     "country": "ئەمریکا",
     "at": "2026-12-14T17:39:00Z",
     "title": "وۆڵ ستریت دابەزی، پشکی بانکەکان لە پێشەوە",
@@ -9,6 +75,17 @@
     "body_ar": "تراجع مؤشر S&P 500 بنسبة 0.4% في منتصف الجلسة، وخسر داو جونز 245 نقطة. وتصدّرت أسهم البنوك الخسائر، إذ هبط سهم JPMorgan بنسبة 2.4%. وانخفض عائد سندات الخزانة الأمريكية لأجل 10 سنوات إلى 4.84%.",
     "title_en": "Wall Street slips as bank stocks lead losses",
     "body_en": "The S&P 500 was down 0.4% at midday and the Dow lost 245 points. Bank stocks led the losses, with JPMorgan down 2.4%. The 10-year US Treasury yield fell to 4.84%."
+  },
+  {
+    "cat": "energy",
+    "country": "ئەمریکا",
+    "at": "2026-12-14T17:23:00Z",
+    "title": "ترەمپ: کار لەسەر ناردنی نەوت بۆ چین دەکەین",
+    "body": "ترەمپ لە لوتکەی G20 گوتی کار لەسەر ڕێککەوتنێک لەگەڵ چین دەکات بۆ ناردنی نەوتی خاوی ئەمریکا بۆ پاڵاوتن لەوێ. هێشتا هیچ ڕێککەوتنێک واژۆ نەکراوە. بڕیارە ئەمشەو ترەمپ و شی جینپینگ لە میامی لەسەر نانی ئێوارە کۆببنەوە.",
+    "title_ar": "ترامب: نعمل على اتفاق لإرسال النفط إلى الصين",
+    "body_ar": "قال ترامب خلال قمة G20 إنه يعمل على اتفاق مع بكين لإرسال النفط الخام الأمريكي إلى الصين لتكريره هناك. ولم يُوقَّع أي اتفاق حتى الآن. ومن المقرر أن يلتقي ترامب والرئيس الصيني شي جين بينغ على العشاء في ميامي مساء اليوم الثلاثاء.",
+    "title_en": "Trump says he is working on oil deal with China",
+    "body_en": "At the G20 summit, Trump said he is working on a deal with Beijing to send US crude oil to China for refining. No deal has been signed yet. Trump and Chinese President Xi Jinping are due to meet over dinner in Miami on Tuesday evening."
   },
   {
     "cat": "economy",
@@ -42,6 +119,17 @@
     "body_ar": "دعا ترامب على هامش قمة مجموعة العشرين في ميامي السعودية إلى الانضمام إلى اتفاقيات أبراهام. ولم يقدّم جواباً واضحاً بشأن ربط التعاون النووي المدني بهذا الشرط. وتؤكد الرياض أنها لن تطبّع العلاقات إلا مع قيام دولة فلسطينية.",
     "title_en": "Trump urges Saudi Arabia to normalize ties with Israel",
     "body_en": "At the G20 summit in Miami, Trump urged Saudi Arabia to join the Abraham Accords. He gave no clear answer on whether civilian nuclear cooperation depends on it. Saudi Arabia says it will only normalize ties if a Palestinian state is created."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-14T11:40:00Z",
+    "title": "کارەبای 24 کاتژمێری بڕیارە لە مانگی 1 بگەڕێتەوە",
+    "body": "پڕۆژەی ڕووناکی پێشبینی دەکات کارەبای 24 کاتژمێری لە مانگی 1 بگەڕێتەوە بۆ هەرێم. ئێستا ڕۆژانە 20 کاتژمێر کارەبا هەیە و 500 بۆ 600 مێگاواتی تر پێویستە. دوای هێرشە درۆنییەکەی سەر کێڵگەی کۆرمۆر لە سەرەتای مانگی 11، کارەبا دابەزیبوو بۆ 6 کاتژمێر.",
+    "title_ar": "توقعات بعودة الكهرباء على مدار الساعة في كوردستان خلال يناير",
+    "body_ar": "يتوقع مشروع روناكي عودة الكهرباء 24 ساعة يومياً إلى إقليم كوردستان في يناير. ويبلغ التجهيز حالياً 20 ساعة يومياً، ولا تزال هناك حاجة إلى 500 إلى 600 ميغاواط إضافية. وكانت ساعات التجهيز قد انخفضت إلى 6 ساعات بعد هجوم بطائرة مسيّرة على حقل كورمور للغاز مطلع نوفمبر.",
+    "title_en": "Kurdistan's 24-hour power expected back in January",
+    "body_en": "The Runaki project expects 24-hour electricity to return to the Kurdistan Region in January. Supply is now 20 hours a day and another 500 to 600 megawatts is needed. Power had dropped to 6 hours a day after a drone attack on the Khor Mor gas field in early November."
   },
   {
     "cat": "security",
@@ -350,93 +438,5 @@
     "body_ar": "أقر مجلس النواب بأغلبية 213 صوتاً مقابل 208 قراراً يطالب بسحب القوات الأمريكية من الحرب على إيران ما لم يوافق الكونغرس. ولا يتضمن القرار موعداً أو آلية للتنفيذ، ويعارضه البيت الأبيض.",
     "title_en": "Congress votes to end the Iran war",
     "body_en": "The House voted 213 to 208 for a resolution calling for US forces to be pulled out of the Iran war without approval from Congress. The resolution has no deadline or enforcement mechanism, and the White House opposes it."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-09T19:00:00Z",
-    "title": "فیدراڵ سوودی بەرزکردەوە بۆ 4.00% تا 4.25%",
-    "body": "بانکی فیدراڵ وەک چاوەڕوانکراو سوودی بەرزکردەوە و ئاماژەی بە بەرزکردنەوەی زیاتر لە 2027 دا. زێڕ نزیکەی 1% دابەزی بۆ 3,720 دۆلار و پێوەری دۆلار سەرووی 105 بوو.",
-    "title_ar": "الفيدرالي يرفع الفائدة إلى نطاق 4.00% و4.25%",
-    "body_ar": "رفع الاحتياطي الفيدرالي الفائدة كما كان متوقعاً، وأشار إلى مزيد من الرفع في 2027. وتراجع الذهب نحو 1% إلى 3,720 دولار، وتجاوز مؤشر الدولار مستوى 105.",
-    "title_en": "Fed raises rates to 4.00% to 4.25%",
-    "body_en": "The Fed raised rates as expected and signaled more hikes in 2027. Gold fell about 1% to $3,720 and the dollar index rose above 105."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-08T09:00:00Z",
-    "title": "فیدان لە هەولێر مەسعود بارزانی و مەسرور بارزانی بینی",
-    "body": "هاکان فیدان وەزیری دەرەوەی تورکیا ئەمڕۆ لە پیرمام لەگەڵ مەسعود بارزانی کۆبووەوە و دواتر مەسرور بارزانی بینی. فیدان گوتی تورکیا دەیەوێ کێشەکانی هەولێر و بەغدا بە گفتوگۆ و لە چوارچێوەی دەستوور چارەسەر بکرێن.",
-    "title_ar": "فيدان يلتقي مسعود بارزاني ومسرور بارزاني في أربيل",
-    "body_ar": "التقى وزير الخارجية التركي هاكان فيدان اليوم مسعود بارزاني في بيرمام، ثم التقى مسرور بارزاني. وقال فيدان إن تركيا تريد حل خلافات أربيل وبغداد بالحوار وضمن إطار الدستور.",
-    "title_en": "Fidan meets Masoud and Masrour Barzani in Erbil",
-    "body_en": "Turkish Foreign Minister Hakan Fidan met Masoud Barzani in Pirmam today and then met Masrour Barzani. Fidan said Turkey wants Erbil-Baghdad disputes solved through dialogue and within the constitution."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-08T07:00:00Z",
-    "title": "فیدان ئەمڕۆ لە هەولێر لەگەڵ سەرکردەکانی هەرێم کۆدەبێتەوە",
-    "body": "وەزیری دەرەوەی تورکیا هاکان فیدان چاوەڕێ دەکرێ ئەمڕۆ لە هەولێر لەگەڵ مەسرور بارزانی و سەرکردەکانی هەرێم کۆببێتەوە. گرژی نێوان هەولێر و بەغدا لە سەر دەروازە سنوورییەکان و کێڵگە نەوتییەکان بابەتی سەرەکییە. بە پێی ڕاپۆرتەکان تورکیا ئامادەیە نێوەندگیری بکات.",
-    "title_ar": "فيدان يلتقي قادة إقليم كوردستان في أربيل اليوم",
-    "body_ar": "من المتوقع أن يلتقي وزير الخارجية التركي هاكان فيدان اليوم في أربيل مسرور بارزاني وقادة إقليم كوردستان. ويتصدر التوتر بين أربيل وبغداد بشأن المنافذ الحدودية والحقول النفطية جدول اللقاءات. وتفيد تقارير بأن تركيا مستعدة للوساطة.",
-    "title_en": "Fidan to meet Kurdistan Region leaders in Erbil today",
-    "body_en": "Turkish Foreign Minister Hakan Fidan is expected to meet Masrour Barzani and other Kurdistan Region leaders in Erbil today. Erbil-Baghdad tension over border crossings and oil fields is the main topic. Reports say Turkey is ready to mediate."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-08T05:30:00Z",
-    "title": "لیژنەی هاوبەشی بەغدا و هەولێر بۆ پشکنینی دەروازە سنوورییەکان",
-    "body": "سەرۆک وەزیرانی عێراق عەلی زەیدی فەرمانی دا لیژنەیەکی هاوبەش دەروازە فەرمی و نافەرمییەکانی هەرێم بپشکنێ. لیژنەکە ئەمڕۆ دەست بە کار دەکا و دەبێ لە ماوەی 5 ڕۆژدا ڕاپۆرت بدا. وتەبێژی حکوومەت گوتی 23 دەروازەی نافەرمی بۆ قاچاخی نەوت بەکار دێن.",
-    "title_ar": "لجنة مشتركة بين بغداد وأربيل لتفتيش المنافذ الحدودية",
-    "body_ar": "أمر رئيس الوزراء العراقي علي الزيدي لجنة مشتركة بتفتيش المنافذ الرسمية وغير الرسمية في إقليم كوردستان. وتبدأ اللجنة عملها اليوم، وعليها تقديم تقريرها خلال 5 أيام. وقال المتحدث باسم الحكومة إن 23 منفذاً غير رسمي تُستخدم لتهريب النفط.",
-    "title_en": "Joint Baghdad-Erbil committee to inspect border crossings",
-    "body_en": "Iraqi Prime Minister Ali al-Zaidi ordered a joint committee to inspect the Kurdistan Region's official and unofficial crossings. The committee starts work today and must report within 5 days. A government spokesman said 23 unofficial crossings are used to smuggle oil."
-  },
-  {
-    "cat": "security",
-    "country": "ئەمریکا",
-    "at": "2026-12-08T05:20:00Z",
-    "title": "ڤانس: هەڕەشەی هورمز شەڕێکی گەورە پێویست ناکا",
-    "body": "جەی دی ڤانس جێگری سەرۆکی ئەمریکا گوتی هەڕەشە لە سەر سەربازانی ئەمریکا لە نزیک هورمز پاساوی ئۆپەراسیۆنی سەربازی گەورە نییە. هاوکات بەرپرسانی ئەمریکا هەواڵی پلانی هێرشی هاوبەش لەگەڵ ئیسرائیل بۆ سەر ئێران لەم هەفتەیەدا ڕەت کردەوە.",
-    "title_ar": "فانس: تهديد هرمز لا يستدعي حرباً كبيرة",
-    "body_ar": "قال نائب الرئيس الأمريكي جي دي فانس إن التهديد الذي يواجه الجنود الأمريكيين قرب هرمز لا يبرر عملية عسكرية كبيرة. في الوقت نفسه نفى مسؤولون أمريكيون تقارير عن خطة لهجوم مشترك مع إسرائيل على إيران هذا الأسبوع.",
-    "title_en": "Vance: Hormuz threat does not require a major war",
-    "body_en": "US Vice President JD Vance said the threat to US troops near Hormuz does not justify a major military operation. US officials also denied reports of a plan for a joint strike on Iran with Israel this week."
-  },
-  {
-    "cat": "energy",
-    "country": "ئەمریکا",
-    "at": "2026-12-08T04:10:00Z",
-    "title": "ئەمریکا 8 تانکەری پەیوەست بە ئێرانی لە لیستی سزا لابرد",
-    "body": "وەزارەتی دارایی ئەمریکا 8 تانکەری پەیوەست بە ئێرانی لە لیستی سزاکان دەرهێنا، ڕەنگە بۆ ئەوەی وەک ئاسن بفرۆشرێن. ئەمە بەشێک بوو لە پێداچوونەوەیەک کە 63 ناوی لە لیستەکە لابرد.",
-    "title_ar": "أمريكا ترفع 8 ناقلات مرتبطة بإيران من قائمة العقوبات",
-    "body_ar": "رفعت وزارة الخزانة الأمريكية 8 ناقلات مرتبطة بإيران من قائمة العقوبات، ربما تمهيداً لبيعها خردة. وجاء ذلك ضمن مراجعة أزالت 63 اسماً من القائمة.",
-    "title_en": "US removes 8 Iran-linked tankers from sanctions list",
-    "body_en": "The US Treasury removed 8 Iran-linked tankers from its sanctions list, possibly so they can be sold as scrap. It was part of a review that removed 63 names from the list."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-08T03:00:00Z",
-    "title": "نەوت زیاتر لە 2% دابەزی، زێڕ نزیکی 3,800 دۆلارە",
-    "body": "نەوتی برێنت دوێنێ بە دابەزینی 2.2% لە سەر 89.42 دۆلار داخرا و نەوتی ئەمریکی گەیشتە 81.23 دۆلار. زێڕ دوێنێ گەیشتە بەرزترین ئاستی دوو هەفتە بە 3,823 دۆلار، بەڵام ئەمڕۆ بەیانی نزیکەی 3,793 دۆلار بوو. بازاڕ چاوەڕێی بڕیاری فیدراڵی چوارشەممەیە.",
-    "title_ar": "النفط يتراجع أكثر من 2% والذهب قرب 3,800 دولار",
-    "body_ar": "أغلق برنت أمس متراجعاً 2.2% عند 89.42 دولار، ووصل الخام الأمريكي إلى 81.23 دولار. وبلغ الذهب أمس أعلى مستوى في أسبوعين عند 3,823 دولار، لكنه كان صباح اليوم نحو 3,793 دولار. وتترقب الأسواق قرار الفيدرالي يوم الأربعاء.",
-    "title_en": "Oil drops over 2%, gold near $3,800",
-    "body_en": "Brent closed yesterday down 2.2% at $89.42 and US crude reached $81.23. Gold hit a two-week high of $3,823 yesterday but was around $3,793 this morning. Markets are waiting for the Fed decision on Wednesday."
-  },
-  {
-    "cat": "politics",
-    "country": "ئێران",
-    "at": "2026-12-07T23:15:00Z",
-    "title": "ئێران کۆبوونەوەی ئەنجومەنی ئاسایشی بایکۆت کرد",
-    "body": "ئێران بەشداری کۆبوونەوەی ئەنجومەنی ئاسایشی نەتەوە یەکگرتووەکانی لە سەر بەرنامە ناوەکییەکەی نەکرد. سەرۆکی دەزگای ئەتۆمی ئێران گوتی ڕێبەر هێشتا ڕێگەی بە دانوستانی ناوەکی نەداوە.",
-    "title_ar": "إيران تقاطع اجتماع مجلس الأمن",
-    "body_ar": "لم تشارك إيران في اجتماع مجلس الأمن الدولي بشأن برنامجها النووي. وقال رئيس منظمة الطاقة الذرية الإيرانية إن المرشد لم يأذن بعد بمفاوضات نووية.",
-    "title_en": "Iran boycotts Security Council meeting",
-    "body_en": "Iran did not attend the UN Security Council meeting on its nuclear program. The head of Iran's atomic energy agency said the Supreme Leader has not yet allowed nuclear talks."
   }
 ]
