@@ -1,3 +1,4 @@
+import { roomApi } from './room.js';
 // BYREX server (Cloudflare Worker).
 // - /api/activate, /api/check: Pro codes, each code works on at most 2 devices.
 // - /api/content: the app's data.json; Pro parts (sealed in the public repo, see tools/seal.py) only for a valid Pro code.
@@ -628,6 +629,7 @@ export default {
         if (p === '/api/owner' && req.method === 'POST') return await ownerPro(env, req);
         if (p.startsWith('/api/payreq/') && req.method === 'POST') return await payReq(env, req, p.slice(12));
         if (p.startsWith('/api/chat/') && req.method === 'POST') return await chatApi(env, req, p.slice(10), readToken);
+        if (p.startsWith('/api/room/') && req.method === 'POST') return await roomApi(env, req, p.slice(10), readToken);
         if (p === '/api/agree' && req.method === 'POST') return await agreeApi(env, req);
         if (p === '/api/ref' && req.method === 'POST') return await refApi(env, req);
         if (p.startsWith('/api/push/')) return await pushApi(env, req, p.slice(10));
