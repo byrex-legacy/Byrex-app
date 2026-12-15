@@ -57,14 +57,19 @@ export async function addMessage(env, m) {
   await kput(env, 'push:q', q);
 }
 
+const LOCKED = true;
+
 async function sendBatch(env) {
   const q = await kget(env, 'push:q', []);
   if (!q.length) return;
   const job = q[0];
   const page = await env.KV.list({ prefix: 'ps:', cursor: job.cursor || undefined, limit: PER_RUN });
+  // app closed for now (LOCKED): only the owner's phone gets notifications
+  const oid = LOCKED && await env.KV.get('sys:owner'), odev = oid && ((await kget(env, 'u:' + oid, null)) || {}).dev;
   await Promise.all(page.keys.map(async k => {
     const sub = await kget(env, k.name, null);
     if (!sub) return;
+    if (LOCKED && (!odev || sub.dev !== odev)) return;
     if (job.kind && (sub.off || []).includes(job.kind)) return; // this phone turned that kind off in Settings
     try {
       const r = await fetch(sub.endpoint, { method: 'POST', headers: { TTL: '21600', Urgency: 'normal', Authorization: await vapidHeader(env, sub.endpoint), 'Content-Length': '0' } });
