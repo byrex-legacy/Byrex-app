@@ -260,14 +260,17 @@ async function bars5(sym) {
   const res = (await r.json()).chart.result[0], q = res.indicators.quote[0];
   let K = (res.timestamp || []).map((t, i) => ({ t: t * 1000, h: q.high[i], l: q.low[i], c: q.close[i] })).filter(k => k.h != null && k.l != null);
   if ((sym === 'XAUUSD' || sym === 'XAGUSD') && K.length) { // futures shifted onto real spot, like the price page
-    try {
-      const j = await (await fetch('https://api.gold-api.com/price/' + sym.slice(0, 3), { headers: UAH, signal: AbortSignal.timeout(4000) })).json();
-      const b = K[K.length - 1].c - +j.price;
-      if (+j.price > 0 && Math.abs(b) < 0.05 * j.price) K = K.map(k => ({ t: k.t, h: k.h - b, l: k.l - b, c: k.c - b }));
-    } catch (e) {}
+    // no real spot price this time: skip the tick (futures are about $30 off spot and would fake entries and stops)
+    const j = await (await fetch('https://api.gold-api.com/price/' + sym.slice(0, 3), { headers: UAH, signal: AbortSignal.timeout(4000) })).json();
+    const b = K[K.length - 1].c - +j.price;
+    if (!(+j.price > 0 && Math.abs(b) < 0.05 * j.price)) throw new Error('no spot');
+    K = K.map(k => ({ t: k.t, h: k.h - b, l: k.l - b, c: k.c - b }));
   }
   return K;
 }
+
+// trades whose tracking restarts from the beginning (a wrong stop from unshifted futures on 15/12)
+const TRRESET = { 'xau-h6-20261214-19118': ':2' };
 
 async function tradeTick(env, now = Date.now()) {
   if (!BUILD_PRO_KEY) return;
@@ -276,11 +279,11 @@ async function tradeTick(env, now = Date.now()) {
   const open = [...(d.analyses || []), ...(d.markets || [])].filter(a => a.trade && !a.outcome && TRY[a.sym] && now - Date.parse(a.trade.at) < 7 * 864e5);
   const bars = {};
   for (const a of open) {
-    const t = a.trade, k = 'tr:' + a.id, buy = t.dir === 'buy', P = TRPIP(a.sym), tps = t.tps || [80, 150, 300], nm = trn(a.sym);
+    const t = a.trade, rs = TRRESET[a.id] || '', k = 'tr:' + a.id + rs, buy = t.dir === 'buy', P = TRPIP(a.sym), tps = t.tps || [80, 150, 300], nm = trn(a.sym);
     const st = JSON.parse(await env.KV.get(k) || 'null') || { live: !t.pend, best: 0, done: 0, ts: Date.parse(t.at) };
     if (st.done) continue;
     try { bars[a.sym] = bars[a.sym] || await bars5(a.sym); } catch (e) { continue; }
-    const say = (ev, ku, ar, en) => addMessage(env, { id: `tr-${a.id}-${ev}`, kind: 'trade', title: ku[0], body: ku[1], url: '#analysis', i18n: { ar: { title: ar[0], body: ar[1] }, en: { title: en[0], body: en[1] } } });
+    const say = (ev, ku, ar, en) => addMessage(env, { id: `tr-${a.id}${rs}-${ev}`, kind: 'trade', title: ku[0], body: ku[1], url: '#analysis', i18n: { ar: { title: ar[0], body: ar[1] }, en: { title: en[0], body: en[1] } } });
     const side = buy ? ['کڕین', 'شراء', 'buy'] : ['فرۆشتن', 'بيع', 'sell'];
     for (const b of bars[a.sym]) {
       if (b.t < st.ts) continue;
