@@ -481,7 +481,7 @@ body.lk0{overflow:hidden}
 .rmmt{font-size:13px;color:#F79AA2;text-align:center;padding:8px}
 .prow{position:relative;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .prow img,.prow canvas,.prow svg{-webkit-user-drag:none;-webkit-touch-callout:none}
-.prow>.wm{position:absolute;inset:0;z-index:6;pointer-events:none;border-radius:inherit;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27230%27%20height%3D%27150%27%3E%3Ctext%20x%3D%27115%27%20y%3D%2780%27%20text-anchor%3D%27middle%27%20font-family%3D%27Arial%2Csans-serif%27%20font-weight%3D%27700%27%20font-size%3D%2722%27%20letter-spacing%3D%276%27%20fill%3D%27rgba%28140%2C140%2C150%2C0.16%29%27%20transform%3D%27rotate%28-24%20115%2075%29%27%3EBYREX%3C/text%3E%3C/svg%3E") 0 0/230px 150px repeat}
+.prow>.wm{position:absolute;inset:0;z-index:6;pointer-events:none;border-radius:inherit;opacity:.2;background:url(wm.png) 0 0/260px 170px repeat}
 html.hid .prow{filter:blur(18px)}
 /* ===== BYREX 2 (v6k) ===== */
 :root{--bg:#060608;--s1:#101014;--s2:#16161B;--ln:rgba(255,255,255,.07);--ln2:rgba(255,255,255,.12);--ink:#F3F3F5;--mut:#7E7E8A;--ind:#6462F1;--ind2:#8A88FF;--gold:#D9B45A;--up:#4ECB8A;--dn:#F0626E;--acc:#6462F1;--acc2:#8A88FF;--dim:#62626E}
