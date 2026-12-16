@@ -483,6 +483,19 @@ body.lk0{overflow:hidden}
 .prow img,.prow canvas,.prow svg{-webkit-user-drag:none;-webkit-touch-callout:none}
 .prow>.wm{position:absolute;inset:0;z-index:6;pointer-events:none;border-radius:inherit;opacity:.2;background:url(wm.png) 0 0/380px 250px repeat}
 html.hid .prow{filter:blur(18px)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.du{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:150px;padding:14px;border-radius:24px;color:inherit;overflow:hidden}
+.du b{font:400 18px/1.3 K,sans-serif;position:relative}.du small{font-size:12.5px;color:rgba(255,255,255,.62);margin-top:3px;position:relative}
+.du-c{background:radial-gradient(130% 110% at 0% 0%,rgba(245,198,106,.32),transparent 60%),linear-gradient(160deg,#2A2213,#111015);border:1px solid rgba(245,198,106,.4)}
+.du-c b{color:#FFE3A1}
+.du-c img{position:absolute;top:6px;left:6px;width:78px;height:78px;object-fit:contain}
+.du-r{background:radial-gradient(130% 110% at 0% 0%,rgba(100,98,241,.45),transparent 60%),linear-gradient(160deg,#1E1C3E,#111017);border:1px solid rgba(138,136,255,.45)}
+.du-ic{position:absolute;top:14px;left:14px;width:56px;height:56px;border-radius:18px;display:grid;place-items:center;background:linear-gradient(135deg,#6462F1,#8A88FF);color:#fff;box-shadow:0 10px 26px rgba(100,98,241,.5)}
+.du-new,.du-live{position:absolute;top:14px;right:14px;font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:99px}
+.du-new{background:rgba(245,198,106,.2);color:#FFD98A}
+.du-live{display:flex;align-items:center;gap:6px;background:rgba(34,195,142,.16);color:#4ECB8A}.du-live i{width:7px;height:7px;border-radius:50%;background:#22C38E;box-shadow:0 0 0 4px rgba(34,195,142,.2);animation:dupl 1.6s infinite}
+@keyframes dupl{50%{opacity:.35}}
+.du-go{position:absolute;bottom:14px;left:14px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.08)}
 /* ===== BYREX 2 (v6k) ===== */
 :root{--bg:#060608;--s1:#101014;--s2:#16161B;--ln:rgba(255,255,255,.07);--ln2:rgba(255,255,255,.12);--ink:#F3F3F5;--mut:#7E7E8A;--ind:#6462F1;--ind2:#8A88FF;--gold:#D9B45A;--up:#4ECB8A;--dn:#F0626E;--acc:#6462F1;--acc2:#8A88FF;--dim:#62626E}
 html,body{background:#000}
@@ -1379,14 +1392,14 @@ function vHome(){const l=light(),st=trackStats(),ring=st.pct==null?0:st.pct,nb=n
   <div class="hx-g" id="hsp"></div>
   <div class="hx-c"><div><small>هەفتانە</small><b class="ltr" id="hwk">—</b></div><div><small>مسقاڵی 21</small><b class="ltr" id="hk21">${G&&G.k21?N(G.k21):'—'}</b></div><div><small>عەیاری 18</small><b class="ltr" id="hk18">${G&&G.k18?N(G.k18):'—'}</b></div></div></a>
  <div class="tk" id="htk" aria-label="بازاڕەکان"></div>
+ <div class="duo an" style="animation-delay:.06s"><a class="du du-c" href="#course"><span class="du-new">نوێ</span><img src="img/rx-think.webp" alt=""><b>کۆرسەکان</b><small>لە سەرەتاوە تا ICT</small><i class="du-go">${ic('arl',13,2.4)}</i></a><a class="du du-r" href="#room"><span class="du-live"><i></i>زیندوو</span><span class="du-ic">${ic('chat',26,2)}</span><b>ترەیدەرانی بایڕێکس</b><small>چاتی گشتی</small><i class="du-go">${ic('arl',13,2.4)}</i></a></div>
  <div class="tiles an" style="animation-delay:.06s"><a class="tile card" href="#chart" data-goseg="local"><i class="go">${ic('arl',12,2.2)}</i><img src="img/dollar.webp" alt=""><b class="ltr" id="pdl">${z&&z.p?N(z.p):'—'}</b><small>100 دۆلار</small></a><a class="tile card" href="#chart"><i class="go">${ic('arl',12,2.2)}</i><span class="tic ag">Ag</span><b class="ltr" id="hag">—</b><small>زیو</small></a><a class="tile card" href="#chart"><i class="go">${ic('arl',12,2.2)}</i><span class="tic bt">₿</span><b class="ltr" id="hbt">—</b><small>بیتکۆین</small></a></div>
  ${(r=>rexoCard(r[0],r[1],.04,1))(rexoSay())}
  ${nb?`${sec('هەواڵی گەورەی داهاتوو','#news','هەمووی')}<a class="nx an" href="#news"><div class="nx-i">${ic('clock',22,2.2)}</div><div class="nx-b"><b>${nmK(nb.name)}</b><small>${esc(fDate(nb.at))} · <span class="ltr">${esc(fTime(nb.at))}</span></small></div><div class="nx-c ltr" id="hnc" data-at="${esc(nb.at)}">${cdHTML(nb.at)}</div></a>`:''}
  ${la?`${sec(la.outcome?'دوایین ئەنجام':'دوایین شیکاری','#analysis','شیکارییەکان')}${homeAna(la)}`:''}
  ${sec('ڕاستی پێشبینییەکان','#results','ئەنجامەکان')}
  <a class="card acc an" href="#results" style="animation-delay:.12s"><i class="go">${ic('arl',14,2.2)}</i><div class="ring"><svg viewBox="0 0 120 120"><defs><linearGradient id="rgi"><stop offset="0" stop-color="#8A88FF"/><stop offset="1" stop-color="#5A58E8"/></linearGradient></defs><circle cx="60" cy="60" r="55" fill="none" stroke="#1D1D24" stroke-width="7"/><circle class="p" cx="60" cy="60" r="55" fill="none" stroke="url(#rgi)" stroke-width="7" stroke-linecap="round" stroke-dasharray="345" stroke-dashoffset="${(345*(1-ring/100)).toFixed(1)}"/></svg><div class="ct"><div><b class="ltr"${st.pct==null?'':` data-cnt="${st.pct}" data-suf="%"`}>${st.pct==null?'—':st.pct+'%'}</b><small>سەرکەوتوو بوو</small></div></div></div>
- <div class="legend">${[['شیکاری',st.ana,'var(--ind2)'],['CPI',st.cpi,'var(--gold)'],['FOMC',st.fomc,'#9B9BA6'],['NFP',st.nfp,'#4B4B55']].map(r=>`<div class="lg"><i style="background:${r[2]}"></i>${r[0]}<span class="ltr">${r[1].n?r[1].h+'/'+r[1].n:'—'}</span></div>`).join('')}</div></a>
- <a class="crs an" href="#course" style="animation-delay:.16s"><img src="img/rx-think.webp" alt=""><div><span class="cok">نوێ</span><b>کۆرسەکانی BYREX</b><small>ناساندنی بازاڕ، ڕیسک، سایکۆلۆژی، فەندەمێنتاڵ و ICT</small></div><i class="go">${ic('arl',14,2.2)}</i></a>`}
+ <div class="legend">${[['شیکاری',st.ana,'var(--ind2)'],['CPI',st.cpi,'var(--gold)'],['FOMC',st.fomc,'#9B9BA6'],['NFP',st.nfp,'#4B4B55']].map(r=>`<div class="lg"><i style="background:${r[2]}"></i>${r[0]}<span class="ltr">${r[1].n?r[1].h+'/'+r[1].n:'—'}</span></div>`).join('')}</div></a>`}
 // countdown to the next big news: days, hours, minutes
 function cdHTML(at){const ms=Math.max(0,Date.parse(at)-Date.now()),d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);
  return [[d,'ڕۆژ'],[h,'کاتژمێر'],[m,'خولەک']].filter((x,k)=>k>0||x[0]>0).map(x=>`<span><b>${String(x[0]).padStart(2,'0')}</b><small>${x[1]}</small></span>`).join('')}
