@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261216b';
+const APPV='20261216c';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -1392,7 +1392,7 @@ function vHome(){const l=light(),st=trackStats(),ring=st.pct==null?0:st.pct,nb=n
   <div class="hx-g" id="hsp"></div>
   <div class="hx-c"><div><small>هەفتانە</small><b class="ltr" id="hwk">—</b></div><div><small>مسقاڵی 21</small><b class="ltr" id="hk21">${G&&G.k21?N(G.k21):'—'}</b></div><div><small>عەیاری 18</small><b class="ltr" id="hk18">${G&&G.k18?N(G.k18):'—'}</b></div></div></a>
  <div class="tk" id="htk" aria-label="بازاڕەکان"></div>
- <div class="duo an" style="animation-delay:.06s"><a class="du du-c" href="#course"><span class="du-new">نوێ</span><img src="img/rx-think.webp" alt=""><b>کۆرسەکان</b><small>لە سەرەتاوە تا ICT</small><i class="du-go">${ic('arl',13,2.4)}</i></a><a class="du du-r" href="#room"><span class="du-live"><i></i>زیندوو</span><span class="du-ic">${ic('chat',26,2)}</span><b>ترەیدەرانی بایڕێکس</b><small>چاتی گشتی</small><i class="du-go">${ic('arl',13,2.4)}</i></a></div>
+ <div class="duo an" style="animation-delay:.06s"><a class="du du-c" href="#course"><span class="du-new">نوێ</span><img src="img/rx-think.webp" alt=""><b>کۆرسەکان</b><small>لە سەرەتاوە تا ئاستی پێشکەوتوو</small><i class="du-go">${ic('arl',13,2.4)}</i></a><a class="du du-r" href="#room"><span class="du-live"><i></i>زیندوو</span><span class="du-ic">${ic('chat',26,2)}</span><b>ترەیدەرانی بایڕێکس</b><small>چاتی گشتی</small><i class="du-go">${ic('arl',13,2.4)}</i></a></div>
  <div class="tiles an" style="animation-delay:.06s"><a class="tile card" href="#chart" data-goseg="local"><i class="go">${ic('arl',12,2.2)}</i><img src="img/dollar.webp" alt=""><b class="ltr" id="pdl">${z&&z.p?N(z.p):'—'}</b><small>100 دۆلار</small></a><a class="tile card" href="#chart"><i class="go">${ic('arl',12,2.2)}</i><span class="tic ag">Ag</span><b class="ltr" id="hag">—</b><small>زیو</small></a><a class="tile card" href="#chart"><i class="go">${ic('arl',12,2.2)}</i><span class="tic bt">₿</span><b class="ltr" id="hbt">—</b><small>بیتکۆین</small></a></div>
  ${(r=>rexoCard(r[0],r[1],.04,1))(rexoSay())}
  ${nb?`${sec('هەواڵی گەورەی داهاتوو','#news','هەمووی')}<a class="nx an" href="#news"><div class="nx-i">${ic('clock',22,2.2)}</div><div class="nx-b"><b>${nmK(nb.name)}</b><small>${esc(fDate(nb.at))} · <span class="ltr">${esc(fTime(nb.at))}</span></small></div><div class="nx-c ltr" id="hnc" data-at="${esc(nb.at)}">${cdHTML(nb.at)}</div></a>`:''}
