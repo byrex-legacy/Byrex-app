@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261216a';
+const APPV='20261216b';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -1540,7 +1540,7 @@ function vPro(){const BL=CFG.BROKER_LINK||'',MD=CFG.MIN_DEPOSIT||'',MP=CFG.MONTH
   ${PRO()?`<div class="panel" style="padding:16px;margin-top:12px;text-align:center"><b class="up">پڕۆ چالاکە</b>${(()=>{const n=proLeft(),u=+ls.get('byx_until')||0;if(n==null)return '';const d=iq(new Date(u).toISOString());return `<div class="mut" style="margin-top:6px;font-size:14px">${n>0?`<span class="ltr">${n}</span> ڕۆژی ماوە · تا <span class="ltr">${+d.day}/${+d.month}</span>`:'ئەمڕۆ تەواو دەبێت'}</div>${n<=7?`<a class="btn pri" href="${RENEW}" target="_blank" rel="noopener" style="margin-top:12px">${ic('tg',18,1.8)}تازەکردنەوەی پڕۆ</a>`:''}`})()}</div>`:`
  ${BL?`<div class="seg" style="margin-top:16px" role="group" aria-label="ڕێگای کردنەوە"><button type="button" id="pA" aria-pressed="true">هەژماری بڕۆکەر</button><button type="button" id="pB" aria-pressed="false">مانگانە</button></div>
  <div id="wA"><div class="panel form" style="margin-top:10px">
-  <div class="stp2"><span class="n">1</span><div><b>هەژمار بکەرەوە</b><small>بێ پارە بۆ پڕۆ${MD?`، بەس کەمترین پارەی هەژمارەکە <span class="ltr">${esc(MD)}</span> بێت`:''}</small></div></div>
+  <div class="stp2"><span class="n">1</span><div><b>هەژمار بکەرەوە</b><small>پڕۆ بە خۆڕایی${MD?`، بەس کەمترین پارەی هەژمارەکە <span class="ltr">${esc(MD)}</span> بێت`:''}</small></div></div>
   <a class="btn pri" id="brokerBtn" href="${BL?esc(BL):'#'}" target="_blank" rel="noopener">هەژمار بکەرەوە</a>
   <div class="stp2"><span class="n">2</span><div><b>ژمارەی هەژمارەکەت بنێرە</b><small>دوای پشکنین کۆدی پڕۆی هەمیشەییت بۆ دێت</small></div></div>
   <input class="in" id="accNo" inputmode="numeric" placeholder="ژمارەی هەژمار" aria-label="ژمارەی هەژمار">
@@ -1619,7 +1619,7 @@ let GATE=(!PREVIEW||window.BYREX_GATE)&&ls.get('byx_gate')==='1'&&!ls.get('byx_s
 async function gateCheck(){if(PREVIEW&&!window.BYREX_GATE)return;if(ls.get('byx_sess')){GATE=false;return}
  const r=await api('acct/ready',{});if(!r.ok)return;const need=!!r.ready;ls.set('byx_gate',need?'1':'');if(need!==GATE){GATE=need;render()}}
 function vGate(){return `${langPick()}<div class="gate"><div class="hero an"><svg class="rad" viewBox="-100 -100 200 200">${radBars()}</svg><span class="tg">بەخێربێیت بۆ بایڕێکس</span><img src="img/rx-wave.webp" alt="ڕێکسۆ"></div>
- <div class="gt-t an" style="animation-delay:.08s"><b class="ltr">BYREX</b><p>بۆ بەکارهێنانی ئەپەکە هەژمارێک دروست بکە. تەنها بە تێلێگرام، بێ پاسوۆرد و بێ پارە.</p></div>
+ <div class="gt-t an" style="animation-delay:.08s"><b class="ltr">BYREX</b><p>بۆ بەکارهێنانی ئەپەکە هەژمارێک دروست بکە. تەنها بە تێلێگرام، بێ پاسوۆرد و بە خۆڕایی.</p></div>
  <div class="gt-l an" style="animation-delay:.16s"><div><span>${ic('check',15,2.6)}</span>نرخی زێڕ و دۆلار و شیکاری ڕۆژانە</div><div><span>${ic('check',15,2.6)}</span>هەواڵە گرنگەکان و پێشبینییەکانمان</div><div><span>${ic('check',15,2.6)}</span>هەر مۆبایلێک تەنها یەک هەژمار</div></div>
  <button type="button" class="btn tgb an" data-login style="animation-delay:.24s">${ic('tg',18,1.9)}چوونەژوورەوە بە تێلێگرام</button><p class="fine" style="margin-top:12px">بە چوونەژوورەوە ڕازی دەبیت بە <a href="#terms" style="text-decoration:underline">مەرجەکان</a></p></div>`}
 function gate(){const ok=(ACC()||{}).owner;let o=document.getElementById('lkx');if(ok){if(o){o.remove();document.body.classList.remove('lk0')}return}
