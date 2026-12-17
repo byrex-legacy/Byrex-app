@@ -1,6 +1,83 @@
 [
  {
   "cat": "economy",
+  "country": "ئەمریکا",
+  "at": "2026-12-17T16:35:00Z",
+  "title": "ناسداک 3.5% بەرز بووەوە، نڤیدیا پێشەنگە",
+  "body": "پێش نیوەڕۆی پێنجشەممە بە کاتی نیویۆرک، ناسداک 3.5%، S&P 500 بە 2.64% و داو جۆنز 1.82% بەرز بوونەوە. پشکی نڤیدیا زیاتر لە 8% بەرز بووەوە، لە کاتێکدا وەزیری بازرگانی هاوارد لوتنیک لە سێنات بەرگری لە ڕێساکانی هەناردەی چیپ دەکرد. بازاڕ هێشتا دانەخراوە و ئەنجامەکانی مایکرۆن دوای داخستن ڕادەگەیەنرێن.",
+  "title_ar": "ناسداك يقفز 3.5% بقيادة إنفيديا",
+  "body_ar": "قبل ظهر الخميس بتوقيت نيويورك، ارتفع مؤشر ناسداك 3.5% وS&P 500 بنسبة 2.64% وداو جونز 1.82%. وصعد سهم إنفيديا أكثر من 8%، بينما كان وزير التجارة هاورد لوتنيك يدافع أمام مجلس الشيوخ عن قيود تصدير الرقائق. ولم تُغلق السوق بعد، وتصدر نتائج مايكرون بعد الإغلاق.",
+  "title_en": "Nasdaq jumps 3.5%, led by Nvidia",
+  "body_en": "Late Thursday morning in New York, the Nasdaq was up 3.5%, the S&P 500 2.64% and the Dow 1.82%. Nvidia shares rose more than 8% as Commerce Secretary Howard Lutnick defended chip export controls in the Senate. The market has not closed yet, and Micron's results are due after the close."
+ },
+ {
+  "cat": "energy",
+  "country": "جیهان",
+  "at": "2026-12-17T15:50:00Z",
+  "title": "برێنت زیاتر لە 3% بەرز بووەوە بۆ 88.86 دۆلار",
+  "body": "نەوتی برێنت ئێوارەی پێنجشەممە 3.11% بەرز بووەوە بۆ 88.86 دۆلار و نەوتی ئەمریکی 3.69% بۆ 81.23 دۆلار. هۆکاری سەرەکی هێرشەکانی سەر تانکەرەکانە لە ڕۆژهەڵاتی ناوەڕاست. چوارشەممەش هەردووکیان نزیکەی 3% بەرز بووبوونەوە.",
+  "title_ar": "برنت يرتفع أكثر من 3% إلى 88.86 دولاراً",
+  "body_ar": "ارتفع خام برنت 3.11% مساء الخميس إلى 88.86 دولاراً للبرميل، وصعد الخام الأمريكي 3.69% إلى 81.23 دولاراً. والسبب الرئيسي هو الهجمات على ناقلات النفط في الشرق الأوسط. وكان الخامان قد ارتفعا نحو 3% الأربعاء أيضاً.",
+  "title_en": "Brent rises more than 3% to $88.86",
+  "body_en": "Brent rose 3.11% to $88.86 a barrel on Thursday evening and US crude gained 3.69% to $81.23. The main reason is the attacks on tankers in the Middle East. Both had also risen about 3% on Wednesday."
+ },
+ {
+  "cat": "kurdistan",
+  "country": "هەرێمی کوردستان",
+  "at": "2026-12-17T15:04:00Z",
+  "title": "پارتی و یەکێتی: لە بەغدا پێکەوە کار دەکەین",
+  "body": "پارتی و یەکێتی دوای کۆبوونەوەی پێنجشەممەیان لە هەولێر ڕاگەیێندراوێکی هاوبەشیان بڵاو کردەوە. ڕێککەوتن لەسەر ئەوەی لە بەغدا پێکەوە کار بکەن بۆ پاراستنی مافە دەستوورییەکانی هەرێم. هەروەها باسی دۆخی هەرێم و کێشەکانی لەگەڵ بەغدا کرا.",
+  "title_ar": "الديمقراطي والاتحاد الوطني: سنعمل معاً في بغداد",
+  "body_ar": "أصدر الحزب الديمقراطي الكوردستاني والاتحاد الوطني الكوردستاني بياناً مشتركاً بعد اجتماعهما الخميس في أربيل. واتفقا على العمل معاً في بغداد للدفاع عن الحقوق الدستورية لإقليم كوردستان. وبحث الاجتماع أيضاً وضع الإقليم وخلافاته مع بغداد.",
+  "title_en": "KDP and PUK agree to work together in Baghdad",
+  "body_en": "The KDP and PUK issued a joint statement after their meeting in Erbil on Thursday. They agreed to work together in Baghdad to defend the Kurdistan Region's constitutional rights. They also discussed the situation in the Region and its disputes with Baghdad."
+ },
+ {
+  "cat": "security",
+  "country": "ئێران",
+  "at": "2026-12-17T14:50:00Z",
+  "title": "سەرچاوەکان: ئێران لە 24 کاتژمێردا لە 8 تانکەری داوە",
+  "body": "سەرچاوە ئەمنییە دەریاییەکان بە ڕۆیتەرزیان گوت ئێران لە 24 کاتژمێردا لانیکەم لە 8 تانکەری نەوتی داوە. ئەمە زۆرترین ژمارەیە لە یەک ڕۆژدا لەوەتەی جەنگ لە شوبات دەستی پێکردووە. بەرپرسانی ئێران هێشتا وەڵامیان نەداوەتەوە.",
+  "title_ar": "مصادر: إيران أصابت 8 ناقلات نفط خلال 24 ساعة",
+  "body_ar": "قالت مصادر أمنية بحرية لرويترز إن إيران أصابت ما لا يقل عن 8 ناقلات نفط خلال 24 ساعة. وهذا أكبر عدد في يوم واحد منذ بدء الحرب في شباط. ولم يرد المسؤولون الإيرانيون على طلبات التعليق حتى الآن.",
+  "title_en": "Sources: Iran hit 8 oil tankers in 24 hours",
+  "body_en": "Maritime security sources told Reuters that Iran hit at least 8 oil tankers in 24 hours. That is the most in a single day since the war began in February. Iranian officials have not yet responded to requests for comment."
+ },
+ {
+  "cat": "kurdistan",
+  "country": "عێراق",
+  "at": "2026-12-17T13:43:00Z",
+  "title": "عێراق دەستی بەسەر 181 درۆن لە نزیک بەغدا گرت",
+  "body": "هێزەکانی دژەتیرۆری عێراق پێنجشەممە لە 3 کۆگای گەورە لە دەوروبەری بەغدا دەستیان بەسەر 181 درۆن و کەلوپەلی سەربازیی دیکەدا گرت. نووسینگەی فەرماندەی گشتیی هێزە چەکدارەکان هەواڵەکەی ڕاگەیاند. لە ڕاگەیێندراوەکەدا نەگوترا درۆنەکان هی کێن.",
+  "title_ar": "العراق يضبط 181 طائرة مسيّرة قرب بغداد",
+  "body_ar": "ضبطت قوات مكافحة الإرهاب العراقية الخميس 181 طائرة مسيّرة ومعدات عسكرية أخرى في 3 مستودعات كبيرة على أطراف بغداد. وأعلن ذلك مكتب القائد العام للقوات المسلحة. ولم يذكر البيان الجهة التي تعود إليها المسيّرات.",
+  "title_en": "Iraq seizes 181 drones near Baghdad",
+  "body_en": "Iraqi counterterrorism forces on Thursday seized 181 drones and other military equipment from 3 large warehouses on the outskirts of Baghdad. The office of the commander in chief announced the seizure. The statement did not say who owned the drones."
+ },
+ {
+  "cat": "economy",
+  "country": "ئەمریکا",
+  "at": "2026-12-17T13:30:00Z",
+  "title": "داواکاریی بێکاری لە ئەمریکا دابەزی بۆ 181,000",
+  "body": "داواکاریی نوێی بێکاری لە ئەمریکا هەفتەی ڕابردوو 14,000 کەمی کرد و گەیشتە 181,000. پێشبینی 195,000 بوو. ژمارەی ئەوانەی بەردەوامن لە وەرگرتنی یارمەتیی بێکاری 30,000 زیادی کرد بۆ 1.65 ملیۆن.",
+  "title_ar": "طلبات إعانة البطالة الأمريكية تتراجع إلى 181,000",
+  "body_ar": "تراجعت طلبات إعانة البطالة الجديدة في الولايات المتحدة بمقدار 14,000 إلى 181,000 الأسبوع الماضي. وكانت التوقعات تشير إلى 195,000. أما عدد المستمرين في تلقي الإعانة فارتفع 30,000 إلى 1.65 مليون.",
+  "title_en": "US jobless claims fall to 181,000",
+  "body_en": "New US jobless claims fell by 14,000 to 181,000 last week. The forecast was 195,000. The number of people still receiving benefits rose by 30,000 to 1.65 million."
+ },
+ {
+  "cat": "economy",
+  "country": "ئەوروپا",
+  "at": "2026-12-17T13:15:00Z",
+  "title": "بانکی ناوەندیی ئەوروپا سوودی بەرز کردەوە بۆ 2.75%",
+  "body": "بانکی ناوەندیی ئەوروپا سوودی سپاردەی 0.25% بەرز کردەوە بۆ 2.75%، وەک پێشبینی کرابوو. ئەمە سێیەم بەرزکردنەوەیە لە 2026. بانکەکە پێشبینیی هەڵاوسانی 2027ی لە 2.5%ەوە بەرز کردەوە بۆ 3.1% و گوتی پابەند نییە بە ڕێڕەوێکی دیاریکراوی سوود.",
+  "title_ar": "المركزي الأوروبي يرفع الفائدة إلى 2.75%",
+  "body_ar": "رفع البنك المركزي الأوروبي سعر الفائدة على الودائع 0.25% إلى 2.75%، كما كان متوقعاً. وهذا ثالث رفع في 2026. ورفع البنك توقعاته للتضخم في 2027 من 2.5% إلى 3.1%، وقال إنه لا يلتزم بمسار محدد للفائدة.",
+  "title_en": "ECB raises rate to 2.75%",
+  "body_en": "The European Central Bank raised its deposit rate by 0.25% to 2.75%, as expected. It is the third rise of 2026. The bank lifted its 2027 inflation forecast from 2.5% to 3.1% and said it is not committing to a set rate path."
+ },
+ {
+  "cat": "economy",
   "country": "بەریتانیا",
   "at": "2026-12-17T12:00:00Z",
   "title": "بانکی ئینگلتەرا سوودی لە 4% هێشتەوە، پێچەوانەی پێشبینی",
@@ -9,6 +86,17 @@
   "body_ar": "أبقى بنك إنجلترا سعر الفائدة عند 4%، بينما كانت الأسواق تتوقع رفعه 0.25%. وصوّت 5 أعضاء للتثبيت مقابل 4 أيدوا الرفع. وقال البنك إن رفع الفائدة في شباط ممكن.",
   "title_en": "Bank of England holds rate at 4% in surprise move",
   "body_en": "The Bank of England kept its rate at 4%, while markets had expected a 0.25% rise. Five members voted to hold and 4 voted for a rise. The bank said a rate rise in February is possible."
+ },
+ {
+  "cat": "kurdistan",
+  "country": "عێراق",
+  "at": "2026-12-17T11:30:00Z",
+  "title": "چەکدارانی کەتائیب دەستیان بە چۆڵکردنی جورف سەخر کرد",
+  "body": "چەکدارانی کەتائیب حزبوڵڵا دەستیان بە چۆڵکردنی جورف سەخر و شوێنەکانیان لە نزیک سنووری سووریا کردووە. ئەمە دوای فەرمانی سەرۆکوەزیران عەلی زەیدی دێت بۆ هەڵوەشاندنەوەی 3 لیوای سەر بە گرووپەکە. هێشتا ڕوون نییە چەند چەکدار ڕۆیشتوون.",
+  "title_ar": "مقاتلو كتائب حزب الله يبدأون مغادرة جرف الصخر",
+  "body_ar": "بدأ مقاتلو كتائب حزب الله مغادرة جرف الصخر ومواقعهم قرب الحدود السورية. ويأتي ذلك بعد أن أمر رئيس الوزراء علي الزيدي بحل 3 ألوية تابعة للجماعة. ولم يتضح بعد عدد المقاتلين الذين غادروا.",
+  "title_en": "Kataib Hezbollah fighters start leaving Jurf al-Sakhar",
+  "body_en": "Kataib Hezbollah fighters have begun leaving Jurf al-Sakhar and their positions near the Syrian border. This follows an order by Prime Minister Ali al-Zaidi to dissolve 3 brigades tied to the group. It is not yet clear how many fighters have left."
  },
  {
   "cat": "kurdistan",
@@ -350,93 +438,5 @@
   "body_ar": "اكتفى مجلس الوزراء العراقي يوم الثلاثاء بقراءة مشروع موازنة 2027 من دون التصويت عليه، على أن يجتمع مجدداً يوم السبت. ويبلغ إجمالي الموازنة نحو 217 تريليون دينار بعجز قدره 42 تريليوناً. وتبلغ حصة إقليم كوردستان في المشروع 12.67%، وقد رفضه الوزراء الكورد.",
   "title_en": "Iraq's 2027 budget vote delayed to Saturday",
   "body_en": "Iraq's cabinet only read the draft 2027 budget on Tuesday and did not vote on it. It will meet again on Saturday. The budget totals about 217 trillion dinars with a 42 trillion deficit. The draft gives the Kurdistan Region 12.67%, and Kurdish ministers rejected it."
- },
- {
-  "cat": "energy",
-  "country": "جیهان",
-  "at": "2026-12-15T16:57:00Z",
-  "title": "برێنت 2.3% دابەزی بۆ 82.86 دۆلار",
-  "body": "برێنت ئێوارەی سێشەممە 2.3% دابەزی بۆ 82.86 دۆلار و نەوتی ئەمریکا 2.2% دابەزی بۆ 75.81 دۆلار. ئەگەر بەم شێوەیە دابخرێت، نزمترین ئاستی داخستنی برێنت دەبێت لە 6ی مانگی 8ەوە. نیگەرانی لەسەر کەمبوونی خواست لە مەترسییەکانی سەر کەشتییەکان بەهێزتر بوو.",
-  "title_ar": "برنت يهبط 2.3% إلى 82.86 دولاراً",
-  "body_ar": "هبط خام برنت مساء الثلاثاء 2.3% إلى 82.86 دولاراً للبرميل، وتراجع الخام الأمريكي 2.2% إلى 75.81 دولاراً. ويتجه برنت بذلك نحو أدنى إغلاق له منذ 6 أغسطس. وطغت المخاوف من ضعف الطلب على المخاطر التي تهدد الملاحة.",
-  "title_en": "Brent falls 2.3% to $82.86",
-  "body_en": "Brent fell 2.3% to $82.86 a barrel on Tuesday evening and US crude fell 2.2% to $75.81. Brent is heading for its lowest close since August 6. Worries about weak demand outweighed the threats to shipping."
- },
- {
-  "cat": "security",
-  "country": "عێراق",
-  "at": "2026-12-15T16:53:00Z",
-  "title": "درۆنێک لە تانکەرێک دا لە نزیک بەندەری نەوتی بەسرە",
-  "body": "سێ بەرپرسی ئەمنی و بەندەر بە Reuters ـیان ڕاگەیاند درۆنێک ڕۆژی سێشەممە لە تانکەری Pure Point داوە لە کاتی بارکردنی سووتەمەنی لە نزیک بەسرە. زیانەکە کەمە و هەموو کارمەندەکانی سەلامەتن. وەزارەتی نەوت هێرشەکەی پشتڕاست کردەوە، بەڵام هێشتا نازانرێت کێ ئەنجامی داوە.",
-  "title_ar": "طائرة مسيّرة تصيب ناقلة قرب ميناء البصرة النفطي",
-  "body_ar": "قال ثلاثة مسؤولين في الأمن والموانئ لوكالة Reuters إن طائرة مسيّرة أصابت الناقلة Pure Point يوم الثلاثاء أثناء تحميلها الوقود قرب البصرة. ولحقت بالناقلة أضرار طفيفة وجميع أفراد طاقمها بخير. وأكدت وزارة النفط الهجوم، لكن الجهة المنفذة لم تُعرف بعد.",
-  "title_en": "Drone hits tanker near Basra oil port",
-  "body_en": "A drone hit the tanker Pure Point on Tuesday while it was loading fuel near Basra, three security and port officials told Reuters. Damage was minor and all crew are safe. Iraq's oil ministry confirmed the attack, but it is not yet known who carried it out."
- },
- {
-  "cat": "economy",
-  "country": "ئەمریکا",
-  "at": "2026-12-15T16:50:00Z",
-  "title": "داو جۆنز نزیکەی 1% دابەزی، Oracle زیاتر لە 10% بەرزبووەوە",
-  "body": "نیوەڕۆی سێشەممە بە کاتی نیویۆرک، داو جۆنز نزیکەی 1% و S&P 500 نزیکەی 0.4% دابەزیبوون، بەڵام ناسداک 0.2% بەرزبووبووەوە. پشکی Oracle دوای ئەنجامە داراییەکانی زیاتر لە 10% بەرزبووەوە. بیتکۆین تا 43,641 دۆلار دابەزی و دواتر گەڕایەوە بۆ نزیکی 45,000 دۆلار.",
-  "title_ar": "داو جونز يتراجع نحو 1% وسهم Oracle يقفز أكثر من 10%",
-  "body_ar": "تراجع داو جونز نحو 1% وS&P 500 نحو 0.4% قرب منتصف تعاملات الثلاثاء في نيويورك، بينما ارتفع ناسداك 0.2%. وقفز سهم Oracle أكثر من 10% بعد إعلان نتائجها المالية. وهبطت بيتكوين حتى 43,641 دولاراً قبل أن تعود إلى نحو 45,000 دولار.",
-  "title_en": "Dow down about 1%, Oracle jumps more than 10%",
-  "body_en": "Around midday Tuesday in New York, the Dow was down about 1% and the S&P 500 about 0.4%, while the Nasdaq was up 0.2%. Oracle shares jumped more than 10% after its earnings. Bitcoin fell as low as $43,641, then recovered to around $45,000."
- },
- {
-  "cat": "kurdistan",
-  "country": "عێراق",
-  "at": "2026-12-15T15:58:00Z",
-  "title": "بودجەی 2027 لەسەر مێزی حکومەتی عێراقە، ئەنجام ڕوون نییە",
-  "body": "بڕیار بوو ئەنجومەنی وەزیرانی عێراق کاتژمێر 7ی ئێوارەی سێشەممە لەسەر بودجەی 2027 کۆببێتەوە. بەپێی Kurdistan24، لە کارنامەکەدا تەنیا گفتوگۆ هاتووە، بەڵام سەرچاوەکانی چوارچێوەی هەماهەنگی پشتیوانی لە دەنگدان دەکەن. ئەنجامی کۆبوونەوەکە هێشتا پشتڕاست نەکراوەتەوە.",
-  "title_ar": "موازنة 2027 أمام الحكومة العراقية والنتيجة لم تتضح",
-  "body_ar": "كان من المقرر أن يجتمع مجلس الوزراء العراقي في الساعة 7 مساء الثلاثاء لبحث موازنة 2027. وذكرت Kurdistan24 أن جدول الأعمال ينص على المناقشة فقط، بينما تؤيد مصادر في الإطار التنسيقي إجراء التصويت. ولم تتأكد نتيجة الاجتماع بعد.",
-  "title_en": "Iraq's 2027 budget before cabinet, outcome not yet clear",
-  "body_en": "Iraq's cabinet was due to meet at 7 pm on Tuesday on the 2027 budget. Kurdistan24 reports that the agenda lists only a discussion, while Coordination Framework sources back a vote. The outcome of the meeting is not yet confirmed."
- },
- {
-  "cat": "kurdistan",
-  "country": "عێراق",
-  "at": "2026-12-15T13:53:00Z",
-  "title": "عێراق و Chevron چوارشەممە گرێبەستی نەوت واژۆ دەکەن",
-  "body": "عەلی زەیدی، سەرۆکوەزیرانی عێراق، ڕۆژی سێشەممە لەگەڵ شاندی Chevron کۆبووەوە. بڕیارە وەزارەتی نەوت و کۆمپانیاکە چوارشەممە گرێبەستێک بۆ پەرەپێدانی چەند کێڵگەیەکی نەوت واژۆ بکەن. زەیدی دەڵێت ئامانج گەیاندنی بەرهەمە بە 10 ملیۆن بەرمیل لە ڕۆژێکدا تا 2032.",
-  "title_ar": "العراق وChevron يوقعان عقداً نفطياً الأربعاء",
-  "body_ar": "التقى رئيس الوزراء العراقي علي الزيدي وفداً من شركة Chevron يوم الثلاثاء. ومن المقرر أن توقع وزارة النفط والشركة يوم الأربعاء عقداً لتطوير عدد من الحقول النفطية. وقال الزيدي إن الهدف هو رفع الإنتاج إلى 10 ملايين برميل يومياً بحلول 2032.",
-  "title_en": "Iraq and Chevron due to sign oil contract Wednesday",
-  "body_en": "Iraqi Prime Minister Ali al-Zaidi met a Chevron delegation on Tuesday. The oil ministry and the company are due to sign a contract on Wednesday to develop several oil fields. Zaidi said the goal is to raise output to 10 million barrels a day by 2032."
- },
- {
-  "cat": "economy",
-  "country": "ئەمریکا",
-  "at": "2026-12-15T13:30:00Z",
-  "title": "PPI ـی ئەمریکا 0.1% دابەزی، کەمتر لە پێشبینی",
-  "body": "نرخی بەرهەمهێنەران (PPI) لە مانگی 11 بە ڕێژەی 0.1% دابەزی، پێشبینی 0.2% بوو. ڕێژەی ساڵانە 5.7% ـە. بەبێ خۆراک و وزە و خزمەتگوزارییەکانی بازرگانی، نرخەکان 0.4% بەرزبوونەوە. زێڕ دوای داتاکە بە نزیکی 3,701 دۆلار مامەڵەی پێوە کرا.",
-  "title_ar": "مؤشر PPI الأمريكي يتراجع 0.1%، أقل من المتوقع",
-  "body_ar": "تراجعت أسعار المنتجين الأمريكية (PPI) بنسبة 0.1% في نوفمبر، مقابل توقعات بتراجعها 0.2%. وبلغ المعدل السنوي 5.7%. وباستثناء الغذاء والطاقة وخدمات التجارة، ارتفعت الأسعار 0.4%. وجرى تداول الذهب بعد البيانات قرب 3,701 دولار.",
-  "title_en": "US PPI falls 0.1%, less than forecast",
-  "body_en": "US producer prices (PPI) fell 0.1% in November, against a forecast fall of 0.2%. The annual rate was 5.7%. Excluding food, energy and trade services, prices rose 0.4%. Gold traded near $3,701 after the data."
- },
- {
-  "cat": "kurdistan",
-  "country": "عێراق",
-  "at": "2026-12-15T11:11:00Z",
-  "title": "کەتائیب حزبوڵا: جورف سەخر بەجێ ناهێڵین",
-  "body": "کەتائیب حزبوڵا بە AFP ـی ڕاگەیاند لە جورف سەخر دەمێنێتەوە. مۆڵەتی حکومەت بۆ ڕادەستکردنی ناوچەکە ئەمڕۆ سێشەممە کۆتایی هات. سەرچاوەیەکی گرووپەکە دەڵێت هێزەکانی حکومەت تەنیا لە دەوروبەری ناوچەکەن.",
-  "title_ar": "كتائب حزب الله: لن نغادر جرف الصخر",
-  "body_ar": "أكدت كتائب حزب الله لوكالة AFP أنها باقية في جرف الصخر. وانتهت اليوم الثلاثاء المهلة التي حددتها الحكومة لتسليم المنطقة. وقال مصدر في الفصيل إن القوات الحكومية منتشرة على أطراف المنطقة فقط.",
-  "title_en": "Kataib Hezbollah says it will not leave Jurf al-Sakhar",
-  "body_en": "Kataib Hezbollah told AFP it will stay in Jurf al-Sakhar. The government's deadline to hand over the area expired today, Tuesday. A source in the group said government forces are only at the edges of the area."
- },
- {
-  "cat": "economy",
-  "country": "جیهان",
-  "at": "2026-12-15T10:09:00Z",
-  "title": "زێڕ گەڕایەوە سەرووی 3,700 دۆلار پێش PPI",
-  "body": "نرخی ئۆنسەیەک زێڕ ئەمڕۆ نزیکەی 0.8% بەرزبووەوە بۆ نزیکی 3,718 دۆلار. ڕۆژی دووشەممە نزیکەی 2% دابەزیبوو. داتای PPI ـی ئەمریکا کاتژمێر 4:30ی ئێوارە بە کاتی بەغدا بڵاو دەبێتەوە.",
-  "title_ar": "الذهب يعود فوق 3,700 دولار قبل بيانات PPI",
-  "body_ar": "ارتفع سعر أونصة الذهب اليوم بنحو 0.8% إلى قرابة 3,718 دولاراً، بعدما تراجع يوم الاثنين بنحو 2%. وتصدر بيانات أسعار المنتجين الأمريكية (PPI) في الساعة 4:30 عصراً بتوقيت بغداد.",
-  "title_en": "Gold back above $3,700 ahead of US PPI",
-  "body_en": "Gold rose about 0.8% today to around $3,718 an ounce. It had fallen nearly 2% on Monday. US producer price data (PPI) is due at 4:30 pm Baghdad time."
  }
 ]
