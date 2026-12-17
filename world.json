@@ -1,5 +1,60 @@
 [
  {
+  "cat": "economy",
+  "country": "بەریتانیا",
+  "at": "2026-12-17T12:00:00Z",
+  "title": "بانکی ئینگلتەرا سوودی لە 4% هێشتەوە، پێچەوانەی پێشبینی",
+  "body": "بانکی ئینگلتەرا سوودی نەگۆڕی و لە 4% هێشتیەوە، لە کاتێکدا بازاڕ پێشبینی بەرزکردنەوەی 0.25% دەکرد. 5 ئەندام دەنگیان بە هێشتنەوە دا و 4 ئەندام بە بەرزکردنەوە. بانکەکە گوتی لەوانەیە لە شوبات سوود بەرز بکرێتەوە.",
+  "title_ar": "بنك إنجلترا يُبقي الفائدة عند 4% خلافاً للتوقعات",
+  "body_ar": "أبقى بنك إنجلترا سعر الفائدة عند 4%، بينما كانت الأسواق تتوقع رفعه 0.25%. وصوّت 5 أعضاء للتثبيت مقابل 4 أيدوا الرفع. وقال البنك إن رفع الفائدة في شباط ممكن.",
+  "title_en": "Bank of England holds rate at 4% in surprise move",
+  "body_en": "The Bank of England kept its rate at 4%, while markets had expected a 0.25% rise. Five members voted to hold and 4 voted for a rise. The bank said a rate rise in February is possible."
+ },
+ {
+  "cat": "kurdistan",
+  "country": "هەرێمی کوردستان",
+  "at": "2026-12-17T11:03:00Z",
+  "title": "کۆبوونەوەی پارتی و یەکێتی لە هەولێر دەستی پێکرد",
+  "body": "کۆبوونەوەی باڵای پارتی و یەکێتی پێنجشەممە لە هەولێر دەستی پێکرد. چاوەڕوان دەکرێت باسی پێکهێنانی کابینەی نوێی حکومەتی هەرێم و کێشەکانی نێوان هەرێم و بەغدا بکرێت. هێشتا ئەنجامەکەی ڕانەگەیەندراوە.",
+  "title_ar": "بدء اجتماع الديمقراطي والاتحاد الوطني في أربيل",
+  "body_ar": "بدأ الخميس في أربيل اجتماع رفيع المستوى بين الحزب الديمقراطي الكوردستاني والاتحاد الوطني الكوردستاني. ومن المتوقع أن يبحث تشكيل الحكومة الجديدة في إقليم كوردستان والخلافات بين الإقليم وبغداد. ولم تُعلن نتائجه بعد.",
+  "title_en": "KDP and PUK meeting begins in Erbil",
+  "body_en": "A high-level meeting between the KDP and PUK began in Erbil on Thursday. It is expected to cover forming the new Kurdistan Region cabinet and the disputes between the Region and Baghdad. The outcome has not been announced yet."
+ },
+ {
+  "cat": "tech",
+  "country": "ئەمریکا",
+  "at": "2026-12-17T09:50:00Z",
+  "title": "پشکی نڤیدیا پێش کردنەوەی بازاڕ 5% بەرز بووەوە",
+  "body": "پشکی نڤیدیا پێش کردنەوەی بازاڕی پێنجشەممە 5% بەرز بووەوە، AMD 4.1% و مایکرۆن 3.6%. مامەڵە ئایندەییەکانی ناسداک 100 بە 1.92% و S&P 500 بە 1.25% بەرز بوونەوە. مایکرۆن ئەمڕۆ دوای داخستنی بازاڕ ئەنجامە داراییەکانی ڕادەگەیەنێت.",
+  "title_ar": "سهم إنفيديا يرتفع 5% قبل افتتاح السوق",
+  "body_ar": "ارتفع سهم إنفيديا 5% قبل افتتاح السوق الخميس، وصعد سهم AMD بنسبة 4.1% ومايكرون 3.6%. وزادت العقود الآجلة لمؤشر ناسداك 100 بنسبة 1.92% ولمؤشر S&P 500 بنسبة 1.25%. وتعلن مايكرون نتائجها المالية اليوم بعد إغلاق السوق.",
+  "title_en": "Nvidia shares up 5% before market open",
+  "body_en": "Nvidia shares rose 5% before Thursday's market open, with AMD up 4.1% and Micron 3.6%. Nasdaq 100 futures gained 1.92% and S&P 500 futures 1.25%. Micron reports its results today after the market closes."
+ },
+ {
+  "cat": "security",
+  "country": "ئێران",
+  "at": "2026-12-17T09:26:00Z",
+  "title": "ئێران: تانکەرێک لە نزیک هورمز بەر مینی دەریایی کەوت",
+  "body": "هێزی دەریایی ئێران ڕایگەیاند تانکەرێکی نەوت لە ڕۆژهەڵاتی گەرووی هورمز بەر مینی دەریایی کەوتووە و گڕی گرتووە. بە گوتەی ئەوان، تانکەرەکە سیستەمی شوێندۆزیی کوژاندبووەوە و چووبووە ناوچەیەکی قەدەغەکراو. ئەمە تەنها قسەی ئێرانە و هێشتا لایەنێکی سەربەخۆ پشتڕاستی نەکردووەتەوە.",
+  "title_ar": "إيران: ناقلة نفط تصطدم بلغم بحري قرب هرمز",
+  "body_ar": "قالت البحرية الإيرانية إن ناقلة نفط اشتعلت فيها النيران بعد اصطدامها بلغم بحري شرق مضيق هرمز. وبحسب روايتها، كانت الناقلة قد أوقفت نظام تحديد الموقع ودخلت منطقة محظورة. وهذه رواية إيران وحدها، ولم تؤكدها جهة مستقلة بعد.",
+  "title_en": "Iran says tanker hit a sea mine near Hormuz",
+  "body_en": "Iran's navy said an oil tanker caught fire after hitting a sea mine east of the Strait of Hormuz. It said the tanker had switched off its tracking system and entered a prohibited area. This is Iran's account only and is not yet independently confirmed."
+ },
+ {
+  "cat": "kurdistan",
+  "country": "عێراق",
+  "at": "2026-12-17T07:45:00Z",
+  "title": "سەرچاوەکان: کەتائیب تا هەینی مۆڵەتی هەیە جورف سەخر چۆڵ بکات",
+  "body": "سەرچاوە باڵاکان بە ئاژانسی هەواڵی عێراقیان گوتووە کەتائیب حزبوڵڵا تا ڕۆژی هەینی مۆڵەتی هەیە جورف سەخر چۆڵ بکات. چوارشەممە سەرۆکوەزیران عەلی زەیدی فەرمانی دا فیرقەی 9ی زرێپۆش بەرەو ناوچەکە بچێت. هێشتا هیچ بەرپرسێک بە ناوی خۆیەوە ئەم مۆڵەتەی پشتڕاست نەکردووەتەوە.",
+  "title_ar": "مصادر: مهلة لكتائب حزب الله حتى الجمعة لمغادرة جرف الصخر",
+  "body_ar": "قالت مصادر رفيعة لوكالة الأنباء العراقية إن أمام كتائب حزب الله مهلة حتى يوم الجمعة لمغادرة جرف الصخر. وكان رئيس الوزراء علي الزيدي قد أمر الأربعاء بتوجه الفرقة المدرعة التاسعة إلى المنطقة. ولم يؤكد أي مسؤول هذه المهلة باسمه حتى الآن.",
+  "title_en": "Sources: Kataib Hezbollah has until Friday to leave Jurf al-Sakhar",
+  "body_en": "Senior sources told the Iraqi News Agency that Kataib Hezbollah has until Friday to leave Jurf al-Sakhar. On Wednesday, Prime Minister Ali al-Zaidi ordered the army's 9th Armored Division toward the area. No named official has confirmed the deadline yet."
+ },
+ {
   "cat": "kurdistan",
   "country": "هەرێمی کوردستان",
   "at": "2026-12-17T04:33:00Z",
@@ -44,6 +99,17 @@
   "body_en": "Japan's Nikkei rose 2.6% and South Korea's Kospi gained 2%. In the US on Wednesday, the S&P 500 rose 1.2% and the Nasdaq 1.5%. The Bank of England announces its decision at 3:00 pm Baghdad time and the ECB at 4:15 pm, and both are expected to raise rates by 0.25%."
  },
  {
+  "cat": "security",
+  "country": "سعودیە",
+  "at": "2026-12-17T03:18:00Z",
+  "title": "سعودیە 2 مووشەکی حووسییەکانی تێکشکاند",
+  "body": "هاوپەیمانیی بە سەرکردایەتیی سعودیە ڕایگەیاند 2 مووشەکی بالیستیی حووسییەکانی تێکشکاندووە کە بەرەو ڕۆژهەڵاتی سعودیە هاوێژرابوون. ڕۆژی چوارشەممەش هێرشێکی حووسییەکان لە وێستگەیەکی کارەبای جازانی دا. کارەبا بۆ ماوەیەک بڕا، بەڵام کەس بریندار نەبوو.",
+  "title_ar": "السعودية تعترض صاروخين باليستيين أطلقهما الحوثيون",
+  "body_ar": "أعلن التحالف بقيادة السعودية اعتراض وتدمير صاروخين باليستيين أطلقهما الحوثيون باتجاه شرق المملكة. وكان هجوم حوثي قد أصاب الأربعاء محطة كهرباء في جازان. وانقطع التيار مؤقتاً دون وقوع إصابات.",
+  "title_en": "Saudi Arabia intercepts 2 Houthi ballistic missiles",
+  "body_en": "The Saudi-led coalition said it intercepted and destroyed 2 Houthi ballistic missiles fired toward eastern Saudi Arabia. On Wednesday, a Houthi attack hit a power plant in Jazan. Power was cut for a time, but no one was hurt."
+ },
+ {
   "cat": "kurdistan",
   "country": "عێراق",
   "at": "2026-12-16T19:36:00Z",
@@ -86,6 +152,28 @@
   "body_ar": "أصابت طائرات مسيّرة ناقلتين أجنبيتين قرب ميناء البصرة. واندلعت النيران في إحداهما وأُجلي طاقما الناقلتين. وفي يوم الأربعاء أيضاً، قال الحرس الثوري الإيراني إن النيران اشتعلت في 4 ناقلات في مضيق هرمز، لكن رويترز لم تتمكن من التحقق من ذلك.",
   "title_en": "Drones hit 2 oil tankers near Basra",
   "body_en": "Two foreign tankers were hit by drones near Basra port. One caught fire and both crews were evacuated. Also on Wednesday, Iran's Revolutionary Guards said 4 tankers were on fire in the Strait of Hormuz, but Reuters could not verify this."
+ },
+ {
+  "cat": "kurdistan",
+  "country": "هەرێمی کوردستان",
+  "at": "2026-12-16T14:35:00Z",
+  "title": "حکومەتی هەرێم گومرگی یەکگرتووی 5% پەسەند کرد",
+  "body": "ئەنجومەنی وەزیرانی هەرێمی کوردستان چوارشەممە تەعریفەی گومرگیی یەکگرتووی 5%ی بۆ کاڵاکان پەسەند کرد. داوای لە بەغدا کرد مووچە و شایستە داراییەکان تێکەڵی کێشە سیاسییەکان نەکات. هەروەها داوای کرد پشکی هەرێم لە بودجەی 2027 بەپێی ڕێژەی دانیشتووان 14.14% بێت.",
+  "title_ar": "حكومة إقليم كوردستان تقر تعرفة جمركية موحدة بنسبة 5%",
+  "body_ar": "أقر مجلس وزراء إقليم كوردستان الأربعاء تعرفة جمركية موحدة بنسبة 5% على السلع. ودعا بغداد إلى إبقاء الرواتب والمستحقات المالية بعيدة عن الخلافات السياسية. كما طالب بأن تكون حصة الإقليم من موازنة 2027 بنسبة 14.14% وفق نسبة السكان.",
+  "title_en": "KRG approves unified 5% customs tariff",
+  "body_en": "The Kurdistan Region's Council of Ministers approved a unified 5% customs tariff on goods on Wednesday. It called on Baghdad to keep salaries and financial entitlements out of political disputes. It also asked for a 14.14% share of the 2027 budget, based on the Region's share of the population."
+ },
+ {
+  "cat": "energy",
+  "country": "عێراق",
+  "at": "2026-12-16T14:20:00Z",
+  "title": "عێراق لەگەڵ ئێکسۆن مۆبیل و شیڤرۆن ڕێککەوتنی نەوتی واژۆ کرد",
+  "body": "عێراق ڕێککەوتنی سەرەتایی لەگەڵ ئێکسۆن مۆبیل بۆ کێڵگەی مەجنوون و لەگەڵ شیڤرۆن بۆ وێست قوڕنە 2 لە بەسرە واژۆ کرد. ئامانج گەیاندنی بەرهەمی مەجنوونە بۆ نزیکەی 970,000 بەرمیل لە ڕۆژێکدا و وێست قوڕنە 2 بۆ نزیکەی 800,000. گرێبەستی کۆتایی هێشتا واژۆ نەکراوە.",
+  "title_ar": "العراق يوقع اتفاقين نفطيين مع إكسون موبيل وشيفرون",
+  "body_ar": "وقّع العراق اتفاقين أوليين مع إكسون موبيل لتطوير حقل مجنون ومع شيفرون لتطوير حقل غرب القرنة 2 في البصرة. والهدف رفع طاقة مجنون إلى نحو 970,000 برميل يومياً وغرب القرنة 2 إلى نحو 800,000. ولم تُوقّع العقود النهائية بعد.",
+  "title_en": "Iraq signs oil deals with ExxonMobil and Chevron",
+  "body_en": "Iraq signed preliminary agreements with ExxonMobil for the Majnoon field and Chevron for West Qurna 2 in Basra. The aim is to raise Majnoon to about 970,000 barrels a day and West Qurna 2 to about 800,000. The final contracts have not been signed yet."
  },
  {
   "cat": "security",
@@ -350,93 +438,5 @@
   "body_ar": "ارتفع سعر أونصة الذهب اليوم بنحو 0.8% إلى قرابة 3,718 دولاراً، بعدما تراجع يوم الاثنين بنحو 2%. وتصدر بيانات أسعار المنتجين الأمريكية (PPI) في الساعة 4:30 عصراً بتوقيت بغداد.",
   "title_en": "Gold back above $3,700 ahead of US PPI",
   "body_en": "Gold rose about 0.8% today to around $3,718 an ounce. It had fallen nearly 2% on Monday. US producer price data (PPI) is due at 4:30 pm Baghdad time."
- },
- {
-  "cat": "security",
-  "country": "قەتەر",
-  "at": "2026-12-15T08:34:00Z",
-  "title": "کەشتییەکی گازی قەتەر لە هورمز لێدرا",
-  "body": "کۆمپانیای Nakilat ـی قەتەر ڕایگەیاند کەشتیی گازی Al Kharsaah ڕۆژی دووشەممە لە گەرووی هورمز تەنێکی نەناسراوی بەرکەوت و کەس بریندار نەبوو. دەزگای UKMTO ـی بەریتانیا دەڵێت کەشتییەکی گاز لە نزیک خەسەبی عومان لێدراوە و ئاگر لە ژووری بزوێنەرەکەی کەوتووەتەوە.",
-  "title_ar": "إصابة ناقلة غاز قطرية في مضيق هرمز",
-  "body_ar": "أعلنت شركة Nakilat القطرية أن ناقلة الغاز Al Kharsaah أصيبت بجسم مجهول أثناء عبورها مضيق هرمز يوم الاثنين، دون إصابات بين الطاقم. وقالت هيئة UKMTO البريطانية إن ناقلة غاز أصيبت قرب خصب العُمانية واندلع حريق في غرفة محركاتها.",
-  "title_en": "Qatari gas carrier hit in Strait of Hormuz",
-  "body_en": "Qatar's Nakilat said its gas carrier Al Kharsaah was hit by an unidentified object in the Strait of Hormuz on Monday, with no crew hurt. Britain's UKMTO said a gas tanker was hit near Khasab, Oman, and a fire broke out in its engine room."
- },
- {
-  "cat": "kurdistan",
-  "country": "هەرێمی کوردستان",
-  "at": "2026-12-15T07:50:00Z",
-  "title": "100 دۆلار لە هەولێر بە 168,500 دینارە",
-  "body": "بەیانیی سێشەممە 100 دۆلار لە هەولێر بە 168,500 دینار فرۆشرا و بە 167,500 دینار کڕدرا. لە بەغدا نرخی فرۆشتن 168,750 دینار بوو. نرخی فەرمیی بانکی ناوەندی 152,000 دینارە.",
-  "title_ar": "سعر 100 دولار في أربيل يسجل 168,500 دينار",
-  "body_ar": "سجل سعر 100 دولار في أربيل صباح الثلاثاء 168,500 دينار للبيع و167,500 دينار للشراء. وبلغ سعر البيع في بغداد 168,750 ديناراً. أما السعر الرسمي للبنك المركزي فهو 152,000 دينار.",
-  "title_en": "$100 sells for 168,500 dinars in Erbil",
-  "body_en": "On Tuesday morning, $100 sold for 168,500 dinars in Erbil, with a buying price of 167,500. The selling price in Baghdad was 168,750 dinars. The central bank's official rate is 152,000 dinars."
- },
- {
-  "cat": "tech",
-  "country": "ئەمریکا",
-  "at": "2026-12-15T06:52:00Z",
-  "title": "Nvidia ناردنی چیپ بۆ چین ڕادەگرێت",
-  "body": "بەپێی سەرچاوەکانی Reuters، کۆمپانیای Nvidia ناردنی چیپەکانی L20 و RTX Pro 5000 و RTX Pro 6000D بۆ چین ڕاگرتووە. ناردنی RTX Pro 5500 ـیش بۆ مانگی 12 هەڵوەشێنراوەتەوە. ئەم چیپانە لەگەڵ یاساکانی هەناردەی ئەمریکا دەگونجێن و هۆکاری ڕاگرتنەکە ڕوون نییە.",
-  "title_ar": "Nvidia توقف شحن رقائق إلى الصين",
-  "body_ar": "أفادت مصادر لوكالة Reuters بأن شركة Nvidia أوقفت شحن رقائق L20 وRTX Pro 5000 وRTX Pro 6000D إلى الصين. كما ألغت شحنات RTX Pro 5500 المقررة في شهر 12. وتتوافق هذه الرقائق مع قواعد التصدير الأمريكية، ولم يتضح سبب القرار.",
-  "title_en": "Nvidia halts some AI chip shipments to China",
-  "body_en": "Nvidia has paused shipments of its L20, RTX Pro 5000 and RTX Pro 6000D chips to China, sources told Reuters. It also canceled RTX Pro 5500 deliveries planned for December. The chips comply with US export rules, and the reason for the halt is unclear."
- },
- {
-  "cat": "economy",
-  "country": "کۆریای باشوور",
-  "at": "2026-12-15T04:22:00Z",
-  "title": "بۆرسەی کۆریای باشوور زیاتر لە 4% دابەزی",
-  "body": "پێوەری KOSPI بەیانیی سێشەممە 4.32% دابەزی بۆ 4,909.36 خاڵ. نیگەرانی لەسەر بەردەوامیی گەشەی زیرەکیی دەستکرد فشاری خستە سەر کۆمپانیاکانی چیپ. پشکی Samsung 3.28% و SK Hynix 5.88% دابەزین.",
-  "title_ar": "بورصة كوريا الجنوبية تهبط أكثر من 4%",
-  "body_ar": "هبط مؤشر KOSPI صباح الثلاثاء 4.32% إلى 4,909.36 نقطة. وضغطت المخاوف بشأن استمرار طفرة الذكاء الاصطناعي على أسهم شركات الرقائق. وتراجع سهم Samsung بنسبة 3.28% وسهم SK Hynix بنسبة 5.88%.",
-  "title_en": "South Korean stocks fall more than 4%",
-  "body_en": "The KOSPI fell 4.32% to 4,909.36 on Tuesday morning. Worries about whether the AI boom can last hit chipmakers. Samsung fell 3.28% and SK Hynix lost 5.88%."
- },
- {
-  "cat": "economy",
-  "country": "جیهان",
-  "at": "2026-12-15T02:00:00Z",
-  "title": "زێڕ نزیکی 3,678 دۆلارە، بازاڕ چاوەڕێی PPI ـیە",
-  "body": "زێڕ ڕۆژی دووشەممە تا نزیکی 3,654 دۆلار دابەزی و سەرەتای سێشەممە گەڕایەوە بۆ نزیکی 3,678 دۆلار. ئەمڕۆ کاتژمێر 4:30ی ئێوارە بە کاتی بەغدا داتای نرخی بەرهەمهێنەران (PPI)ی ئەمریکا بڵاو دەبێتەوە. پێشبینی دەکرێت PPI ـی مانگانە 0.2% دابەزێت، دوای بەرزبوونەوەی 0.3% لە مانگی پێشوو.",
-  "title_ar": "الذهب قرب 3,678 دولاراً والأسواق تترقب بيانات PPI",
-  "body_ar": "تراجع الذهب يوم الاثنين إلى نحو 3,654 دولاراً، ثم ارتد في بداية تعاملات الثلاثاء إلى نحو 3,678 دولاراً. وتصدر اليوم في الساعة 4:30 عصراً بتوقيت بغداد بيانات أسعار المنتجين الأمريكية (PPI). وتشير التوقعات إلى انخفاض شهري بنسبة 0.2% بعد ارتفاع بنسبة 0.3% في الشهر السابق.",
-  "title_en": "Gold near $3,678 as markets wait for US PPI",
-  "body_en": "Gold fell to about $3,654 on Monday and recovered to around $3,678 early on Tuesday. US producer price data (PPI) is due today at 4:30 pm Baghdad time. Forecasts point to a 0.2% monthly fall, after a 0.3% rise the month before."
- },
- {
-  "cat": "security",
-  "country": "سعودیە",
-  "at": "2026-12-15T01:30:00Z",
-  "title": "سعودیە مووشەکێکی حووسییەکانی بەرەو ڕیاز خستە خوارەوە",
-  "body": "هاوپەیمانیی بە سەرکردایەتیی سعودیە ڕایگەیاند مووشەکێکی بالیستیی حووسییەکانی تێکشکاندووە کە بەرەو ڕیاز هاویشترابوو. بەرەبەیانی سێشەممە دەنگێکی بەهێز لە شارەکە بیسترا. هیچ زیان و قوربانییەک ڕانەگەیەنراوە.",
-  "title_ar": "السعودية تعترض صاروخاً حوثياً أُطلق نحو الرياض",
-  "body_ar": "أعلن التحالف بقيادة السعودية اعتراض وتدمير صاروخ باليستي أطلقه الحوثيون باتجاه الرياض. وسُمع دوي قوي في المدينة فجر الثلاثاء. ولم ترد تقارير عن أضرار أو ضحايا.",
-  "title_en": "Saudi Arabia intercepts Houthi missile fired at Riyadh",
-  "body_en": "The Saudi-led coalition said it destroyed a ballistic missile fired by the Houthis toward Riyadh. A loud boom was heard in the city early on Tuesday. No damage or casualties were reported."
- },
- {
-  "cat": "energy",
-  "country": "جیهان",
-  "at": "2026-12-15T01:05:00Z",
-  "title": "برێنت دابەزی بۆ 84.09 دۆلار",
-  "body": "برێنت بەیانیی سێشەممە 0.81% دابەزی بۆ 84.09 دۆلار و نەوتی ئەمریکا 0.71% دابەزی بۆ 76.97 دۆلار. بازاڕ پێشبینی دەکات لە 2027 نەوت زیاتر بێت لە پێویست. ئۆپێک دەڵێت بەرهەمی سعودیە لە مانگی 11 لە 10.56 ملیۆن بەرمیلەوە دابەزیوە بۆ 9.30 ملیۆن بەرمیل لە ڕۆژێکدا.",
-  "title_ar": "برنت يتراجع إلى 84.09 دولاراً",
-  "body_ar": "تراجع خام برنت صباح الثلاثاء 0.81% إلى 84.09 دولاراً للبرميل، وانخفض الخام الأمريكي 0.71% إلى 76.97 دولاراً. ويتوقع المتعاملون فائضاً في المعروض خلال 2027. وقالت أوبك إن إنتاج السعودية انخفض في نوفمبر إلى 9.30 مليون برميل يومياً من 10.56 مليون.",
-  "title_en": "Brent slips to $84.09",
-  "body_en": "Brent fell 0.81% to $84.09 a barrel on Tuesday morning and US crude fell 0.71% to $76.97. Traders expect an oil surplus in 2027. OPEC said Saudi output dropped to 9.30 million barrels per day in November from 10.56 million."
- },
- {
-  "cat": "politics",
-  "country": "هیندستان",
-  "at": "2026-12-15T00:50:00Z",
-  "title": "ئەمریکا و هیندستان ڕێککەوتنێکی بازرگانییان ڕاگەیاند",
-  "body": "ترەمپ و مۆدی ڕۆژی دووشەممە لە لووتکەی G20 ڕێککەوتنێکی بازرگانیی کاتییان ڕاگەیاند. هیندستان دەیەوێت لە ماوەی 5 ساڵدا بە بەهای 500 ملیار دۆلار کاڵای ئەمریکی بکڕێت، لەوانە وزە و فڕۆکە. ڕێککەوتنەکە هێشتا نەچووەتە بواری جێبەجێکردنەوە و پێویستی بە واژۆی کۆتایی و ڕێکاری یاسایی هەیە.",
-  "title_ar": "الولايات المتحدة والهند تعلنان اتفاقاً تجارياً",
-  "body_ar": "أعلن ترامب ومودي يوم الاثنين اتفاقاً تجارياً مؤقتاً على هامش قمة G20. وتعتزم الهند شراء منتجات أمريكية بقيمة 500 مليار دولار خلال 5 سنوات، منها الطاقة والطائرات. ولم يدخل الاتفاق حيز التنفيذ بعد، إذ يتطلب توقيع النص النهائي واستكمال الإجراءات القانونية.",
-  "title_en": "US and India announce trade deal",
-  "body_en": "Trump and Modi announced an interim trade deal at the G20 summit on Monday. India intends to buy $500 billion of US goods over 5 years, including energy and aircraft. The deal is not yet in force and still needs a final signed text and legal steps."
  }
 ]
