@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261217f';
+const APPV='20261217g';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -1982,7 +1982,7 @@ function anaRow(a){const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome];
  return `<details class="lrd"><summary class="lr">${coinH(a.sym)}<div class="lrt"><b>${NAME[a.sym]||esc(a.sym)} · ${b[0]}</b><small>${a.tf?`<span class="ltr">${esc(a.tf)}</span> · `:''}${esc(fDate(a.created_at))}</small></div>${o?`<span class="badge ${o[1]}">${o[0]}</span>`:`<span class="badge op">کراوەیە</span>`}<i class="lrc">${ic('back',16,2)}</i></summary>${a.outcome?doneCard(a,1):anaCard(a,!!a.locked)}</details>`}
 function vAnalysis(){const all=allAna().sort((x,y)=>Date.parse(y.updated_at||y.created_at)-Date.parse(x.updated_at||x.created_at)),opn=c=>all.filter(a=>CATOF(a.sym)===c&&!a.outcome).length;
  const L=all.filter(a=>CATOF(a.sym)===AC),open=L.filter(a=>!a.outcome),done=L.filter(a=>a.outcome).sort((x,y)=>Date.parse(y.outcome_at||y.created_at)-Date.parse(x.outcome_at||x.created_at));
- const tabs=`<div class="nseg" role="group" aria-label="بازاڕ">${CATS.map(c=>`<button type="button" data-ac="${c[0]}" aria-pressed="${AC===c[0]}">${c[1]}${opn(c[0])?`<em class="ltr">${opn(c[0])}</em>`:''}</button>`).join('')}</div>`;
+ const tabs=`<div class="nseg" role="group" aria-label="بازاڕ">${CATS.map(c=>`<button type="button" data-ac="${c[0]}" aria-pressed="${AC===c[0]}">${c[1]}</button>`).join('')}</div>`;
  const notes=D.notes.filter(n=>NCAT(n)===AC);
  const st=trackStats();
  const empty=`<div class="ng nempty"><img src="img/rx-think.webp" alt=""><b>${done.length?'ئێستا هیچ شیکارییەکی کراوە نییە':'هێشتا شیکاریمان بۆ ئەم بەشە نییە'}</b><small>بازاڕ دەخوێنینەوە و کە دەرفەتێکی ڕوون هات، لێرە دایدەنێین و ئاگادارت دەکەینەوە</small></div>`;
