@@ -1,5 +1,93 @@
 [
  {
+  "cat": "kurdistan",
+  "country": "هەرێمی کوردستان",
+  "at": "2026-12-17T04:33:00Z",
+  "title": "100 دۆلار لە هەولێر بە 168,250 دینارە",
+  "body": "بەپێی دوایین نرخ، 100 دۆلار لە هەولێر بە 168,250 دینار دەفرۆشرێت و بە 168,150 دینار دەکڕدرێت. لە نووسینگەکانی ئاڵوگۆڕی بەغدا نرخی فرۆشتن 168,500 دینارە و نرخی کڕین 167,500 دینارە.",
+  "title_ar": "100 دولار بـ168,250 ديناراً في أربيل",
+  "body_ar": "بحسب آخر الأسعار، يباع كل 100 دولار في أربيل بـ168,250 ديناراً ويُشترى بـ168,150. وفي محال الصرافة ببغداد بلغ سعر البيع 168,500 دينار وسعر الشراء 167,500.",
+  "title_en": "$100 sells for 168,250 dinars in Erbil",
+  "body_en": "At the latest prices, $100 sells for 168,250 dinars in Erbil, with a buying price of 168,150. At Baghdad exchange offices the selling price is 168,500 dinars and the buying price 167,500."
+ },
+ {
+  "cat": "economy",
+  "country": "جیهان",
+  "at": "2026-12-17T04:31:00Z",
+  "title": "زێڕ دوای نزمترین ئاستی 2 هەفتە گەڕایەوە بۆ نزیکەی 3,680 دۆلار",
+  "body": "زێڕ بەیانی پێنجشەممە 0.7% بەرز بووەوە بۆ نزیکەی 3,680 دۆلار بۆ هەر ئۆنسەیەک. ڕۆژی چوارشەممە دابەزیبوو بۆ 3,620.99 دۆلار، کە نزمترین ئاستە لە 2ی کانوونی یەکەمەوە. بازاڕ ئەگەری 83% دادەنێت بۆ بەرزکردنەوەی سوودی فیدراڵ لە کانوونی دووەم.",
+  "title_ar": "الذهب يتعافى إلى نحو 3,680 دولاراً بعد أدنى مستوى في أسبوعين",
+  "body_ar": "ارتفع الذهب 0.7% صباح الخميس إلى نحو 3,680 دولاراً للأونصة. وكان قد هبط الأربعاء إلى 3,620.99 دولاراً، وهو أدنى مستوى منذ 2 كانون الأول. وتقدّر الأسواق احتمال رفع الفائدة الأمريكية في كانون الثاني بنسبة 83%.",
+  "title_en": "Gold recovers to about $3,680 after two-week low",
+  "body_en": "Gold rose 0.7% to about $3,680 an ounce on Thursday morning. On Wednesday it fell to $3,620.99, its lowest since December 2. Markets see an 83% chance of a Fed rate hike in January."
+ },
+ {
+  "cat": "energy",
+  "country": "جیهان",
+  "at": "2026-12-17T03:39:00Z",
+  "title": "برێنت 2.1% بەرز بووەوە بۆ 87.99 دۆلار",
+  "body": "نەوتی برێنت بەیانی پێنجشەممە 2.1% بەرز بووەوە بۆ 87.99 دۆلار و نەوتی ئەمریکی 2% بۆ 79.90 دۆلار. هێرش بۆ سەر تانکەرەکان لە ڕۆژهەڵاتی ناوەڕاست نیگەرانی لەسەر دابینکردنی نەوت زیاد کردووە. یەدەگی نەوتی خاوی ئەمریکا هەفتەی ڕابردوو 2.1 ملیۆن بەرمیل کەمی کرد، لە کاتێکدا پێشبینی زیادبوونی دەکرا.",
+  "title_ar": "برنت يرتفع 2.1% إلى 87.99 دولاراً",
+  "body_ar": "ارتفع خام برنت 2.1% صباح الخميس إلى 87.99 دولاراً للبرميل، وصعد الخام الأمريكي 2% إلى 79.90 دولاراً. وزادت الهجمات على ناقلات النفط في الشرق الأوسط المخاوف بشأن الإمدادات. وتراجعت مخزونات الخام الأمريكية 2.1 مليون برميل الأسبوع الماضي، بينما كان المتوقع أن ترتفع.",
+  "title_en": "Brent rises 2.1% to $87.99",
+  "body_en": "Brent rose 2.1% to $87.99 a barrel on Thursday morning and US crude gained 2% to $79.90. Attacks on tankers in the Middle East have raised supply concerns. US crude stocks fell by 2.1 million barrels last week, when a rise had been expected."
+ },
+ {
+  "cat": "economy",
+  "country": "جیهان",
+  "at": "2026-12-17T03:22:00Z",
+  "title": "بۆرسەکانی ئاسیا بەرز بوونەوە، ئەمڕۆ بڕیاری سوودی بەریتانیا و ئەوروپایە",
+  "body": "نیکەی یابان 2.6% و کۆسپی کۆریای باشوور 2% بەرز بوونەوە. چوارشەممە لە ئەمریکا S&P 500 بە 1.2% و ناسداک بە 1.5% بەرز بوونەوە. بانکی ئینگلتەرا کاتژمێر 3:00ی پاشنیوەڕۆ و بانکی ناوەندیی ئەوروپا 4:15 بە کاتی بەغدا بڕیاری سوود ڕادەگەیەنن، و پێشبینی دەکرێت هەردووکیان 0.25% بەرزی بکەنەوە.",
+  "title_ar": "أسهم آسيا ترتفع قبل قراري الفائدة في بريطانيا وأوروبا اليوم",
+  "body_ar": "صعد مؤشر نيكي الياباني 2.6% وكوسبي الكوري الجنوبي 2%. وفي الولايات المتحدة، ارتفع مؤشر S&P 500 الأربعاء 1.2% وناسداك 1.5%. ويعلن بنك إنجلترا قراره عند الساعة 3:00 عصراً بتوقيت بغداد، ثم البنك المركزي الأوروبي عند 4:15، ويُتوقع أن يرفع كل منهما الفائدة 0.25%.",
+  "title_en": "Asian stocks rise ahead of UK and ECB rate decisions today",
+  "body_en": "Japan's Nikkei rose 2.6% and South Korea's Kospi gained 2%. In the US on Wednesday, the S&P 500 rose 1.2% and the Nasdaq 1.5%. The Bank of England announces its decision at 3:00 pm Baghdad time and the ECB at 4:15 pm, and both are expected to raise rates by 0.25%."
+ },
+ {
+  "cat": "kurdistan",
+  "country": "عێراق",
+  "at": "2026-12-16T19:36:00Z",
+  "title": "بەغدا: لە ڕێککەوتن لەگەڵ هەرێم نزیکین",
+  "body": "وتەبێژی حکومەتی عێراق، حەیدەر عەبوودی، ڕایگەیاند لە ڕێککەوتن لەگەڵ هەرێمی کوردستان نزیکن و دەنگدان لەسەر بودجە شەممە چاوەڕوان دەکرێت. گوتی پرسی ڕادەستکردنی نەوت و داهاتی گومرگ یەکلا بووەتەوە. بە گوتەی ئەو، تەنها پرسی بەرپرسیارێتیی هێزە چەکدارەکانی سەر سنوور ماوە.",
+  "title_ar": "بغداد: اقتربنا من اتفاق مع إقليم كوردستان",
+  "body_ar": "قال المتحدث باسم الحكومة العراقية حيدر العبودي إن بغداد قريبة من اتفاق مع إقليم كوردستان، وإن التصويت على الموازنة متوقع يوم السبت. وأضاف أن مسألة تسليم النفط وإيرادات الجمارك حُسمت. وبحسب قوله، لم يبقَ سوى الخلاف على مسؤولية القوات المسلحة على الحدود.",
+  "title_en": "Baghdad says it is close to a deal with Kurdistan Region",
+  "body_en": "Iraqi government spokesman Haider al-Aboudi said Baghdad is close to an agreement with the Kurdistan Region and a budget vote is expected on Saturday. He said the handover of oil and customs revenues is settled. According to him, the only open point is responsibility for armed forces on the borders."
+ },
+ {
+  "cat": "kurdistan",
+  "country": "هەرێمی کوردستان",
+  "at": "2026-12-16T18:54:00Z",
+  "title": "پارتی و یەکێتی ئەمڕۆ لە هەولێر کۆدەبنەوە",
+  "body": "بڕیارە ئەمڕۆ پێنجشەممە سەرکردەکانی پارتی و یەکێتی لە هەولێر کۆببنەوە. نێچیرڤان بارزانی، مەسرور بارزانی، بافڵ تاڵەبانی و قوباد تاڵەبانی بەشدار دەبن. هەمان چوار سەرکردە لە 28ی تشرینی دووەم لە سلێمانی کۆبووبوونەوە.",
+  "title_ar": "الديمقراطي والاتحاد الوطني يجتمعان اليوم في أربيل",
+  "body_ar": "من المقرر أن يجتمع قادة الحزب الديمقراطي الكوردستاني والاتحاد الوطني الكوردستاني في أربيل اليوم الخميس. ويشارك في الاجتماع نيجيرفان بارزاني ومسرور بارزاني وبافل طالباني وقوباد طالباني. وكان القادة الأربعة قد اجتمعوا في السليمانية في 28 تشرين الثاني.",
+  "title_en": "KDP and PUK leaders to meet in Erbil today",
+  "body_en": "KDP and PUK leaders are due to meet in Erbil today, Thursday. Nechirvan Barzani, Masrour Barzani, Bafel Talabani and Qubad Talabani will attend. The same four leaders met in Sulaymaniyah on November 28."
+ },
+ {
+  "cat": "security",
+  "country": "جیهان",
+  "at": "2026-12-16T18:09:00Z",
+  "title": "تانکەرێک لە نزیک جیبوتی نوقم بوو، 4 کەس دیار نین",
+  "body": "دەستەی دەریاوانیی بەریتانیا UKMTO ڕایگەیاند تانکەرێک دوای بەرکەوتنی مووشەکێکی نەناسراو لە نزیک جیبوتی نوقم بووە. بەپێی کۆمپانیای ڤانگارد تێک، 19 کەس لە 23 کارمەندەکە ڕزگار کراون و 4 کەس دیار نین. کۆمپانیایەکی زانیاریی دەریایی دەڵێت لەوانەیە حووسییەکان لە پشتی هێرشەکە بن، بەڵام هێشتا پشتڕاست نەکراوەتەوە.",
+  "title_ar": "غرق ناقلة قبالة جيبوتي وفقدان 4 من طاقمها",
+  "body_ar": "أفادت هيئة عمليات التجارة البحرية البريطانية UKMTO بغرق ناقلة قبالة جيبوتي بعد إصابتها بمقذوف مجهول. وبحسب شركة فانغارد تك، أُنقذ 19 من أفراد الطاقم البالغ عددهم 23، ولا يزال 4 في عداد المفقودين. ورجّحت شركة معلومات بحرية أن يكون الحوثيون وراء الهجوم، لكن ذلك لم يتأكد بعد.",
+  "title_en": "Tanker sinks off Djibouti, 4 crew missing",
+  "body_en": "The UK maritime agency UKMTO said a tanker sank off Djibouti after being hit by an unknown projectile. According to the firm Vanguard Tech, 19 of the 23 crew were rescued and 4 are missing. A maritime intelligence firm said the Houthis were likely behind the attack, but this is not yet confirmed."
+ },
+ {
+  "cat": "security",
+  "country": "عێراق",
+  "at": "2026-12-16T17:26:00Z",
+  "title": "درۆن لە نزیک بەسرە لە 2 تانکەری نەوت دا",
+  "body": "دوو تانکەری بیانی لە نزیک بەندەری بەسرە بە درۆن کرانە ئامانج. یەکێکیان گڕی گرت و کارمەندانی هەردووکیان گواسترانەوە. هەر چوارشەممە، سوپای پاسدارانی ئێران گوتی 4 تانکەر لە گەرووی هورمز گڕیان گرتووە، بەڵام ڕۆیتەرز نەیتوانیوە پشتڕاستی بکاتەوە.",
+  "title_ar": "طائرات مسيّرة تصيب ناقلتي نفط قرب البصرة",
+  "body_ar": "أصابت طائرات مسيّرة ناقلتين أجنبيتين قرب ميناء البصرة. واندلعت النيران في إحداهما وأُجلي طاقما الناقلتين. وفي يوم الأربعاء أيضاً، قال الحرس الثوري الإيراني إن النيران اشتعلت في 4 ناقلات في مضيق هرمز، لكن رويترز لم تتمكن من التحقق من ذلك.",
+  "title_en": "Drones hit 2 oil tankers near Basra",
+  "body_en": "Two foreign tankers were hit by drones near Basra port. One caught fire and both crews were evacuated. Also on Wednesday, Iran's Revolutionary Guards said 4 tankers were on fire in the Strait of Hormuz, but Reuters could not verify this."
+ },
+ {
   "cat": "security",
   "country": "ئۆکرانیا",
   "at": "2026-12-16T11:14:00Z",
@@ -350,93 +438,5 @@
   "body_ar": "أعلن ترامب ومودي يوم الاثنين اتفاقاً تجارياً مؤقتاً على هامش قمة G20. وتعتزم الهند شراء منتجات أمريكية بقيمة 500 مليار دولار خلال 5 سنوات، منها الطاقة والطائرات. ولم يدخل الاتفاق حيز التنفيذ بعد، إذ يتطلب توقيع النص النهائي واستكمال الإجراءات القانونية.",
   "title_en": "US and India announce trade deal",
   "body_en": "Trump and Modi announced an interim trade deal at the G20 summit on Monday. India intends to buy $500 billion of US goods over 5 years, including energy and aircraft. The deal is not yet in force and still needs a final signed text and legal steps."
- },
- {
-  "cat": "economy",
-  "country": "ئوسترالیا",
-  "at": "2026-12-14T23:00:00Z",
-  "title": "بانکی ناوەندیی ئوسترالیا 36 تۆن زێڕی فرۆشت",
-  "body": "بانکی ناوەندیی ئوسترالیا (RBA) ڕایگەیاند نزیکەی 36 تۆن زێڕی فرۆشتووە، کە کەمێک کەمترە لە نیوەی زێڕەکەی. تێکڕای نرخی فرۆشتن 4,140 دۆلار بوو بۆ ئۆنسەیەک. فرۆشتنەکە لە کۆتایی مانگی 9 دەستی پێکرد و تەواو بووە.",
-  "title_ar": "البنك المركزي الأسترالي يبيع 36 طناً من الذهب",
-  "body_ar": "أعلن البنك المركزي الأسترالي (RBA) أنه باع نحو 36 طناً من الذهب، أي أقل بقليل من نصف حيازته. وبلغ متوسط سعر البيع 4,140 دولاراً للأونصة. وبدأت المبيعات في أواخر شهر 9 واكتملت.",
-  "title_en": "Australia's central bank sells 36 tonnes of gold",
-  "body_en": "The Reserve Bank of Australia (RBA) said it sold about 36 tonnes of gold, a little under half its holdings. The average price was $4,140 an ounce. The sales began in late September and are now complete."
- },
- {
-  "cat": "kurdistan",
-  "country": "عێراق",
-  "at": "2026-12-14T21:01:00Z",
-  "title": "ئەمڕۆ بودجەی 2027 دەخرێتە دەنگدانەوە لە بەغدا",
-  "body": "بڕیارە ئەنجومەنی وەزیرانی عێراق ئەمڕۆ سێشەممە دەنگ لەسەر ڕەشنووسی بودجەی 2027 بدات، هەرچەندە لەگەڵ هەولێر ڕێککەوتن نییە. ڕەشنووسەکە 12.67% بۆ هەرێم دادەنێت، بەڵام حکومەتی هەرێم داوای 14.14% دەکات. پارتی و یەکێتی و یەکگرتوو دژی ڕەشنووسەکەن بەم شێوەیەی ئێستا.",
-  "title_ar": "موازنة 2027 أمام التصويت في بغداد اليوم",
-  "body_ar": "من المقرر أن يصوّت مجلس الوزراء العراقي اليوم الثلاثاء على مشروع موازنة 2027 رغم عدم التوصل إلى اتفاق مع أربيل. ويخصص المشروع 12.67% لإقليم كوردستان، بينما تطالب حكومة الإقليم بنسبة 14.14%. وتعترض كتل الحزب الديمقراطي والاتحاد الوطني والاتحاد الإسلامي على المشروع بصيغته الحالية.",
-  "title_en": "Iraq's 2027 budget up for cabinet vote today",
-  "body_en": "Iraq's cabinet is due to vote today, Tuesday, on the draft 2027 budget, although there is no deal with Erbil. The draft gives the Kurdistan Region 12.67%, while the KRG wants 14.14%. The KDP, PUK and KIU blocs oppose the draft in its current form."
- },
- {
-  "cat": "economy",
-  "country": "ئەمریکا",
-  "at": "2026-12-14T21:00:00Z",
-  "title": "وۆڵ ستریت بە دابەزین داخرا، داو 494 خاڵ کەمی کرد",
-  "body": "پێوەری S&P 500 ڕۆژی دووشەممە 1.2% دابەزی بۆ 6,984.58 خاڵ. داو جۆنز 494 خاڵ کەمی کرد و ناسداک 1.2% دابەزی. S&P 500 بەیانی نزیکی 1% بەرز بووبووەوە، بەڵام دواتر هەمووی لەدەست دا.",
-  "title_ar": "وول ستريت تغلق على تراجع وداو جونز يخسر 494 نقطة",
-  "body_ar": "أغلق مؤشر S&P 500 يوم الاثنين منخفضاً 1.2% عند 6,984.58 نقطة. وخسر داو جونز 494 نقطة وتراجع ناسداك 1.2%. وكان S&P 500 قد صعد نحو 1% صباحاً قبل أن يفقد مكاسبه.",
-  "title_en": "Wall Street closes lower, Dow loses 494 points",
-  "body_en": "The S&P 500 closed down 1.2% at 6,984.58 on Monday. The Dow lost 494 points and the Nasdaq fell 1.2%. The S&P 500 had been up nearly 1% in the morning before losing its gains."
- },
- {
-  "cat": "security",
-  "country": "ئێران",
-  "at": "2026-12-14T20:16:00Z",
-  "title": "ئێران: فەرمانمان داوە گەمارۆی دەریایی ئەمریکا بشکێنرێت",
-  "body": "موحسین ڕەزایی، سکرتێری ئەنجومەنی باڵای ئاسایشی نیشتمانیی ئێران، دەڵێت فەرمان دراوە بە هێزەکان لە کەشتییەکانی ئەمریکا بدەن ئەگەر لە مەودایەکی دیاریکراو نزیکتر ببنەوە. مەودایەکەی ئاشکرا نەکرد. گەمارۆکە لە مانگی 7ەوە دووبارە سەپێنراوەتەوە.",
-  "title_ar": "إيران: أصدرنا أوامر لكسر الحصار البحري الأمريكي",
-  "body_ar": "قال محسن رضائي، أمين المجلس الأعلى للأمن القومي الإيراني، إن القوات المسلحة تلقت أوامر بضرب السفن الأمريكية إذا اقتربت أكثر من مسافة معينة. ولم يكشف عن هذه المسافة. وكانت واشنطن قد أعادت فرض الحصار في يوليو.",
-  "title_en": "Iran says it has ordered forces to break US blockade",
-  "body_en": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, said forces have been ordered to strike US ships that come closer than a certain distance. He did not say what the distance is. Washington reimposed the blockade in July."
- },
- {
-  "cat": "kurdistan",
-  "country": "عێراق",
-  "at": "2026-12-14T19:19:00Z",
-  "title": "وەزارەتی نەوت: بۆری کەرکووک-جەیهان نەوەستاوە",
-  "body": "وەزارەتی نەوتی عێراق ئەو هەواڵانەی ڕەت کردەوە کە دەڵێن پەمپکردنی نەوت بە بۆری کەرکووک-جەیهان وەستاوە. وەزارەت دەڵێت کارەکە بە ئاسایی بەردەوامە. پێشتر سەرچاوەیەکی کۆمپانیای نەوتی باکوور باسی لە وەستانی بۆرییەکە کردبوو بەهۆی دزەکردنی نەوت.",
-  "title_ar": "وزارة النفط: خط كركوك-جيهان لم يتوقف",
-  "body_ar": "نفت وزارة النفط العراقية الأنباء عن توقف ضخ النفط عبر خط كركوك-جيهان. وقالت الوزارة إن الضخ مستمر بشكل طبيعي. وكان مصدر في شركة نفط الشمال قد تحدث في وقت سابق عن توقف الخط بسبب تسرب.",
-  "title_en": "Oil ministry says Kirkuk-Ceyhan pipeline has not stopped",
-  "body_en": "Iraq's oil ministry denied reports that oil flow through the Kirkuk-Ceyhan pipeline had stopped. It said pumping continues as normal. A North Oil Company source had earlier said the line was halted because of a leak."
- },
- {
-  "cat": "kurdistan",
-  "country": "عێراق",
-  "at": "2026-12-14T18:38:00Z",
-  "title": "هەناردەی نەوتی کەرکووک بۆ جەیهان ڕاگیرا",
-  "body": "ڕۆژی دووشەممە بەهۆی دزەکردنی نەوت لە نزیک فەتحە لە سەڵاحەددین، پەمپکردنی نەوت بە بۆری کەرکووک-جەیهان ڕاگیرا. بۆرییەکە ڕۆژانە نزیکەی 300,000 بەرمیلی دەگواستەوە. سەرچاوەیەکی کۆمپانیای نەوتی باکوور پێشبینی کرد لە چەند کاتژمێرێکدا دەست پێ بکاتەوە، بەڵام ئەوە هێشتا پشتڕاست نەکراوەتەوە.",
-  "title_ar": "توقف ضخ نفط كركوك إلى جيهان",
-  "body_ar": "توقف ضخ النفط عبر خط كركوك-جيهان يوم الاثنين بسبب تسرب قرب الفتحة في صلاح الدين. وكان الخط ينقل نحو 300,000 برميل يومياً. وتوقع مصدر في شركة نفط الشمال استئناف الضخ خلال ساعات، لكن ذلك لم يتأكد بعد.",
-  "title_en": "Kirkuk oil flow to Ceyhan halted after leak",
-  "body_en": "Oil flow through the Kirkuk-Ceyhan pipeline stopped on Monday after a leak near Al-Fatha in Salahaddin. The line was carrying about 300,000 barrels a day. A North Oil Company source expected pumping to resume within hours, but that is not yet confirmed."
- },
- {
-  "cat": "economy",
-  "country": "ئەمریکا",
-  "at": "2026-12-14T17:39:00Z",
-  "title": "وۆڵ ستریت دابەزی، پشکی بانکەکان لە پێشەوە",
-  "body": "پێوەری S&P 500 لە نیوەی ڕۆژدا 0.4% دابەزی و داو جۆنز 245 خاڵ کەمی کرد. پشکی بانکەکان زۆرترین دابەزینیان هەبوو و JPMorgan 2.4% دابەزی. سوودی بۆندی 10 ساڵەی ئەمریکا دابەزی بۆ 4.84%.",
-  "title_ar": "وول ستريت تتراجع بضغط من أسهم البنوك",
-  "body_ar": "تراجع مؤشر S&P 500 بنسبة 0.4% في منتصف الجلسة، وخسر داو جونز 245 نقطة. وتصدّرت أسهم البنوك الخسائر، إذ هبط سهم JPMorgan بنسبة 2.4%. وانخفض عائد سندات الخزانة الأمريكية لأجل 10 سنوات إلى 4.84%.",
-  "title_en": "Wall Street slips as bank stocks lead losses",
-  "body_en": "The S&P 500 was down 0.4% at midday and the Dow lost 245 points. Bank stocks led the losses, with JPMorgan down 2.4%. The 10-year US Treasury yield fell to 4.84%."
- },
- {
-  "cat": "energy",
-  "country": "ئەمریکا",
-  "at": "2026-12-14T17:23:00Z",
-  "title": "ترەمپ: کار لەسەر ناردنی نەوت بۆ چین دەکەین",
-  "body": "ترەمپ لە لوتکەی G20 گوتی کار لەسەر ڕێککەوتنێک لەگەڵ چین دەکات بۆ ناردنی نەوتی خاوی ئەمریکا بۆ پاڵاوتن لەوێ. هێشتا هیچ ڕێککەوتنێک واژۆ نەکراوە. بڕیارە ئەمشەو ترەمپ و شی جینپینگ لە میامی لەسەر نانی ئێوارە کۆببنەوە.",
-  "title_ar": "ترامب: نعمل على اتفاق لإرسال النفط إلى الصين",
-  "body_ar": "قال ترامب خلال قمة G20 إنه يعمل على اتفاق مع بكين لإرسال النفط الخام الأمريكي إلى الصين لتكريره هناك. ولم يُوقَّع أي اتفاق حتى الآن. ومن المقرر أن يلتقي ترامب والرئيس الصيني شي جين بينغ على العشاء في ميامي مساء اليوم الثلاثاء.",
-  "title_en": "Trump says he is working on oil deal with China",
-  "body_en": "At the G20 summit, Trump said he is working on a deal with Beijing to send US crude oil to China for refining. No deal has been signed yet. Trump and Chinese President Xi Jinping are due to meet over dinner in Miami on Tuesday evening."
  }
 ]
