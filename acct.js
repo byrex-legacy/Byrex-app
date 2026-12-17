@@ -24,7 +24,11 @@ async function botName(env) {
   if (!n) { const r = await tg(env, 'getMe', {}); n = r.ok && r.result.username; if (n) await env.KV.put('sys:botname', n); }
   return n || null;
 }
-const pubUser = u => u && { name: u.name, phone: mask(u.phone), since: u.created, owner: !!u.owner };
+const pubUser = (u, beta) => u && { name: u.name, phone: mask(u.phone), since: u.created, owner: !!u.owner, beta: !!beta };
+// people the owner let into the app while it is closed to everybody else
+const INV_MAX = 5;
+const betaList = async env => (await getJ(env, 'sys:beta')) || [];
+const isBeta = (list, u) => !!u && list.some(x => x.p === u.phone);
 
 // app side
 export async function acctApi(env, req, sub, makeToken, readToken) {
@@ -45,14 +49,35 @@ export async function acctApi(env, req, sub, makeToken, readToken) {
     if (s.st !== 'ok') return J({ ok: false, err: s.st });
     const u = await getJ(env, 'u:' + s.uid);
     await env.KV.delete('lg:' + b.token);
-    return J({ ok: true, sess: await makeToken(env, { k: 'acct', u: s.uid, dev: s.dev, t: Date.now() }), user: pubUser(u) });
+    return J({ ok: true, sess: await makeToken(env, { k: 'acct', u: s.uid, dev: s.dev, t: Date.now() }), user: pubUser(u, isBeta(await betaList(env), u)) });
   }
   if (sub === 'me') {
     const t = await readToken(env, b.sess);
     if (!t || t.k !== 'acct' || t.dev !== b.dev) return J({ ok: false, err: 'sess' });
     const u = await getJ(env, 'u:' + t.u);
     if (!u || u.dev !== b.dev || u.banned) return J({ ok: false, err: u && u.banned ? 'banned' : 'sess' });
-    return J({ ok: true, user: pubUser(u) });
+    return J({ ok: true, user: pubUser(u, isBeta(await betaList(env), u)) });
+  }
+  if (sub === 'invite') {
+    // owner only: let a few named people in while the app is closed. Keyed by phone, so it also works
+    // for somebody who has not signed in yet.
+    const me = await acctOf(env, b.sess, b.dev, readToken);
+    if (!me) return J({ ok: false, err: 'login' });
+    if (!me.owner || await env.KV.get('sys:owner') !== me.id) return J({ ok: false, err: 'not_owner' });
+    let list = await betaList(env), changed = false;
+    if (b.add) {
+      const p = normPhone(b.add);
+      if (p.length < 10) return J({ ok: false, err: 'phone' });
+      if (p === me.phone) return J({ ok: false, err: 'self' });
+      if (!list.some(x => x.p === p)) {
+        if (list.length >= INV_MAX) return J({ ok: false, err: 'full' });
+        list.push({ p, n: String(b.name || '').trim().slice(0, 24), at: Date.now() }); changed = true;
+      }
+    }
+    if (b.del) { const p = normPhone(b.del); const n = list.length; list = list.filter(x => x.p !== p); changed = list.length !== n; }
+    if (changed) await putJ(env, 'sys:beta', list);
+    const on = await Promise.all(list.map(x => env.KV.get('up:' + x.p)));
+    return J({ ok: true, max: INV_MAX, list: list.map((x, i) => ({ p: x.p, n: x.n, at: x.at, on: !!on[i] })) });
   }
   return J({ ok: false, err: 'unknown' }, 404);
 }
