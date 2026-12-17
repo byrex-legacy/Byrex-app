@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261217b';
+const APPV='20261217c';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -1564,6 +1564,7 @@ async function invJoin(){const c=ls.get('byx_inv'),a=ACC()||{};if(!c||!ls.get('b
  const j=await api('acct/join',{sess:ls.get('byx_sess'),dev:devId(),code:c});
  if(j.ok){ls.set('byx_user',JSON.stringify(j.user));ls.del('byx_inv');render();toast('بەخێربێیت بۆ BYREX')}
  else if(j.err==='code'||j.err==='full'){ls.del('byx_inv');toast(j.err==='full'?'ببورە، جێگا نەماوە.':'ئەم لینکە ئیتر کار ناکات.');render()}}
+const LOCKED_APP=true; // the app is closed to the public: hide the referral card for now
 function vSettings(){const st=pushState(),off=npOff(),n=proLeft(),u=+ls.get('byx_until')||0;
  const pro=PRO()?`<div class="panel stg"><div class="stg-r"><span class="stg-i g">${ic('star',18,2)}</span><div style="flex:1"><b>پڕۆ چالاکە</b><small>${n==null?'پڕۆی هەمیشەیی':n>0?`<span class="ltr">${n}</span> ڕۆژی ماوە · تا <span class="ltr">${+iq(new Date(u).toISOString()).day}/${+iq(new Date(u).toISOString()).month}</span>`:'ئەمڕۆ تەواو دەبێت'}</small></div></div>${n!=null?`<a class="btn pri" href="${RENEW}" target="_blank" rel="noopener" style="margin-top:12px">${ic('tg',18,1.8)}تازەکردنەوەی پڕۆ</a>`:''}</div>`
   :`<a class="panel stg" href="#pro" style="display:block"><div class="stg-r"><span class="stg-i">${ic('lock',18,2)}</span><div style="flex:1"><b>پڕۆت نییە</b><small>ئاستەکان، ئامانج و پێشبینی زێڕ پێش هەواڵە گەورەکان</small></div></div></a>`;
@@ -1573,9 +1574,9 @@ function vSettings(){const st=pushState(),off=npOff(),n=proLeft(),u=+ls.get('byx
  <div class="h2"><b>ئاگادارییەکان</b></div>${pushCard()}${kinds}
  <div class="h2"><b>پڕۆکەم</b></div>${pro}
  ${inst?`<div class="h2"><b>ئەپەکە</b></div>${inst}`:''}
- <div class="h2"><b>هاوڕێکەت بهێنە</b></div><div class="panel stg inv"><div class="stg-r"><span class="stg-i g">${ic('star',18,2)}</span><div style="flex:1"><b>مانگێک پڕۆ بە خۆڕایی</b><small>هەر هاوڕێیەک بە لینکەکەی تۆ بێت و پڕۆ بکڕێت، مانگێک پڕۆ بە خۆڕایی بۆ تۆ</small></div></div>
+ ${!LOCKED_APP?`<div class="h2"><b>هاوڕێکەت بهێنە</b></div><div class="panel stg inv"><div class="stg-r"><span class="stg-i g">${ic('star',18,2)}</span><div style="flex:1"><b>مانگێک پڕۆ بە خۆڕایی</b><small>هەر هاوڕێیەک بە لینکەکەی تۆ بێت و پڕۆ بکڕێت، مانگێک پڕۆ بە خۆڕایی بۆ تۆ</small></div></div>
  <div class="inv-s"><div><b class="ltr" id="invF">-</b><small>هاوڕێ هاتوون</small></div><div><b class="ltr" id="invM">-</b><small>مانگی خۆڕایی</small></div></div>
- <button class="btn pri" id="stShare" style="margin-top:12px">${ic('share',18,2)}لینکەکەت بنێرە</button><small class="mut" id="invN" style="display:block;text-align:center;margin-top:8px;font-size:12px">مانگە خۆڕاییەکە خۆکارانە دەخرێتە سەر پڕۆکەت</small></div>
+ <button class="btn pri" id="stShare" style="margin-top:12px">${ic('share',18,2)}لینکەکەت بنێرە</button><small class="mut" id="invN" style="display:block;text-align:center;margin-top:8px;font-size:12px">مانگە خۆڕاییەکە خۆکارانە دەخرێتە سەر پڕۆکەت</small></div>`:''}
  ${(ACC()||{}).owner?`<div class="h2"><b>کەسانی ڕێگەپێدراو</b></div><div class="panel stg bet"><div class="stg-r"><span class="stg-i g">${ic('lock',18,2)}</span><div style="flex:1"><b>کێ ئەپەکە دەبینێت</b><small>ئەپەکە داخراوە. تەنها تۆ و ئەوانەی لینکەکەیان بۆ دەنێریت دەتوانن بیکەنەوە</small></div></div>
  <div class="bet-k"><b class="ltr" id="betU">...</b><button type="button" class="btn pri" id="betS">${ic('share',18,2)}ناردنی لینک</button></div>
  <small class="mut" style="display:block;margin-top:8px;font-size:12px">ئەم لینکە بنێرە بۆ ئەو کەسە. کە کردییەوە و بە تێلێگرام چووە ژوورەوە، ئەپەکەی بۆ دەکرێتەوە.</small>
@@ -1693,7 +1694,7 @@ function bind(h){setTimeout(runCounts,120);
  if(h==='settings'||h==='profile'){document.querySelectorAll('[data-np]').forEach(c=>c.onchange=()=>{const o=npOff().filter(k=>k!==c.dataset.np);if(!c.checked)o.push(c.dataset.np);npSave(o)});
   if($('stInst'))$('stInst').onclick=()=>installGuide(true);
   let RC='';api('ref',{dev:devId()}).then(j=>{if(!j.ok||!$('invF'))return;RC=j.code;$('invF').textContent=j.friends;$('invM').textContent=j.months;if(j.pending>0)$('invN').textContent=`${j.pending} مانگی خۆڕاییت چاوەڕێی پڕۆکەتە، کە کۆدێک چالاک بکەیت دەخرێتە سەری`});
-  $('stShare').onclick=async()=>{const u=location.origin+'/'+(RC?'?r='+RC:''),t='BYREX: نرخی زیندوو، شیکاری و هەواڵی بازاڕ بە کوردی';try{if(navigator.share)await navigator.share({title:'BYREX',text:t,url:u});else{await navigator.clipboard.writeText(u);$('invN').textContent='لینکەکەت کۆپی کرا'}}catch(e){}};
+  if($('stShare'))$('stShare').onclick=async()=>{const u=location.origin+'/'+(RC?'?r='+RC:''),t='BYREX: نرخی زیندوو، شیکاری و هەواڵی بازاڕ بە کوردی';try{if(navigator.share)await navigator.share({title:'BYREX',text:t,url:u});else{await navigator.clipboard.writeText(u);$('invN').textContent='لینکەکەت کۆپی کرا'}}catch(e){}};
   const on2=$('pOn');if(on2)on2.onclick=async()=>{on2.disabled=true;await pushOn();await npSave(npOff());render()}}
  document.querySelectorAll('[data-calc]').forEach(b=>b.onclick=()=>{CALC=b.dataset.calc;render();const c=$('calc');if(c)c.scrollIntoView({block:'start'})});
  ['cW','cU','cK','lB','lR','lS'].forEach(id=>{const e=$(id);if(e)e.oninput=e.onchange=runCalc});runCalc();
