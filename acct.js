@@ -76,8 +76,23 @@ export async function acctApi(env, req, sub, makeToken, readToken) {
     }
     if (b.del) { const p = normPhone(b.del); const n = list.length; list = list.filter(x => x.p !== p); changed = list.length !== n; }
     if (changed) await putJ(env, 'sys:beta', list);
+    // the invite link: whoever opens it and signs in is let in (up to INV_MAX people). renew=1 makes the old link stop working.
+    let code = await env.KV.get('sys:invcode');
+    if (!code || b.renew) { code = rnd(5); await env.KV.put('sys:invcode', code); }
     const on = await Promise.all(list.map(x => env.KV.get('up:' + x.p)));
-    return J({ ok: true, max: INV_MAX, list: list.map((x, i) => ({ p: x.p, n: x.n, at: x.at, on: !!on[i] })) });
+    return J({ ok: true, max: INV_MAX, code, list: list.map((x, i) => ({ p: x.p, n: x.n, at: x.at, on: !!on[i] })) });
+  }
+  if (sub === 'join') {
+    const me = await acctOf(env, b.sess, b.dev, readToken);
+    if (!me) return J({ ok: false, err: 'login' });
+    const code = await env.KV.get('sys:invcode');
+    if (!code || !/^[a-f0-9]{10}$/.test(b.code || '') || b.code !== code) return J({ ok: false, err: 'code' });
+    let list = await betaList(env);
+    if (!list.some(x => x.p === me.phone) && !me.owner) {
+      if (list.length >= INV_MAX) return J({ ok: false, err: 'full' });
+      list.push({ p: me.phone, n: String(me.name || '').slice(0, 24), at: Date.now() }); await putJ(env, 'sys:beta', list);
+    }
+    return J({ ok: true, user: pubUser(me, true) });
   }
   return J({ ok: false, err: 'unknown' }, 404);
 }

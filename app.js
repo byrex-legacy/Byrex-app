@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261217a';
+const APPV='20261217b';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -505,9 +505,11 @@ html.hid .prow{filter:blur(18px)}
 .bet-r button{flex:none;width:30px;height:30px;border-radius:10px;border:0;background:rgba(240,98,110,.14);color:#F0626E;display:grid;place-items:center;cursor:pointer;font:700 12px M,sans-serif}
 .bet-r button.sure{width:auto;padding:0 10px}
 .bet-e{padding:12px;text-align:center;font-size:13px;color:rgba(255,255,255,.45)}
-.bet-f{display:flex;gap:6px;margin-top:10px}
-.bet-f input{flex:1;min-width:0;height:46px;border-radius:14px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04);color:#fff;padding:0 12px;font:15px M,sans-serif}
-.bet-f #betN{max-width:96px}.bet-f .btn{width:auto;padding:0 16px;height:46px;flex:none}
+.bet-k{display:flex;align-items:center;gap:8px;margin-top:12px;padding:8px 8px 8px 12px;border-radius:16px;background:rgba(245,198,106,.08);border:1px dashed rgba(245,198,106,.4)}
+.bet-k b{flex:1;min-width:0;font-size:13.5px;color:#FFD98A;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bet-k .btn{width:auto;flex:none;padding:0 14px;height:44px}
+.bet-nw{all:unset;cursor:pointer;display:block;text-align:center;font-size:12.5px;color:rgba(255,255,255,.45);margin-top:10px;padding:8px;width:100%;box-sizing:border-box}.bet-nw.sure{color:#F0626E}
+.lkx .lk-go{margin-top:18px;width:auto;min-width:240px;padding:0 22px}
 /* ===== BYREX 2 (v6k) ===== */
 :root{--bg:#060608;--s1:#101014;--s2:#16161B;--ln:rgba(255,255,255,.07);--ln2:rgba(255,255,255,.12);--ink:#F3F3F5;--mut:#7E7E8A;--ind:#6462F1;--ind2:#8A88FF;--gold:#D9B45A;--up:#4ECB8A;--dn:#F0626E;--acc:#6462F1;--acc2:#8A88FF;--dim:#62626E}
 html,body{background:#000}
@@ -1003,14 +1005,14 @@ async function accLogin(){const j=await api('acct/start',{dev:devId(),lang:LANG}
  document.body.appendChild(o);o.querySelector('[data-tgo]').onclick=openTg;let live=true;const end=()=>{live=false;o.remove();document.removeEventListener('visibilitychange',vis)};
  o.onclick=e=>{if(e.target===o||e.target.closest('[data-x]'))end()};
  const t0=Date.now();let busy=false;const poll=async()=>{if(!live||busy)return;busy=true;const r=await api('acct/poll',{token:j.token,dev:devId()});busy=false;if(!live)return;
-  if(r.ok&&r.sess){ls.set('byx_sess',r.sess);ls.set('byx_user',JSON.stringify(r.user||{}));end();toast('هەژمارەکەت ئامادەیە');GATE=false;$('app').innerHTML='';render();ownerPro();return}
+  if(r.ok&&r.sess){ls.set('byx_sess',r.sess);ls.set('byx_user',JSON.stringify(r.user||{}));end();toast('هەژمارەکەت ئامادەیە');GATE=false;$('app').innerHTML='';render();ownerPro();invJoin();return}
   if(!r.ok&&r.err!=='net'){const e=$('acsE');e.hidden=false;e.textContent=ACCERR[r.err]||ACCERR.server;o.querySelector('.acs-w').hidden=true;live=false;return}
   if(Date.now()-t0>9e5){const e=$('acsE');e.hidden=false;e.textContent=ACCERR.expired;o.querySelector('.acs-w').hidden=true;live=false;return}
   setTimeout(poll,2500)};
  const vis=()=>{if(document.visibilityState==='visible')poll()};document.addEventListener('visibilitychange',vis);setTimeout(poll,2500)}
 async function ownerPro(){const u=ACC();if(!u||!u.owner||PRO())return;const j=await api('owner',{sess:ls.get('byx_sess'),dev:devId()});if(j.ok){ls.del('byx_ended');ls.set('byx_tok',j.token);ls.set('byx_exp',String(j.exp));ls.del('byx_until');D.pro=true;await reloadData();render()}}
 async function accCheck(){const s=ls.get('byx_sess');if(!s)return;const last=+ls.get('byx_acc_ck')||0;if(Date.now()-last<36e5){ownerPro();return}
- const j=await api('acct/me',{sess:s,dev:devId()});if(j.ok){const w=ACC()||{};ls.set('byx_user',JSON.stringify(j.user));ls.set('byx_acc_ck',String(Date.now()));if(j.user.owner!==w.owner||j.user.beta!==w.beta)render();ownerPro()}else if(j.err==='sess'||j.err==='banned'){ls.set('byx_sess','');ls.set('byx_user','');if(j.err==='banned')toast(ACCERR.banned);GATE=null;gateCheck()}}
+ const j=await api('acct/me',{sess:s,dev:devId()});if(j.ok){const w=ACC()||{};ls.set('byx_user',JSON.stringify(j.user));ls.set('byx_acc_ck',String(Date.now()));if(j.user.owner!==w.owner||j.user.beta!==w.beta)render();ownerPro();invJoin()}else if(j.err==='sess'||j.err==='banned'){ls.set('byx_sess','');ls.set('byx_user','');if(j.err==='banned')toast(ACCERR.banned);GATE=null;gateCheck()}}
 async function trialStart(){if(!ls.get('byx_sess')){accLogin();return}
  const run=async()=>{const j=await api('trial',{sess:ls.get('byx_sess'),dev:devId(),agree:ls.get('byx_agree')||''});
   if(j.ok){ls.set('byx_trial','1');ls.del('byx_ended');ls.set('byx_tok',j.token);ls.set('byx_exp',String(j.exp));ls.set('byx_until',String(j.until));D.pro=true;toast('3 ڕۆژ پڕۆت بۆ کرایەوە');await reloadData();location.hash='#analysis';render();return}
@@ -1543,16 +1545,25 @@ const NPK=[['quote','وتەی ڕۆژانە','هەموو ڕۆژێک 9ی بەیا�
 const npOff=()=>{try{return JSON.parse(ls.get('byx_npoff')||'[]')}catch(e){return []}};
 async function npSave(off){ls.set('byx_npoff',JSON.stringify(off));try{const reg=await navigator.serviceWorker.ready,sub=await reg.pushManager.getSubscription();if(sub)await fetch('/api/push/prefs',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({sub,off})})}catch(e){}}
 // owner only: the short list of people who may open the app while it is closed
-const BETE={login:'سەرەتا بچۆ ژوورەوە.',not_owner:'تەنها خاوەنی ئەپەکە دەتوانێت ئەمە بکات.',phone:'ژمارەکە تەواو نییە.',self:'ژمارەی خۆت لە لیستەکەدا نییە پێویست.',full:'لیستەکە پڕە.',server:'سێرڤەر وەڵام نادات.',net:'ئینتەرنێت نییە.'};
-function betPaint(j){const el=$('betL');if(!el)return;const L=j.list||[];
- el.innerHTML=L.length?L.map(x=>`<div class="bet-r"><div style="flex:1"><b>${esc(x.n||'بێ ناو')}</b><small class="ltr">${esc(x.p)}</small></div><span class="st ${x.on?'on':'off'}">${x.on?'چووەتە ژوورەوە':'چاوەڕێی چوونەژوورەوە'}</span><button type="button" data-bdel="${esc(x.p)}" aria-label="لابردن">${ic('x',13,2.4)}</button></div>`).join(''):'<div class="bet-e">هێشتا کەست دانەناوە</div>';
- const f=$('betF');if(f)f.style.display=L.length>=(j.max||5)?'none':'flex'}
+const BETE={login:'سەرەتا بچۆ ژوورەوە.',not_owner:'تەنها خاوەنی ئەپەکە دەتوانێت ئەمە بکات.',full:'لیستەکە پڕە.',server:'سێرڤەر وەڵام نادات.',net:'ئینتەرنێت نییە.'};
+const invUrl=c=>location.origin+'/#i='+c;
+function betPaint(j){const el=$('betL');if(!el)return;const L=j.list||[];if(j.code){BET.code=j.code;const u=$('betU');if(u)u.textContent=invUrl(j.code).replace(/^https?:\/\//,'')}
+ el.innerHTML=L.length?L.map(x=>`<div class="bet-r"><div style="flex:1"><b>${esc(x.n||'بێ ناو')}</b><small class="ltr">${esc(x.p)}</small></div><span class="st ${x.on?'on':'off'}">${x.on?'چووەتە ژوورەوە':'چاوەڕێ'}</span><button type="button" data-bdel="${esc(x.p)}" aria-label="لابردن">${ic('x',13,2.4)}</button></div>`).join(''):'<div class="bet-e">هێشتا کەس بە لینکەکە نەهاتووە</div>';
+ const s=$('betS');if(s)s.disabled=L.length>=(j.max||5)}
+const BET={code:''};
 async function betLoad(b){const j=await api('acct/invite',{sess:ls.get('byx_sess'),dev:devId(),...(b||{})});if(j.ok)betPaint(j);else toast(BETE[j.err]||'نەکرا.');return j}
 function betBind(){if(!$('betL')||!(ACC()||{}).owner)return;betLoad();
- $('betF').onsubmit=async e=>{e.preventDefault();const n=$('betN').value.trim();
-  // Kurdish and Arabic digits typed on an Arabic keyboard become plain numbers
-  const p=$('betP').value.replace(/[٠-٩۰-۹]/g,d=>String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)>=0?'٠١٢٣٤٥٦٧٨٩'.indexOf(d):'۰۱۲۳۴۵۶۷۸۹'.indexOf(d))).trim();if(!p)return;const j=await betLoad({add:p,name:n});if(j.ok){$('betP').value='';$('betN').value='';toast('زیاد کرا')}};
+ $('betS').onclick=async()=>{if(!BET.code)return;const url=invUrl(BET.code),text='بانگهێشتت دەکەین بۆ ئەپی BYREX. ئەم لینکە بکەرەوە و بە تێلێگرام بچۆ ژوورەوە:';
+  try{if(navigator.share){await navigator.share({title:'BYREX',text,url});return}}catch(e){if(e&&e.name==='AbortError')return}
+  try{await navigator.clipboard.writeText(text+'\n'+url);toast('لینکەکە کۆپی کرا')}catch(e){toast(url)}};
+ $('betR').onclick=e=>{const b=e.currentTarget;if(!b.classList.contains('sure')){b.classList.add('sure');b.dataset.t=b.textContent;b.textContent='دڵنیایت؟ دووبارە دابگرە';setTimeout(()=>{if(b.isConnected){b.classList.remove('sure');b.textContent=b.dataset.t}},3000);return}b.classList.remove('sure');b.textContent=b.dataset.t;betLoad({renew:1}).then(j=>{if(j.ok)toast('لینکی نوێ دروست کرا')})};
  $('betL').onclick=e=>{const b=e.target.closest('[data-bdel]');if(!b)return;if(!b.classList.contains('sure')){b.classList.add('sure');b.textContent='لایبە؟';setTimeout(()=>{if(b.isConnected){b.classList.remove('sure');b.innerHTML=ic('x',13,2.4)}},3000);return}betLoad({del:b.dataset.bdel})}}
+// an invite link (#i=code): remember it, and use it as soon as the person is signed in
+(()=>{const m=location.hash.match(/^#i=([a-f0-9]{10})$/);if(m){ls.set('byx_inv',m[1]);history.replaceState(null,'','#home')}})();
+async function invJoin(){const c=ls.get('byx_inv'),a=ACC()||{};if(!c||!ls.get('byx_sess')||a.owner||a.beta)return;
+ const j=await api('acct/join',{sess:ls.get('byx_sess'),dev:devId(),code:c});
+ if(j.ok){ls.set('byx_user',JSON.stringify(j.user));ls.del('byx_inv');render();toast('بەخێربێیت بۆ BYREX')}
+ else if(j.err==='code'||j.err==='full'){ls.del('byx_inv');toast(j.err==='full'?'ببورە، جێگا نەماوە.':'ئەم لینکە ئیتر کار ناکات.');render()}}
 function vSettings(){const st=pushState(),off=npOff(),n=proLeft(),u=+ls.get('byx_until')||0;
  const pro=PRO()?`<div class="panel stg"><div class="stg-r"><span class="stg-i g">${ic('star',18,2)}</span><div style="flex:1"><b>پڕۆ چالاکە</b><small>${n==null?'پڕۆی هەمیشەیی':n>0?`<span class="ltr">${n}</span> ڕۆژی ماوە · تا <span class="ltr">${+iq(new Date(u).toISOString()).day}/${+iq(new Date(u).toISOString()).month}</span>`:'ئەمڕۆ تەواو دەبێت'}</small></div></div>${n!=null?`<a class="btn pri" href="${RENEW}" target="_blank" rel="noopener" style="margin-top:12px">${ic('tg',18,1.8)}تازەکردنەوەی پڕۆ</a>`:''}</div>`
   :`<a class="panel stg" href="#pro" style="display:block"><div class="stg-r"><span class="stg-i">${ic('lock',18,2)}</span><div style="flex:1"><b>پڕۆت نییە</b><small>ئاستەکان، ئامانج و پێشبینی زێڕ پێش هەواڵە گەورەکان</small></div></div></a>`;
@@ -1565,10 +1576,10 @@ function vSettings(){const st=pushState(),off=npOff(),n=proLeft(),u=+ls.get('byx
  <div class="h2"><b>هاوڕێکەت بهێنە</b></div><div class="panel stg inv"><div class="stg-r"><span class="stg-i g">${ic('star',18,2)}</span><div style="flex:1"><b>مانگێک پڕۆ بە خۆڕایی</b><small>هەر هاوڕێیەک بە لینکەکەی تۆ بێت و پڕۆ بکڕێت، مانگێک پڕۆ بە خۆڕایی بۆ تۆ</small></div></div>
  <div class="inv-s"><div><b class="ltr" id="invF">-</b><small>هاوڕێ هاتوون</small></div><div><b class="ltr" id="invM">-</b><small>مانگی خۆڕایی</small></div></div>
  <button class="btn pri" id="stShare" style="margin-top:12px">${ic('share',18,2)}لینکەکەت بنێرە</button><small class="mut" id="invN" style="display:block;text-align:center;margin-top:8px;font-size:12px">مانگە خۆڕاییەکە خۆکارانە دەخرێتە سەر پڕۆکەت</small></div>
- ${(ACC()||{}).owner?`<div class="h2"><b>کەسانی ڕێگەپێدراو</b></div><div class="panel stg bet"><div class="stg-r"><span class="stg-i g">${ic('lock',18,2)}</span><div style="flex:1"><b>کێ ئەپەکە دەبینێت</b><small>ئەپەکە داخراوە. تەنها تۆ و ئەو ژمارانەی لێرە دایدەنێیت دەتوانن بیکەنەوە</small></div></div>
- <div class="bet-l" id="betL"></div>
- <form class="bet-f" id="betF"><input id="betN" placeholder="ناو" maxlength="24" autocomplete="off"><input id="betP" placeholder="07xx xxx xxxx" inputmode="tel" autocomplete="off"><button class="btn pri" type="submit">زیادکردن</button></form>
- <small class="mut" style="display:block;margin-top:8px;font-size:12px">ژمارەی ئەو مۆبایلەی پێی دەچێتە ژوورەوە بنووسە. کە ئەپەکە بۆ هەمووان کرایەوە، ئەم لیستە واتای نامێنێت.</small></div>`:''}
+ ${(ACC()||{}).owner?`<div class="h2"><b>کەسانی ڕێگەپێدراو</b></div><div class="panel stg bet"><div class="stg-r"><span class="stg-i g">${ic('lock',18,2)}</span><div style="flex:1"><b>کێ ئەپەکە دەبینێت</b><small>ئەپەکە داخراوە. تەنها تۆ و ئەوانەی لینکەکەیان بۆ دەنێریت دەتوانن بیکەنەوە</small></div></div>
+ <div class="bet-k"><b class="ltr" id="betU">...</b><button type="button" class="btn pri" id="betS">${ic('share',18,2)}ناردنی لینک</button></div>
+ <small class="mut" style="display:block;margin-top:8px;font-size:12px">ئەم لینکە بنێرە بۆ ئەو کەسە. کە کردییەوە و بە تێلێگرام چووە ژوورەوە، ئەپەکەی بۆ دەکرێتەوە.</small>
+ <div class="bet-l" id="betL"></div><button type="button" class="bet-nw" id="betR">لینکێکی نوێ دروست بکە (لینکە کۆنەکە ئیتر کار ناکات)</button></div>`:''}
  <div style="margin-top:22px">${supportCard()}</div>${legalLinks()}<p class="fine" data-ver>وەشانی <span class="ltr">${APPV}</span> · ئەپەکە خۆی نوێ دەبێتەوە</p>`}
 function vPro(){const BL=CFG.BROKER_LINK||'',MD=CFG.MIN_DEPOSIT||'',MP=CFG.MONTHLY_PRICE||'',SP=CFG.SALE_PRICE||'',SALE=SP&&Date.now()<Date.parse((CFG.SALE_UNTIL||'2000-01-01')+'T00:00:00+03:00');
  return `<div class="hd"><h1><span class="ltr">BYREX</span> <span class="g">پڕۆ</span></h1><a class="ib" href="#profile" aria-label="داخستن">${ic('x',18,2)}</a></div>
@@ -1663,7 +1674,8 @@ function vGate(){return `${langPick()}<div class="gate"><div class="hero an"><sv
  <div class="gt-l an" style="animation-delay:.16s"><div><span>${ic('check',15,2.6)}</span>نرخی زێڕ و دۆلار و شیکاری ڕۆژانە</div><div><span>${ic('check',15,2.6)}</span>هەواڵە گرنگەکان و پێشبینییەکانمان</div><div><span>${ic('check',15,2.6)}</span>هەر مۆبایلێک تەنها یەک هەژمار</div></div>
  <button type="button" class="btn tgb an" data-login style="animation-delay:.24s">${ic('tg',18,1.9)}چوونەژوورەوە بە تێلێگرام</button><p class="fine" style="margin-top:12px">بە چوونەژوورەوە ڕازی دەبیت بە <a href="#terms" style="text-decoration:underline">مەرجەکان</a></p></div>`}
 function gate(){const a=ACC()||{},ok=a.owner||a.beta;let o=document.getElementById('lkx');if(ok){if(o){o.remove();document.body.classList.remove('lk0')}return}
- if(o)return;o=document.createElement('div');o.id='lkx';o.className='lkx';o.innerHTML=`<img src="logo.png" alt="" data-lkt><div class="lk-b">B Y R E X</div><h2>${trS('بەم زووانە')}</h2>`;document.body.appendChild(o);document.body.classList.add('lk0');
+ const key=(ls.get('byx_inv')||'')+'|'+(ls.get('byx_sess')?1:0);if(o&&o.dataset.k===key)return;if(o)o.remove();o=document.createElement('div');o.dataset.k=key;o.id='lkx';o.className='lkx';const inv=ls.get('byx_inv');o.innerHTML=`<img src="logo.png" alt="" data-lkt><div class="lk-b">B Y R E X</div><h2>${trS(inv?'بەخێربێیت':'بەم زووانە')}</h2>${inv?`<p>${trS(ls.get('byx_sess')?'چاوەڕێ بکە...':'بانگهێشت کراویت. بە تێلێگرام بچۆ ژوورەوە.')}</p>${ls.get('byx_sess')?'':`<button type="button" class="btn pri lk-go" data-lkgo>${ic('tg',18,1.9)}${trS('چوونەژوورەوە بە تێلێگرام')}</button>`}`:''}`;document.body.appendChild(o);document.body.classList.add('lk0');
+ const go=o.querySelector('[data-lkgo]');if(go)go.onclick=()=>{o.style.zIndex='50';accLogin()};if(inv&&ls.get('byx_sess'))invJoin();
  let n=0,t0=0;o.querySelector('[data-lkt]').addEventListener('click',()=>{const t=Date.now();n=t-t0<1500?n+1:1;t0=t;if(n>=5){n=0;o.style.zIndex='50';accLogin()}})}
 function render(){gate();let h=location.hash.slice(1);if(h==='tour'){history.replaceState(null,'','#home');h='home';setTimeout(tour,300)}if(!VIEWS[h])h='home';rxFab(h);
  if(GATE&&!ls.get('byx_sess')&&!['terms','privacy'].includes(h)){$('app').innerHTML=`<section class="view" id="vw">${vGate()}</section>`;return}
