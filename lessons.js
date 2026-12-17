@@ -2,7 +2,7 @@
    a tap-to-play timeline (no voice yet: each word gets a fixed time), the full text, and a 3-question quiz.
    Loaded only when a lesson is opened. window.BYL.mount(el, id) builds the player. */
 (function () {
-  const C = { ind: '#6462F1', ind2: '#8A88FF', gd: '#F5C66A', up: '#22C38E', dn: '#F0626E', ink: '#EDEDF5', mut: '#9A9AB0', card: '#17162A', ln: 'rgba(255,255,255,.10)' };
+  const C = { ind: '#D6F53A', ind2: '#E6FF7A', gd: '#F5C66A', up: '#22C38E', dn: '#F0626E', ink: '#EDEDF5', mut: '#9A9AB0', card: '#151A17', ln: 'rgba(255,255,255,.10)' };
   // helpers. k = the caption line from which an element shows; x = the line from which it hides again
   const F = (k, s, o = {}) => `<g class="f${o.c ? ' ' + o.c : ''}" data-k="${k}"${o.x != null ? ` data-x="${o.x}"` : ''}${o.st ? ` style="${o.st}"` : ''}>${s}</g>`;
   // text: Kurdish runs right-to-left (so mixed Kurdish/number lines keep their order); Latin-only text uses a plain sans font;
@@ -58,14 +58,14 @@
       F(6, `<g transform="translate(160,280)">${R(-110, -42, 220, 84, { r: 20, f: 'rgba(34,195,142,.12)', s: C.up })}<path d="M-80 18V-18M-92-6l12-12 12 12" stroke="${C.up}" stroke-width="4" fill="none" stroke-linecap="round"/>${T(15, -4, 'کڕین', { s: 20, f: C.up, w: 800 })}${T(15, 22, 'چاوەڕێی بەرزبوونەوە', { s: 13, f: C.mut })}</g>`, { c: 'pop' }) +
       F(6, `<g transform="translate(480,280)">${R(-110, -42, 220, 84, { r: 20, f: 'rgba(240,98,110,.12)', s: C.dn })}<path d="M-80-18V18M-92 6l12 12 12-12" stroke="${C.dn}" stroke-width="4" fill="none" stroke-linecap="round"/>${T(15, -4, 'فرۆشتن', { s: 20, f: C.dn, w: 800 })}${T(15, 22, 'چاوەڕێی دابەزین', { s: 13, f: C.mut })}</g>`, { c: 'pop', st: 'transition-delay:.4s' }),
       // 4: 24 hours, 5 days
-      F(7, `<g transform="translate(170,190)"><circle r="100" fill="#141a3a" stroke="${C.ind}" stroke-width="2"/><g class="spin">${[-60, -30, 0, 30, 60].map(a => `<ellipse rx="${Math.abs(Math.cos(a * Math.PI / 180)) * 100}" ry="100" fill="none" stroke="rgba(138,136,255,.35)"/>`).join('')}</g><line x1="-100" x2="100" stroke="rgba(138,136,255,.35)"/><line x1="-86" x2="86" y1="-50" y2="-50" stroke="rgba(138,136,255,.25)"/><line x1="-86" x2="86" y1="50" y2="50" stroke="rgba(138,136,255,.25)"/></g>
+      F(7, `<g transform="translate(170,190)"><circle r="100" fill="#141a3a" stroke="${C.ind}" stroke-width="2"/><g class="spin">${[-60, -30, 0, 30, 60].map(a => `<ellipse rx="${Math.abs(Math.cos(a * Math.PI / 180)) * 100}" ry="100" fill="none" stroke="rgba(230,255,122,.35)"/>`).join('')}</g><line x1="-100" x2="100" stroke="rgba(230,255,122,.35)"/><line x1="-86" x2="86" y1="-50" y2="-50" stroke="rgba(230,255,122,.25)"/><line x1="-86" x2="86" y1="50" y2="50" stroke="rgba(230,255,122,.25)"/></g>
         ${T(470, 110, '24/5', { s: 72, h: 1, w: 800, f: C.gd, ltr: 1 })}
         ${['ئاسیا', 'ئەوروپا', 'ئەمریکا'].map((t, i) => `<g class="ses" style="animation-delay:${i * 1.2}s">${pill(380 + i * 92, 175, 86, t, C.ind2)}</g>`).join('')}
         ${T(470, 250, 'شەوی یەکشەممە', { s: 16, w: 700 })}${T(470, 278, 'تا', { s: 14, f: C.mut })}${T(470, 306, 'شەوی هەینی', { s: 16, w: 700 })}`),
       // 5: other markets, next lesson
       [['XAU/USD', 'زێڕ', C.gd], ['NAS100', 'نازداک', '#4FB3E8'], ['BTC/USD', 'بیتکۆین', '#F0A35E']].map(([a, b, col], k) =>
         F(8, `${R(40 + (2 - k) * 190, 60, 170, 120, { r: 22, s: col })}${T(125 + (2 - k) * 190, 112, a, { s: 24, h: 1, w: 800, f: col, ltr: 1 })}${T(125 + (2 - k) * 190, 152, b, { s: 17, w: 700 })}`, { c: 'pop', st: `transition-delay:${k * .5}s` })).join('') +
-      F(9, `${R(170, 225, 300, 80, { r: 20, f: 'rgba(100,98,241,.18)', s: C.ind })}${T(320, 256, 'وانەی داهاتوو', { s: 13, f: C.ind2, w: 700 })}${T(320, 288, 'پیپ و لۆت چین؟', { s: 21, w: 800 })}`, { c: 'pop' }),
+      F(9, `${R(170, 225, 300, 80, { r: 20, f: 'rgba(214,245,58,.18)', s: C.ind })}${T(320, 256, 'وانەی داهاتوو', { s: 13, f: C.ind2, w: 700 })}${T(320, 288, 'پیپ و لۆت چین؟', { s: 21, w: 800 })}`, { c: 'pop' }),
     ],
     fx(now, i, el, TL) { const c = el.querySelector('#cnt'); if (c) { const p = i >= 4 ? Math.min(1, (now - TL[4].a) / 2.4) : 0; c.textContent = '$' + (9.6 * (1 - Math.pow(1 - p, 3))).toFixed(1) } },
     quiz: [
@@ -106,7 +106,7 @@
       F(5, `${pill(320, 280, 330, 'هەر پیپێک بۆ 1 لۆت = 10 دۆلار', C.up, { s2: 17 })}`, { c: 'pop' }),
       F(6, `${R(340, 40, 260, 280, { r: 22, s: C.ind2 })}${T(470, 85, 'EUR/USD', { s: 24, h: 1, w: 800, f: C.ind2, ltr: 1 })}${T(470, 130, 'ستۆپ: 20 پیپ', { s: 16, w: 700 })}${T(470, 165, 'مەترسی: 10 دۆلار', { s: 16, w: 700 })}${T(470, 215, '10 ÷ (20 × 10)', { s: 20, w: 800, f: C.mut, ltr: 1 })}${T(470, 280, '0.05 لۆت', { s: 34, w: 800, f: C.ind2 })}`, { c: 'pop' }) +
       F(7, `${R(40, 40, 260, 280, { r: 22, s: C.gd })}${T(170, 85, 'XAU/USD', { s: 24, h: 1, w: 800, f: C.gd, ltr: 1 })}${T(170, 130, 'ستۆپ: 100 پیپ', { s: 16, w: 700 })}${T(170, 165, 'مەترسی: 10 دۆلار', { s: 16, w: 700 })}${T(170, 215, '10 ÷ (100 × 10)', { s: 20, w: 800, f: C.mut, ltr: 1 })}${T(170, 280, '0.01 لۆت', { s: 34, w: 800, f: C.gd })}`, { c: 'pop' }),
-      F(8, `${R(50, 40, 540, 110, { r: 24, f: 'rgba(100,98,241,.14)', s: C.ind })}${T(320, 108, 'لۆت = مەترسی ÷ (ستۆپ بە پیپ × 10)', { s: 25, w: 800 })}`, { c: 'pop' }) +
+      F(8, `${R(50, 40, 540, 110, { r: 24, f: 'rgba(214,245,58,.14)', s: C.ind })}${T(320, 108, 'لۆت = مەترسی ÷ (ستۆپ بە پیپ × 10)', { s: 25, w: 800 })}`, { c: 'pop' }) +
       F(9, `${R(90, 175, 460, 64, { r: 18, f: 'rgba(245,198,106,.1)', s: C.gd })}${T(320, 214, 'ئیندێکس و کریپتۆ: نرخی پیپ لە پلاتفۆرمەکەت بپشکنە', { s: 16, w: 700, f: C.gd })}`, { c: 'pop' }) +
       F(10, `<g transform="translate(320,295)">${R(-130, -30, 260, 60, { r: 30, f: 'rgba(34,195,142,.14)', s: C.up })}${T(0, 10, 'تەنها 1%', { s: 24, w: 800, f: C.up })}</g>`, { c: 'pop' }),
     ],
@@ -135,7 +135,7 @@
     scenes: [
       F(0, `<g transform="translate(320,120)">${R(-170, -50, 340, 100, { r: 24, f: 'rgba(240,98,110,.14)', s: C.dn })}<circle cx="125" cy="0" r="24" fill="${C.dn}"/><path d="M115-10l20 20M135-10l-20 20" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>${T(10, -6, 'مامەڵەکە داخرا', { s: 15, f: C.mut })}${T(10, 26, '−$50', { s: 30, w: 800, f: C.dn, ltr: 1 })}</g>`, { c: 'shake' }) +
       F(1, `${T(320, 255, 'Revenge Trading', { s: 44, h: 1, w: 800, f: C.dn, ltr: 1 })}${T(320, 298, 'ترەیدی تۆڵەسەندنەوە', { s: 20, w: 700 })}`, { c: 'pop' }),
-      F(2, `<g transform="translate(320,200)"><path d="M-14 110h28L0 0z" fill="#2A2850"/><g class="tilt"><line x1="-200" x2="200" y1="0" y2="0" stroke="${C.mut}" stroke-width="5" stroke-linecap="round"/>
+      F(2, `<g transform="translate(320,200)"><path d="M-14 110h28L0 0z" fill="#223028"/><g class="tilt"><line x1="-200" x2="200" y1="0" y2="0" stroke="${C.mut}" stroke-width="5" stroke-linecap="round"/>
         <g transform="translate(-170,0)"><line x1="0" y1="0" x2="0" y2="40" stroke="${C.mut}" stroke-width="2"/>${R(-62, 40, 124, 58, { r: 12, f: 'rgba(240,98,110,.25)', s: C.dn })}${T(0, 66, 'ئازاری زەرەر', { s: 14, f: C.dn, w: 700 })}${T(0, 90, '×2', { s: 18, f: C.dn, w: 800, ltr: 1 })}</g>
         <g transform="translate(170,0)"><line x1="0" y1="0" x2="0" y2="40" stroke="${C.mut}" stroke-width="2"/>${R(-62, 40, 124, 58, { r: 12, f: 'rgba(34,195,142,.2)', s: C.up })}${T(0, 66, 'خۆشی قازانج', { s: 14, f: C.up, w: 700 })}${T(0, 90, '×1', { s: 18, f: C.up, w: 800, ltr: 1 })}</g></g></g>
         ${SRC('Kahneman و Tversky، تیۆری Prospect')}`),
@@ -176,7 +176,7 @@
       F(0, `${grid}${[[60, 200, 196], [86, 196, 202], [112, 202, 194], [138, 194, 199], [164, 199, 193], [190, 193, 197], [216, 197, 192], [242, 192, 196], [268, 196, 190]].map(([x, o, c], i) => candle(x, o, c, 16, i * .08)).join('')}
         <g class="f" data-k="0" style="transition-delay:1.2s">${candle(300, 190, 95, 20)}${candle(330, 98, 130, 20, .2)}${candle(360, 128, 110, 20, .4)}</g>`) +
       F(1, `<g transform="translate(500,110)">${R(-80, -46, 160, 92, { r: 22, f: 'rgba(245,198,106,.14)', s: C.gd })}${T(0, 4, 'CPI', { s: 40, h: 1, w: 800, f: C.gd, ltr: 1 })}${T(0, 32, 'هەڵاوسان', { s: 15, w: 700 })}</g>`, { c: 'pop' }),
-      F(2, `<g transform="translate(320,215)"><path d="M-150-30h300l-30 120h-240z" fill="#2A2850" stroke="${C.ind2}" stroke-width="2.5"/><path d="M-100-30c0-60 200-60 200 0" fill="none" stroke="${C.ind2}" stroke-width="4"/>
+      F(2, `<g transform="translate(320,215)"><path d="M-150-30h300l-30 120h-240z" fill="#223028" stroke="${C.ind2}" stroke-width="2.5"/><path d="M-100-30c0-60 200-60 200 0" fill="none" stroke="${C.ind2}" stroke-width="4"/>
         ${[['خۆراک', '#F0A35E', -95], ['کرێی خانوو', C.ind2, 0], ['سووتەمەنی', C.dn, 95]].map(([t, col, x], i) => `<g class="f" data-k="2" style="transition-delay:${.4 + i * .5}s"><circle cx="${x}" cy="25" r="30" fill="${col}" opacity=".22"/><circle cx="${x}" cy="25" r="16" fill="${col}"/>${T(x, 76, t, { s: 14, w: 700 })}</g>`).join('')}</g>
         ${T(320, 70, 'CPI = گۆڕانی نرخی سەبەتەکە', { s: 20, w: 800, f: C.gd })}`),
       F(3, `${clock(175, 150, 8, 30, 'نیویۆرک', 'بەیانی 8:30', C.ind2)}${P('M260 150 H380', C.gd, 3)}<path d="M370 140l12 10-12 10" fill="none" stroke="${C.gd}" stroke-width="3"/>
@@ -186,7 +186,7 @@
       F(6, `${pill(320, 272, 300, 'CPI نزمتر: پێچەوانەکەی', C.up, { s2: 17 })}`, { c: 'pop' }) +
       F(7, `${pill(320, 324, 260, 'زۆرجار، نەک هەمیشە', C.gd, { s: 1, s2: 18 })}`, { c: 'pop' }),
       F(8, `<g transform="translate(180,200)"><path d="M-110 0a110 110 0 0 1 220 0" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="22"/><path class="dr" pathLength="1" d="M-110 0a110 110 0 0 1 220 0" fill="none" stroke="${C.up}" stroke-width="22"/>${T(0, -14, '2%', { s: 52, h: 1, w: 800, f: C.up, ltr: 1 })}${T(0, 30, 'ئامانجی فیدراڵ', { s: 16, w: 700 })}</g>`, { c: 'pop' }) +
-      F(9, `${R(350, 110, 250, 150, { r: 24, f: 'rgba(100,98,241,.16)', s: C.ind })}${T(475, 160, 'BYREX', { s: 26, h: 1, w: 800, ltr: 1 })}${T(475, 196, 'پێشبینی پێش CPI', { s: 18, w: 700 })}${T(475, 232, 'ئەنجامەکەی ئاشکرایە', { s: 16, w: 800, f: C.up })}`, { c: 'pop' }),
+      F(9, `${R(350, 110, 250, 150, { r: 24, f: 'rgba(214,245,58,.16)', s: C.ind })}${T(475, 160, 'BYREX', { s: 26, h: 1, w: 800, ltr: 1 })}${T(475, 196, 'پێشبینی پێش CPI', { s: 18, w: 700 })}${T(475, 232, 'ئەنجامەکەی ئاشکرایە', { s: 16, w: 800, f: C.up })}`, { c: 'pop' }),
     ],
     quiz: [
       ['CPI چی دەپێوێت؟', ['ژمارەی هەلی کار', 'گۆڕانی نرخی کاڵا و خزمەتگوزارییەکان', 'نرخی نەوت'], 1],
@@ -232,8 +232,8 @@
     ],
   };
 
-  const CSS = `.lsp{border-radius:22px;overflow:hidden;background:#15151F;border:1px solid rgba(255,255,255,.08)}
-.lsp-st{position:relative;aspect-ratio:16/9;background:radial-gradient(120% 90% at 80% 0%,#25234F,#11111B 62%);overflow:hidden}
+  const CSS = `.lsp{border-radius:22px;overflow:hidden;background:#15151F;border:1px solid rgba(var(--inkc),.08)}
+.lsp-st{position:relative;aspect-ratio:16/9;background:radial-gradient(120% 90% at 80% 0%,#1B2A24,#11111B 62%);overflow:hidden}
 .lsp-st svg{position:absolute;inset:0;width:100%;height:100%;direction:ltr}
 .lsp .sc{opacity:0;transition:opacity .6s;pointer-events:none}.lsp .sc.on{opacity:1}
 .lsp .f{opacity:0;transition:opacity .55s,transform .6s cubic-bezier(.2,.8,.2,1);transform-box:fill-box;transform-origin:center;transform:translateY(12px)}
@@ -247,24 +247,24 @@
 .lsp .spin{animation:lpsp 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes lpsp{50%{transform:scaleX(.35)}}
 .lsp .ses{opacity:.3;animation:lpse 3.6s infinite}@keyframes lpse{0%,30%{opacity:1}34%,100%{opacity:.3}}
 .lsp-big{position:absolute;inset:0;display:grid;place-items:center;background:rgba(8,8,14,.5);border:0;cursor:pointer;transition:opacity .3s;padding:0}
-.lsp-big span{width:76px;height:76px;border-radius:50%;background:var(--a,#6462F1);display:grid;place-items:center;box-shadow:0 10px 40px rgba(100,98,241,.6)}
+.lsp-big span{width:76px;height:76px;border-radius:50%;background:var(--a,#D6F53A);display:grid;place-items:center;box-shadow:0 10px 40px rgba(214,245,58,.6)}
 .lsp-big.hide{opacity:0;pointer-events:none}
-.lsp-cap{padding:14px 16px 4px;text-align:center;font:600 17px/1.75 M,sans-serif;min-height:calc(4 * 1.75em + 18px);direction:rtl;display:grid;place-items:center;border-top:1px solid rgba(255,255,255,.06)}
-.lsp-cap i{font-style:normal;color:rgba(255,255,255,.42);transition:color .15s}.lsp-cap i.on{color:#fff}.lsp-cap i.now{color:#F5C66A}
+.lsp-cap{padding:14px 16px 4px;text-align:center;font:600 17px/1.75 M,sans-serif;min-height:calc(4 * 1.75em + 18px);direction:rtl;display:grid;place-items:center;border-top:1px solid rgba(var(--inkc),.06)}
+.lsp-cap i{font-style:normal;color:rgba(var(--inkc),.42);transition:color .15s}.lsp-cap i.on{color:var(--ink)}.lsp-cap i.now{color:#F5C66A}
 .lsp-ctl{display:flex;align-items:center;gap:10px;padding:10px 12px;direction:ltr}
-.lsp-ctl button{width:44px;height:44px;border-radius:14px;border:0;background:rgba(255,255,255,.07);color:#EDEDF5;display:grid;place-items:center;cursor:pointer;font:700 14px M,sans-serif;flex:none}
+.lsp-ctl button{width:44px;height:44px;border-radius:14px;border:0;background:rgba(var(--inkc),.07);color:#EDEDF5;display:grid;place-items:center;cursor:pointer;font:700 14px M,sans-serif;flex:none}
 .lsp-bar{flex:1;height:44px;display:flex;align-items:center;cursor:pointer}
-.lsp-bar div{position:relative;flex:1;height:6px;border-radius:6px;background:rgba(255,255,255,.12)}
-.lsp-bar u{position:absolute;inset:0 auto 0 0;width:0;border-radius:6px;background:linear-gradient(90deg,var(--a,#6462F1),var(--b,#8A88FF))}
+.lsp-bar div{position:relative;flex:1;height:6px;border-radius:6px;background:rgba(var(--inkc),.12)}
+.lsp-bar u{position:absolute;inset:0 auto 0 0;width:0;border-radius:6px;background:linear-gradient(90deg,var(--a,#D6F53A),var(--b,#E6FF7A))}
 .lsp-bar s{position:absolute;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#fff}
 .lsp-tm{font-size:13px;color:#9A9AB0;flex:none}
 .lsp-h{font:400 19px K,sans-serif;margin:24px 2px 10px}
 .lsp-tr{display:grid;gap:6px}
-.lsp-tr button{all:unset;cursor:pointer;padding:10px 14px;border-radius:14px;background:#15151F;border:1px solid rgba(255,255,255,.07);color:#9A9AB0;font:15px/1.8 M,sans-serif}
-.lsp-tr button.on{color:#fff;border-color:var(--a,#6462F1);background:rgba(100,98,241,.12)}
-.lsp-qz{margin-top:24px;padding:18px;border-radius:22px;background:linear-gradient(160deg,#1E1C3A,#13131D);border:1px solid rgba(100,98,241,.35)}
+.lsp-tr button{all:unset;cursor:pointer;padding:10px 14px;border-radius:14px;background:#15151F;border:1px solid rgba(var(--inkc),.07);color:#9A9AB0;font:15px/1.8 M,sans-serif}
+.lsp-tr button.on{color:#fff;border-color:var(--a,#D6F53A);background:rgba(214,245,58,.12)}
+.lsp-qz{margin-top:24px;padding:18px;border-radius:22px;background:linear-gradient(160deg,#18201A,#101412);border:1px solid rgba(214,245,58,.35)}
 .lsp-q{margin-top:14px}.lsp-q p{margin:0 0 8px;font:700 16px/1.7 M,sans-serif}
-.lsp-q button{display:block;width:100%;text-align:start;margin-top:6px;padding:12px 14px;min-height:44px;border-radius:14px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.04);color:#EDEDF5;font:15px M,sans-serif;cursor:pointer}
+.lsp-q button{display:block;width:100%;text-align:start;margin-top:6px;padding:12px 14px;min-height:44px;border-radius:14px;border:1px solid rgba(var(--inkc),.08);background:rgba(var(--inkc),.04);color:#EDEDF5;font:15px M,sans-serif;cursor:pointer}
 .lsp-q button.ok{background:rgba(34,195,142,.16);border-color:#22C38E;color:#7BE3B8}.lsp-q button.no{background:rgba(240,98,110,.14);border-color:#F0626E;color:#F79AA2}
 .lsp-res{margin-top:14px;font:700 15px M,sans-serif;color:#F5C66A}
 @media (prefers-reduced-motion:reduce){.lsp *{animation:none!important;transition:none!important}}`;

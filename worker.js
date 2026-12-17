@@ -248,7 +248,7 @@ async function unseal(d) {
 
 // ---------- trade watcher: every 5 minutes, follows each open trade plan and sends a notification
 // the moment the entry opens, each target is reached, or the stop is hit (one message per event) ----------
-const TRY = { XAUUSD: 'GC=F', XAGUSD: 'SI=F', NAS100: '^NDX', US30: '^DJI', SPX500: '^GSPC', BTCUSD: 'BTC-USD', ETHUSD: 'ETH-USD', DXY: 'DX-Y.NYB', USOIL: 'CL=F',
+const TRY = { XAUUSD: 'GC=F', DXY: 'DX-Y.NYB',
   EURUSD: 'EURUSD=X', GBPUSD: 'GBPUSD=X', USDJPY: 'JPY=X', USDCHF: 'CHF=X', EURCHF: 'EURCHF=X', CADCHF: 'CADCHF=X', AUDUSD: 'AUDUSD=X' };
 const TRN = { XAUUSD: ['زێڕ', 'الذهب', 'Gold'], XAGUSD: ['زیو', 'الفضة', 'Silver'], NAS100: ['نازداک', 'ناسداك', 'Nasdaq'], US30: ['داو جۆنز', 'داو جونز', 'Dow Jones'],
   SPX500: ['S&P 500', 'S&P 500', 'S&P 500'], BTCUSD: ['بیتکۆین', 'بيتكوين', 'Bitcoin'], ETHUSD: ['ئیسیریۆم', 'إيثريوم', 'Ethereum'], DXY: ['دۆلار (DXY)', 'الدولار (DXY)', 'Dollar (DXY)'], USOIL: ['نەوت', 'النفط', 'Oil'] };
@@ -321,7 +321,7 @@ async function tradeTick(env, now = Date.now()) {
         }
         st.done = 1;
         if (st.best) await say('be', [`${nm[0]}: گەڕایەوە سەر ئینتری`, `مامەڵەکە بێ زەرەر داخرا. ئامانجی ${st.best} گیرابوو (+${tps[st.best - 1]} پیپ)`], [`${nm[1]}: عاد إلى نقطة الدخول`, `أُغلقت الصفقة بلا خسارة بعد الوصول إلى الهدف ${st.best} (+${tps[st.best - 1]} نقطة)`], [`${nm[2]}: back to the entry`, `The trade closed with no loss after target ${st.best} (+${tps[st.best - 1]} pips)`]);
-        else { const sp = Math.round(Math.abs(t.entry - t.sl) / P); await say('sl', [`${nm[0]}: ستۆپی گرت`, `ئەمجارە بە زەرەر داخرا (-${sp} پیپ). بۆیە تەنها 1% ی سەرمایە دەخەینە مەترسییەوە`], [`${nm[1]}: ضرب وقف الخسارة`, `أُغلقت هذه المرة بخسارة (-${sp} نقطة). لهذا نخاطر بـ 1% فقط من رأس المال`], [`${nm[2]}: stop hit`, `This one closed at a loss (-${sp} pips). That is why we risk only 1% of capital`]); }
+        else { const sp = Math.round(Math.abs(t.entry - t.sl) / P); await say('sl', [`${nm[0]}: ستۆپی گرت`, `ئەمجارە بە زەرەر داخرا (-${sp} پیپ)`], [`${nm[1]}: ضرب وقف الخسارة`, `أُغلقت هذه المرة بخسارة (-${sp} نقطة)`], [`${nm[2]}: stop hit`, `This one closed at a loss (-${sp} pips)`]); }
         break;
       }
       for (let i = st.best; i < 3; i++) {

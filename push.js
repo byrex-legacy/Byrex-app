@@ -85,6 +85,30 @@ const BIAS = { up: 'بەرزبوونەوە', down: 'دابەزین', range: 'ج�
 const BIAS_AR = { up: 'صعود', down: 'هبوط', range: 'حركة ضمن نطاق' }, BIAS_EN = { up: 'up', down: 'down', range: 'moving in a range' };
 
 // called from the 5-minute cron
+const RISK = [
+  { ku: 'لە هەر مامەڵەیەکدا تەنها 1% ی سەرمایەکەت بخەرە مەترسییەوە. یەک زەرەر هەرگیز کۆتایی نییە.',
+    ar: 'في كل صفقة خاطر بـ 1% فقط من رأس مالك. خسارة واحدة لا تنهي حسابك.',
+    en: 'Risk only 1% of your capital on any one trade. One loss never ends your account.' },
+  { ku: 'پێش ئەوەی بچیتە ناو مامەڵەیەک، ستۆپەکەت دابنێ. ئەگەر ستۆپ دیار نەبێ، ئەوە ترەید کردن نییە.',
+    ar: 'حدّد وقف الخسارة قبل أن تدخل. إذا لم يكن الوقف واضحًا، فهذا ليس تداولًا.',
+    en: 'Set your stop before you enter. If the stop is not clear, that is not trading.' },
+  { ku: 'دوای زەرەرێک یەکسەر مەگەڕێوە ناو بازاڕ. چاوەڕێی دەرفەتی داهاتوو بە.',
+    ar: 'بعد الخسارة لا تعد إلى السوق فورًا. انتظر الفرصة التالية.',
+    en: 'After a loss, do not go straight back in. Wait for the next setup.' },
+  { ku: 'قەبارەی مامەڵەکەت بەپێی دووری ستۆپ دیاری بکە، نەک بەپێی ئەوەی چەند دڵنیایت.',
+    ar: 'حدّد حجم صفقتك حسب مسافة الوقف، لا حسب مدى ثقتك.',
+    en: 'Size your trade by the distance to your stop, not by how sure you feel.' },
+  { ku: 'بە قازانجی بچووکی بەردەوام دوورتر دەچیت، نەک بە قازانجی گەورەی جار جارە.',
+    ar: 'الثبات على أرباح صغيرة يوصلك أبعد من أرباح كبيرة متفرقة.',
+    en: 'Small steady gains take you further than big occasional ones.' },
+  { ku: 'هەرگیز ستۆپەکەت دوا مەخە. ئەگەر بازاڕ پێچەوانە بوو، دەربچۆ.',
+    ar: 'لا تؤجّل وقف خسارتك أبدًا. إذا انقلب السوق، اخرج.',
+    en: 'Never move your stop away. If the market turns against you, get out.' },
+  { ku: 'دەرفەت لە بازاڕدا کەم نییە. ئەگەر یەکێکت لەدەست چوو، یەکێکی تر دێت.',
+    ar: 'الفرص في السوق لا تنتهي. إن فاتتك واحدة، تأتي غيرها.',
+    en: 'The market is not short of opportunities. Miss one and another comes.' },
+];
+
 export async function pushTick(env, now = Date.now()) {
   const d = iq(now), day = d.toISOString().slice(0, 10);
   // 1) daily quote at 09:00 Iraq time
@@ -93,6 +117,13 @@ export async function pushTick(env, now = Date.now()) {
     const qt = QUOTES[n % QUOTES.length];
     await addMessage(env, { id: 'quote-' + day, kind: 'quote', title: 'قسەی ئەمڕۆ', body: `«${qt.ku}» ${qt.by}`, url: '#inbox',
       i18n: { ar: { title: 'كلمة اليوم', body: `«${qt.ar}» ${qt.by_ar}` }, en: { title: "Today's quote", body: `“${qt.en}” ${qt.by_en}` } } });
+  }
+  // 1b) daily risk reminder at 08:00 Iraq time
+  if (d.getUTCHours() === 8 && d.getUTCMinutes() < 10) {
+    const n = Math.floor(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()) / 864e5);
+    const r = RISK[n % RISK.length];
+    await addMessage(env, { id: 'risk-' + day, kind: 'risk', title: 'ڕێکخستنی ڕیسک', body: r.ku, url: '#inbox',
+      i18n: { ar: { title: 'إدارة المخاطر', body: r.ar }, en: { title: 'Risk management', body: r.en } } });
   }
   // 2) new analysis and 3) big news in 30 minutes (content written by the scheduled tasks)
   try {
@@ -178,7 +209,7 @@ export async function pushApi(env, req, path) {
     const ep = b && b.sub && b.sub.endpoint;
     if (!ep || !/^https:\/\//.test(ep) || ep.length > 800) return json({ ok: false, err: 'bad' }, 400);
     const id = 'ps:' + await subId(ep);
-    const KINDS = ['quote', 'analysis', 'news', 'review', 'trade'];
+    const KINDS = ['quote', 'risk', 'analysis', 'news', 'review', 'trade'];
     const off = Array.isArray(b.off) ? b.off.filter(k => KINDS.includes(k)) : null;
     if (path === 'sub') {
       const old = await kget(env, id, {});

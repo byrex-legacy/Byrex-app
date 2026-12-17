@@ -58,7 +58,7 @@ self.addEventListener('push', e => {
     const title = m && m.title ? nm + ' · ' + m.title : nm + ' · BYREX';
     return self.registration.showNotification(title, {
       body: (m && m.body) || ({ ar: 'يوجد جديد في التطبيق', en: 'Something new is in the app' })[lg] || 'شتێکی نوێ لە ئەپەکە هەیە',
-      icon: 'img/rx-icon.png', badge: 'icon-192.png', tag: (m && m.id) || 'byrex', dir: 'rtl', lang: 'ckb',
+      icon: 'img/rx-icon2.png', badge: 'icon-192.png', tag: (m && m.id) || 'byrex', dir: 'rtl', lang: 'ckb',
       data: { url: (m && m.url) || '#inbox' }
     });
   })());
