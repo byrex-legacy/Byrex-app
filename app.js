@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261217d';
+const APPV='20261217e';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -237,8 +237,10 @@ input.in{direction:ltr;text-align:left}
 .symchips button[aria-pressed=true]{background:linear-gradient(180deg,#B08CFF,#8B5CF6 45%,#6A2CF0);color:#fff;border-color:transparent}
 .demo{font-size:13px;color:var(--warn);text-align:center;margin-top:6px}
 
-@font-face{font-family:K;src:url(kamaran.woff2) format('woff2');font-weight:100 900;font-display:swap}
-@font-face{font-family:M;src:url(mahan.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:K;src:url(kufi-600.woff2) format('woff2');font-weight:100 650;font-display:swap}
+@font-face{font-family:K;src:url(kufi-700.woff2) format('woff2');font-weight:651 900;font-display:swap}
+@font-face{font-family:M;src:url(kufi-400.woff2) format('woff2');font-weight:100 550;font-display:swap}
+@font-face{font-family:M;src:url(kufi-600.woff2) format('woff2');font-weight:551 900;font-display:swap}
 .wait{margin-top:14px;padding:26px 18px;border-radius:24px;border:1px dashed rgba(var(--inkc),.12);text-align:center;background:rgba(var(--inkc),.02)}
 .wait b{display:block;font:400 17px K,sans-serif;margin-top:12px}.wait small{display:block;color:var(--mut);font-size:13px;margin-top:6px;line-height:1.8}
 .wait-d{display:inline-flex;gap:6px}.wait-d i{width:8px;height:8px;border-radius:9px;background:var(--acc,#D6F53A);animation:wd 1.2s infinite ease-in-out}.wait-d i:nth-child(2){animation-delay:.15s}.wait-d i:nth-child(3){animation-delay:.3s}
@@ -1215,6 +1217,15 @@ html.lt .ngp{background:#fff!important}
 html.lt .zn-tm b,html.lt .zn-h b{color:#0C1003!important}
 html.lt .zn-ok,html.lt .zn-tm small{color:#4C6B00!important}
 
+/* fonts: breathing room for the new family */
+.nst{font-size:12.5px}
+.nst #light,.nst #lsess{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nst #light{flex:none}
+.nst #lsess{flex:1;text-align:end}
+.nss em{font-size:11px}
+.nseg em{margin-inline-start:7px;padding-inline-start:7px;border-inline-start:1px solid rgba(var(--inkc),.25)}
+.nseg button[aria-pressed=true] em{border-color:rgba(12,16,3,.3)}
+.tab a em{font-size:10.5px;letter-spacing:-.1px}
 `;
 document.head.insertAdjacentHTML('beforeend','<style>'+CSS+'</style>');
 
