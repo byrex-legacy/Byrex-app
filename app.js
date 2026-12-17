@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261217g';
+const APPV='20261217h';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -883,7 +883,7 @@ html[dir=rtl] .nh-n{text-align:right}
 .nq-i{font-family:K,sans-serif}
 .nl-i img{width:100%;height:100%;border-radius:11px;object-fit:cover}
 /* ===== deep green theme (option 3) ===== */
-.app{background:radial-gradient(120% 46% at 50% 0%,rgba(46,160,110,.16),transparent 70%),linear-gradient(180deg,#0E2A22 0%,#0A1713 38%,#070B09 100%)!important}
+.app{background:radial-gradient(120% 44% at 50% -4%,rgba(214,245,58,.3),transparent 66%),radial-gradient(90% 34% at 50% 0%,rgba(30,120,80,.3),transparent 70%),linear-gradient(180deg,#071410 0%,#050B08 45%,#030504 100%)!important}
 .nh .ib,.nh-l,.nst,.ng{background:rgba(var(--inkc),.06)!important;border-color:rgba(var(--inkc),.08)!important}
 .nq-i,.nl-i{background:rgba(var(--inkc),.08)!important}
 .tab{left:14px!important;right:14px!important;bottom:calc(env(safe-area-inset-bottom,0px) + 12px)!important;max-width:412px!important;border-radius:26px!important;background:#D6F53A!important;border:0!important;padding:8px!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;box-shadow:0 14px 28px 16px rgba(7,11,9,.88)!important}
@@ -1001,7 +1001,7 @@ html.lt .tab a[aria-current=page]{color:#0C1003!important}
 .nq-g{width:60px!important}.nq-g svg{width:100%;height:100%}
 .nq-p{min-width:72px!important}
 .nq{gap:10px!important}
-.tab{background:rgba(14,25,20,.94)!important}
+.tab{background:rgba(9,16,12,.94)!important}
 html.lt .tab{background:rgba(255,255,255,.95)!important}
 /* ===== shared surfaces, all pages ===== */
 .card,.panel,.ne,.wn,.lr,.rsx,.nts .nt,.ax,.prc,.calc,.qhead,.sup,.pcd,.rnw,.lq,.wq-l,.zrs,.ibx,.inb,.trc,.cr,.cf,.pc,.mylv{border-radius:22px!important}
@@ -1571,7 +1571,7 @@ function chBind(){const f=$('cin');if(!f)return;f.onsubmit=e=>{e.preventDefault(
  chPaint(false);chLoad();clearInterval(CH.poll);CH.poll=setInterval(()=>{if(location.hash!=='#rexo'){clearInterval(CH.poll);return}if(document.visibilityState==='visible')chLoad()},8000)}
 async function pushDev(){if(ls.get('byx_psd')==='L'+LANG||!('serviceWorker' in navigator))return;try{const r=await navigator.serviceWorker.ready;const sub=await r.pushManager.getSubscription();if(sub){await fetch('/api/push/sub',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({sub,dev:devId(),lang:LANG})});ls.set('byx_psd','L'+LANG)}}catch(e){}}
 try{if(localStorage.getItem('byx_theme')==='lt')document.documentElement.classList.add('lt')}catch(e){}
-function thmMeta(){const m=document.querySelector('meta[name=theme-color]'),d=document.documentElement;if(m)m.content=d.classList.contains('lt')?'#E4F0E2':'#060608'}
+function thmMeta(){const m=document.querySelector('meta[name=theme-color]'),d=document.documentElement;if(m)m.content=d.classList.contains('lt')?'#E4F0E2':'#030504'}
 function rxFab(h){document.documentElement.dataset.v=h;thmMeta();let f=$('rxfab');const show=h!=='rexo'&&h!=='room'&&h!=='home';
  if(!f){f=document.createElement('a');f.id='rxfab';f.className='rxfab';f.href='#rexo';f.setAttribute('aria-label','قسە لەگەڵ ڕێکسۆ');f.innerHTML='<img src="img/rx-av2.png" alt=""><i id="rxdot" hidden></i>';f.onclick=e=>{if(!ls.get('byx_sess')){e.preventDefault();accLogin()}};document.body.appendChild(f);
   if(!ls.get('byx_fabtip')){const t=document.createElement('span');t.className='rxtip';t.textContent='پرسیارت هەیە؟';f.appendChild(t);ls.set('byx_fabtip','1');setTimeout(()=>t.remove(),6000)}}
