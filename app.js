@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261217e';
+const APPV='20261217f';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -1226,6 +1226,17 @@ html.lt .zn-ok,html.lt .zn-tm small{color:#4C6B00!important}
 .nseg em{margin-inline-start:7px;padding-inline-start:7px;border-inline-start:1px solid rgba(var(--inkc),.25)}
 .nseg button[aria-pressed=true] em{border-color:rgba(12,16,3,.3)}
 .tab a em{font-size:10.5px;letter-spacing:-.1px}
+/* inbox: delete button no longer sits on the time */
+.inb{padding:14px!important;gap:12px}
+.inb-x{left:12px;top:14px;min-width:28px;height:28px}
+.inb .nth{justify-content:flex-start;gap:10px;flex-wrap:wrap}
+.inb .inb-k{flex:none}
+.wago{background:rgba(var(--inkc),.07);color:#84908A;border-radius:999px;height:26px}
+.nth .inb-k{color:#84908A}
+html.lt .wago{background:rgba(12,16,3,.06)!important;color:#565B50!important}
+html.lt .nth .inb-k{color:#565B50!important}
+html.lt .inb p,html.lt .inb-k{color:#565B50!important}
+html.lt .inb b{color:#0C1003!important}
 `;
 document.head.insertAdjacentHTML('beforeend','<style>'+CSS+'</style>');
 
