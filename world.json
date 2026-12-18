@@ -1,5 +1,60 @@
 [
  {
+  "cat": "energy",
+  "country": "جیهان",
+  "at": "2026-12-18T06:40:00Z",
+  "title": "برێنت لە 89.57 دۆلاردایە، بەرەو قازانجی 6% لەم هەفتەیە",
+  "body": "نرخی نەوتی برێنت بەیانی هەینی گەیشتە 89.57 دۆلار بۆ هەر بەرمیلێک. نەوت بەرەو بەرزبوونەوەی نزیکەی 6% دەچێت لەم هەفتەیەدا. لە سەرەتای ساڵی 2026ـەوە نرخەکەی 47% بەرز بووەتەوە.",
+  "title_ar": "برنت عند 89.57 دولار ويتجه لمكسب أسبوعي بنحو 6%",
+  "body_ar": "سجّل خام برنت 89.57 دولار للبرميل صباح الجمعة. ويتجه النفط إلى ارتفاع أسبوعي يقارب 6%. وصعدت الأسعار 47% منذ بداية عام 2026.",
+  "title_en": "Brent at $89.57, heading for about 6% weekly gain",
+  "body_en": "Brent crude stood at $89.57 a barrel on Friday morning. Oil is on track for a weekly rise of nearly 6%. Prices are up 47% so far in 2026."
+ },
+ {
+  "cat": "security",
+  "country": "ئێران",
+  "at": "2026-12-18T04:30:00Z",
+  "title": "ئێران: 4 کەشتی لە نزیک هورمز ئاگریان گرت",
+  "body": "سوپای پاسداران دەڵێت 2 تانکەری نەوت لە ڕۆژهەڵاتی گەرووی هورمز تەقینەوە و ئاگریان گرت. هێزی دەریایی سوپای ئێران دەڵێت 2 کەشتی تر بەر مین کەوتن، و درۆنێکی ئەمریکی لە سەر دوورگەی قەشم خراوەتە خوارەوە. ئەم قسانە هێشتا پشتڕاست نەکراونەتەوە.",
+  "title_ar": "إيران تعلن احتراق 4 سفن قرب مضيق هرمز",
+  "body_ar": "قال الحرس الثوري إن ناقلتي نفط انفجرتا واشتعلت فيهما النيران شرق مضيق هرمز. وأفادت القوة البحرية للجيش الإيراني بأن سفينتين أخريين اصطدمتا بألغام بحرية، وبإسقاط طائرة مسيّرة أمريكية فوق جزيرة قشم. ولم تتأكد هذه الادعاءات بعد.",
+  "title_en": "Iran says 4 ships caught fire near Hormuz",
+  "body_en": "Iran's Revolutionary Guards said 2 oil tankers exploded and caught fire east of the Strait of Hormuz. Iran's army navy said 2 more ships hit sea mines and that a US drone was downed over Qeshm Island. These claims are not yet confirmed."
+ },
+ {
+  "cat": "economy",
+  "country": "یابان",
+  "at": "2026-12-18T03:30:00Z",
+  "title": "بانکی ژاپۆن سوود بەرز دەکاتەوە بۆ 1.5%",
+  "body": "بانکی ناوەندی ژاپۆن سوودی 0.25% بەرز کردەوە بۆ 1.5%، بەرزترین ئاست لە 31 ساڵدا. 2 ئەندام دژی بڕیارەکە دەنگیان دا. یەن نزیکەی 161.17 بوو بەرامبەر دۆلار و نیکێی 1.2% بەرز بووەوە.",
+  "title_ar": "بنك اليابان يرفع الفائدة إلى 1.5%",
+  "body_ar": "رفع بنك اليابان سعر الفائدة 0.25% إلى 1.5%، وهو أعلى مستوى منذ 31 عاما. وعارض القرار عضوان في مجلس البنك. وجرى تداول الين قرب 161.17 مقابل الدولار، وارتفع مؤشر نيكي 1.2%.",
+  "title_en": "Bank of Japan raises rate to 1.5%",
+  "body_en": "The Bank of Japan raised its rate by 0.25% to 1.5%, the highest in 31 years. 2 board members voted against the move. The yen traded near 161.17 per dollar and the Nikkei rose 1.2%."
+ },
+ {
+  "cat": "economy",
+  "country": "جیهان",
+  "at": "2026-12-18T03:00:00Z",
+  "title": "زێڕ 0.4% دادەبەزێت بۆ نزیکەی 3,680 دۆلار",
+  "body": "نرخی زێڕ لە بازاڕی ئاسیا 0.4% دابەزی بۆ نزیکەی 3,680 دۆلار بۆ هەر ئۆنسەیەک. هەوڵی بەرزبوونەوەی پێنجشەممە لە 3,720 دۆلار ڕاوەستا. پێوەری دۆلار لە 105.97دایە.",
+  "title_ar": "الذهب يتراجع 0.4% إلى نحو 3,680 دولارا",
+  "body_ar": "انخفض الذهب في التعاملات الآسيوية 0.4% إلى نحو 3,680 دولارا للأونصة. وتوقف ارتداد يوم الخميس عند مستوى 3,720 دولارا. ويقف مؤشر الدولار عند 105.97.",
+  "title_en": "Gold slips 0.4% to about $3,680",
+  "body_en": "Gold fell 0.4% in Asian trade to about $3,680 an ounce. Thursday's rebound stalled at $3,720. The dollar index stands at 105.97."
+ },
+ {
+  "cat": "economy",
+  "country": "ئەمریکا",
+  "at": "2026-12-17T21:00:00Z",
+  "title": "داو جۆنز 1,057 خاڵ بەرز دەبێتەوە، نڤیدیا 11.75%",
+  "body": "داو جۆنز 2.21% بەرز بووەوە بۆ 48,973.79 خاڵ. ئێس ئەند پی 500 بە ڕێژەی 3.19% گەیشتە 7,196.60 و نازداک 4.14% بەرز بووەوە. پشکی نڤیدیا 11.75% بەرز بووەوە بۆ 137.77 دۆلار.",
+  "title_ar": "داو جونز يقفز 1,057 نقطة ونفيديا ترتفع 11.75%",
+  "body_ar": "صعد مؤشر داو جونز 2.21% إلى 48,973.79 نقطة. وارتفع ستاندرد آند بورز 500 بنسبة 3.19% إلى 7,196.60 نقطة، وناسداك 4.14%. وقفز سهم نفيديا 11.75% إلى 137.77 دولار.",
+  "title_en": "Dow jumps 1,057 points, Nvidia up 11.75%",
+  "body_en": "The Dow rose 2.21% to 48,973.79. The S&P 500 gained 3.19% to 7,196.60 and the Nasdaq rose 4.14%. Nvidia shares climbed 11.75% to $137.77."
+ },
+ {
   "cat": "economy",
   "country": "ئەمریکا",
   "at": "2026-12-17T16:35:00Z",
@@ -110,6 +165,28 @@
   "body_en": "A high-level meeting between the KDP and PUK began in Erbil on Thursday. It is expected to cover forming the new Kurdistan Region cabinet and the disputes between the Region and Baghdad. The outcome has not been announced yet."
  },
  {
+  "cat": "kurdistan",
+  "country": "هەرێمی کوردستان",
+  "at": "2026-12-17T10:52:00Z",
+  "title": "ئاڵایەکی 14.1 کیلۆمەتری لە هەولێر بەرز کرایەوە",
+  "body": "نزیکەی 6,000 کەس لە ڕۆژی ئاڵای کوردستان ئاڵایەکی 14.1 کیلۆمەتریان لە شەقامی 150 مەتری هەولێر بەرز کردەوە. ڕێکخەران هیوادارن گینیس وەک درێژترین ئاڵا تۆماری بکات. گینیس هێشتا بڕیاری نەداوە.",
+  "title_ar": "رفع علم بطول 14.1 كيلومتر في أربيل",
+  "body_ar": "رفع نحو 6,000 شخص علما بطول 14.1 كيلومتر على شارع 150 متر في أربيل، احتفالا بيوم علم كوردستان. ويأمل المنظمون أن تسجله غينيس كأطول علم. ولم تصدر غينيس قرارها بعد.",
+  "title_en": "14.1 km flag raised in Erbil",
+  "body_en": "About 6,000 people raised a 14.1 km flag on Erbil's 150-Meter Road for Kurdistan Flag Day. Organizers hope Guinness will list it as the longest flag. Guinness has not ruled yet."
+ },
+ {
+  "cat": "kurdistan",
+  "country": "عێراق",
+  "at": "2026-12-17T10:30:00Z",
+  "title": "عێراق سەرۆکی سۆمۆ لادەبات",
+  "body": "عێراق عەلی شەتەری، سەرۆکی کۆمپانیای سۆمۆی فرۆشتنی نەوت، لە پۆستەکەی لابرد. عەمار حەبوبی لە جێگەی دانرا. ئەم بڕیارە لە کاتی هەڵمەتێکی فراوان دژی قاچاخی نەوتدا هات.",
+  "title_ar": "العراق يعفي مدير شركة سومو",
+  "body_ar": "أعفى العراق علي الشطري من منصب مدير عام شركة تسويق النفط سومو، وعيّن عمار الحبوبي بدلا منه. ويأتي القرار ضمن حملة واسعة على تهريب النفط. وكان الشطري يدير الشركة منذ شباط 2025.",
+  "title_en": "Iraq replaces head of oil marketer SOMO",
+  "body_en": "Iraq dismissed Ali al-Shatari as head of state oil marketer SOMO and named Ammar al-Haboubi in his place. The move comes amid a wide crackdown on oil smuggling. Al-Shatari had led SOMO since February 2025."
+ },
+ {
   "cat": "tech",
   "country": "ئەمریکا",
   "at": "2026-12-17T09:50:00Z",
@@ -130,6 +207,17 @@
   "body_ar": "قالت البحرية الإيرانية إن ناقلة نفط اشتعلت فيها النيران بعد اصطدامها بلغم بحري شرق مضيق هرمز. وبحسب روايتها، كانت الناقلة قد أوقفت نظام تحديد الموقع ودخلت منطقة محظورة. وهذه رواية إيران وحدها، ولم تؤكدها جهة مستقلة بعد.",
   "title_en": "Iran says tanker hit a sea mine near Hormuz",
   "body_en": "Iran's navy said an oil tanker caught fire after hitting a sea mine east of the Strait of Hormuz. It said the tanker had switched off its tracking system and entered a prohibited area. This is Iran's account only and is not yet independently confirmed."
+ },
+ {
+  "cat": "kurdistan",
+  "country": "عێراق",
+  "at": "2026-12-17T08:30:00Z",
+  "title": "سوپای عێراق دەوری جورف سەخەر دەدات",
+  "body": "فیرقەی 9ی زرێپۆش و 5 لیوای جەنگی لە دەوری جورف سەخەر، نزیکەی 60 کم باشووری بەغدا، جێگیر کران. مۆڵەتی کەتائیب حزبوڵڵا بۆ جێهێشتنی ناوچەکە هەینی کۆتایی دێت. سەرچاوەکان دەڵێن ئەگەر مۆڵەتەکە تێپەڕێت، لەوانەیە سوپا هێرش بکات.",
+  "title_ar": "الجيش العراقي يطوق جرف الصخر",
+  "body_ar": "انتشرت الفرقة المدرعة التاسعة وخمسة ألوية قتالية حول جرف الصخر، على بعد نحو 60 كيلومترا جنوب بغداد. وتنتهي مهلة انسحاب كتائب حزب الله من المنطقة يوم الجمعة. وتقول مصادر إن الجيش قد يشن عملية إذا انقضت المهلة.",
+  "title_en": "Iraqi army surrounds Jurf al-Sakhar",
+  "body_en": "The army's 9th Armored Division and 5 combat brigades deployed around Jurf al-Sakhar, about 60 km south of Baghdad. Kataib Hezbollah's deadline to leave ends on Friday. Sources say the army could launch an operation if it is missed."
  },
  {
   "cat": "kurdistan",
@@ -350,93 +438,5 @@
   "body_ar": "تناول دونالد ترامب وشي جين بينغ العشاء معاً في ميامي مساء الثلاثاء في لقاء استمر ساعتين ونصف الساعة. وقالت الخارجية الصينية إن الجانبين اتفقا على التعاون في مجال الرقائق. وبحسب البيان نفسه، قال ترامب إن الولايات المتحدة مستعدة لتصدير مزيد من الرقائق إلى الصين.",
   "title_en": "China says Trump and Xi agreed to cooperate on chips",
   "body_en": "Donald Trump and Xi Jinping had a dinner lasting 2 and a half hours in Miami on Tuesday evening. China's foreign ministry said the two sides agreed to cooperate on chips. According to the same statement, Trump said the US is willing to export more chips to China."
- },
- {
-  "cat": "economy",
-  "country": "جیهان",
-  "at": "2026-12-16T04:30:00Z",
-  "title": "ئەمڕۆ داتای ئەمریکا، سبەی بڕیاری سوودی ئەوروپا و بەریتانیا",
-  "body": "داتای فرۆشی تاکی ئەمریکا ئەمڕۆ کاتژمێر 4:30ی ئێوارە بە کاتی بەغدا بڵاودەبێتەوە و پێشبینی دەکرێت 0.0% بێت. بانکی ناوەندیی بەریتانیا و ئەوروپا ڕۆژی پێنجشەممە و بانکی یابان ڕۆژی هەینی بڕیاری سوود دەدەن. پێشبینی دەکرێت هەر سێکیان سوود 0.25% بەرز بکەنەوە.",
-  "title_ar": "بيانات أمريكية اليوم وقرارات الفائدة الأوروبية والبريطانية غداً",
-  "body_ar": "تصدر بيانات مبيعات التجزئة الأمريكية اليوم في الساعة 4:30 عصراً بتوقيت بغداد، وتشير التوقعات إلى 0.0%. ويعلن بنك إنجلترا والبنك المركزي الأوروبي قراريهما بشأن الفائدة يوم الخميس، يليهما بنك اليابان يوم الجمعة. ويُتوقع أن ترفع البنوك الثلاثة الفائدة بمقدار 0.25%.",
-  "title_en": "US data today, ECB and Bank of England decide Thursday",
-  "body_en": "US retail sales are due today at 4:30 pm Baghdad time, with a forecast of 0.0%. The Bank of England and the ECB announce rate decisions on Thursday, and the Bank of Japan on Friday. All three are expected to raise rates by 0.25%."
- },
- {
-  "cat": "economy",
-  "country": "یابان",
-  "at": "2026-12-16T04:28:00Z",
-  "title": "بۆرسەی یابان 1.3% دابەزی دوای زیانەکانی وۆڵ ستریت",
-  "body": "نیکەیی یابان بەیانیی چوارشەممە 1.3% دابەزی بۆ 57,419.19. بۆرسەی ئوسترالیا 1.7% و هۆنگ کۆنگ 0.9% دابەزین، بەڵام شەنگەهای 0.2% بەرزبووەوە. ئەمە دوای ئەوە هات کە پشکی کۆمپانیا گەورەکانی تەکنەلۆژیا لە ئەمریکا دابەزین.",
-  "title_ar": "الأسهم اليابانية تتراجع 1.3% بعد خسائر وول ستريت",
-  "body_ar": "تراجع مؤشر نيكاي الياباني صباح الأربعاء 1.3% إلى 57,419.19 نقطة. وهبطت بورصة أستراليا 1.7% وهونغ كونغ 0.9%، في حين ارتفعت بورصة شنغهاي 0.2%. وجاء ذلك بعد تراجع أسهم شركات التكنولوجيا الكبرى في الولايات المتحدة.",
-  "title_en": "Japan's stocks fall 1.3% after Wall Street losses",
-  "body_en": "Japan's Nikkei fell 1.3% to 57,419.19 on Wednesday morning. Australian stocks fell 1.7% and Hong Kong lost 0.9%, while Shanghai rose 0.2%. The moves followed losses in big US tech stocks."
- },
- {
-  "cat": "energy",
-  "country": "جیهان",
-  "at": "2026-12-16T04:15:00Z",
-  "title": "برێنت 1% بەرزبووەوە بۆ 84.01 دۆلار",
-  "body": "برێنت بەیانیی چوارشەممە 1% بەرزبووەوە بۆ 84.01 دۆلار و نەوتی ئەمریکا 0.8% بۆ 76.68 دۆلار. بەپێی داتای API، کۆگای نەوتی خاوی ئەمریکا هەفتەی ڕابردوو 1.43 ملیۆن بەرمیل کەمی کردووە. برێنت ڕۆژی سێشەممە لە 83.17 دۆلار داخرا، کە نزمترین داخستنە لە 6ی مانگی 8ەوە.",
-  "title_ar": "برنت يرتفع 1% إلى 84.01 دولاراً",
-  "body_ar": "ارتفع خام برنت صباح الأربعاء 1% إلى 84.01 دولاراً للبرميل، وصعد الخام الأمريكي 0.8% إلى 76.68 دولاراً. وأظهرت بيانات API انخفاض مخزونات الخام الأمريكية 1.43 مليون برميل الأسبوع الماضي. وكان برنت قد أغلق يوم الثلاثاء عند 83.17 دولاراً، وهو أدنى إغلاق له منذ 6 أغسطس.",
-  "title_en": "Brent rises 1% to $84.01",
-  "body_en": "Brent rose 1% to $84.01 a barrel on Wednesday morning and US crude gained 0.8% to $76.68. API data showed US crude stocks fell by 1.43 million barrels last week. Brent closed at $83.17 on Tuesday, its lowest close since August 6."
- },
- {
-  "cat": "economy",
-  "country": "جیهان",
-  "at": "2026-12-16T01:30:00Z",
-  "title": "زێڕ 0.5% دابەزی بۆ 3,686 دۆلار",
-  "body": "زێڕ سەرەتای چوارشەممە 0.5% دابەزی بۆ 3,686.46 دۆلار بۆ هەر ئۆنسەیەک. دۆلار لە نزیک بەرزترین ئاستی 21 مانگدایە. بەپێی CME FedWatch، بازاڕ ئەگەری 82% دادەنێت بۆ ئەوەی فێدراڵ لە مانگی 1 دیسان سوود بەرز بکاتەوە.",
-  "title_ar": "الذهب يتراجع 0.5% إلى 3,686 دولاراً",
-  "body_ar": "تراجع الذهب في وقت مبكر من يوم الأربعاء 0.5% إلى 3,686.46 دولاراً للأونصة. ويُتداول الدولار قرب أعلى مستوى له في 21 شهراً. ووفق أداة CME FedWatch، تسعّر الأسواق احتمالاً نسبته 82% لرفع جديد للفائدة الأمريكية في يناير.",
-  "title_en": "Gold slips 0.5% to $3,686",
-  "body_en": "Gold fell 0.5% to $3,686.46 an ounce early on Wednesday. The dollar is near a 21-month high. Markets see an 82% chance of another Fed rate hike in January, according to CME FedWatch."
- },
- {
-  "cat": "security",
-  "country": "ئێران",
-  "at": "2026-12-16T00:00:00Z",
-  "title": "ئێران: شکاندنی گەمارۆی ئەمریکا قۆناغ بە قۆناغ دەبێت",
-  "body": "موحسین ڕەزایی، سکرتێری ئەنجوومەنی باڵای ئاسایشی نیشتمانیی ئێران، وتی ئامادەکاری بۆ شکاندنی گەمارۆ دەریاییەکەی ئەمریکا دەستی پێکردووە. وتی فەرمانەکان دراون و کارەکە بەپێی خشتە و قۆناغ بە قۆناغ دەبێت. هیچ وردەکارییەکی تری نەدا.",
-  "title_ar": "إيران: كسر الحصار الأمريكي سيجري على مراحل",
-  "body_ar": "قال محسن رضائي، أمين المجلس الأعلى للأمن القومي الإيراني، إن التحضيرات لكسر الحصار البحري الأمريكي بدأت. وأضاف أن الأوامر صدرت وأن العملية ستجري على مراحل وفق جدول محدد. ولم يقدم تفاصيل أخرى.",
-  "title_en": "Iran says it will break US blockade in stages",
-  "body_en": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, said preparations to break the US naval blockade have begun. He said orders have been issued and the operation will go ahead in stages and on schedule. He gave no further details."
- },
- {
-  "cat": "security",
-  "country": "ئۆکرانیا",
-  "at": "2026-12-15T22:59:00Z",
-  "title": "هێرشی مووشەکیی ڕووسیا بۆ کیێڤ 7 کەسی کوشت",
-  "body": "سەرۆکی شارەوانیی کیێڤ وتی هێرشێکی ڕووسیا بە مووشەکی بالیستی ڕۆژی سێشەممە لانیکەم 7 کەسی کوشت و 12 کەسی بریندار کرد. ژێرخانی گرنگ زیانی بەرکەوت و گەرمکردنەوە لە 2 ناوچەی شارەکە پچڕا.",
-  "title_ar": "مقتل 7 أشخاص في هجوم صاروخي روسي على كييف",
-  "body_ar": "قال رئيس بلدية كييف إن هجوماً روسياً بصواريخ باليستية يوم الثلاثاء أسفر عن مقتل 7 أشخاص على الأقل وإصابة 12 آخرين. ولحقت أضرار ببنية تحتية حيوية، وانقطعت التدفئة في منطقتين من المدينة.",
-  "title_en": "Russian missile attack on Kyiv kills 7",
-  "body_en": "A Russian ballistic missile attack on Kyiv on Tuesday killed at least 7 people and injured 12, the city's mayor said. Critical infrastructure was damaged and heating was cut in 2 districts."
- },
- {
-  "cat": "economy",
-  "country": "ئەمریکا",
-  "at": "2026-12-15T21:16:00Z",
-  "title": "داو جۆنز 786 خاڵ دابەزی و قازانجی ساڵی لەدەست دا",
-  "body": "داو جۆنز ڕۆژی سێشەممە 1.6% دابەزی بۆ 47,713.51 و S&P 500 بە ڕێژەی 1.3% بۆ 6,893.46. نازداک 0.9% دابەزی. داو و نازداک ئێستا لە سەرەتای 2026 نزمترن. Nvidia نزیکەی 3.6% دابەزی، بەڵام Oracle 9.9% بەرزبووەوە.",
-  "title_ar": "داو جونز يخسر 786 نقطة ويمحو مكاسبه السنوية",
-  "body_ar": "أغلق مؤشر داو جونز يوم الثلاثاء منخفضاً 1.6% عند 47,713.51 نقطة، وتراجع S&P 500 بنسبة 1.3% إلى 6,893.46 نقطة. وهبط ناسداك 0.9%. وأصبح داو جونز وناسداك دون مستواهما في بداية 2026. وتراجع سهم Nvidia نحو 3.6%، بينما قفز سهم Oracle بنسبة 9.9%.",
-  "title_en": "Dow drops 786 points and erases its 2026 gains",
-  "body_en": "The Dow closed down 1.6% at 47,713.51 on Tuesday and the S&P 500 fell 1.3% to 6,893.46. The Nasdaq lost 0.9%. The Dow and Nasdaq are now down for 2026. Nvidia fell about 3.6%, while Oracle jumped 9.9%."
- },
- {
-  "cat": "kurdistan",
-  "country": "عێراق",
-  "at": "2026-12-15T20:21:00Z",
-  "title": "دەنگدان لەسەر بودجەی 2027ی عێراق دواخرا بۆ شەممە",
-  "body": "ئەنجوومەنی وەزیرانی عێراق ڕۆژی سێشەممە تەنها ڕەشنووسی بودجەی 2027ی خوێندەوە و دەنگی لەسەر نەدا. کۆبوونەوەی داهاتوو ڕۆژی شەممەیە. کۆی بودجە نزیکەی 217 ترلیۆن دینارە و کورتهێنان 42 ترلیۆنە. پشکی هەرێم لە ڕەشنووسەکەدا 12.67%ە و وەزیرە کوردەکان ڕەتیان کردەوە.",
-  "title_ar": "تأجيل التصويت على موازنة العراق لعام 2027 إلى السبت",
-  "body_ar": "اكتفى مجلس الوزراء العراقي يوم الثلاثاء بقراءة مشروع موازنة 2027 من دون التصويت عليه، على أن يجتمع مجدداً يوم السبت. ويبلغ إجمالي الموازنة نحو 217 تريليون دينار بعجز قدره 42 تريليوناً. وتبلغ حصة إقليم كوردستان في المشروع 12.67%، وقد رفضه الوزراء الكورد.",
-  "title_en": "Iraq's 2027 budget vote delayed to Saturday",
-  "body_en": "Iraq's cabinet only read the draft 2027 budget on Tuesday and did not vote on it. It will meet again on Saturday. The budget totals about 217 trillion dinars with a 42 trillion deficit. The draft gives the Kurdistan Region 12.67%, and Kurdish ministers rejected it."
  }
 ]
