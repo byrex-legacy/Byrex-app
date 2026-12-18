@@ -1,5 +1,49 @@
 [
  {
+  "cat": "economy",
+  "country": "جیهان",
+  "at": "2026-12-18T11:00:00Z",
+  "title": "زێڕ 1% دابەزی بۆ 3,652 دۆلار",
+  "body": "نرخی زێڕ هەینی بە ڕێژەی 1.04% دابەزی و گەیشتە 3,652 دۆلار بۆ هەر ئۆنسەیەک. نرخی داخستنی پێشوو 3,690 دۆلار بوو، واتە 38 دۆلار کەمی کرد.",
+  "title_ar": "الذهب يتراجع 1% إلى 3,652 دولارا",
+  "body_ar": "تراجع سعر الذهب في السوق الفورية بنسبة 1.04% يوم الجمعة إلى 3,652 دولارا للأونصة. وكان قد أغلق في الجلسة السابقة عند 3,690 دولارا، أي بانخفاض قدره 38 دولارا.",
+  "title_en": "Gold falls 1% to $3,652",
+  "body_en": "Spot gold fell 1.04% on Friday to $3,652 an ounce. The previous close was $3,690, a drop of $38."
+ },
+ {
+  "cat": "economy",
+  "country": "ئەوروپا",
+  "at": "2026-12-18T10:15:00Z",
+  "title": "بۆرسەی ئەوروپا 0.4% بەرز بووەوە، ستێلانتیس 5.3% دابەزی",
+  "body": "پێوەری STOXX 600 تا کاتژمێر 10:15ی GMT بە ڕێژەی 0.40% بەرز بووەوە بۆ 639.10 خاڵ. کەرتی وزە بە 1.1% زۆرترین بەرزبوونەوەی هەبوو. پشکی ستێلانتیس 5.3% دابەزی دوای ئەوەی جەی پی مۆرگان هەڵسەنگاندنی بۆ دابەزاند.",
+  "title_ar": "الأسهم الأوروبية ترتفع 0.4% وستيلانتيس تهبط 5.3%",
+  "body_ar": "صعد مؤشر STOXX 600 بنسبة 0.40% إلى 639.10 نقطة بحلول الساعة 10:15 بتوقيت غرينتش. وقاد قطاع الطاقة المكاسب بارتفاع 1.1%. وتراجع سهم ستيلانتيس 5.3% بعد أن خفّض جيه بي مورغان تصنيفه.",
+  "title_en": "European stocks up 0.4%, Stellantis down 5.3%",
+  "body_en": "The STOXX 600 rose 0.40% to 639.10 points by 10:15 GMT. Energy led the gains, up 1.1%. Stellantis fell 5.3% after J.P. Morgan downgraded the stock."
+ },
+ {
+  "cat": "security",
+  "country": "ئێران",
+  "at": "2026-12-18T09:36:00Z",
+  "title": "سوپای پاسداران قۆناغێکی نوێی کۆنترۆڵی هورمزی ڕاگەیاند",
+  "body": "سوپای پاسداران دەڵێت قۆناغێکی نوێی بەڕێوەبردن و کۆنترۆڵکردنی هاتوچۆی دەریایی دەستی پێکردووە. دەزگای UKMTOی بەریتانی 6 ڕووداوی لە چوارشەممە و پێنجشەممەدا تۆمار کردووە، هەر ڕۆژێک 3 تانکەر. سەنتکۆمی ئەمریکا قسەی ئێرانی لەسەر بەرکەوتنی مین ڕەت کردەوە.",
+  "title_ar": "الحرس الثوري يعلن مرحلة جديدة للسيطرة على الملاحة في هرمز",
+  "body_ar": "أعلن الحرس الثوري بدء مرحلة جديدة لإدارة حركة الملاحة البحرية والسيطرة عليها. وسجّلت هيئة UKMTO البريطانية 6 حوادث يومي الأربعاء والخميس، بواقع 3 ناقلات في كل يوم. ورفضت القيادة المركزية الأمريكية الرواية الإيرانية بأن السفن اصطدمت بألغام.",
+  "title_en": "IRGC announces new phase of control in Hormuz",
+  "body_en": "Iran's Revolutionary Guards announced a new phase of managing and controlling sea traffic. Britain's UKMTO logged 6 incidents on Wednesday and Thursday, 3 tankers each day. US Central Command rejected Iran's account that the ships hit mines."
+ },
+ {
+  "cat": "kurdistan",
+  "country": "عێراق",
+  "at": "2026-12-18T09:00:00Z",
+  "title": "هێزەکانی عێراق دەستیان بەسەر جورف ئەلسەخەردا گرت",
+  "body": "هێزەکانی عێراق کۆنترۆڵی جورف ئەلسەخەریان کرد، کە لە 2014ـەوە لە ژێر دەستی کەتائیب حزبوڵڵادا بوو. وەزارەتی ناوخۆ دەڵێت کارەکە بێ کێشە و بێ پێشێلکاری ئەنجام درا. حکومەت دەڵێت نزیکەی 4,000 چەکداری 3 لیوای هەڵوەشاوەی حەشد چوونەتە یەکەکانی تری حەشد.",
+  "title_ar": "القوات العراقية تبسط سيطرتها على جرف الصخر",
+  "body_ar": "بسطت القوات العراقية سيطرتها على جرف الصخر، التي كانت تحت سيطرة كتائب حزب الله منذ عام 2014. وقالت وزارة الداخلية إن العملية جرت بسلاسة ومن دون أي خروقات. وأفادت الحكومة بأن نحو 4,000 عنصر من 3 ألوية منحلة في الحشد الشعبي التحقوا بوحدات أخرى في الحشد.",
+  "title_en": "Iraqi forces take control of Jurf al-Sakhar",
+  "body_en": "Iraqi forces took control of Jurf al-Sakhar, held by Kataib Hezbollah since 2014. The Interior Ministry said the move went smoothly and without violations. The government said about 4,000 members of 3 dissolved PMF brigades have joined other PMF units."
+ },
+ {
   "cat": "energy",
   "country": "جیهان",
   "at": "2026-12-18T06:40:00Z",
@@ -9,6 +53,17 @@
   "body_ar": "سجّل خام برنت 89.57 دولار للبرميل صباح الجمعة. ويتجه النفط إلى ارتفاع أسبوعي يقارب 6%. وصعدت الأسعار 47% منذ بداية عام 2026.",
   "title_en": "Brent at $89.57, heading for about 6% weekly gain",
   "body_en": "Brent crude stood at $89.57 a barrel on Friday morning. Oil is on track for a weekly rise of nearly 6%. Prices are up 47% so far in 2026."
+ },
+ {
+  "cat": "economy",
+  "country": "یابان",
+  "at": "2026-12-18T06:00:00Z",
+  "title": "نیکەی 1.1% بەرز بووەوە دوای بەرزکردنەوەی سوود لە یابان",
+  "body": "پێوەری نیکەی یابان هەینی 1.1% بەرز بووەوە بۆ 60,414 خاڵ، دوای ئەوەی بانکی یابان ڕێژەی سوودی کردە 1.5%. دۆلار دابەزی بۆ 160.92 یەن. سوودی بۆندی 10 ساڵەی ئەمریکا بەرز بووەوە بۆ 4.99%.",
+  "title_ar": "نيكاي يرتفع 1.1% بعد رفع الفائدة في اليابان",
+  "body_ar": "ارتفع مؤشر نيكاي الياباني 1.1% يوم الجمعة إلى 60,414 نقطة، بعد أن رفع بنك اليابان سعر الفائدة إلى 1.5%. وتراجع الدولار إلى 160.92 ين. وصعد عائد سندات الخزانة الأمريكية لأجل 10 سنوات إلى 4.99%.",
+  "title_en": "Nikkei rises 1.1% after Japan rate hike",
+  "body_en": "Japan's Nikkei rose 1.1% on Friday to 60,414 points after the Bank of Japan raised its rate to 1.5%. The dollar fell to 160.92 yen. The US 10-year Treasury yield rose to 4.99%."
  },
  {
   "cat": "security",
@@ -42,6 +97,28 @@
   "body_ar": "انخفض الذهب في التعاملات الآسيوية 0.4% إلى نحو 3,680 دولارا للأونصة. وتوقف ارتداد يوم الخميس عند مستوى 3,720 دولارا. ويقف مؤشر الدولار عند 105.97.",
   "title_en": "Gold slips 0.4% to about $3,680",
   "body_en": "Gold fell 0.4% in Asian trade to about $3,680 an ounce. Thursday's rebound stalled at $3,720. The dollar index stands at 105.97."
+ },
+ {
+  "cat": "tech",
+  "country": "ئەمریکا",
+  "at": "2026-12-17T22:00:00Z",
+  "title": "پشکی مایکرۆن 6% دابەزی، داهاتووی ناسداکیش دابەزی",
+  "body": "پشکی کۆمپانیای مایکرۆن لە بازرگانی دوای داخستندا زیاتر لە 6% دابەزی، هەرچەندە پێشبینی داهاتی کۆمپانیاکە کەمێک لە چاوەڕوانی باشتر بوو. گرێبەستی داهاتووی ناسداک 100 بە 0.92% و S&P 500 بە 0.52% دابەزین.",
+  "title_ar": "سهم مايكرون يهبط 6% وعقود ناسداك الآجلة تتراجع",
+  "body_ar": "هبط سهم مايكرون بأكثر من 6% في التداولات بعد الإغلاق، رغم أن توقعات الشركة للإيرادات جاءت أعلى بقليل من تقديرات المحللين. وتراجعت العقود الآجلة لمؤشر ناسداك 100 بنسبة 0.92%، ولمؤشر S&P 500 بنسبة 0.52%.",
+  "title_en": "Micron falls 6%, Nasdaq futures slip",
+  "body_en": "Micron shares fell more than 6% in after-hours trading, even though its revenue forecast narrowly beat expectations. Nasdaq-100 futures fell 0.92% and S&P 500 futures fell 0.52%."
+ },
+ {
+  "cat": "kurdistan",
+  "country": "هەرێمی کوردستان",
+  "at": "2026-12-17T21:49:00Z",
+  "title": "حکومەتی هەرێم: پڕۆژەی بودجەی 2027 گەمارۆی ئابوورییە",
+  "body": "حکومەتی هەرێمی کوردستان ئاگاداری دا کە پڕۆژەی بودجەی 2027ی عێراق وەک گەمارۆیەکی ئابووری وایە بۆ سەر هەرێم. ئەنجومەنی وەزیرانی عێراق لە 15ی ئەم مانگەدا دەنگدانی لەسەر بودجەکە دواخست بەهۆی ناکۆکی لەگەڵ هەولێر.",
+  "title_ar": "حكومة الإقليم: مشروع موازنة 2027 بمثابة حصار اقتصادي",
+  "body_ar": "حذّرت حكومة إقليم كوردستان من أن مشروع الموازنة العراقية لعام 2027 يرقى إلى حصار اقتصادي على الإقليم. وكان مجلس الوزراء العراقي قد أرجأ في 15 ديسمبر التصويت على الموازنة بسبب الخلافات مع أربيل.",
+  "title_en": "KRG says 2027 draft budget is an economic blockade",
+  "body_en": "The Kurdistan Regional Government warned that Iraq's 2027 draft budget amounts to an economic blockade of the Region. Iraq's cabinet delayed its vote on the budget on December 15 over disagreements with Erbil."
  },
  {
   "cat": "economy",
@@ -361,82 +438,5 @@
   "body_ar": "بدأت روسيا وأوكرانيا تبادل نحو 3,400 أسير حرب في بيلاروسيا. وانطلقت العملية يوم الثلاثاء وتواصلت يوم الأربعاء. ويشرف المبعوثان الأمريكيان ستيف ويتكوف وجاريد كوشنر على المرحلة الأخيرة.",
   "title_en": "Russia and Ukraine swap about 3,400 prisoners",
   "body_en": "Russia and Ukraine have begun exchanging about 3,400 prisoners of war in Belarus. The swap started on Tuesday and continued on Wednesday. US envoys Steve Witkoff and Jared Kushner are overseeing the final stage."
- },
- {
-  "cat": "economy",
-  "country": "ئەمریکا",
-  "at": "2026-12-16T10:20:00Z",
-  "title": "فیوچەرزی وۆڵ ستریت بەرزبووەوە، بیتکۆین دابەزی",
-  "body": "فیوچەرزی S&P 500 پێش کرانەوەی بازاڕی چوارشەممە 0.55% و ناسداک 100 نزیکەی 0.96% بەرزبوونەوە. پشکی ئێنڤیدیا 1.6% و مایکرۆن 3.1% زیادی کرد. بیتکۆین زیاتر لە 2% دابەزی بۆ نزیکەی 43,805 دۆلار.",
-  "title_ar": "العقود الآجلة في وول ستريت ترتفع وبيتكوين تتراجع",
-  "body_ar": "ارتفعت العقود الآجلة لمؤشر S&P 500 بنسبة 0.55% ولمؤشر ناسداك 100 بنسبة 0.96% قبل افتتاح السوق يوم الأربعاء. وصعد سهم إنفيديا 1.6% وسهم مايكرون 3.1%. وهبطت بيتكوين أكثر من 2% إلى نحو 43,805 دولارات.",
-  "title_en": "Wall Street futures rise, Bitcoin falls",
-  "body_en": "S&P 500 futures rose 0.55% and Nasdaq 100 futures gained 0.96% before Wednesday's market open. Nvidia shares were up 1.6% and Micron 3.1%. Bitcoin fell more than 2% to around $43,805."
- },
- {
-  "cat": "economy",
-  "country": "ئەوروپا",
-  "at": "2026-12-16T09:48:00Z",
-  "title": "یۆرۆ گەیشتە نزمترین ئاستی 21 مانگ",
-  "body": "یۆرۆ ڕۆژی چوارشەممە دابەزی بۆ 1.0712 دۆلار، کە نزمترین ئاستە لە 21 مانگدا. پێوەری PMIی ناوچەی یۆرۆ لە کانوونی یەکەم بۆ 51.3 دابەزی، لە کاتێکدا پێشبینی 52.0 بوو. ژمارەی سەرووی 50 واتای گەشەیە.",
-  "title_ar": "اليورو عند أدنى مستوى في 21 شهراً",
-  "body_ar": "تراجع اليورو يوم الأربعاء إلى 1.0712 دولار، وهو أدنى مستوى له في 21 شهراً. وانخفض مؤشر مديري المشتريات (PMI) لمنطقة اليورو إلى 51.3 في كانون الأول، في حين كانت التوقعات 52.0. وتشير القراءة فوق 50 إلى النمو.",
-  "title_en": "Euro hits 21-month low",
-  "body_en": "The euro fell to $1.0712 on Wednesday, its lowest in 21 months. The euro zone PMI dropped to 51.3 in December, against a forecast of 52.0. A reading above 50 means growth."
- },
- {
-  "cat": "kurdistan",
-  "country": "هەرێمی کوردستان",
-  "at": "2026-12-16T09:19:00Z",
-  "title": "حکوومەتی هەرێم باسی گومرگ و گفتوگۆی نیشتمانی دەکات",
-  "body": "ئەنجوومەنی وەزیرانی هەرێمی کوردستان ئەمڕۆ چوارشەممە کۆدەبێتەوە. باسی یەکخستنی تەعریفەی گومرگی و ئەنجامەکانی بەشداریی سەرۆکی حکوومەت لە گفتوگۆی نیشتمانی دەکرێت. ئەنجامی کۆبوونەوەکە هێشتا نەزانراوە.",
-  "title_ar": "حكومة إقليم كوردستان تبحث الجمارك والحوار الوطني",
-  "body_ar": "يعقد مجلس وزراء إقليم كوردستان اجتماعاً اليوم الأربعاء. ويبحث توحيد التعرفة الجمركية ونتائج مشاركة رئيس حكومة الإقليم في الحوار الوطني. ولم تُعرف نتائج الاجتماع بعد.",
-  "title_en": "KRG cabinet discusses customs and national dialogue",
-  "body_en": "The Kurdistan Region's Council of Ministers is meeting today, Wednesday. The agenda covers unifying customs tariffs and the results of the prime minister's part in the national dialogue. The outcome is not yet known."
- },
- {
-  "cat": "kurdistan",
-  "country": "هەرێمی کوردستان",
-  "at": "2026-12-16T08:23:00Z",
-  "title": "یەکەم کۆڕبەندی ئابووریی کوردستان و ئوردن لە هەولێر",
-  "body": "یەکەم کۆڕبەندی ئابووریی هاوبەشی هەرێمی کوردستان و ئوردن بەیانیی چوارشەممە لە هەولێر دەستی پێکرد. نوێنەرانی ژوورەکانی بازرگانی و پیشەسازیی هەردوو لا بەشدارن. ئامانج زیادکردنی بازرگانی و پڕۆژەی هاوبەشە.",
-  "title_ar": "انطلاق أول منتدى اقتصادي بين إقليم كوردستان والأردن في أربيل",
-  "body_ar": "انطلقت صباح الأربعاء في أربيل أعمال أول منتدى اقتصادي مشترك بين إقليم كوردستان والأردن. ويشارك فيه ممثلون عن غرف التجارة والصناعة من الجانبين. ويهدف إلى زيادة التبادل التجاري والمشاريع المشتركة.",
-  "title_en": "First Kurdistan-Jordan economic forum opens in Erbil",
-  "body_en": "The first joint economic forum between the Kurdistan Region and Jordan opened in Erbil on Wednesday morning. Representatives of chambers of commerce and industry from both sides are taking part. The aim is to increase trade and joint projects."
- },
- {
-  "cat": "kurdistan",
-  "country": "هەرێمی کوردستان",
-  "at": "2026-12-16T07:54:00Z",
-  "title": "100 دۆلار لە هەولێر بە 168,400 دینارە",
-  "body": "بەیانیی چوارشەممە 100 دۆلار لە هەولێر بە 168,400 دینار فرۆشرا و بە 168,300 دینار کڕدرا. لە نووسینگەکانی بەغدا نرخی فرۆشتن 168,750 و نرخی کڕین 167,750 دینار بوو.",
-  "title_ar": "سعر 100 دولار في أربيل يسجل 168,400 دينار",
-  "body_ar": "سجل سعر 100 دولار في أربيل صباح الأربعاء 168,400 دينار للبيع و168,300 دينار للشراء. وفي مكاتب الصرافة ببغداد بلغ سعر البيع 168,750 ديناراً وسعر الشراء 167,750 ديناراً.",
-  "title_en": "$100 sells for 168,400 dinars in Erbil",
-  "body_en": "On Wednesday morning, $100 sold for 168,400 dinars in Erbil, with a buying price of 168,300. At Baghdad exchange offices the selling price was 168,750 dinars and the buying price 167,750."
- },
- {
-  "cat": "economy",
-  "country": "بەریتانیا",
-  "at": "2026-12-16T07:08:00Z",
-  "title": "هەڵاوسانی بەریتانیا لە 3.6% مایەوە، پاوەند دابەزی",
-  "body": "هەڵاوسانی ساڵانەی بەریتانیا لە تشرینی دووەم لە 3.6% مایەوە، لە کاتێکدا پێشبینی 3.7% بوو. پاوەند 0.45% دابەزی بۆ 1.278 دۆلار. بازاڕ ئەگەری نزیکەی 78% دادەنێت بۆ بەرزکردنەوەی سوود ڕۆژی پێنجشەممە، کە پێشتر نزیکەی 90% بوو.",
-  "title_ar": "التضخم البريطاني يستقر عند 3.6% والإسترليني يتراجع",
-  "body_ar": "استقر معدل التضخم السنوي في بريطانيا عند 3.6% في تشرين الثاني، في حين كانت التوقعات 3.7%. وتراجع الجنيه الإسترليني 0.45% إلى 1.278 دولار. وتقدّر الأسواق احتمال رفع الفائدة يوم الخميس بنحو 78%، بعدما كان قرابة 90%.",
-  "title_en": "UK inflation holds at 3.6%, pound falls",
-  "body_en": "UK annual inflation held at 3.6% in November, against a forecast of 3.7%. The pound fell 0.45% to $1.278. Markets see about a 78% chance of a rate hike on Thursday, down from nearly 90% before the data."
- },
- {
-  "cat": "politics",
-  "country": "چین",
-  "at": "2026-12-16T05:24:00Z",
-  "title": "چین: ترەمپ و شی لەسەر هاوکاری لە چیپ ڕێککەوتن",
-  "body": "دۆناڵد ترەمپ و شی جینپینگ ئێوارەی سێشەممە لە میامی 2 کاتژمێر و نیو پێکەوە نانیان خوارد. وەزارەتی دەرەوەی چین دەڵێت ڕێککەوتن لەسەر هاوکاری لە بواری چیپ. بەپێی هەمان بەیاننامە، ترەمپ وتی ئەمریکا ئامادەیە چیپی زیاتر بنێرێتە چین.",
-  "title_ar": "الصين: ترامب وشي اتفقا على التعاون في مجال الرقائق",
-  "body_ar": "تناول دونالد ترامب وشي جين بينغ العشاء معاً في ميامي مساء الثلاثاء في لقاء استمر ساعتين ونصف الساعة. وقالت الخارجية الصينية إن الجانبين اتفقا على التعاون في مجال الرقائق. وبحسب البيان نفسه، قال ترامب إن الولايات المتحدة مستعدة لتصدير مزيد من الرقائق إلى الصين.",
-  "title_en": "China says Trump and Xi agreed to cooperate on chips",
-  "body_en": "Donald Trump and Xi Jinping had a dinner lasting 2 and a half hours in Miami on Tuesday evening. China's foreign ministry said the two sides agreed to cooperate on chips. According to the same statement, Trump said the US is willing to export more chips to China."
  }
 ]
