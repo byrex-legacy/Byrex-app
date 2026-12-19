@@ -1,5 +1,60 @@
 [
   {
+    "cat": "politics",
+    "country": "ئەمریکا",
+    "at": "2026-12-19T02:30:00Z",
+    "title": "ئیدارەی ترەمپ نزیکەی 7 ملیار دۆلار چەک بۆ ئیسرائیل دەنێرێت",
+    "body": "بەپێی ڕاپۆرتی نیویۆرک تایمز، وەزارەتی دەرەوەی ئەمریکا بە فەرمی کۆنگرێسی ئاگادار کردەوە لە ناردنی نزیکەی 7 ملیار دۆلار چەک بۆ ئیسرائیل. سیناتۆر جین شاهین ئەم بڕیارەی بە پێشوەختە ناوبرد و داوای پاشگەزبوونەوەی کرد. وەزارەتی دەرەوە هێشتا وەڵامی نەداوەتەوە.",
+    "title_ar": "إدارة ترامب تمضي في صفقة أسلحة لإسرائيل بنحو 7 مليارات دولار",
+    "body_ar": "أفادت صحيفة نيويورك تايمز بأن وزارة الخارجية الأمريكية أخطرت الكونغرس رسميا بنقل أسلحة إلى إسرائيل بقيمة تقارب 7 مليارات دولار. ووصفت السيناتورة جين شاهين القرار بأنه سابق لأوانه ودعت إلى التراجع عنه. ولم ترد الخارجية على طلب للتعليق بعد.",
+    "title_en": "Trump administration moves ahead with nearly $7 billion in arms for Israel",
+    "body_en": "The State Department formally notified Congress of nearly $7 billion in weapons for Israel, the New York Times reported. Senator Jeanne Shaheen called the move premature and urged a reversal. The State Department has not yet commented."
+  },
+  {
+    "cat": "economy",
+    "country": "جیهان",
+    "at": "2026-12-18T22:00:00Z",
+    "title": "زێڕ هەفتەکەی بە دابەزینی 2% کۆتایی هێنا",
+    "body": "نرخی زێڕ ڕۆژی هەینی 0.97% دابەزی و گەیشتە 3,657 دۆلار بۆ هەر ئۆنسەیەک. لە ماوەی هەفتەکەدا نزیکەی 2% دابەزی، ئەمە دووەم هەفتەی دابەزینە. زیویش 1.23% دابەزی بۆ 42.88 دۆلار.",
+    "title_ar": "الذهب ينهي الأسبوع على تراجع بنحو 2%",
+    "body_ar": "تراجع الذهب يوم الجمعة بنسبة 0.97% ليغلق عند 3,657 دولارا للأونصة. وخسر المعدن نحو 2% خلال الأسبوع، في ثاني تراجع أسبوعي على التوالي. كما انخفضت الفضة 1.23% إلى 42.88 دولار.",
+    "title_en": "Gold ends the week down about 2%",
+    "body_en": "Gold fell 0.97% on Friday to close at $3,657 an ounce. It lost about 2% over the week, its second weekly decline in a row. Silver dropped 1.23% to $42.88."
+  },
+  {
+    "cat": "economy",
+    "country": "ئەمریکا",
+    "at": "2026-12-18T21:00:00Z",
+    "title": "بۆرسەکانی ئەمریکا بە بەرزبوونەوە داخران",
+    "body": "ڕۆژی هەینی S&P 500 بە 1.5% بەرزبوویەوە بۆ 7,301 خاڵ و داو جۆنز 600 خاڵ بەرزبوویەوە بۆ 49,574. نازداک 1.9% بەرزبوویەوە. لە هەفتەکەدا نازداک 5.5% و S&P 500 3.3% بەرزبوونەوە.",
+    "title_ar": "الأسهم الأمريكية تغلق على ارتفاع",
+    "body_ar": "صعد مؤشر S&P 500 يوم الجمعة بنسبة 1.5% إلى 7,301 نقطة، وارتفع داو جونز 600 نقطة إلى 49,574 نقطة. وزاد ناسداك 1.9%. وعلى مدى الأسبوع كسب ناسداك 5.5% وS&P 500 نحو 3.3%.",
+    "title_en": "US stocks close higher",
+    "body_en": "The S&P 500 rose 1.5% on Friday to 7,301 and the Dow gained 600 points to 49,574. The Nasdaq climbed 1.9%. For the week, the Nasdaq gained 5.5% and the S&P 500 rose 3.3%."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-18T20:25:00Z",
+    "title": "بەغدا 3 لیوای کەتائیب حزبوڵڵا هەڵدەوەشێنێتەوە",
+    "body": "سەرۆک وەزیرانی عێراق علی زەیدی بڕیاری هەڵوەشاندنەوەی لیواکانی 45، 46 و 47ی دا و چەکەکانیان دەدرێتە دەستەی حەشدی شەعبی. سەعد مەعن وتی هێزەکانی ئاسایش دۆسیەی جورف سەخەریان وەرگرتووە و هیچ ئیمتیازێک نەدراوە. کەتائیب حزبوڵڵا وتی دەرگای جیهاد هەرگیز داناخرێت.",
+    "title_ar": "بغداد تحل 3 ألوية تابعة لكتائب حزب الله",
+    "body_ar": "أمر رئيس الوزراء العراقي علي الزيدي بحل الألوية 45 و46 و47 ونقل أسلحتها إلى هيئة الحشد الشعبي. وقال رئيس خلية الإعلام الأمني سعد معن إن القوات الأمنية تسلمت الملف الأمني في جرف الصخر دون تقديم أي تنازل. في المقابل، قالت كتائب حزب الله إن باب الجهاد لن يغلق.",
+    "title_en": "Baghdad dissolves 3 Kataib Hezbollah brigades",
+    "body_en": "Iraqi PM Ali al-Zaidi ordered the 45th, 46th and 47th brigades dissolved, with their weapons handed to the PMF Commission. Security spokesman Saad Maan said forces have taken over security in Jurf al-Sakhar with no concessions made. Kataib Hezbollah said the door of jihad will never close."
+  },
+  {
+    "cat": "energy",
+    "country": "جیهان",
+    "at": "2026-12-18T19:30:00Z",
+    "title": "برێنت لە 90.02 دۆلار داخرا، 6.2% بەرزبوونەوەی هەفتانە",
+    "body": "نەوتی برێنت ڕۆژی هەینی 0.4% بەرزبوویەوە و لە 90.02 دۆلار داخرا. لە هەفتەکەدا 6.2% بەرزبوویەوە بەهۆی هێرشەکانی سەر نەوتهەڵگرەکان لە کەنداو. نەوتی ئەمریکی 0.32% دابەزی بۆ 81.25 دۆلار.",
+    "title_ar": "برنت يغلق عند 90.02 دولار بمكاسب أسبوعية 6.2%",
+    "body_ar": "ارتفع خام برنت يوم الجمعة 0.4% ليستقر عند 90.02 دولار للبرميل. وحقق مكاسب أسبوعية بلغت 6.2% بفعل الهجمات على ناقلات النفط في الخليج. في المقابل، تراجع الخام الأمريكي 0.32% إلى 81.25 دولار.",
+    "title_en": "Brent settles at $90.02, up 6.2% on the week",
+    "body_en": "Brent crude rose 0.4% on Friday to settle at $90.02 a barrel. It gained 6.2% over the week on attacks against tankers in the Gulf. US crude fell 0.32% to $81.25."
+  },
+  {
     "cat": "economy",
     "country": "ئەمریکا",
     "at": "2026-12-18T17:43:00Z",
@@ -42,6 +97,17 @@
     "body_ar": "ارتفع خام برنت يوم الجمعة بنسبة 0.2% إلى 89.86 دولار للبرميل. وأفادت وكالة الطاقة الدولية بأن إمدادات النفط العالمية تراجعت في نوفمبر بمقدار 2.3 مليون برميل يوميا. وامتدت الهجمات على الناقلات إلى محيط ميناء البصرة وقبالة السواحل السعودية.",
     "title_en": "Brent at $89.86 as IEA reports supply drop",
     "body_en": "Brent crude rose 0.2% on Friday to $89.86 a barrel. The IEA said global oil supply fell by 2.3 million barrels a day in November. Tanker attacks have spread to areas near Iraq's Basra port and off the Saudi coast."
+  },
+  {
+    "cat": "economy",
+    "country": "ئەمریکا",
+    "at": "2026-12-18T14:19:00Z",
+    "title": "ویلیامز: ڕەنگە سوو پێویستی بە بەرزکردنەوەی زیاتر بێت",
+    "body": "جۆن ویلیامز، سەرۆکی فیدی نیویۆرک، وتی هەڵاوسان زیاتر لە داواکارییەوە دێت و ئەمە واتای سووی کەمێک بەرزترە. وتی چاوەڕێ دەکات هەڵاوسان لە 2029 بگەڕێتەوە بۆ 2%. فید لە 9ی دیسەمبەر سووی بەرزکردەوە بۆ 4% تا 4.25%.",
+    "title_ar": "ويليامز: الفائدة قد تحتاج إلى مزيد من الرفع",
+    "body_ar": "قال رئيس الاحتياطي الفيدرالي في نيويورك جون ويليامز إن التضخم بات مدفوعا بالطلب أكثر، وهو ما يستدعي فائدة أعلى بعض الشيء. وأضاف أنه يتوقع عودة التضخم إلى 2% في 2029. وكان الفيدرالي قد رفع الفائدة في 9 ديسمبر إلى نطاق 4% إلى 4.25%.",
+    "title_en": "Williams: rates likely need to move higher",
+    "body_en": "New York Fed President John Williams said inflation is now driven more by demand, which implies somewhat higher interest rates. He expects inflation to return to 2% in 2029. The Fed raised rates on December 9 to a range of 4% to 4.25%."
   },
   {
     "cat": "kurdistan",
@@ -372,71 +438,5 @@
     "body_ar": "قالت مصادر رفيعة لوكالة الأنباء العراقية إن أمام كتائب حزب الله مهلة حتى يوم الجمعة لمغادرة جرف الصخر. وكان رئيس الوزراء علي الزيدي قد أمر الأربعاء بتوجه الفرقة المدرعة التاسعة إلى المنطقة. ولم يؤكد أي مسؤول هذه المهلة باسمه حتى الآن.",
     "title_en": "Sources: Kataib Hezbollah has until Friday to leave Jurf al-Sakhar",
     "body_en": "Senior sources told the Iraqi News Agency that Kataib Hezbollah has until Friday to leave Jurf al-Sakhar. On Wednesday, Prime Minister Ali al-Zaidi ordered the army's 9th Armored Division toward the area. No named official has confirmed the deadline yet."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-17T04:33:00Z",
-    "title": "100 دۆلار لە هەولێر بە 168,250 دینارە",
-    "body": "بەپێی دوایین نرخ، 100 دۆلار لە هەولێر بە 168,250 دینار دەفرۆشرێت و بە 168,150 دینار دەکڕدرێت. لە نووسینگەکانی ئاڵوگۆڕی بەغدا نرخی فرۆشتن 168,500 دینارە و نرخی کڕین 167,500 دینارە.",
-    "title_ar": "100 دولار بـ168,250 ديناراً في أربيل",
-    "body_ar": "بحسب آخر الأسعار، يباع كل 100 دولار في أربيل بـ168,250 ديناراً ويُشترى بـ168,150. وفي محال الصرافة ببغداد بلغ سعر البيع 168,500 دينار وسعر الشراء 167,500.",
-    "title_en": "$100 sells for 168,250 dinars in Erbil",
-    "body_en": "At the latest prices, $100 sells for 168,250 dinars in Erbil, with a buying price of 168,150. At Baghdad exchange offices the selling price is 168,500 dinars and the buying price 167,500."
-  },
-  {
-    "cat": "economy",
-    "country": "جیهان",
-    "at": "2026-12-17T04:31:00Z",
-    "title": "زێڕ دوای نزمترین ئاستی 2 هەفتە گەڕایەوە بۆ نزیکەی 3,680 دۆلار",
-    "body": "زێڕ بەیانی پێنجشەممە 0.7% بەرز بووەوە بۆ نزیکەی 3,680 دۆلار بۆ هەر ئۆنسەیەک. ڕۆژی چوارشەممە دابەزیبوو بۆ 3,620.99 دۆلار، کە نزمترین ئاستە لە 2ی کانوونی یەکەمەوە. بازاڕ ئەگەری 83% دادەنێت بۆ بەرزکردنەوەی سوودی فیدراڵ لە کانوونی دووەم.",
-    "title_ar": "الذهب يتعافى إلى نحو 3,680 دولاراً بعد أدنى مستوى في أسبوعين",
-    "body_ar": "ارتفع الذهب 0.7% صباح الخميس إلى نحو 3,680 دولاراً للأونصة. وكان قد هبط الأربعاء إلى 3,620.99 دولاراً، وهو أدنى مستوى منذ 2 كانون الأول. وتقدّر الأسواق احتمال رفع الفائدة الأمريكية في كانون الثاني بنسبة 83%.",
-    "title_en": "Gold recovers to about $3,680 after two-week low",
-    "body_en": "Gold rose 0.7% to about $3,680 an ounce on Thursday morning. On Wednesday it fell to $3,620.99, its lowest since December 2. Markets see an 83% chance of a Fed rate hike in January."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-17T03:39:00Z",
-    "title": "برێنت 2.1% بەرز بووەوە بۆ 87.99 دۆلار",
-    "body": "نەوتی برێنت بەیانی پێنجشەممە 2.1% بەرز بووەوە بۆ 87.99 دۆلار و نەوتی ئەمریکی 2% بۆ 79.90 دۆلار. هێرش بۆ سەر تانکەرەکان لە ڕۆژهەڵاتی ناوەڕاست نیگەرانی لەسەر دابینکردنی نەوت زیاد کردووە. یەدەگی نەوتی خاوی ئەمریکا هەفتەی ڕابردوو 2.1 ملیۆن بەرمیل کەمی کرد، لە کاتێکدا پێشبینی زیادبوونی دەکرا.",
-    "title_ar": "برنت يرتفع 2.1% إلى 87.99 دولاراً",
-    "body_ar": "ارتفع خام برنت 2.1% صباح الخميس إلى 87.99 دولاراً للبرميل، وصعد الخام الأمريكي 2% إلى 79.90 دولاراً. وزادت الهجمات على ناقلات النفط في الشرق الأوسط المخاوف بشأن الإمدادات. وتراجعت مخزونات الخام الأمريكية 2.1 مليون برميل الأسبوع الماضي، بينما كان المتوقع أن ترتفع.",
-    "title_en": "Brent rises 2.1% to $87.99",
-    "body_en": "Brent rose 2.1% to $87.99 a barrel on Thursday morning and US crude gained 2% to $79.90. Attacks on tankers in the Middle East have raised supply concerns. US crude stocks fell by 2.1 million barrels last week, when a rise had been expected."
-  },
-  {
-    "cat": "economy",
-    "country": "جیهان",
-    "at": "2026-12-17T03:22:00Z",
-    "title": "بۆرسەکانی ئاسیا بەرز بوونەوە، ئەمڕۆ بڕیاری سوودی بەریتانیا و ئەوروپایە",
-    "body": "نیکەی یابان 2.6% و کۆسپی کۆریای باشوور 2% بەرز بوونەوە. چوارشەممە لە ئەمریکا S&P 500 بە 1.2% و ناسداک بە 1.5% بەرز بوونەوە. بانکی ئینگلتەرا کاتژمێر 3:00ی پاشنیوەڕۆ و بانکی ناوەندیی ئەوروپا 4:15 بە کاتی بەغدا بڕیاری سوود ڕادەگەیەنن، و پێشبینی دەکرێت هەردووکیان 0.25% بەرزی بکەنەوە.",
-    "title_ar": "أسهم آسيا ترتفع قبل قراري الفائدة في بريطانيا وأوروبا اليوم",
-    "body_ar": "صعد مؤشر نيكي الياباني 2.6% وكوسبي الكوري الجنوبي 2%. وفي الولايات المتحدة، ارتفع مؤشر S&P 500 الأربعاء 1.2% وناسداك 1.5%. ويعلن بنك إنجلترا قراره عند الساعة 3:00 عصراً بتوقيت بغداد، ثم البنك المركزي الأوروبي عند 4:15، ويُتوقع أن يرفع كل منهما الفائدة 0.25%.",
-    "title_en": "Asian stocks rise ahead of UK and ECB rate decisions today",
-    "body_en": "Japan's Nikkei rose 2.6% and South Korea's Kospi gained 2%. In the US on Wednesday, the S&P 500 rose 1.2% and the Nasdaq 1.5%. The Bank of England announces its decision at 3:00 pm Baghdad time and the ECB at 4:15 pm, and both are expected to raise rates by 0.25%."
-  },
-  {
-    "cat": "security",
-    "country": "سعودیە",
-    "at": "2026-12-17T03:18:00Z",
-    "title": "سعودیە 2 مووشەکی حووسییەکانی تێکشکاند",
-    "body": "هاوپەیمانیی بە سەرکردایەتیی سعودیە ڕایگەیاند 2 مووشەکی بالیستیی حووسییەکانی تێکشکاندووە کە بەرەو ڕۆژهەڵاتی سعودیە هاوێژرابوون. ڕۆژی چوارشەممەش هێرشێکی حووسییەکان لە وێستگەیەکی کارەبای جازانی دا. کارەبا بۆ ماوەیەک بڕا، بەڵام کەس بریندار نەبوو.",
-    "title_ar": "السعودية تعترض صاروخين باليستيين أطلقهما الحوثيون",
-    "body_ar": "أعلن التحالف بقيادة السعودية اعتراض وتدمير صاروخين باليستيين أطلقهما الحوثيون باتجاه شرق المملكة. وكان هجوم حوثي قد أصاب الأربعاء محطة كهرباء في جازان. وانقطع التيار مؤقتاً دون وقوع إصابات.",
-    "title_en": "Saudi Arabia intercepts 2 Houthi ballistic missiles",
-    "body_en": "The Saudi-led coalition said it intercepted and destroyed 2 Houthi ballistic missiles fired toward eastern Saudi Arabia. On Wednesday, a Houthi attack hit a power plant in Jazan. Power was cut for a time, but no one was hurt."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-16T19:36:00Z",
-    "title": "بەغدا: لە ڕێککەوتن لەگەڵ هەرێم نزیکین",
-    "body": "وتەبێژی حکومەتی عێراق، حەیدەر عەبوودی، ڕایگەیاند لە ڕێککەوتن لەگەڵ هەرێمی کوردستان نزیکن و دەنگدان لەسەر بودجە شەممە چاوەڕوان دەکرێت. گوتی پرسی ڕادەستکردنی نەوت و داهاتی گومرگ یەکلا بووەتەوە. بە گوتەی ئەو، تەنها پرسی بەرپرسیارێتیی هێزە چەکدارەکانی سەر سنوور ماوە.",
-    "title_ar": "بغداد: اقتربنا من اتفاق مع إقليم كوردستان",
-    "body_ar": "قال المتحدث باسم الحكومة العراقية حيدر العبودي إن بغداد قريبة من اتفاق مع إقليم كوردستان، وإن التصويت على الموازنة متوقع يوم السبت. وأضاف أن مسألة تسليم النفط وإيرادات الجمارك حُسمت. وبحسب قوله، لم يبقَ سوى الخلاف على مسؤولية القوات المسلحة على الحدود.",
-    "title_en": "Baghdad says it is close to a deal with Kurdistan Region",
-    "body_en": "Iraqi government spokesman Haider al-Aboudi said Baghdad is close to an agreement with the Kurdistan Region and a budget vote is expected on Saturday. He said the handover of oil and customs revenues is settled. According to him, the only open point is responsibility for armed forces on the borders."
   }
 ]
