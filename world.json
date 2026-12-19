@@ -1,6 +1,72 @@
 [
   {
     "cat": "security",
+    "country": "ئێران",
+    "at": "2026-12-19T16:54:00Z",
+    "title": "AFP: هیچ بەڵگەیەک نییە کە کەشتییەکان بەر مین کەوتبن",
+    "body": "AFP نزیکەی 200 هێرشی سەر کەشتی لە ناوچەی هورمز پشکنیوە. هیچ بەڵگەیەکی نەدۆزیوەتەوە کە پاڵپشتی قسەی تاران بکات دەربارەی بەرکەوتنی کەشتییەکان بە مینی دەریایی.",
+    "title_ar": "فرانس برس: لا دليل على أن السفن اصطدمت بألغام",
+    "body_ar": "راجعت وكالة فرانس برس نحو 200 هجوم على السفن في منطقة هرمز. ولم تجد أي دليل يدعم تأكيدات طهران المتكررة بأن السفن اصطدمت بألغام بحرية.",
+    "title_en": "AFP finds no evidence ships hit mines in Hormuz",
+    "body_en": "AFP reviewed about 200 attacks on ships in the Hormuz area. It found no evidence to support Tehran's repeated claims that the vessels struck naval mines."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-19T16:18:00Z",
+    "title": "ئەمریکا: پشتگیری چارەسەری کێشەکانی بەغدا و هەولێر دەکەین بە دیالۆگ",
+    "body": "وتەبێژێکی وەزارەتی دەرەوەی ئەمریکا بە کوردستان24ی گوت واشنتن پشتگیری چارەسەری کێشەکانی بەغدا و هەولێر دەکات بە دیالۆگ و لە چوارچێوەی دەستوور. لە پڕۆژەی بودجەی 2027دا بەغدا 12.7% بۆ هەرێم دیاری کردووە، بەڵام هەولێر داوای 14.14% دەکات.",
+    "title_ar": "واشنطن تدعم حل خلافات بغداد وأربيل بالحوار",
+    "body_ar": "قال متحدث باسم وزارة الخارجية الأمريكية لكوردستان24 إن واشنطن تدعم حل القضايا العالقة بين بغداد وأربيل عبر الحوار ووفق الدستور العراقي. ويخصص مشروع موازنة 2027 لإقليم كوردستان 12.7% فيما تطالب أربيل بـ14.14%.",
+    "title_en": "US backs dialogue to settle Baghdad-Erbil disputes",
+    "body_en": "A US State Department spokesperson told Kurdistan24 that Washington supports resolving Baghdad-Erbil issues through dialogue and under the Iraqi constitution. The 2027 draft budget gives the Kurdistan Region 12.7%, while Erbil wants 14.14%."
+  },
+  {
+    "cat": "security",
+    "country": "ئێران",
+    "at": "2026-12-19T16:10:00Z",
+    "title": "سوپای پاسداران: 4 تانکەری نەوت لە هورمز ئاگریان گرت",
+    "body": "بەپێی میدیای فەرمی ئێران، هێزی دەریایی سوپای پاسداران دەڵێت 4 تانکەر لە کاتی گواستنەوەی نەوت لە کەشتییەکەوە بۆ کەشتییەکی تر تەقینەوەیان تێدا ڕوویدا و ئاگریان گرت. ڕۆیتەرز نەیتوانیوە هەواڵەکە پشتڕاست بکاتەوە.",
+    "title_ar": "الحرس الثوري: اشتعال 4 ناقلات نفط في هرمز",
+    "body_ar": "قالت البحرية التابعة للحرس الثوري الإيراني، بحسب وسائل الإعلام الرسمية، إن 4 ناقلات اشتعلت فيها النيران إثر انفجارات خلال عمليات نقل نفط بين السفن في مضيق هرمز. ولم تتمكن رويترز من التحقق من الخبر.",
+    "title_en": "IRGC says 4 tankers on fire in Hormuz",
+    "body_en": "Iran's IRGC navy said 4 tankers caught fire after explosions during ship-to-ship oil transfers in the Strait of Hormuz, Iranian state media reported. Reuters could not verify the report."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-19T14:45:00Z",
+    "title": "پەرلەمانتارانی کورد: بودجەی 2027 کێشەی هەولێر و بەغدا قووڵتر دەکات",
+    "body": "پەرلەمانتارانی کورد لە بەغدا دەڵێن پڕۆژەی بودجەی 2027 مافە داراییەکانی هەرێم لاواز دەکات. خاڵی سەرەکی ناکۆکی بەستنەوەی بودجەیە بە هێنانی سوپای عێراق بۆ سەر سنوورەکانی هەرێم. ئەنجومەنی وەزیران دەنگدانی لەسەر بودجە دواخستبوو بۆ ئەمڕۆ.",
+    "title_ar": "نواب كورد: موازنة 2027 ستعمق الخلاف بين أربيل وبغداد",
+    "body_ar": "حذر نواب كورد في البرلمان العراقي من أن مشروع موازنة 2027 يمس الحقوق المالية لإقليم كوردستان. وأبرز نقاط الخلاف ربط مخصصات الإقليم بنشر قوات عراقية على حدوده. وكان مجلس الوزراء قد أرجأ التصويت على الموازنة إلى اليوم السبت.",
+    "title_en": "Kurdish MPs warn 2027 budget will deepen Erbil-Baghdad rift",
+    "body_en": "Kurdish MPs in the Iraqi parliament say the 2027 draft budget undermines the Kurdistan Region's financial rights. The main dispute is linking the Region's funds to deploying Iraqi forces on its borders. The cabinet had postponed its budget vote to Saturday."
+  },
+  {
+    "cat": "security",
+    "country": "لوبنان",
+    "at": "2026-12-19T13:56:00Z",
+    "title": "هێرشی ئیسرائیل لە باشووری لوبنان 2 کەسی کوشت",
+    "body": "میدیای فەرمی لوبنان دەڵێت هێرشێکی درۆنی ئیسرائیل 2 کەسی لە باشووری وڵاتەکە کوشت. سوپای ئیسرائیل دەڵێت دوو ئەندامی حیزبوڵڵای لە نزیک ناوچەی ئەمنی خۆی کردە ئامانج.",
+    "title_ar": "غارة إسرائيلية تقتل شخصين في جنوب لبنان",
+    "body_ar": "أفادت الوكالة الوطنية للإعلام في لبنان بمقتل شخصين في غارة بطائرة مسيّرة إسرائيلية على جنوب البلاد. وقال الجيش الإسرائيلي إنه استهدف عنصرين من حزب الله قرب ما يسميه منطقته الأمنية.",
+    "title_en": "Israeli strike kills 2 in south Lebanon",
+    "body_en": "Lebanon's state news agency said an Israeli drone strike killed 2 people in the south. The Israeli military said it targeted two Hezbollah members near its self-declared security zone."
+  },
+  {
+    "cat": "politics",
+    "country": "سووریا",
+    "at": "2026-12-19T13:39:00Z",
+    "title": "مەزڵووم عەبدی و ئەحمەد شەرع باسی یەکخستن و زمانی کوردییان کرد",
+    "body": "مەزڵووم عەبدی لەگەڵ ئەحمەد شەرع، سەرۆکی سووریا، کۆبووەوە. باسی پرۆسەی یەکخستن و بوونی زمانی کوردی لە دامەزراوەکانی دەوڵەت بە تایبەت قوتابخانەکان کرا.",
+    "title_ar": "مظلوم عبدي يبحث مع الشرع الاندماج واللغة الكردية",
+    "body_ar": "التقى مظلوم عبدي بالرئيس السوري أحمد الشرع، وبحثا مسار الاندماج في مؤسسات الدولة. كما تناول اللقاء سبل تعزيز حضور اللغة الكردية في المؤسسات الرسمية، ولا سيما المدارس.",
+    "title_en": "Abdi and al-Sharaa discuss integration and Kurdish language",
+    "body_en": "Mazloum Abdi met Syrian President Ahmed al-Sharaa to discuss the integration process. They also talked about keeping the Kurdish language present in state institutions, especially schools."
+  },
+  {
+    "cat": "security",
     "country": "عێراق",
     "at": "2026-12-19T09:14:00Z",
     "title": "تیمەکانی تەقەمەنی دەست بە پاککردنەوەی جورف ئەلسەخەر دەکەن",
@@ -31,6 +97,17 @@
     "body_ar": "يعقد مجلس الوزراء العراقي جلسة استثنائية عند الساعة 7 مساء السبت للتصويت على مشروع موازنة 2027. ولم تتوصل بغداد وإقليم كوردستان بعد إلى اتفاق بشأن حصة الإقليم، المحددة في المشروع بنسبة 12.67%. وفي حال إقراره، يحال المشروع إلى البرلمان.",
     "title_en": "Iraqi cabinet to vote on 2027 budget tonight",
     "body_en": "Iraq's cabinet holds an extraordinary session at 7 pm Saturday to vote on the 2027 budget bill. Baghdad and the Kurdistan Region have not yet agreed on the region's share, set at 12.67% in the draft. If approved, the bill goes to parliament."
+  },
+  {
+    "cat": "energy",
+    "country": "ئەمریکا",
+    "at": "2026-12-19T05:48:00Z",
+    "title": "ئەمریکا سزای نوێی بەسەر بازرگانی نەوتی ئێراندا سەپاند",
+    "body": "وەزارەتی دەرەوەی ئەمریکا سزای بەسەر 12 کۆمپانیا و 4 کەس و 1 تانکەردا سەپاند. کۆمپانیاکان لە ئێران، تورکیا، چین، هیندستان، پاکستان، عومان و ئیمارات کار دەکەن.",
+    "title_ar": "واشنطن تفرض عقوبات جديدة على تجارة النفط الإيرانية",
+    "body_ar": "فرضت وزارة الخارجية الأمريكية عقوبات على 12 شركة و4 أفراد وناقلة واحدة. وتنشط الشركات في إيران وتركيا والصين والهند وباكستان وعُمان والإمارات.",
+    "title_en": "US imposes new sanctions on Iran's oil trade",
+    "body_en": "The US State Department sanctioned 12 companies, 4 individuals and 1 tanker. The companies are based in Iran, Turkey, China, India, Pakistan, Oman and the UAE."
   },
   {
     "cat": "energy",
@@ -361,82 +438,5 @@
     "body_ar": "أصدر الحزب الديمقراطي الكوردستاني والاتحاد الوطني الكوردستاني بياناً مشتركاً بعد اجتماعهما الخميس في أربيل. واتفقا على العمل معاً في بغداد للدفاع عن الحقوق الدستورية لإقليم كوردستان. وبحث الاجتماع أيضاً وضع الإقليم وخلافاته مع بغداد.",
     "title_en": "KDP and PUK agree to work together in Baghdad",
     "body_en": "The KDP and PUK issued a joint statement after their meeting in Erbil on Thursday. They agreed to work together in Baghdad to defend the Kurdistan Region's constitutional rights. They also discussed the situation in the Region and its disputes with Baghdad."
-  },
-  {
-    "cat": "security",
-    "country": "ئێران",
-    "at": "2026-12-17T14:50:00Z",
-    "title": "سەرچاوەکان: ئێران لە 24 کاتژمێردا لە 8 تانکەری داوە",
-    "body": "سەرچاوە ئەمنییە دەریاییەکان بە ڕۆیتەرزیان گوت ئێران لە 24 کاتژمێردا لانیکەم لە 8 تانکەری نەوتی داوە. ئەمە زۆرترین ژمارەیە لە یەک ڕۆژدا لەوەتەی جەنگ لە شوبات دەستی پێکردووە. بەرپرسانی ئێران هێشتا وەڵامیان نەداوەتەوە.",
-    "title_ar": "مصادر: إيران أصابت 8 ناقلات نفط خلال 24 ساعة",
-    "body_ar": "قالت مصادر أمنية بحرية لرويترز إن إيران أصابت ما لا يقل عن 8 ناقلات نفط خلال 24 ساعة. وهذا أكبر عدد في يوم واحد منذ بدء الحرب في شباط. ولم يرد المسؤولون الإيرانيون على طلبات التعليق حتى الآن.",
-    "title_en": "Sources: Iran hit 8 oil tankers in 24 hours",
-    "body_en": "Maritime security sources told Reuters that Iran hit at least 8 oil tankers in 24 hours. That is the most in a single day since the war began in February. Iranian officials have not yet responded to requests for comment."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-17T13:43:00Z",
-    "title": "عێراق دەستی بەسەر 181 درۆن لە نزیک بەغدا گرت",
-    "body": "هێزەکانی دژەتیرۆری عێراق پێنجشەممە لە 3 کۆگای گەورە لە دەوروبەری بەغدا دەستیان بەسەر 181 درۆن و کەلوپەلی سەربازیی دیکەدا گرت. نووسینگەی فەرماندەی گشتیی هێزە چەکدارەکان هەواڵەکەی ڕاگەیاند. لە ڕاگەیێندراوەکەدا نەگوترا درۆنەکان هی کێن.",
-    "title_ar": "العراق يضبط 181 طائرة مسيّرة قرب بغداد",
-    "body_ar": "ضبطت قوات مكافحة الإرهاب العراقية الخميس 181 طائرة مسيّرة ومعدات عسكرية أخرى في 3 مستودعات كبيرة على أطراف بغداد. وأعلن ذلك مكتب القائد العام للقوات المسلحة. ولم يذكر البيان الجهة التي تعود إليها المسيّرات.",
-    "title_en": "Iraq seizes 181 drones near Baghdad",
-    "body_en": "Iraqi counterterrorism forces on Thursday seized 181 drones and other military equipment from 3 large warehouses on the outskirts of Baghdad. The office of the commander in chief announced the seizure. The statement did not say who owned the drones."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-17T13:30:00Z",
-    "title": "داواکاریی بێکاری لە ئەمریکا دابەزی بۆ 181,000",
-    "body": "داواکاریی نوێی بێکاری لە ئەمریکا هەفتەی ڕابردوو 14,000 کەمی کرد و گەیشتە 181,000. پێشبینی 195,000 بوو. ژمارەی ئەوانەی بەردەوامن لە وەرگرتنی یارمەتیی بێکاری 30,000 زیادی کرد بۆ 1.65 ملیۆن.",
-    "title_ar": "طلبات إعانة البطالة الأمريكية تتراجع إلى 181,000",
-    "body_ar": "تراجعت طلبات إعانة البطالة الجديدة في الولايات المتحدة بمقدار 14,000 إلى 181,000 الأسبوع الماضي. وكانت التوقعات تشير إلى 195,000. أما عدد المستمرين في تلقي الإعانة فارتفع 30,000 إلى 1.65 مليون.",
-    "title_en": "US jobless claims fall to 181,000",
-    "body_en": "New US jobless claims fell by 14,000 to 181,000 last week. The forecast was 195,000. The number of people still receiving benefits rose by 30,000 to 1.65 million."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەوروپا",
-    "at": "2026-12-17T13:15:00Z",
-    "title": "بانکی ناوەندیی ئەوروپا سوودی بەرز کردەوە بۆ 2.75%",
-    "body": "بانکی ناوەندیی ئەوروپا سوودی سپاردەی 0.25% بەرز کردەوە بۆ 2.75%، وەک پێشبینی کرابوو. ئەمە سێیەم بەرزکردنەوەیە لە 2026. بانکەکە پێشبینیی هەڵاوسانی 2027ی لە 2.5%ەوە بەرز کردەوە بۆ 3.1% و گوتی پابەند نییە بە ڕێڕەوێکی دیاریکراوی سوود.",
-    "title_ar": "المركزي الأوروبي يرفع الفائدة إلى 2.75%",
-    "body_ar": "رفع البنك المركزي الأوروبي سعر الفائدة على الودائع 0.25% إلى 2.75%، كما كان متوقعاً. وهذا ثالث رفع في 2026. ورفع البنك توقعاته للتضخم في 2027 من 2.5% إلى 3.1%، وقال إنه لا يلتزم بمسار محدد للفائدة.",
-    "title_en": "ECB raises rate to 2.75%",
-    "body_en": "The European Central Bank raised its deposit rate by 0.25% to 2.75%, as expected. It is the third rise of 2026. The bank lifted its 2027 inflation forecast from 2.5% to 3.1% and said it is not committing to a set rate path."
-  },
-  {
-    "cat": "economy",
-    "country": "بەریتانیا",
-    "at": "2026-12-17T12:00:00Z",
-    "title": "بانکی ئینگلتەرا سوودی لە 4% هێشتەوە، پێچەوانەی پێشبینی",
-    "body": "بانکی ئینگلتەرا سوودی نەگۆڕی و لە 4% هێشتیەوە، لە کاتێکدا بازاڕ پێشبینی بەرزکردنەوەی 0.25% دەکرد. 5 ئەندام دەنگیان بە هێشتنەوە دا و 4 ئەندام بە بەرزکردنەوە. بانکەکە گوتی لەوانەیە لە شوبات سوود بەرز بکرێتەوە.",
-    "title_ar": "بنك إنجلترا يُبقي الفائدة عند 4% خلافاً للتوقعات",
-    "body_ar": "أبقى بنك إنجلترا سعر الفائدة عند 4%، بينما كانت الأسواق تتوقع رفعه 0.25%. وصوّت 5 أعضاء للتثبيت مقابل 4 أيدوا الرفع. وقال البنك إن رفع الفائدة في شباط ممكن.",
-    "title_en": "Bank of England holds rate at 4% in surprise move",
-    "body_en": "The Bank of England kept its rate at 4%, while markets had expected a 0.25% rise. Five members voted to hold and 4 voted for a rise. The bank said a rate rise in February is possible."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-17T11:30:00Z",
-    "title": "چەکدارانی کەتائیب دەستیان بە چۆڵکردنی جورف سەخر کرد",
-    "body": "چەکدارانی کەتائیب حزبوڵڵا دەستیان بە چۆڵکردنی جورف سەخر و شوێنەکانیان لە نزیک سنووری سووریا کردووە. ئەمە دوای فەرمانی سەرۆکوەزیران عەلی زەیدی دێت بۆ هەڵوەشاندنەوەی 3 لیوای سەر بە گرووپەکە. هێشتا ڕوون نییە چەند چەکدار ڕۆیشتوون.",
-    "title_ar": "مقاتلو كتائب حزب الله يبدأون مغادرة جرف الصخر",
-    "body_ar": "بدأ مقاتلو كتائب حزب الله مغادرة جرف الصخر ومواقعهم قرب الحدود السورية. ويأتي ذلك بعد أن أمر رئيس الوزراء علي الزيدي بحل 3 ألوية تابعة للجماعة. ولم يتضح بعد عدد المقاتلين الذين غادروا.",
-    "title_en": "Kataib Hezbollah fighters start leaving Jurf al-Sakhar",
-    "body_en": "Kataib Hezbollah fighters have begun leaving Jurf al-Sakhar and their positions near the Syrian border. This follows an order by Prime Minister Ali al-Zaidi to dissolve 3 brigades tied to the group. It is not yet clear how many fighters have left."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-17T11:03:00Z",
-    "title": "کۆبوونەوەی پارتی و یەکێتی لە هەولێر دەستی پێکرد",
-    "body": "کۆبوونەوەی باڵای پارتی و یەکێتی پێنجشەممە لە هەولێر دەستی پێکرد. چاوەڕوان دەکرێت باسی پێکهێنانی کابینەی نوێی حکومەتی هەرێم و کێشەکانی نێوان هەرێم و بەغدا بکرێت. هێشتا ئەنجامەکەی ڕانەگەیەندراوە.",
-    "title_ar": "بدء اجتماع الديمقراطي والاتحاد الوطني في أربيل",
-    "body_ar": "بدأ الخميس في أربيل اجتماع رفيع المستوى بين الحزب الديمقراطي الكوردستاني والاتحاد الوطني الكوردستاني. ومن المتوقع أن يبحث تشكيل الحكومة الجديدة في إقليم كوردستان والخلافات بين الإقليم وبغداد. ولم تُعلن نتائجه بعد.",
-    "title_en": "KDP and PUK meeting begins in Erbil",
-    "body_en": "A high-level meeting between the KDP and PUK began in Erbil on Thursday. It is expected to cover forming the new Kurdistan Region cabinet and the disputes between the Region and Baghdad. The outcome has not been announced yet."
   }
 ]
