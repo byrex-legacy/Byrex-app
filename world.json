@@ -1,5 +1,49 @@
 [
   {
+    "cat": "security",
+    "country": "عێراق",
+    "at": "2026-12-19T09:14:00Z",
+    "title": "تیمەکانی تەقەمەنی دەست بە پاککردنەوەی جورف ئەلسەخەر دەکەن",
+    "body": "تیمەکانی بەرگری شارستانی ڕۆژی شەممە دەستیان کرد بە پاککردنەوەی جورف ئەلسەخەر لە باکووری پارێزگای بابل لە تەقەمەنی. ئەمە دوای ئەوە دێت کە هێزەکانی عێراق ڕۆژی پێنجشەممە دوای کشانەوەی لیواکانی کەتائیب حزبوڵڵا ئەمنی ناوچەکەیان گرتە دەست. سەعد مەعن، سەرۆکی شانەی ڕاگەیاندنی ئەمنی، هەواڵی پێدانی هەر ئیمتیازێک بە گرووپە چەکدارەکانی ڕەتکردەوە.",
+    "title_ar": "فرق إزالة المتفجرات تبدأ تطهير جرف الصخر",
+    "body_ar": "بدأت فرق الدفاع المدني يوم السبت تطهير منطقة جرف الصخر شمالي محافظة بابل من المتفجرات. ويأتي ذلك بعد تسلم القوات العراقية الملف الأمني للمنطقة يوم الخميس عقب انسحاب ألوية كتائب حزب الله. ونفى رئيس خلية الإعلام الأمني سعد معن تقديم أي تنازلات للفصائل المسلحة.",
+    "title_en": "Bomb disposal teams start clearing Jurf al-Sakhar",
+    "body_en": "Civil defense teams began clearing explosives from Jurf al-Sakhar in northern Babil province on Saturday. Iraqi forces took over security there on Thursday after Kataib Hezbollah brigades withdrew. Security Media Cell head Saad Maan denied that the state made any concessions to armed groups."
+  },
+  {
+    "cat": "energy",
+    "country": "ئێران",
+    "at": "2026-12-19T07:53:00Z",
+    "title": "ئێران: دوو نەوتهەڵگری تر لە هورمز بەر مین کەوتن",
+    "body": "هێزی دەریایی سوپای پاسداران ڕایگەیاند دوو نەوتهەڵگر لە ڕێگای ڕێگەپێنەدراو لە گەرووی هورمز بەر مینی دەریایی کەوتوون و ئاگریان گرتووە. یەکێکیان لە باکووری دوورگەی غەنەمی عومان و ئەوی تر لە بەشی ڕۆژهەڵاتی گەرووەکە بووە. ئەمە بانگەشەی ئێرانە و هێشتا لە سەرچاوەی سەربەخۆوە پشتڕاست نەکراوەتەوە.",
+    "title_ar": "إيران: ناقلتا نفط أخريان تصطدمان بألغام في هرمز",
+    "body_ar": "أعلنت القوة البحرية للحرس الثوري أن ناقلتي نفط اصطدمتا بألغام بحرية واشتعلت فيهما النيران أثناء عبورهما مسارات غير مصرح بها في مضيق هرمز. ووقع أحد الانفجارين شمال جزيرة غنم العمانية والآخر في الجزء الشرقي من المضيق. ولم يتأكد هذا الادعاء الإيراني من مصدر مستقل بعد.",
+    "title_en": "Iran says 2 more tankers hit mines in Hormuz",
+    "body_en": "The IRGC Navy said two oil tankers hit sea mines and caught fire while using unauthorized routes in the Strait of Hormuz. One blast was north of Oman's Ghanam Island and the other in the eastern part of the strait. The Iranian claim is not yet independently confirmed."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-19T06:44:00Z",
+    "title": "ئەنجومەنی وەزیرانی عێراق ئەمشەو دەنگ لەسەر بودجەی 2027 دەدات",
+    "body": "ئەنجومەنی وەزیرانی عێراق کاتژمێر 7ی ئێوارەی شەممە دانیشتنێکی نائاسایی بۆ دەنگدان لەسەر بودجەی 2027 دەبەستێت. بەغدا و هەرێمی کوردستان هێشتا لەسەر پشکی هەرێم ڕێک نەکەوتوون، کە لە پڕۆژەکەدا 12.67%ە. ئەگەر پەسەند بکرێت، پڕۆژەکە بۆ پەرلەمان دەنێردرێت.",
+    "title_ar": "مجلس الوزراء العراقي يصوت الليلة على موازنة 2027",
+    "body_ar": "يعقد مجلس الوزراء العراقي جلسة استثنائية عند الساعة 7 مساء السبت للتصويت على مشروع موازنة 2027. ولم تتوصل بغداد وإقليم كوردستان بعد إلى اتفاق بشأن حصة الإقليم، المحددة في المشروع بنسبة 12.67%. وفي حال إقراره، يحال المشروع إلى البرلمان.",
+    "title_en": "Iraqi cabinet to vote on 2027 budget tonight",
+    "body_en": "Iraq's cabinet holds an extraordinary session at 7 pm Saturday to vote on the 2027 budget bill. Baghdad and the Kurdistan Region have not yet agreed on the region's share, set at 12.67% in the draft. If approved, the bill goes to parliament."
+  },
+  {
+    "cat": "energy",
+    "country": "سعودیە",
+    "at": "2026-12-19T04:51:00Z",
+    "title": "حووسییەکان دەڵێن دامەزراوەکانی وزەی سعودیەیان کردووەتە ئامانج",
+    "body": "حووسییەکانی یەمەن ڕایانگەیاند دوو پاڵاوگە و دوو وێستگەی کارەبایان لە ڕیاز و جیزان و دامەزراوەیەکی گازیان لە ناوچەی ڕۆژهەڵات کردووەتە ئامانج. سعودیە تەنها هێرشێکی پشتڕاست کردەوە بۆ سەر وێستگەیەکی کارەبا لە جیزان، کە ئاگرێکی لێکەوتەوە و دواتر کۆنترۆڵ کرا. هیچ کەسێک بریندار نەبووە.",
+    "title_ar": "الحوثيون يعلنون استهداف منشآت طاقة سعودية",
+    "body_ar": "أعلن الحوثيون في اليمن استهداف مصفاتين ومحطتي كهرباء في الرياض وجازان، إضافة إلى منشأة غاز في المنطقة الشرقية. ولم تؤكد السعودية سوى هجوم على محطة كهرباء في جازان تسبب في حريق جرت السيطرة عليه لاحقا. ولم تسجل أي إصابات.",
+    "title_en": "Houthis claim strikes on Saudi energy sites",
+    "body_en": "Yemen's Houthis said they hit two refineries and two power stations in Riyadh and Jazan, plus a gas facility in the Eastern Province. Saudi Arabia confirmed only an attack on a power station in Jazan, which caused a fire that was later brought under control. No injuries were reported."
+  },
+  {
     "cat": "politics",
     "country": "ئەمریکا",
     "at": "2026-12-19T02:30:00Z",
@@ -77,6 +121,17 @@
     "body_en": "At midday on Friday the Dow was up 1.57% at 49,741, the S&P 500 rose 1.37% and the Nasdaq 1.32%. BlackBerry jumped about 14.5%, while Micron and Nike fell. The US 10-year Treasury yield stood at 4.98%."
   },
   {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-18T15:30:00Z",
+    "title": "باراک: بەغدا و هەولێر پێشکەوتنی ڕاستەقینەیان بەدەست هێناوە",
+    "body": "تۆم باراک، نێردەی تایبەتی ئەمریکا بۆ سووریا و عێراق، ڕایگەیاند بەغدا و هەولێر لە چارەسەرکردنی زۆرێک لە کێشەکاندا پێشکەوتنی ڕاستەقینەیان بەدەست هێناوە. داوای کرد کێشەکان بە دیالۆگ و لە چوارچێوەی دەستووردا چارەسەر بکرێن. وتیشی ئەمریکا بڕیار بەسەر عێراقدا ناسەپێنێت.",
+    "title_ar": "باراك: بغداد وأربيل حققتا تقدما حقيقيا في حل الخلافات",
+    "body_ar": "قال المبعوث الأمريكي الخاص إلى سوريا والعراق توم باراك إن بغداد وأربيل حققتا تقدما حقيقيا في حل كثير من الخلافات. ودعا إلى تسوية الخلافات عبر الحوار وضمن إطار الدستور. وأكد أن واشنطن لا تفرض قراراتها على العراق.",
+    "title_en": "Barrack: Baghdad and Erbil have made real progress",
+    "body_en": "US special envoy for Syria and Iraq Tom Barrack said Baghdad and Erbil have made genuine progress on many disputes. He urged both sides to settle differences through dialogue and within the constitution. He said the US does not impose decisions on Iraq."
+  },
+  {
     "cat": "economy",
     "country": "ئەمریکا",
     "at": "2026-12-18T15:03:00Z",
@@ -108,6 +163,17 @@
     "body_ar": "قال رئيس الاحتياطي الفيدرالي في نيويورك جون ويليامز إن التضخم بات مدفوعا بالطلب أكثر، وهو ما يستدعي فائدة أعلى بعض الشيء. وأضاف أنه يتوقع عودة التضخم إلى 2% في 2029. وكان الفيدرالي قد رفع الفائدة في 9 ديسمبر إلى نطاق 4% إلى 4.25%.",
     "title_en": "Williams: rates likely need to move higher",
     "body_en": "New York Fed President John Williams said inflation is now driven more by demand, which implies somewhat higher interest rates. He expects inflation to return to 2% in 2029. The Fed raised rates on December 9 to a range of 4% to 4.25%."
+  },
+  {
+    "cat": "politics",
+    "country": "ئەڵمانیا",
+    "at": "2026-12-18T13:00:00Z",
+    "title": "8 وڵات لە بەرلین داوای ڕاگرتنی هێرش بۆ سەر کەشتییەکان دەکەن",
+    "body": "وەزیرانی دەرەوەی 8 وڵات، لەوانە سعودیە و تورکیا و میسر و پاکستان، لە بەرلین داوایان کرد هێرشەکان بۆ سەر کەشتییە بازرگانییەکان ڕابگیرێن. وەزیری دەرەوەی ئەڵمانیا وتی ئێران بازرگانی جیهانی لە گەرووی هورمز بە بارمتە گرتووە. عەباس عێراقچی، وەزیری دەرەوەی ئێران، کۆبوونەوەکەی بە وروژێنەر ناوبرد.",
+    "title_ar": "8 دول تدعو في برلين إلى وقف الهجمات على السفن التجارية",
+    "body_ar": "دعا وزراء خارجية 8 دول، بينها السعودية وتركيا ومصر وباكستان، خلال اجتماع في برلين إلى وقف الهجمات على السفن التجارية. وقال وزير الخارجية الألماني إن إيران تحتجز التجارة العالمية رهينة في مضيق هرمز. في المقابل، وصف وزير الخارجية الإيراني عباس عراقجي الاجتماع بأنه استفزازي.",
+    "title_en": "8 countries in Berlin call for end to attacks on ships",
+    "body_en": "Foreign ministers of 8 countries, including Saudi Arabia, Turkey, Egypt and Pakistan, called in Berlin for an end to attacks on commercial ships. Germany's foreign minister said Iran is holding global trade hostage in the Strait of Hormuz. Iranian Foreign Minister Abbas Araghchi called the meeting provocative."
   },
   {
     "cat": "kurdistan",
@@ -372,71 +438,5 @@
     "body_ar": "بدأ الخميس في أربيل اجتماع رفيع المستوى بين الحزب الديمقراطي الكوردستاني والاتحاد الوطني الكوردستاني. ومن المتوقع أن يبحث تشكيل الحكومة الجديدة في إقليم كوردستان والخلافات بين الإقليم وبغداد. ولم تُعلن نتائجه بعد.",
     "title_en": "KDP and PUK meeting begins in Erbil",
     "body_en": "A high-level meeting between the KDP and PUK began in Erbil on Thursday. It is expected to cover forming the new Kurdistan Region cabinet and the disputes between the Region and Baghdad. The outcome has not been announced yet."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-17T10:52:00Z",
-    "title": "ئاڵایەکی 14.1 کیلۆمەتری لە هەولێر بەرز کرایەوە",
-    "body": "نزیکەی 6,000 کەس لە ڕۆژی ئاڵای کوردستان ئاڵایەکی 14.1 کیلۆمەتریان لە شەقامی 150 مەتری هەولێر بەرز کردەوە. ڕێکخەران هیوادارن گینیس وەک درێژترین ئاڵا تۆماری بکات. گینیس هێشتا بڕیاری نەداوە.",
-    "title_ar": "رفع علم بطول 14.1 كيلومتر في أربيل",
-    "body_ar": "رفع نحو 6,000 شخص علما بطول 14.1 كيلومتر على شارع 150 متر في أربيل، احتفالا بيوم علم كوردستان. ويأمل المنظمون أن تسجله غينيس كأطول علم. ولم تصدر غينيس قرارها بعد.",
-    "title_en": "14.1 km flag raised in Erbil",
-    "body_en": "About 6,000 people raised a 14.1 km flag on Erbil's 150-Meter Road for Kurdistan Flag Day. Organizers hope Guinness will list it as the longest flag. Guinness has not ruled yet."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-17T10:30:00Z",
-    "title": "عێراق سەرۆکی سۆمۆ لادەبات",
-    "body": "عێراق عەلی شەتەری، سەرۆکی کۆمپانیای سۆمۆی فرۆشتنی نەوت، لە پۆستەکەی لابرد. عەمار حەبوبی لە جێگەی دانرا. ئەم بڕیارە لە کاتی هەڵمەتێکی فراوان دژی قاچاخی نەوتدا هات.",
-    "title_ar": "العراق يعفي مدير شركة سومو",
-    "body_ar": "أعفى العراق علي الشطري من منصب مدير عام شركة تسويق النفط سومو، وعيّن عمار الحبوبي بدلا منه. ويأتي القرار ضمن حملة واسعة على تهريب النفط. وكان الشطري يدير الشركة منذ شباط 2025.",
-    "title_en": "Iraq replaces head of oil marketer SOMO",
-    "body_en": "Iraq dismissed Ali al-Shatari as head of state oil marketer SOMO and named Ammar al-Haboubi in his place. The move comes amid a wide crackdown on oil smuggling. Al-Shatari had led SOMO since February 2025."
-  },
-  {
-    "cat": "tech",
-    "country": "ئەمریکا",
-    "at": "2026-12-17T09:50:00Z",
-    "title": "پشکی نڤیدیا پێش کردنەوەی بازاڕ 5% بەرز بووەوە",
-    "body": "پشکی نڤیدیا پێش کردنەوەی بازاڕی پێنجشەممە 5% بەرز بووەوە، AMD 4.1% و مایکرۆن 3.6%. مامەڵە ئایندەییەکانی ناسداک 100 بە 1.92% و S&P 500 بە 1.25% بەرز بوونەوە. مایکرۆن ئەمڕۆ دوای داخستنی بازاڕ ئەنجامە داراییەکانی ڕادەگەیەنێت.",
-    "title_ar": "سهم إنفيديا يرتفع 5% قبل افتتاح السوق",
-    "body_ar": "ارتفع سهم إنفيديا 5% قبل افتتاح السوق الخميس، وصعد سهم AMD بنسبة 4.1% ومايكرون 3.6%. وزادت العقود الآجلة لمؤشر ناسداك 100 بنسبة 1.92% ولمؤشر S&P 500 بنسبة 1.25%. وتعلن مايكرون نتائجها المالية اليوم بعد إغلاق السوق.",
-    "title_en": "Nvidia shares up 5% before market open",
-    "body_en": "Nvidia shares rose 5% before Thursday's market open, with AMD up 4.1% and Micron 3.6%. Nasdaq 100 futures gained 1.92% and S&P 500 futures 1.25%. Micron reports its results today after the market closes."
-  },
-  {
-    "cat": "security",
-    "country": "ئێران",
-    "at": "2026-12-17T09:26:00Z",
-    "title": "ئێران: تانکەرێک لە نزیک هورمز بەر مینی دەریایی کەوت",
-    "body": "هێزی دەریایی ئێران ڕایگەیاند تانکەرێکی نەوت لە ڕۆژهەڵاتی گەرووی هورمز بەر مینی دەریایی کەوتووە و گڕی گرتووە. بە گوتەی ئەوان، تانکەرەکە سیستەمی شوێندۆزیی کوژاندبووەوە و چووبووە ناوچەیەکی قەدەغەکراو. ئەمە تەنها قسەی ئێرانە و هێشتا لایەنێکی سەربەخۆ پشتڕاستی نەکردووەتەوە.",
-    "title_ar": "إيران: ناقلة نفط تصطدم بلغم بحري قرب هرمز",
-    "body_ar": "قالت البحرية الإيرانية إن ناقلة نفط اشتعلت فيها النيران بعد اصطدامها بلغم بحري شرق مضيق هرمز. وبحسب روايتها، كانت الناقلة قد أوقفت نظام تحديد الموقع ودخلت منطقة محظورة. وهذه رواية إيران وحدها، ولم تؤكدها جهة مستقلة بعد.",
-    "title_en": "Iran says tanker hit a sea mine near Hormuz",
-    "body_en": "Iran's navy said an oil tanker caught fire after hitting a sea mine east of the Strait of Hormuz. It said the tanker had switched off its tracking system and entered a prohibited area. This is Iran's account only and is not yet independently confirmed."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-17T08:30:00Z",
-    "title": "سوپای عێراق دەوری جورف سەخەر دەدات",
-    "body": "فیرقەی 9ی زرێپۆش و 5 لیوای جەنگی لە دەوری جورف سەخەر، نزیکەی 60 کم باشووری بەغدا، جێگیر کران. مۆڵەتی کەتائیب حزبوڵڵا بۆ جێهێشتنی ناوچەکە هەینی کۆتایی دێت. سەرچاوەکان دەڵێن ئەگەر مۆڵەتەکە تێپەڕێت، لەوانەیە سوپا هێرش بکات.",
-    "title_ar": "الجيش العراقي يطوق جرف الصخر",
-    "body_ar": "انتشرت الفرقة المدرعة التاسعة وخمسة ألوية قتالية حول جرف الصخر، على بعد نحو 60 كيلومترا جنوب بغداد. وتنتهي مهلة انسحاب كتائب حزب الله من المنطقة يوم الجمعة. وتقول مصادر إن الجيش قد يشن عملية إذا انقضت المهلة.",
-    "title_en": "Iraqi army surrounds Jurf al-Sakhar",
-    "body_en": "The army's 9th Armored Division and 5 combat brigades deployed around Jurf al-Sakhar, about 60 km south of Baghdad. Kataib Hezbollah's deadline to leave ends on Friday. Sources say the army could launch an operation if it is missed."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-17T07:45:00Z",
-    "title": "سەرچاوەکان: کەتائیب تا هەینی مۆڵەتی هەیە جورف سەخر چۆڵ بکات",
-    "body": "سەرچاوە باڵاکان بە ئاژانسی هەواڵی عێراقیان گوتووە کەتائیب حزبوڵڵا تا ڕۆژی هەینی مۆڵەتی هەیە جورف سەخر چۆڵ بکات. چوارشەممە سەرۆکوەزیران عەلی زەیدی فەرمانی دا فیرقەی 9ی زرێپۆش بەرەو ناوچەکە بچێت. هێشتا هیچ بەرپرسێک بە ناوی خۆیەوە ئەم مۆڵەتەی پشتڕاست نەکردووەتەوە.",
-    "title_ar": "مصادر: مهلة لكتائب حزب الله حتى الجمعة لمغادرة جرف الصخر",
-    "body_ar": "قالت مصادر رفيعة لوكالة الأنباء العراقية إن أمام كتائب حزب الله مهلة حتى يوم الجمعة لمغادرة جرف الصخر. وكان رئيس الوزراء علي الزيدي قد أمر الأربعاء بتوجه الفرقة المدرعة التاسعة إلى المنطقة. ولم يؤكد أي مسؤول هذه المهلة باسمه حتى الآن.",
-    "title_en": "Sources: Kataib Hezbollah has until Friday to leave Jurf al-Sakhar",
-    "body_en": "Senior sources told the Iraqi News Agency that Kataib Hezbollah has until Friday to leave Jurf al-Sakhar. On Wednesday, Prime Minister Ali al-Zaidi ordered the army's 9th Armored Division toward the area. No named official has confirmed the deadline yet."
   }
 ]
