@@ -2,7 +2,7 @@
 // App files and data: try the network first (max 3 s), fall back to the last saved copy.
 const CACHE = 'byrex-v8';
 const SHELL = ['./', 'index.html', 'app.js', 'config.js', 'i18n.js', 'manifest.json', 'logo-g.png', 'icon-192-g.png',
-  'px-400.woff2','px-500.woff2','px-600.woff2','px-700.woff2','pf-600.woff2','pf-700.woff2','cz-700.woff2','img/gx-bull.webp','img/gx-bars.webp','img/gx-trophy.webp','img/gx-ticker.webp', 'img/rx-stand.webp', 'img/rx-wave.webp', 'img/goldbar.webp', 'img/dollar.webp', 'img/candles.webp', 'data.json', 'world.json'];
+  'px-400.woff2','px-500.woff2','px-600.woff2','px-700.woff2','pf-600.woff2','pf-700.woff2','cz-700.woff2','img/gx-bull.webp','img/gx-bars.webp','img/gx-trophy.webp','img/gx-ticker.webp', 'img/rg-stand.webp', 'img/rg-wave.webp', 'img/goldbar.webp', 'img/dollar.webp', 'img/candles.webp', 'data.json', 'world.json'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -58,7 +58,7 @@ self.addEventListener('push', e => {
     const title = m && m.title ? nm + ' · ' + m.title : nm + ' · BYREX';
     return self.registration.showNotification(title, {
       body: (m && m.body) || ({ ar: 'يوجد جديد في التطبيق', en: 'Something new is in the app' })[lg] || 'شتێکی نوێ لە ئەپەکە هەیە',
-      icon: 'img/rx-icon3.png', badge: 'icon-192-g.png', tag: (m && m.id) || 'byrex', dir: 'rtl', lang: 'ckb',
+      icon: 'img/rx-icon4.png', badge: 'icon-192-g.png', tag: (m && m.id) || 'byrex', dir: 'rtl', lang: 'ckb',
       data: { url: (m && m.url) || '#inbox' }
     });
   })());
