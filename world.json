@@ -1,5 +1,49 @@
 [
   {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-20T13:29:00Z",
+    "title": "بەغدا و هەولێر لەسەر هەماهەنگی ئاسایشی سنوور ڕێککەوتن",
+    "body": "نووسینگەی سەرۆکوەزیرانی عێراق ڕایگەیاند بەغدا و هەولێر لەسەر هەماهەنگی ئاسایش لە سنوورە نێودەوڵەتییەکان ڕێککەوتوون، سنوورەکانی هەرێمیشی تێدایە. ناوەندێکی هاوبەشی فەرماندەیی دادەمەزرێت کە وەزارەتی ناوخۆی هەردوولا و هێزەکانی پاسەوانی هەرێم لەخۆ دەگرێت و سوپا کاروباری مەیدانی بەڕێوە دەبات. لیژنەیەکی تەکنیکی وردەکارییەکان دیاری دەکات.",
+    "title_ar": "بغداد وأربيل تتفقان على تنسيق أمن الحدود الدولية",
+    "body_ar": "أعلن مكتب رئيس الوزراء العراقي اتفاق بغداد وأربيل على تنسيق العمليات الأمنية على الحدود الدولية، بما فيها حدود إقليم كوردستان. وسيُنشأ مركز قيادة وتنسيق مشترك يضم وزارتي الداخلية الاتحادية والإقليمية وقوات حرس الإقليم، على أن يتولى الجيش قيادة العمليات الميدانية. وستحدد لجنة فنية آليات العمل.",
+    "title_en": "Baghdad and Erbil agree to coordinate border security",
+    "body_en": "The Iraqi PM's office said Baghdad and Erbil agreed to coordinate security on international borders, including the Kurdistan Region's. A joint command center will include both interior ministries and the region's guard forces, with the army leading field operations. A technical committee will set out the details."
+  },
+  {
+    "cat": "security",
+    "country": "لوبنان",
+    "at": "2026-12-20T13:00:00Z",
+    "title": "تەقەکردن لە کۆبوونەوەی حزبوڵڵا لە بەیروت کەسێکی کوشت",
+    "body": "لە کۆبوونەوەیەکی گەورەی لایەنگرانی حزبوڵڵا لە ناوەندی بەیروت، تەقەکردنی چەکدارانی نەناسراو کەسێکی کوشت و 3 کەسی برینداری کرد. نەعیم قاسم گوتی چالاکییەکانیان هیچ سنوورێکیان نییە تا ئامانجەکان بەدی دێن. هەروەها داوای لە حکومەت کرد باڵیۆزی ئەمریکا دەربکات.",
+    "title_ar": "مقتل شخص بإطلاق نار خلال تجمع لحزب الله في بيروت",
+    "body_ar": "قُتل شخص وأصيب 3 آخرون بإطلاق نار مجهول المصدر خلال تجمع حاشد لأنصار حزب الله وسط بيروت. وقال الأمين العام للحزب نعيم قاسم إن تحركهم \"بلا حدود ولا سقف\" حتى تتحقق الأهداف. كما دعا الحكومة إلى طرد السفير الأمريكي.",
+    "title_en": "1 killed by gunfire at Hezbollah rally in Beirut",
+    "body_en": "Unidentified gunfire killed 1 person and wounded 3 at a large Hezbollah rally in central Beirut. Hezbollah chief Naim Qassem said their action has no limits until its goals are met. He also called on the government to expel the US ambassador."
+  },
+  {
+    "cat": "energy",
+    "country": "ئێران",
+    "at": "2026-12-20T11:00:00Z",
+    "title": "ئێران بەهۆی کەشوهەواوە هاتووچۆی کەشتی لە هورمز ڕاگرت",
+    "body": "ئێران هاتووچۆی کەشتی لە گەرووی هورمز لە دوانیوەڕۆی شەممەوە تا بەیانی یەکشەممە قەدەغە کرد، بەهۆی بایەکی نزیکەی 60 کیلۆمەتر لە کاتژمێرێکدا و شەپۆلی سەرووی 2.5 مەتر. ئاگادارکردنەوەیەکی پرتەقاڵی بۆ کەنداو و هورمز و دەریای عومان لە درەنگانی یەکشەممەوە تا نیوەڕۆی دووشەممە دەرچووە.",
+    "title_ar": "إيران توقف حركة السفن في هرمز بسبب سوء الأحوال الجوية",
+    "body_ar": "منعت السلطات الإيرانية حركة السفن في مضيق هرمز من بعد ظهر السبت حتى صباح الأحد، بسبب رياح تقارب سرعتها 60 كم في الساعة وأمواج يتجاوز ارتفاعها 2.5 متر. وصدر إنذار برتقالي يشمل الخليج ومضيق هرمز وبحر عمان من ليل الأحد حتى ظهر الاثنين.",
+    "title_en": "Iran halts Hormuz shipping over bad weather",
+    "body_en": "Iran banned vessel traffic in the Strait of Hormuz from Saturday afternoon until Sunday morning due to winds near 60 km/h and waves over 2.5 meters. An orange warning covers the Gulf, Hormuz and the Gulf of Oman from late Sunday until noon Monday."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-20T10:02:00Z",
+    "title": "سەرچاوە: هەولێر و بەغدا لەسەر هەموو دۆسیەکان لێکتێگەیشتن",
+    "body": "سەرچاوەیەک بە کوردستان24ی ڕاگەیاند هەولێر و بەغدا لەسەر نەوت، دەروازە سنوورییەکان، سیستەمی ئەسیکودا و گومرگ گەیشتوونەتە لێکتێگەیشتن. ئەمە هێشتا بە فەرمی پشتڕاست نەکراوەتەوە. دەنگدان لەسەر بودجەی 2027 دواخراوە.",
+    "title_ar": "مصدر: أربيل وبغداد تتوصلان إلى تفاهم بشأن جميع الملفات",
+    "body_ar": "أفاد مصدر لقناة كوردستان 24 بأن أربيل وبغداد توصلتا إلى تفاهم بشأن النفط والمنافذ الحدودية ونظام الأسيكودا والجمارك. ولم يتأكد ذلك رسميا بعد. وقد تأجل التصويت على موازنة 2027.",
+    "title_en": "Source: Erbil and Baghdad reach understanding on all files",
+    "body_en": "A source told Kurdistan24 that Erbil and Baghdad reached an understanding on oil, border crossings, the ASYCUDA customs system and customs. This is not yet officially confirmed. The vote on the 2027 budget has been delayed."
+  },
+  {
     "cat": "economy",
     "country": "ئەمریکا",
     "at": "2026-12-20T10:00:00Z",
@@ -42,6 +86,17 @@
     "body_ar": "أفادت صحيفة الأخبار بأن تسوية سياسية وأمنية أنهت أزمة جرف الصخر. ووفق التقرير، تبقى الألوية الثلاثة ضمن الحشد الشعبي، وأُلغي قرار حلها ومهلة الـ72 ساعة. ولم يتأكد ذلك رسميا بعد.",
     "title_en": "Report: order to dissolve 3 Kataib Hezbollah brigades cancelled",
     "body_en": "Al-Akhbar newspaper reported that a political and security deal ended the Jurf al-Sakhar crisis. Under the report, the 3 brigades stay in the Popular Mobilization Forces, and the dissolution order and 72-hour deadline were cancelled. This is not yet confirmed."
+  },
+  {
+    "cat": "security",
+    "country": "ئۆکرانیا",
+    "at": "2026-12-20T06:00:00Z",
+    "title": "هێرشی ڕووسیا لە زاپۆریژیا 4 کوژراو و 65 برینداری لێکەوتەوە",
+    "body": "ڕووسیا شەوی ڕابردوو 311 درۆنی ئاراستەی ئۆکرانیا کرد و هێزی ئاسمانی ئۆکرانیا گوتی 230یانی خستووە یان پەکی خستوون. لە زاپۆریژیا لە ماوەی ڕۆژێکدا 4 کەس کوژران و 65 کەس بریندار بوون، 2 منداڵیان تێدایە. ژمارەکان سەرەتایین.",
+    "title_ar": "هجوم روسي يوقع 4 قتلى و65 جريحا في زابوريجيا",
+    "body_ar": "أطلقت روسيا الليلة الماضية 311 مسيّرة باتجاه أوكرانيا، وقال سلاح الجو الأوكراني إنه أسقط أو عطّل 230 منها. وفي زابوريجيا قُتل 4 أشخاص وأصيب 65 بينهم طفلان خلال يوم واحد. والأرقام أولية.",
+    "title_en": "Russian attack on Zaporizhzhia kills 4, wounds 65",
+    "body_en": "Russia launched 311 drones at Ukraine overnight, and Ukraine's air force said it downed or suppressed 230. In Zaporizhzhia 4 people were killed and 65 wounded over the past day, including 2 children. The figures are preliminary."
   },
   {
     "cat": "energy",
@@ -383,60 +438,5 @@
     "body_ar": "زار رئيس الوزراء العراقي علي الزيدي جرف الصخر يوم الجمعة، في أول زيارة لرئيس وزراء عراقي إلى البلدة منذ عام 2014. وذكرت وسائل الإعلام الرسمية أن أكثر من 300 مقاتل من كتائب حزب الله استُقبلوا في مركز تسجيل بمحافظة المثنى.",
     "title_en": "Iraqi PM visits Jurf al-Sakhar",
     "body_en": "Iraqi Prime Minister Ali al-Zaidi visited Jurf al-Sakhar on Friday, the first visit by an Iraqi PM to the town since 2014. State media said more than 300 Kataib Hezbollah fighters were received at a registration centre in Muthanna province."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-18T11:05:00Z",
-    "title": "ڕاپۆرتی ئەمریکا: زیانی باڵیۆزخانە و کونسوڵخانەکان 157 ملیۆن دۆلارە",
-    "body": "ڕاپۆرتێکی پشکنەری گشتیی ئەمریکا دەڵێت هێرشەکانی ئێران و گرووپە چەکدارەکان 157.25 ملیۆن دۆلار زیانیان بە 3 شوێنی دیپلۆماسیی ئەمریکا لە عێراق گەیاندووە. زیانی کونسوڵخانەی ئەمریکا لە هەولێر 27.25 ملیۆن دۆلار و باڵیۆزخانە لە بەغدا 28 ملیۆن دۆلارە. هیچ کەسێک بریندار یان کوژراو نەبووە.",
-    "title_ar": "تقرير أمريكي: أضرار المقار الدبلوماسية في العراق 157 مليون دولار",
-    "body_ar": "أفاد تقرير للمفتش العام الأمريكي بأن هجمات إيران والفصائل المسلحة ألحقت أضرارا بقيمة 157.25 مليون دولار بثلاثة مقار دبلوماسية أمريكية في العراق. وبلغت أضرار القنصلية الأمريكية في أربيل 27.25 مليون دولار، والسفارة في بغداد 28 مليون دولار. ولم تُسجَّل أي إصابات أو وفيات.",
-    "title_en": "US report: damage to diplomatic sites in Iraq at $157 million",
-    "body_en": "A US Inspector General report says attacks by Iran and armed groups caused $157.25 million in damage to 3 US diplomatic sites in Iraq. Damage at the US Consulate in Erbil was $27.25 million and at the Baghdad embassy $28 million. No injuries or deaths were reported."
-  },
-  {
-    "cat": "economy",
-    "country": "جیهان",
-    "at": "2026-12-18T11:00:00Z",
-    "title": "زێڕ 1% دابەزی بۆ 3,652 دۆلار",
-    "body": "نرخی زێڕ هەینی بە ڕێژەی 1.04% دابەزی و گەیشتە 3,652 دۆلار بۆ هەر ئۆنسەیەک. نرخی داخستنی پێشوو 3,690 دۆلار بوو، واتە 38 دۆلار کەمی کرد.",
-    "title_ar": "الذهب يتراجع 1% إلى 3,652 دولارا",
-    "body_ar": "تراجع سعر الذهب في السوق الفورية بنسبة 1.04% يوم الجمعة إلى 3,652 دولارا للأونصة. وكان قد أغلق في الجلسة السابقة عند 3,690 دولارا، أي بانخفاض قدره 38 دولارا.",
-    "title_en": "Gold falls 1% to $3,652",
-    "body_en": "Spot gold fell 1.04% on Friday to $3,652 an ounce. The previous close was $3,690, a drop of $38."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەوروپا",
-    "at": "2026-12-18T10:15:00Z",
-    "title": "بۆرسەی ئەوروپا 0.4% بەرز بووەوە، ستێلانتیس 5.3% دابەزی",
-    "body": "پێوەری STOXX 600 تا کاتژمێر 10:15ی GMT بە ڕێژەی 0.40% بەرز بووەوە بۆ 639.10 خاڵ. کەرتی وزە بە 1.1% زۆرترین بەرزبوونەوەی هەبوو. پشکی ستێلانتیس 5.3% دابەزی دوای ئەوەی جەی پی مۆرگان هەڵسەنگاندنی بۆ دابەزاند.",
-    "title_ar": "الأسهم الأوروبية ترتفع 0.4% وستيلانتيس تهبط 5.3%",
-    "body_ar": "صعد مؤشر STOXX 600 بنسبة 0.40% إلى 639.10 نقطة بحلول الساعة 10:15 بتوقيت غرينتش. وقاد قطاع الطاقة المكاسب بارتفاع 1.1%. وتراجع سهم ستيلانتيس 5.3% بعد أن خفّض جيه بي مورغان تصنيفه.",
-    "title_en": "European stocks up 0.4%, Stellantis down 5.3%",
-    "body_en": "The STOXX 600 rose 0.40% to 639.10 points by 10:15 GMT. Energy led the gains, up 1.1%. Stellantis fell 5.3% after J.P. Morgan downgraded the stock."
-  },
-  {
-    "cat": "security",
-    "country": "ئێران",
-    "at": "2026-12-18T09:36:00Z",
-    "title": "سوپای پاسداران قۆناغێکی نوێی کۆنترۆڵی هورمزی ڕاگەیاند",
-    "body": "سوپای پاسداران دەڵێت قۆناغێکی نوێی بەڕێوەبردن و کۆنترۆڵکردنی هاتوچۆی دەریایی دەستی پێکردووە. دەزگای UKMTOی بەریتانی 6 ڕووداوی لە چوارشەممە و پێنجشەممەدا تۆمار کردووە، هەر ڕۆژێک 3 تانکەر. سەنتکۆمی ئەمریکا قسەی ئێرانی لەسەر بەرکەوتنی مین ڕەت کردەوە.",
-    "title_ar": "الحرس الثوري يعلن مرحلة جديدة للسيطرة على الملاحة في هرمز",
-    "body_ar": "أعلن الحرس الثوري بدء مرحلة جديدة لإدارة حركة الملاحة البحرية والسيطرة عليها. وسجّلت هيئة UKMTO البريطانية 6 حوادث يومي الأربعاء والخميس، بواقع 3 ناقلات في كل يوم. ورفضت القيادة المركزية الأمريكية الرواية الإيرانية بأن السفن اصطدمت بألغام.",
-    "title_en": "IRGC announces new phase of control in Hormuz",
-    "body_en": "Iran's Revolutionary Guards announced a new phase of managing and controlling sea traffic. Britain's UKMTO logged 6 incidents on Wednesday and Thursday, 3 tankers each day. US Central Command rejected Iran's account that the ships hit mines."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-18T09:00:00Z",
-    "title": "هێزەکانی عێراق دەستیان بەسەر جورف ئەلسەخەردا گرت",
-    "body": "هێزەکانی عێراق کۆنترۆڵی جورف ئەلسەخەریان کرد، کە لە 2014ـەوە لە ژێر دەستی کەتائیب حزبوڵڵادا بوو. وەزارەتی ناوخۆ دەڵێت کارەکە بێ کێشە و بێ پێشێلکاری ئەنجام درا. حکومەت دەڵێت نزیکەی 4,000 چەکداری 3 لیوای هەڵوەشاوەی حەشد چوونەتە یەکەکانی تری حەشد.",
-    "title_ar": "القوات العراقية تبسط سيطرتها على جرف الصخر",
-    "body_ar": "بسطت القوات العراقية سيطرتها على جرف الصخر، التي كانت تحت سيطرة كتائب حزب الله منذ عام 2014. وقالت وزارة الداخلية إن العملية جرت بسلاسة ومن دون أي خروقات. وأفادت الحكومة بأن نحو 4,000 عنصر من 3 ألوية منحلة في الحشد الشعبي التحقوا بوحدات أخرى في الحشد.",
-    "title_en": "Iraqi forces take control of Jurf al-Sakhar",
-    "body_en": "Iraqi forces took control of Jurf al-Sakhar, held by Kataib Hezbollah since 2014. The Interior Ministry said the move went smoothly and without violations. The government said about 4,000 members of 3 dissolved PMF brigades have joined other PMF units."
   }
 ]
