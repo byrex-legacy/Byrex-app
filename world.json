@@ -1,5 +1,60 @@
 [
   {
+    "cat": "energy",
+    "country": "ئەمریکا",
+    "at": "2026-12-20T05:00:00Z",
+    "title": "ڕوبیۆ: ڕێڕەوی هورمز نزیکەی 80% گەڕاوەتەوە",
+    "body": "مارکۆ ڕوبیۆ، وەزیری دەرەوەی ئەمریکا، بە فۆکس نیوزی گوت هاتوچۆی وزە لە گەرووی هورمز نزیکەی 80% گەڕاوەتەوە و هەموو شەوێک 20 تا 30 کەشتی نەوت دەردەچن. گوتی تەنها نەوتی ئێران ناگاتە دەرەوە. هەروەها گوتی واشنتن نزیک نییە لە ڕێککەوتنێک بۆ کۆتاییهێنان بە شەڕی ئێران.",
+    "title_ar": "روبيو: تدفقات الطاقة عبر هرمز عادت إلى نحو 80%",
+    "body_ar": "قال وزير الخارجية الأمريكي ماركو روبيو لقناة فوكس نيوز إن تدفقات الطاقة عبر مضيق هرمز عادت إلى نحو 80%، وإن ما بين 20 و30 سفينة محملة بالنفط تعبر كل ليلة. وأضاف أن النفط الإيراني وحده لا يخرج من المنطقة. كما أشار إلى أن واشنطن ليست قريبة من اتفاق لإنهاء الحرب مع إيران.",
+    "title_en": "Rubio: Hormuz energy flows back to about 80%",
+    "body_en": "US Secretary of State Marco Rubio told Fox News that energy flows through the Strait of Hormuz are back to roughly 80%, with 20 to 30 oil ships leaving every night. He said only Iranian oil is not getting out. He also said Washington is not close to a deal to end the war with Iran."
+  },
+  {
+    "cat": "security",
+    "country": "ئوردن",
+    "at": "2026-12-19T21:15:00Z",
+    "title": "ئوردن 9 کەسی تۆمەتبار بە تیرۆر لە سێدارە دا",
+    "body": "ئوردن 9 کەسی بە تاوانی تیرۆر لە سێدارە دا، لەنێویاندا 3 کەس بەهۆی هێرشی سەر کڵێسایەک لە کەرەک لە 23ی مانگی 10 کە 9 کەسی کوشت. ئەمە گەورەترین لە سێدارەدانی بەکۆمەڵە لە ساڵی 2017ەوە.",
+    "title_ar": "الأردن ينفذ حكم الإعدام بـ9 مدانين بالإرهاب",
+    "body_ar": "نفذ الأردن حكم الإعدام شنقا بـ9 مدانين في قضايا إرهاب، بينهم 3 أدينوا بالهجوم على كنيسة في الكرك في 23 تشرين الأول أسفر عن مقتل 9 أشخاص. وهو أكبر تنفيذ جماعي لأحكام الإعدام في المملكة منذ عام 2017.",
+    "title_en": "Jordan hangs 9 convicted of terrorism",
+    "body_en": "Jordan hanged 9 people convicted of terrorism, including 3 over the October 23 attack on a church in Karak that killed 9 people. It is the country's largest mass execution since 2017."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-19T21:09:00Z",
+    "title": "دەنگدان لەسەر بودجەی 2027 بۆ 26ی کانوونی یەکەم دواخرا",
+    "body": "ئەنجومەنی وەزیرانی عێراق شەممە دەنگدانی لەسەر پڕۆژەی بودجەی 2027 یەک هەفتە دواخست، ئەمە دووەم دواخستنە لە ماوەی هەفتەیەکدا. هۆکاری دواخستن ڕانەگەیەندرا. هەرێم داوای 14.14% دەکات، بەڵام ڕێژەی بەغدا 12.68%ە.",
+    "title_ar": "تأجيل التصويت على موازنة 2027 إلى 26 كانون الأول",
+    "body_ar": "أرجأ مجلس الوزراء العراقي يوم السبت التصويت على مشروع موازنة 2027 لمدة أسبوع، في ثاني تأجيل خلال أسبوع واحد، دون ذكر الأسباب. ويطالب إقليم كوردستان بحصة 14.14%، فيما تعتمد بغداد نسبة 12.68%.",
+    "title_en": "Iraq delays 2027 budget vote to December 26",
+    "body_en": "Iraq's cabinet on Saturday postponed its vote on the draft 2027 budget by one week, the second delay in a week. No reason was given. The Kurdistan Region wants a 14.14% share, while Baghdad's figure is 12.68%."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-19T21:00:00Z",
+    "title": "بەغدا 4 ملیۆن لیتر نەوتی سپی بۆ هەرێم تەرخان دەکات",
+    "body": "ئەنجومەنی وەزیرانی عێراق بڕیاریدا 4 ملیۆن لیتر نەوتی سپی بۆ هەر 4 پارێزگای هەرێم دابین بکرێت، بۆ هەر پارێزگایەک 1 ملیۆن لیتر تا کۆتایی مانگی 3. ئەمە جیایە لە 50 ملیۆن لیترەکەی پێشووی زستان.",
+    "title_ar": "بغداد تخصص 4 ملايين لتر من النفط الأبيض لإقليم كوردستان",
+    "body_ar": "قرر مجلس الوزراء العراقي تزويد محافظات إقليم كوردستان الأربع بـ4 ملايين لتر من النفط الأبيض، بواقع مليون لتر لكل محافظة حتى نهاية آذار. وتأتي هذه الكمية إضافة إلى 50 مليون لتر خُصصت سابقا لفصل الشتاء.",
+    "title_en": "Baghdad allocates 4 million liters of kerosene to Kurdistan",
+    "body_en": "Iraq's cabinet ordered 4 million liters of kerosene for the Kurdistan Region's 4 governorates, 1 million liters each, through the end of March. This is on top of the 50 million liters allocated earlier for winter."
+  },
+  {
+    "cat": "security",
+    "country": "سعودیە",
+    "at": "2026-12-19T20:00:00Z",
+    "title": "حووسییەکان هەڕەشە لە بەندەرەکانی سعودیە دەکەن",
+    "body": "هاوپەیمانی بە سەرکردایەتی سعودیە گوتی مووشەکێکی کرووز و درۆنێکی حووسییەکانی ڕووەو ناوچەی ڕیاز تێکشکاند، بێ زیانی گیانی. حووسییەکان هەڕەشەی هێرشیان کرد بۆ بەندەری جەدە و هەموو بەندەرەکانی سعودیە لە دەریای سوور. ئەمە دوای ئەوە هات کە هاوپەیمانی بەندەری ڕەئس عیسای لە یەمەن کردە ئامانج.",
+    "title_ar": "الحوثيون يهددون موانئ السعودية على البحر الأحمر",
+    "body_ar": "أعلن التحالف بقيادة السعودية اعتراض صاروخ كروز وطائرة مسيرة أطلقهما الحوثيون باتجاه منطقة الرياض، دون إصابات أو أضرار. وهدد الحوثيون بمهاجمة ميناء جدة وجميع الموانئ السعودية على البحر الأحمر، بعد أن أعلن التحالف استهداف ميناء رأس عيسى غربي اليمن.",
+    "title_en": "Houthis threaten Saudi Red Sea ports",
+    "body_en": "The Saudi-led coalition said it intercepted a Houthi cruise missile and a drone aimed at the Riyadh region, with no casualties or damage. The Houthis threatened to attack Jeddah port and all Saudi Red Sea ports, after the coalition said it struck targets at Yemen's Ras Isa port."
+  },
+  {
     "cat": "security",
     "country": "ئێران",
     "at": "2026-12-19T16:54:00Z",
@@ -31,6 +86,17 @@
     "body_ar": "قالت البحرية التابعة للحرس الثوري الإيراني، بحسب وسائل الإعلام الرسمية، إن 4 ناقلات اشتعلت فيها النيران إثر انفجارات خلال عمليات نقل نفط بين السفن في مضيق هرمز. ولم تتمكن رويترز من التحقق من الخبر.",
     "title_en": "IRGC says 4 tankers on fire in Hormuz",
     "body_en": "Iran's IRGC navy said 4 tankers caught fire after explosions during ship-to-ship oil transfers in the Strait of Hormuz, Iranian state media reported. Reuters could not verify the report."
+  },
+  {
+    "cat": "security",
+    "country": "ئێران",
+    "at": "2026-12-19T15:45:00Z",
+    "title": "سەرۆک ئەرکانی ئێران: سەربازانی ئەمریکا لە مەترسیی گەورەتردان",
+    "body": "عەلی عەبدوڵڵاهی، سەرۆکی ئەرکانی هێزە چەکدارەکانی ئێران، گوتی ئەگەر شەڕ دەست پێبکاتەوە، ژیانی سەربازانی ئەمریکا لە مەترسییەکی زۆر گەورەتردا دەبێت. گوتی شەڕی پێشوو زیانی بە کۆگاکانی تەقەمەنیی ئەمریکا گەیاندووە.",
+    "title_ar": "رئيس الأركان الإيراني: الجنود الأمريكيون أمام خطر أكبر",
+    "body_ar": "قال رئيس هيئة الأركان العامة للقوات المسلحة الإيرانية علي عبداللهي إن حياة الجنود الأمريكيين ستكون معرضة لخطر أكبر بكثير إذا استؤنفت الحرب. وادعى أن الحرب السابقة ألحقت أضرارا بمستودعات الذخيرة الأمريكية.",
+    "title_en": "Iran army chief: US troops would face greater risk",
+    "body_en": "Iran's armed forces chief of staff Ali Abdollahi said the lives of US troops would face much greater danger if the war resumes. He claimed the last war damaged US ammunition depots."
   },
   {
     "cat": "kurdistan",
@@ -372,71 +438,5 @@
     "body_ar": "انخفض الذهب في التعاملات الآسيوية 0.4% إلى نحو 3,680 دولارا للأونصة. وتوقف ارتداد يوم الخميس عند مستوى 3,720 دولارا. ويقف مؤشر الدولار عند 105.97.",
     "title_en": "Gold slips 0.4% to about $3,680",
     "body_en": "Gold fell 0.4% in Asian trade to about $3,680 an ounce. Thursday's rebound stalled at $3,720. The dollar index stands at 105.97."
-  },
-  {
-    "cat": "tech",
-    "country": "ئەمریکا",
-    "at": "2026-12-17T22:00:00Z",
-    "title": "پشکی مایکرۆن 6% دابەزی، داهاتووی ناسداکیش دابەزی",
-    "body": "پشکی کۆمپانیای مایکرۆن لە بازرگانی دوای داخستندا زیاتر لە 6% دابەزی، هەرچەندە پێشبینی داهاتی کۆمپانیاکە کەمێک لە چاوەڕوانی باشتر بوو. گرێبەستی داهاتووی ناسداک 100 بە 0.92% و S&P 500 بە 0.52% دابەزین.",
-    "title_ar": "سهم مايكرون يهبط 6% وعقود ناسداك الآجلة تتراجع",
-    "body_ar": "هبط سهم مايكرون بأكثر من 6% في التداولات بعد الإغلاق، رغم أن توقعات الشركة للإيرادات جاءت أعلى بقليل من تقديرات المحللين. وتراجعت العقود الآجلة لمؤشر ناسداك 100 بنسبة 0.92%، ولمؤشر S&P 500 بنسبة 0.52%.",
-    "title_en": "Micron falls 6%, Nasdaq futures slip",
-    "body_en": "Micron shares fell more than 6% in after-hours trading, even though its revenue forecast narrowly beat expectations. Nasdaq-100 futures fell 0.92% and S&P 500 futures fell 0.52%."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-17T21:49:00Z",
-    "title": "حکومەتی هەرێم: پڕۆژەی بودجەی 2027 گەمارۆی ئابوورییە",
-    "body": "حکومەتی هەرێمی کوردستان ئاگاداری دا کە پڕۆژەی بودجەی 2027ی عێراق وەک گەمارۆیەکی ئابووری وایە بۆ سەر هەرێم. ئەنجومەنی وەزیرانی عێراق لە 15ی ئەم مانگەدا دەنگدانی لەسەر بودجەکە دواخست بەهۆی ناکۆکی لەگەڵ هەولێر.",
-    "title_ar": "حكومة الإقليم: مشروع موازنة 2027 بمثابة حصار اقتصادي",
-    "body_ar": "حذّرت حكومة إقليم كوردستان من أن مشروع الموازنة العراقية لعام 2027 يرقى إلى حصار اقتصادي على الإقليم. وكان مجلس الوزراء العراقي قد أرجأ في 15 ديسمبر التصويت على الموازنة بسبب الخلافات مع أربيل.",
-    "title_en": "KRG says 2027 draft budget is an economic blockade",
-    "body_en": "The Kurdistan Regional Government warned that Iraq's 2027 draft budget amounts to an economic blockade of the Region. Iraq's cabinet delayed its vote on the budget on December 15 over disagreements with Erbil."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-17T21:00:00Z",
-    "title": "داو جۆنز 1,057 خاڵ بەرز دەبێتەوە، نڤیدیا 11.75%",
-    "body": "داو جۆنز 2.21% بەرز بووەوە بۆ 48,973.79 خاڵ. ئێس ئەند پی 500 بە ڕێژەی 3.19% گەیشتە 7,196.60 و نازداک 4.14% بەرز بووەوە. پشکی نڤیدیا 11.75% بەرز بووەوە بۆ 137.77 دۆلار.",
-    "title_ar": "داو جونز يقفز 1,057 نقطة ونفيديا ترتفع 11.75%",
-    "body_ar": "صعد مؤشر داو جونز 2.21% إلى 48,973.79 نقطة. وارتفع ستاندرد آند بورز 500 بنسبة 3.19% إلى 7,196.60 نقطة، وناسداك 4.14%. وقفز سهم نفيديا 11.75% إلى 137.77 دولار.",
-    "title_en": "Dow jumps 1,057 points, Nvidia up 11.75%",
-    "body_en": "The Dow rose 2.21% to 48,973.79. The S&P 500 gained 3.19% to 7,196.60 and the Nasdaq rose 4.14%. Nvidia shares climbed 11.75% to $137.77."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-17T16:35:00Z",
-    "title": "ناسداک 3.5% بەرز بووەوە، نڤیدیا پێشەنگە",
-    "body": "پێش نیوەڕۆی پێنجشەممە بە کاتی نیویۆرک، ناسداک 3.5%، S&P 500 بە 2.64% و داو جۆنز 1.82% بەرز بوونەوە. پشکی نڤیدیا زیاتر لە 8% بەرز بووەوە، لە کاتێکدا وەزیری بازرگانی هاوارد لوتنیک لە سێنات بەرگری لە ڕێساکانی هەناردەی چیپ دەکرد. بازاڕ هێشتا دانەخراوە و ئەنجامەکانی مایکرۆن دوای داخستن ڕادەگەیەنرێن.",
-    "title_ar": "ناسداك يقفز 3.5% بقيادة إنفيديا",
-    "body_ar": "قبل ظهر الخميس بتوقيت نيويورك، ارتفع مؤشر ناسداك 3.5% وS&P 500 بنسبة 2.64% وداو جونز 1.82%. وصعد سهم إنفيديا أكثر من 8%، بينما كان وزير التجارة هاورد لوتنيك يدافع أمام مجلس الشيوخ عن قيود تصدير الرقائق. ولم تُغلق السوق بعد، وتصدر نتائج مايكرون بعد الإغلاق.",
-    "title_en": "Nasdaq jumps 3.5%, led by Nvidia",
-    "body_en": "Late Thursday morning in New York, the Nasdaq was up 3.5%, the S&P 500 2.64% and the Dow 1.82%. Nvidia shares rose more than 8% as Commerce Secretary Howard Lutnick defended chip export controls in the Senate. The market has not closed yet, and Micron's results are due after the close."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-17T15:50:00Z",
-    "title": "برێنت زیاتر لە 3% بەرز بووەوە بۆ 88.86 دۆلار",
-    "body": "نەوتی برێنت ئێوارەی پێنجشەممە 3.11% بەرز بووەوە بۆ 88.86 دۆلار و نەوتی ئەمریکی 3.69% بۆ 81.23 دۆلار. هۆکاری سەرەکی هێرشەکانی سەر تانکەرەکانە لە ڕۆژهەڵاتی ناوەڕاست. چوارشەممەش هەردووکیان نزیکەی 3% بەرز بووبوونەوە.",
-    "title_ar": "برنت يرتفع أكثر من 3% إلى 88.86 دولاراً",
-    "body_ar": "ارتفع خام برنت 3.11% مساء الخميس إلى 88.86 دولاراً للبرميل، وصعد الخام الأمريكي 3.69% إلى 81.23 دولاراً. والسبب الرئيسي هو الهجمات على ناقلات النفط في الشرق الأوسط. وكان الخامان قد ارتفعا نحو 3% الأربعاء أيضاً.",
-    "title_en": "Brent rises more than 3% to $88.86",
-    "body_en": "Brent rose 3.11% to $88.86 a barrel on Thursday evening and US crude gained 3.69% to $81.23. The main reason is the attacks on tankers in the Middle East. Both had also risen about 3% on Wednesday."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-17T15:04:00Z",
-    "title": "پارتی و یەکێتی: لە بەغدا پێکەوە کار دەکەین",
-    "body": "پارتی و یەکێتی دوای کۆبوونەوەی پێنجشەممەیان لە هەولێر ڕاگەیێندراوێکی هاوبەشیان بڵاو کردەوە. ڕێککەوتن لەسەر ئەوەی لە بەغدا پێکەوە کار بکەن بۆ پاراستنی مافە دەستوورییەکانی هەرێم. هەروەها باسی دۆخی هەرێم و کێشەکانی لەگەڵ بەغدا کرا.",
-    "title_ar": "الديمقراطي والاتحاد الوطني: سنعمل معاً في بغداد",
-    "body_ar": "أصدر الحزب الديمقراطي الكوردستاني والاتحاد الوطني الكوردستاني بياناً مشتركاً بعد اجتماعهما الخميس في أربيل. واتفقا على العمل معاً في بغداد للدفاع عن الحقوق الدستورية لإقليم كوردستان. وبحث الاجتماع أيضاً وضع الإقليم وخلافاته مع بغداد.",
-    "title_en": "KDP and PUK agree to work together in Baghdad",
-    "body_en": "The KDP and PUK issued a joint statement after their meeting in Erbil on Thursday. They agreed to work together in Baghdad to defend the Kurdistan Region's constitutional rights. They also discussed the situation in the Region and its disputes with Baghdad."
   }
 ]
