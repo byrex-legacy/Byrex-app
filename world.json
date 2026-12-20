@@ -1,5 +1,49 @@
 [
   {
+    "cat": "economy",
+    "country": "ئەمریکا",
+    "at": "2026-12-20T10:00:00Z",
+    "title": "هەفتەی داهاتوو: داتای PCE ی ئەمریکا ڕۆژی چوارشەممە",
+    "body": "ڕۆژی چوارشەممە داتای هەڵاوسانی PCE بۆ مانگی نۆڤەمبەر و GDP ی چارەکی سێیەم بڵاودەکرێنەوە. ڕۆژی پێنجشەممە بازاڕەکانی ئەمریکا کاتژمێر 1 ی دوانیوەڕۆ بە کاتی نیویۆرک دادەخرێن، و هەینی بۆ کریسمس داخراون. زێڕ هەینی لە 3,657.75 دۆلار داخرا.",
+    "title_ar": "الأسبوع المقبل: بيانات PCE الأمريكية يوم الأربعاء",
+    "body_ar": "تصدر يوم الأربعاء بيانات تضخم PCE لشهر نوفمبر والتقدير الثالث للناتج المحلي للربع الثالث. وتغلق الأسواق الأمريكية مبكرا يوم الخميس عند الساعة 1 ظهرا بتوقيت نيويورك، وتبقى مغلقة يوم الجمعة لعطلة عيد الميلاد. وأغلق الذهب يوم الجمعة عند 3,657.75 دولار.",
+    "title_en": "Week ahead: US PCE data due Wednesday",
+    "body_en": "November PCE inflation and the third estimate of Q3 GDP are due on Wednesday. US markets close early at 1 p.m. New York time on Thursday and are shut on Friday for Christmas. Gold closed Friday at $3,657.75."
+  },
+  {
+    "cat": "energy",
+    "country": "سعودیە",
+    "at": "2026-12-20T09:00:00Z",
+    "title": "هاوپەیمانی: درۆنێکی حووسی کۆمپانیای غازی خەزین لە جیددە پێکا",
+    "body": "هاوپەیمانی بە سەرکردایەتی سعودیە ڕایگەیاند درۆنێکی حووسییەکان کۆمپانیای خەزین بۆ غازی شل لە جیددە پێکاوە. حووسییەکان هێشتا بەرپرسیارێتی هێرشەکەیان وەرنەگرتووە. ئەمە چەند کاتژمێرێک دوای ئەوە هات کە حووسییەکان بەندەرەکانی دەریای سووری سعودیەیان هەڕەشە لێکرد.",
+    "title_ar": "التحالف: مسيّرة حوثية تضرب شركة خزين للغاز في جدة",
+    "body_ar": "أعلن التحالف بقيادة السعودية أن طائرة مسيّرة أطلقها الحوثيون استهدفت شركة خزين للغاز المسال في جدة. ولم يتبنَّ الحوثيون الهجوم حتى الآن. ويأتي ذلك بعد ساعات من تهديد الحوثيين باستهداف موانئ السعودية على البحر الأحمر.",
+    "title_en": "Coalition says Houthi drone hit Khazeen gas company in Jeddah",
+    "body_en": "The Saudi-led coalition said a Houthi drone struck the Khazeen LPG company in Jeddah. The Houthis have not claimed the attack. It came hours after the Houthis threatened Saudi Red Sea ports."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-20T08:14:00Z",
+    "title": "پارتی و یەکێتی لە بەغدا هەڵوێستیان لەسەر بودجەی 2027 یەکخست",
+    "body": "پارتی و یەکێتی ئێوارەی شەممە لە بەغدا بە سەرۆکایەتی بافڵ تاڵەبانی کۆبوونەوە. بافڵ تاڵەبانی گوتی خەڵک پێویست ناکات نیگەران بێت. بەپێی ڕەشنووسەکە، بەشی هەرێم 12.67% ە بەرامبەر ڕادەستکردنی هەموو داهاتی نەوت و گومرگ و باج.",
+    "title_ar": "الحزبان الكورديان يوحّدان موقفهما في بغداد بشأن موازنة 2027",
+    "body_ar": "عقد الحزب الديمقراطي الكوردستاني والاتحاد الوطني الكوردستاني اجتماعا في بغداد مساء السبت برئاسة بافل طالباني. وقال طالباني إنه لا داعي لقلق المواطنين. وتحدد مسودة الموازنة حصة إقليم كوردستان بنسبة 12.67% مقابل تسليم جميع إيرادات النفط والجمارك والضرائب.",
+    "title_en": "KDP and PUK unify stance in Baghdad on 2027 budget",
+    "body_en": "The KDP and PUK met in Baghdad on Saturday evening, chaired by Bafel Talabani. Talabani said people have no need to worry. The draft budget sets the Region's share at 12.67% in return for handing over all oil, customs and tax revenue."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-20T08:10:00Z",
+    "title": "ڕاپۆرت: هەڵوەشاندنەوەی 3 لیوای کەتائیب حزبوڵڵا هەڵوەشێنرایەوە",
+    "body": "ڕۆژنامەی ئەلئەخبار بڵاویکردەوە کە ڕێککەوتنێکی سیاسی و ئەمنی قەیرانی جورف ئەلسەخەری کۆتایی پێهێنا. بەپێی ڕاپۆرتەکە، 3 لیواکە لەناو حەشدی شەعبیدا دەمێننەوە و بڕیاری هەڵوەشاندنەوە و مۆڵەتی 72 کاتژمێر هەڵوەشێنراوەتەوە. ئەمە هێشتا پشتڕاست نەکراوەتەوە.",
+    "title_ar": "تقرير: إلغاء قرار حل 3 ألوية مرتبطة بكتائب حزب الله",
+    "body_ar": "أفادت صحيفة الأخبار بأن تسوية سياسية وأمنية أنهت أزمة جرف الصخر. ووفق التقرير، تبقى الألوية الثلاثة ضمن الحشد الشعبي، وأُلغي قرار حلها ومهلة الـ72 ساعة. ولم يتأكد ذلك رسميا بعد.",
+    "title_en": "Report: order to dissolve 3 Kataib Hezbollah brigades cancelled",
+    "body_en": "Al-Akhbar newspaper reported that a political and security deal ended the Jurf al-Sakhar crisis. Under the report, the 3 brigades stay in the Popular Mobilization Forces, and the dissolution order and 72-hour deadline were cancelled. This is not yet confirmed."
+  },
+  {
     "cat": "energy",
     "country": "ئەمریکا",
     "at": "2026-12-20T05:00:00Z",
@@ -163,6 +207,17 @@
     "body_ar": "يعقد مجلس الوزراء العراقي جلسة استثنائية عند الساعة 7 مساء السبت للتصويت على مشروع موازنة 2027. ولم تتوصل بغداد وإقليم كوردستان بعد إلى اتفاق بشأن حصة الإقليم، المحددة في المشروع بنسبة 12.67%. وفي حال إقراره، يحال المشروع إلى البرلمان.",
     "title_en": "Iraqi cabinet to vote on 2027 budget tonight",
     "body_en": "Iraq's cabinet holds an extraordinary session at 7 pm Saturday to vote on the 2027 budget bill. Baghdad and the Kurdistan Region have not yet agreed on the region's share, set at 12.67% in the draft. If approved, the bill goes to parliament."
+  },
+  {
+    "cat": "politics",
+    "country": "ئێران",
+    "at": "2026-12-19T06:21:00Z",
+    "title": "عەراقچی: جەنگ کۆتایی دێت کاتێک ئەمریکا شکستەکەی قبوڵ بکات",
+    "body": "عەباس عەراقچی، وەزیری دەرەوەی ئێران، لە چاوپێکەوتنێکی تەلەفزیۆنیدا گوتی جەنگەکە کۆتایی دێت کاتێک واشنتن قبوڵ بکات کە شکستی خواردووە. گوتی ئەمریکا هیچ دەستکەوتێکی سەربازی بەدەست نەهێناوە و هورمز یەکێکە لە شکستەکانی.",
+    "title_ar": "عراقجي: الحرب تنتهي حين تقر واشنطن بهزيمتها",
+    "body_ar": "قال وزير الخارجية الإيراني عباس عراقجي في مقابلة تلفزيونية إن الحرب ستنتهي عندما تعترف واشنطن بأنها هُزمت. وأضاف أن الولايات المتحدة لم تحقق أي مكسب عسكري، وأن مضيق هرمز من بين إخفاقاتها.",
+    "title_en": "Araghchi: war ends when US accepts defeat",
+    "body_en": "Iranian Foreign Minister Abbas Araghchi said in a TV interview the war will end when Washington accepts it has been defeated. He said the US gained no military advantage and named Hormuz among its failures."
   },
   {
     "cat": "energy",
@@ -383,60 +438,5 @@
     "body_ar": "بسطت القوات العراقية سيطرتها على جرف الصخر، التي كانت تحت سيطرة كتائب حزب الله منذ عام 2014. وقالت وزارة الداخلية إن العملية جرت بسلاسة ومن دون أي خروقات. وأفادت الحكومة بأن نحو 4,000 عنصر من 3 ألوية منحلة في الحشد الشعبي التحقوا بوحدات أخرى في الحشد.",
     "title_en": "Iraqi forces take control of Jurf al-Sakhar",
     "body_en": "Iraqi forces took control of Jurf al-Sakhar, held by Kataib Hezbollah since 2014. The Interior Ministry said the move went smoothly and without violations. The government said about 4,000 members of 3 dissolved PMF brigades have joined other PMF units."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-18T06:40:00Z",
-    "title": "برێنت لە 89.57 دۆلاردایە، بەرەو قازانجی 6% لەم هەفتەیە",
-    "body": "نرخی نەوتی برێنت بەیانی هەینی گەیشتە 89.57 دۆلار بۆ هەر بەرمیلێک. نەوت بەرەو بەرزبوونەوەی نزیکەی 6% دەچێت لەم هەفتەیەدا. لە سەرەتای ساڵی 2026ـەوە نرخەکەی 47% بەرز بووەتەوە.",
-    "title_ar": "برنت عند 89.57 دولار ويتجه لمكسب أسبوعي بنحو 6%",
-    "body_ar": "سجّل خام برنت 89.57 دولار للبرميل صباح الجمعة. ويتجه النفط إلى ارتفاع أسبوعي يقارب 6%. وصعدت الأسعار 47% منذ بداية عام 2026.",
-    "title_en": "Brent at $89.57, heading for about 6% weekly gain",
-    "body_en": "Brent crude stood at $89.57 a barrel on Friday morning. Oil is on track for a weekly rise of nearly 6%. Prices are up 47% so far in 2026."
-  },
-  {
-    "cat": "economy",
-    "country": "یابان",
-    "at": "2026-12-18T06:00:00Z",
-    "title": "نیکەی 1.1% بەرز بووەوە دوای بەرزکردنەوەی سوود لە یابان",
-    "body": "پێوەری نیکەی یابان هەینی 1.1% بەرز بووەوە بۆ 60,414 خاڵ، دوای ئەوەی بانکی یابان ڕێژەی سوودی کردە 1.5%. دۆلار دابەزی بۆ 160.92 یەن. سوودی بۆندی 10 ساڵەی ئەمریکا بەرز بووەوە بۆ 4.99%.",
-    "title_ar": "نيكاي يرتفع 1.1% بعد رفع الفائدة في اليابان",
-    "body_ar": "ارتفع مؤشر نيكاي الياباني 1.1% يوم الجمعة إلى 60,414 نقطة، بعد أن رفع بنك اليابان سعر الفائدة إلى 1.5%. وتراجع الدولار إلى 160.92 ين. وصعد عائد سندات الخزانة الأمريكية لأجل 10 سنوات إلى 4.99%.",
-    "title_en": "Nikkei rises 1.1% after Japan rate hike",
-    "body_en": "Japan's Nikkei rose 1.1% on Friday to 60,414 points after the Bank of Japan raised its rate to 1.5%. The dollar fell to 160.92 yen. The US 10-year Treasury yield rose to 4.99%."
-  },
-  {
-    "cat": "security",
-    "country": "ئێران",
-    "at": "2026-12-18T04:30:00Z",
-    "title": "ئێران: 4 کەشتی لە نزیک هورمز ئاگریان گرت",
-    "body": "سوپای پاسداران دەڵێت 2 تانکەری نەوت لە ڕۆژهەڵاتی گەرووی هورمز تەقینەوە و ئاگریان گرت. هێزی دەریایی سوپای ئێران دەڵێت 2 کەشتی تر بەر مین کەوتن، و درۆنێکی ئەمریکی لە سەر دوورگەی قەشم خراوەتە خوارەوە. ئەم قسانە هێشتا پشتڕاست نەکراونەتەوە.",
-    "title_ar": "إيران تعلن احتراق 4 سفن قرب مضيق هرمز",
-    "body_ar": "قال الحرس الثوري إن ناقلتي نفط انفجرتا واشتعلت فيهما النيران شرق مضيق هرمز. وأفادت القوة البحرية للجيش الإيراني بأن سفينتين أخريين اصطدمتا بألغام بحرية، وبإسقاط طائرة مسيّرة أمريكية فوق جزيرة قشم. ولم تتأكد هذه الادعاءات بعد.",
-    "title_en": "Iran says 4 ships caught fire near Hormuz",
-    "body_en": "Iran's Revolutionary Guards said 2 oil tankers exploded and caught fire east of the Strait of Hormuz. Iran's army navy said 2 more ships hit sea mines and that a US drone was downed over Qeshm Island. These claims are not yet confirmed."
-  },
-  {
-    "cat": "economy",
-    "country": "یابان",
-    "at": "2026-12-18T03:30:00Z",
-    "title": "بانکی ژاپۆن سوود بەرز دەکاتەوە بۆ 1.5%",
-    "body": "بانکی ناوەندی ژاپۆن سوودی 0.25% بەرز کردەوە بۆ 1.5%، بەرزترین ئاست لە 31 ساڵدا. 2 ئەندام دژی بڕیارەکە دەنگیان دا. یەن نزیکەی 161.17 بوو بەرامبەر دۆلار و نیکێی 1.2% بەرز بووەوە.",
-    "title_ar": "بنك اليابان يرفع الفائدة إلى 1.5%",
-    "body_ar": "رفع بنك اليابان سعر الفائدة 0.25% إلى 1.5%، وهو أعلى مستوى منذ 31 عاما. وعارض القرار عضوان في مجلس البنك. وجرى تداول الين قرب 161.17 مقابل الدولار، وارتفع مؤشر نيكي 1.2%.",
-    "title_en": "Bank of Japan raises rate to 1.5%",
-    "body_en": "The Bank of Japan raised its rate by 0.25% to 1.5%, the highest in 31 years. 2 board members voted against the move. The yen traded near 161.17 per dollar and the Nikkei rose 1.2%."
-  },
-  {
-    "cat": "economy",
-    "country": "جیهان",
-    "at": "2026-12-18T03:00:00Z",
-    "title": "زێڕ 0.4% دادەبەزێت بۆ نزیکەی 3,680 دۆلار",
-    "body": "نرخی زێڕ لە بازاڕی ئاسیا 0.4% دابەزی بۆ نزیکەی 3,680 دۆلار بۆ هەر ئۆنسەیەک. هەوڵی بەرزبوونەوەی پێنجشەممە لە 3,720 دۆلار ڕاوەستا. پێوەری دۆلار لە 105.97دایە.",
-    "title_ar": "الذهب يتراجع 0.4% إلى نحو 3,680 دولارا",
-    "body_ar": "انخفض الذهب في التعاملات الآسيوية 0.4% إلى نحو 3,680 دولارا للأونصة. وتوقف ارتداد يوم الخميس عند مستوى 3,720 دولارا. ويقف مؤشر الدولار عند 105.97.",
-    "title_en": "Gold slips 0.4% to about $3,680",
-    "body_en": "Gold fell 0.4% in Asian trade to about $3,680 an ounce. Thursday's rebound stalled at $3,720. The dollar index stands at 105.97."
   }
 ]
