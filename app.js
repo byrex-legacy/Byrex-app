@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261221e';
+const APPV='20261221f';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -1509,6 +1509,10 @@ html.lt .prc b,html.lt .prc-r b{color:#17120A!important}
 html.lt .prc small,html.lt .prc-r small{color:#5F584C!important}
 html.lt .prc-r.prx b{color:#6E5214!important}
 .gx-lg img{height:36px;width:auto;display:block;filter:drop-shadow(0 0 10px rgba(216,174,94,.35))}
+.lkx{touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;background:radial-gradient(120% 70% at 50% 30%,#2A1F0C 0%,#070605 60%)!important}.lkx img{pointer-events:none;transition:transform .12s}
+body.lk0 .obw,body.lk0 .rxfab,body.lk0 .rxtip{display:none!important}
+.obi{background:linear-gradient(180deg,#F3D898,#C9983F)!important;color:#17120A!important;box-shadow:0 14px 40px -12px rgba(216,174,94,.7)!important}
+.obs{background:linear-gradient(160deg,#1C1711,#0E0C09)!important}
 `;
 document.head.insertAdjacentHTML('beforeend','<style>'+CSS+'</style>');
 
@@ -2476,7 +2480,14 @@ function vGate(){return `${langPick()}<div class="gate"><div class="hero an"><sv
 function gate(){const a=ACC()||{},ok=a.owner||a.beta;let o=document.getElementById('lkx');if(ok){if(o){o.remove();document.body.classList.remove('lk0')}return}
  const key=(ls.get('byx_inv')||'')+'|'+(ls.get('byx_sess')?1:0);if(o&&o.dataset.k===key)return;if(o)o.remove();o=document.createElement('div');o.dataset.k=key;o.id='lkx';o.className='lkx';const inv=ls.get('byx_inv');o.innerHTML=`<img src="logo-g.png" alt="" data-lkt><div class="lk-b">B Y R E X</div><h2>${trS(inv?'بەخێربێیت':'بەم زووانە')}</h2>${inv?`<p>${trS(ls.get('byx_sess')?'چاوەڕێ بکە...':'بانگهێشت کراویت. بە تێلێگرام بچۆ ژوورەوە.')}</p>${ls.get('byx_sess')?'':`<button type="button" class="btn pri lk-go" data-lkgo>${ic('tg',18,1.9)}${trS('چوونەژوورەوە بە تێلێگرام')}</button>`}`:''}`;document.body.appendChild(o);document.body.classList.add('lk0');
  const go=o.querySelector('[data-lkgo]');if(go)go.onclick=()=>{o.style.zIndex='50';accLogin()};if(inv&&ls.get('byx_sess'))invJoin();
- let n=0,t0=0;o.querySelector('[data-lkt]').addEventListener('click',()=>{const t=Date.now();n=t-t0<1500?n+1:1;t0=t;if(n>=5){n=0;o.style.zIndex='50';accLogin()}})}
+ let n=0,t0=0,lt=0,hold=0;const im=o.querySelector('[data-lkt]'),open5=()=>{n=0;o.style.zIndex='50';accLogin()};
+ const tap=()=>{const t=Date.now();if(t-lt<25)return;lt=t;n=t-t0<3000?n+1:1;t0=t;im.style.transform='scale(.9)';setTimeout(()=>{im.style.transform=''},130);if(n>=5)open5()};
+ const mine=e=>!e.target.closest('[data-lkgo]');
+ o.addEventListener('touchstart',e=>{if(!mine(e))return;clearTimeout(hold);hold=setTimeout(()=>{hold=0;open5()},2500)},{passive:true});
+ o.addEventListener('touchmove',()=>{clearTimeout(hold)},{passive:true});
+ o.addEventListener('touchend',e=>{clearTimeout(hold);if(!mine(e))return;e.preventDefault();tap()},{passive:false});
+ o.addEventListener('click',e=>{if(mine(e))tap()});
+ if(location.hash==='#login'&&!ls.get('byx_sess')){history.replaceState(null,'','#home');setTimeout(open5,400)}}
 function render(){gate();let h=location.hash.slice(1);if(h==='tour'){history.replaceState(null,'','#home');h='home';setTimeout(tour,300)}if(!VIEWS[h])h='home';rxFab(h);
  if(GATE&&!ls.get('byx_sess')&&!['terms','privacy'].includes(h)){$('app').innerHTML=`<section class="view" id="vw">${vGate()}</section>`;return}
  if(GATE===false&&$('vw')&&!document.querySelector('.tab'))$('app').innerHTML='';
