@@ -29,6 +29,8 @@ const pubUser = (u, beta) => u && { name: u.name, phone: mask(u.phone), since: u
 const INV_MAX = 5;
 const betaList = async env => (await getJ(env, 'sys:beta')) || [];
 const isBeta = (list, u) => !!u && list.some(x => x.p === u.phone);
+// the owner is the account named in sys:owner; put the mark back if a new sign-in dropped it
+async function healOwner(env, u) { if (u && !u.owner && await env.KV.get('sys:owner') === u.id) { u.owner = true; await putJ(env, 'u:' + u.id, u); } return u; }
 
 // app side
 export async function acctApi(env, req, sub, makeToken, readToken) {
@@ -47,7 +49,7 @@ export async function acctApi(env, req, sub, makeToken, readToken) {
     if (!s || s.dev !== b.dev) return J({ ok: false, err: 'expired' });
     if (s.st === 'wait') return J({ ok: true, wait: true });
     if (s.st !== 'ok') return J({ ok: false, err: s.st });
-    const u = await getJ(env, 'u:' + s.uid);
+    const u = await healOwner(env, await getJ(env, 'u:' + s.uid));
     await env.KV.delete('lg:' + b.token);
     return J({ ok: true, sess: await makeToken(env, { k: 'acct', u: s.uid, dev: s.dev, t: Date.now() }), user: pubUser(u, isBeta(await betaList(env), u)) });
   }
@@ -56,6 +58,7 @@ export async function acctApi(env, req, sub, makeToken, readToken) {
     if (!t || t.k !== 'acct' || t.dev !== b.dev) return J({ ok: false, err: 'sess' });
     const u = await getJ(env, 'u:' + t.u);
     if (!u || u.dev !== b.dev || u.banned) return J({ ok: false, err: u && u.banned ? 'banned' : 'sess' });
+    await healOwner(env, u);
     return J({ ok: true, user: pubUser(u, isBeta(await betaList(env), u)) });
   }
   if (sub === 'invite') {
@@ -131,7 +134,8 @@ export async function tgHook(env, req) {
     }
     const name = [m.from.first_name, m.from.last_name].filter(Boolean).join(' ').slice(0, 40) || 'BYREX';
     if (old && old.dev && old.dev !== s.dev) await env.KV.delete('ud:' + old.dev); // moved to a new phone: free the old device
-    const u = { id: uid, name, user: m.from.username || '', phone, dev: s.dev, created: old ? old.created : Date.now(), last: Date.now() };
+    // keep what the account already had (owner mark, owner code): signing in on a new phone must not drop it
+    const u = { ...(old || {}), id: uid, name, user: m.from.username || '', phone, dev: s.dev, created: old ? old.created : Date.now(), last: Date.now() };
     await Promise.all([putJ(env, 'u:' + uid, u), env.KV.put('up:' + phone, uid), env.KV.put('ud:' + s.dev, uid), putJ(env, 'lg:' + t, { ...s, st: 'ok', uid }, 900), env.KV.delete('lgt:' + uid)]);
     await say(old ? L({ ku: 'بەخێربێیتەوە. هەژمارەکەت پشتڕاست کرایەوە، بگەڕێوە بۆ ئەپەکە.', ar: 'أهلاً بعودتك. تم تأكيد حسابك، ارجع إلى التطبيق.', en: 'Welcome back. Your account is confirmed, go back to the app.' }) : L({ ku: 'هەژمارەکەت دروست کرا. بگەڕێوە بۆ ئەپەکە.', ar: 'تم إنشاء حسابك. ارجع إلى التطبيق.', en: 'Your account is created. Go back to the app.' }), done);
     return new Response('ok');
