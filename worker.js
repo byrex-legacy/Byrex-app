@@ -402,6 +402,7 @@ const MEMC = { s: null, t: 0 };
 async function content2(env, req, txt) {
   let d = await unseal(JSON.parse(txt));
   const pro = !d.locked_all && await isPro(env, req), now = Date.now();
+  for (const a of d.archive || []) delete a.src; // finished analyses are public in full
   for (const a of [...(d.analyses || []), ...(d.markets || [])]) {
     delete a.src; // internal
     const active = !a.outcome && now - Date.parse(a.created_at) < 7 * 864e5;
