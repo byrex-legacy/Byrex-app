@@ -1,5 +1,82 @@
 [
   {
+    "cat": "economy",
+    "country": "جیهان",
+    "at": "2026-12-21T04:30:00Z",
+    "title": "بازاڕەکانی ئاسیا بەرز بوونەوە و برێنت گەیشتە 90.52 دۆلار",
+    "body": "نیکەی ژاپۆن 1.3% و کۆسپی کۆریای باشوور 1.8% بەرز بوونەوە، دوای باشترین 3 ڕۆژی S&P 500 لە ئەپریلی 2025ەوە. نەوتی برێنت 0.6% بەرزبووەوە بۆ 90.52 دۆلار بۆ هەر بەرمیلێک. دۆلار بەرامبەر یەن نزیکەی 161.73 جێگیر بوو.",
+    "title_ar": "الأسهم الآسيوية ترتفع وبرنت عند 90.52 دولارا",
+    "body_ar": "ارتفع مؤشر نيكاي الياباني 1.3% ومؤشر كوسبي الكوري الجنوبي 1.8%، بعد أفضل 3 أيام لمؤشر S&P 500 منذ أبريل 2025. وصعد خام برنت 0.6% إلى 90.52 دولارا للبرميل. واستقر الدولار قرب 161.73 ين.",
+    "title_en": "Asian stocks rise, Brent at $90.52",
+    "body_en": "Japan's Nikkei rose 1.3% and South Korea's Kospi gained 1.8%, after the S&P 500's best 3-day run since April 2025. Brent crude rose 0.6% to $90.52 a barrel. The dollar was steady near 161.73 yen."
+  },
+  {
+    "cat": "energy",
+    "country": "ئێران",
+    "at": "2026-12-21T03:22:00Z",
+    "title": "2 کەشتی لە گەرووی هورمز بە تەنی نەناسراو پێکران",
+    "body": "دەزگای UKMTOی بەریتانی ڕایگەیاند، کەشتییەکی بار و تانکەرێکی نەوت لە دوو ڕووداوی جیادا لە گەرووی هورمز بە تەنی نەناسراو پێکران. ئاگر لە کەشتیی بارەکە کەوتەوە و ئاگری تانکەرەکە کوژێنرایەوە. هیچ قوربانییەک تۆمار نەکراوە و هێشتا دیار نییە کێ لە پشتیەوەیە.",
+    "title_ar": "استهداف سفينتين بمقذوفات مجهولة في مضيق هرمز",
+    "body_ar": "أفادت هيئة عمليات التجارة البحرية البريطانية (UKMTO) بأن سفينة بضائع سائبة وناقلة نفط أصيبتا بمقذوفات مجهولة في حادثين منفصلين بمضيق هرمز. واندلع حريق على متن سفينة البضائع، فيما أُخمد الحريق في ناقلة النفط. ولم تُسجَّل إصابات، ولم تُعرف بعد الجهة المسؤولة.",
+    "title_en": "2 ships hit by unknown projectiles in Hormuz",
+    "body_en": "UK agency UKMTO said a bulk carrier and an oil tanker were hit by unknown projectiles in two separate incidents in the Strait of Hormuz. The bulk carrier caught fire, while the fire on the tanker was put out. No casualties were reported and it is not yet known who was behind the attacks."
+  },
+  {
+    "cat": "politics",
+    "country": "ئەمریکا",
+    "at": "2026-12-21T02:00:00Z",
+    "title": "ترەمپ سێشەممە لە مار-ئە-لاگۆ پێشوازی لە ئایزنکۆت دەکات",
+    "body": "کۆشکی سپی ڕایگەیاند ترەمپ ڕۆژی سێشەممە کاتژمێر 5ی ئێوارە بە کاتی ڕۆژهەڵاتی ئەمریکا لەگەڵ گادی ئایزنکۆت، سەرۆک وەزیرانی ئیسرائیل، کۆدەبێتەوە. ئێران لە سەرووی ئەجێنداکەیە، لەگەڵ غەززە و لوبنان و سووریا و سعودیە. ئەمە یەکەم دیداریانە لەوەتەی ئایزنکۆت بووەتە سەرۆک وەزیران.",
+    "title_ar": "ترامب يستقبل آيزنكوت في مارالاغو الثلاثاء",
+    "body_ar": "أعلن البيت الأبيض أن ترامب سيلتقي رئيس الوزراء الإسرائيلي غادي آيزنكوت يوم الثلاثاء عند الساعة 5 مساء بتوقيت شرق الولايات المتحدة في مارالاغو. ويتصدر الملف الإيراني جدول الأعمال، إلى جانب غزة ولبنان وسوريا والسعودية. وهو أول لقاء بينهما منذ تولي آيزنكوت رئاسة الحكومة.",
+    "title_en": "Trump to host Eisenkot at Mar-a-Lago on Tuesday",
+    "body_en": "The White House said Trump will meet Israeli Prime Minister Gadi Eisenkot on Tuesday at 5 pm US Eastern time at Mar-a-Lago. Iran tops the agenda, along with Gaza, Lebanon, Syria and Saudi Arabia. It is their first meeting since Eisenkot became prime minister."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-20T17:00:00Z",
+    "title": "ڕووبیۆ: ئەمریکا پابەندی هاوکاری لەگەڵ هەرێمی کوردستانە",
+    "body": "مارکۆ ڕووبیۆ، وەزیری دەرەوەی ئەمریکا، لە دوو نامەدا بۆ نێچیرڤان بارزانی و مەسرور بارزانی پابەندیی واشنتۆنی بە هاوکاری لەگەڵ هەرێم دووپات کردەوە. ستایشی پێشکەوتنی بەرچاوی چاکسازی لە پێشمەرگەدا کرد. گوتی دەیەوێت پەیوەندیی نزیک لەگەڵ هەردوو بەغدا و هەولێر بپارێزێت.",
+    "title_ar": "روبيو يؤكد التزام واشنطن بالتعاون مع إقليم كوردستان",
+    "body_ar": "أكد وزير الخارجية الأمريكي ماركو روبيو، في رسالتين إلى نيجيرفان بارزاني ومسرور بارزاني، التزام واشنطن بالتعاون مع إقليم كوردستان. وأشاد بالتقدم الكبير في إصلاح قوات البيشمركة. وقال إنه يريد الحفاظ على علاقات وثيقة مع بغداد وأربيل معا.",
+    "title_en": "Rubio reaffirms US commitment to Kurdistan Region",
+    "body_en": "US Secretary of State Marco Rubio reaffirmed Washington's commitment to cooperation with the Kurdistan Region in letters to Nechirvan Barzani and Masrour Barzani. He praised significant progress in Peshmerga reforms. He said he wants close ties with both Baghdad and Erbil."
+  },
+  {
+    "cat": "energy",
+    "country": "ئێران",
+    "at": "2026-12-20T16:30:00Z",
+    "title": "پەرلەمانی ئێران متمانەی بە حەمید بووەرد دا بۆ وەزارەتی نەوت",
+    "body": "پەرلەمانی ئێران بە 246 دەنگ بەرامبەر 10 دەنگ متمانەی بە حەمید بووەرد دا وەک وەزیری نەوت. بووەرد لە فێبریوەری 2025ەوە لە ژێر سزای ئەمریکادایە. لە ئۆکتۆبەرەوە وەزیری نەوتی بە وەکالەت بووە و پێشتر سەرۆکی کۆمپانیای نیشتمانیی نەوتی ئێران بووە.",
+    "title_ar": "البرلمان الإيراني يمنح الثقة لحميد بوارد وزيرا للنفط",
+    "body_ar": "منح البرلمان الإيراني الثقة لحميد بوارد وزيرا للنفط بأغلبية 246 صوتا مقابل 10. ويخضع بوارد لعقوبات أمريكية منذ فبراير 2025. وكان يشغل منصب وزير النفط بالوكالة منذ أكتوبر، وترأس سابقا شركة النفط الوطنية الإيرانية.",
+    "title_en": "Iran approves sanctioned Hamid Bovard as oil minister",
+    "body_en": "Iran's parliament approved Hamid Bovard as oil minister by 246 votes to 10. Bovard has been under US sanctions since February 2025. He had served as acting oil minister since October and earlier headed the National Iranian Oil Company."
+  },
+  {
+    "cat": "politics",
+    "country": "ئەوروپا",
+    "at": "2026-12-20T15:00:00Z",
+    "title": "یەکێتیی ئەوروپا هێرشەکانی ئێران بۆ سەر کەشتییەکان ڕیسوا دەکات",
+    "body": "یەکێتیی ئەوروپا دوای هێرش بۆ سەر لانیکەم 8 کەشتی لە ڕۆژی شەممە، ڕایگەیاند هێرشە بەردەوامەکانی ئێران بۆ سەر کەشتییە بازرگانییەکان قبووڵ ناکرێن. داوای لە تاران کرد یەکسەر هەموو هێرشەکان ڕابگرێت. گوتیشی لەگەڵ هاوبەشەکانی بۆ وەڵامێک هەماهەنگی دەکات.",
+    "title_ar": "الاتحاد الأوروبي يدين الهجمات الإيرانية على السفن",
+    "body_ar": "دان الاتحاد الأوروبي الهجمات على السفن التجارية بعد استهداف 8 سفن على الأقل يوم السبت، معتبرا أن الهجمات الإيرانية المتواصلة غير مقبولة. ودعا طهران إلى وقف جميع الهجمات فورا. وأكد أنه ينسق مع شركائه بشأن الرد.",
+    "title_en": "EU condemns Iranian attacks on merchant ships",
+    "body_en": "The EU said continuous Iranian attacks on merchant ships are unacceptable, after at least 8 ships were attacked on Saturday. It urged Tehran to stop all attacks immediately. The EU said it is coordinating a response with partners."
+  },
+  {
+    "cat": "security",
+    "country": "ئۆکرانیا",
+    "at": "2026-12-20T14:57:00Z",
+    "title": "ئۆکرانیا دیسان پردی قرمی کردە ئامانج",
+    "body": "ئاکسیۆنۆڤ، بەرپرسی دانراوی ڕووسیا لە قرم، گوتی زیاتر لە 200 درۆن و مووشەک ئاراستەی پردی کێرچ کران و هاتوچۆ ڕاگیراوە. سوپای ئۆکرانیا هێرشەکەی پشتڕاست کردەوە و گوتی کەوانەی پردەکە و هێڵی شەمەندەفەری پێکاوە. ئەندازەی زیانەکان هێشتا پشتڕاست نەکراوەتەوە.",
+    "title_ar": "أوكرانيا تستهدف جسر القرم مجددا",
+    "body_ar": "قال سيرغي أكسيونوف، الحاكم المعين من موسكو في القرم، إن أكثر من 200 مسيّرة وصاروخ أُطلقت على جسر كيرتش، وإن حركة المرور توقفت. وأكد الجيش الأوكراني تنفيذ الهجوم، وقال إنه أصاب قوس الجسر وألحق أضرارا بخط السكة الحديد. ولم يتسنَّ التحقق بعد من حجم الأضرار.",
+    "title_en": "Ukraine strikes Crimean bridge again",
+    "body_en": "Crimea's Moscow-installed head Sergei Aksyonov said more than 200 drones and missiles were fired at the Kerch bridge and traffic was halted. Ukraine's army confirmed the attack and said it hit the bridge arch and damaged the rail tracks. The extent of the damage is not yet confirmed."
+  },
+  {
     "cat": "kurdistan",
     "country": "هەرێمی کوردستان",
     "at": "2026-12-20T13:29:00Z",
@@ -31,6 +108,17 @@
     "body_ar": "منعت السلطات الإيرانية حركة السفن في مضيق هرمز من بعد ظهر السبت حتى صباح الأحد، بسبب رياح تقارب سرعتها 60 كم في الساعة وأمواج يتجاوز ارتفاعها 2.5 متر. وصدر إنذار برتقالي يشمل الخليج ومضيق هرمز وبحر عمان من ليل الأحد حتى ظهر الاثنين.",
     "title_en": "Iran halts Hormuz shipping over bad weather",
     "body_en": "Iran banned vessel traffic in the Strait of Hormuz from Saturday afternoon until Sunday morning due to winds near 60 km/h and waves over 2.5 meters. An orange warning covers the Gulf, Hormuz and the Gulf of Oman from late Sunday until noon Monday."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-20T10:55:00Z",
+    "title": "درۆنێک تانکەرێکی نەوتی لە بەندەرەکانی بەسرە پێکا",
+    "body": "شانەی ڕاگەیاندنی ئەمنیی عێراق ڕایگەیاند، درۆنێکی نەناسراو تانکەری SHT2ـی لە ناوچەی بارکردنی نەوت لە بەندەرەکانی بەسرە پێکا. پارچەکانی درۆنەکە کەوتنە سەر تانکەرێکی دیکە بە ناوی OPHELIA1. کەس زیانی پێنەگەیشتووە و ئەمە سێیەم هێرشە لە ماوەی کەمتر لە هەفتەیەکدا.",
+    "title_ar": "مسيّرة تستهدف ناقلة نفط في موانئ البصرة",
+    "body_ar": "أعلنت خلية الإعلام الأمني العراقية أن طائرة مسيّرة مجهولة أصابت الناقلة SHT2 في منطقة تحميل النفط بموانئ البصرة. وسقط حطام المسيّرة على ناقلة ثانية تدعى OPHELIA1. ولم تقع إصابات، وهذا ثالث هجوم من نوعه في أقل من أسبوع.",
+    "title_en": "Drone hits oil tanker at Iraq's Basra ports",
+    "body_en": "Iraq's security media cell said an unidentified drone hit the tanker SHT2 in the oil loading area at Basra ports. Debris fell on a second tanker, OPHELIA1. No one was hurt, and it was the third such attack in less than a week."
   },
   {
     "cat": "kurdistan",
@@ -350,93 +438,5 @@
     "body_ar": "ارتفع خام برنت يوم الجمعة 0.4% ليستقر عند 90.02 دولار للبرميل. وحقق مكاسب أسبوعية بلغت 6.2% بفعل الهجمات على ناقلات النفط في الخليج. في المقابل، تراجع الخام الأمريكي 0.32% إلى 81.25 دولار.",
     "title_en": "Brent settles at $90.02, up 6.2% on the week",
     "body_en": "Brent crude rose 0.4% on Friday to settle at $90.02 a barrel. It gained 6.2% over the week on attacks against tankers in the Gulf. US crude fell 0.32% to $81.25."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-18T17:43:00Z",
-    "title": "هاماک: فێد لە 2027 چەند جارێکی تر سوود بەرز دەکاتەوە",
-    "body": "بێث هاماک، سەرۆکی فێدی کلیڤلاند، لە پۆستێکدا لە لینکدین گوتی: \"پێشبینی دەکەم لیژنەکە پێویستی بێت چەند جارێکی تر لە 2027 سوود بەرز بکاتەوە.\" گوتیشی دابەزاندنی هەڵئاوسان گرنگترین کاری ئەوە. فێد لە 9ی دیسەمبەر سوودی بۆ 4.00% تا 4.25% بەرز کردەوە.",
-    "title_ar": "هاماك: الفيدرالي سيرفع الفائدة بضع مرات أخرى في 2027",
-    "body_ar": "قالت رئيسة الاحتياطي الفيدرالي في كليفلاند بيث هاماك في منشور على لينكدإن: \"أتوقع أن تحتاج اللجنة إلى رفع الفائدة بضع مرات أخرى في 2027\". وأكدت أن خفض التضخم يمثل أولويتها القصوى. وكان الفيدرالي قد رفع الفائدة في 9 ديسمبر إلى نطاق 4.00% - 4.25%.",
-    "title_en": "Hammack: Fed will need a few more hikes in 2027",
-    "body_en": "Cleveland Fed President Beth Hammack said in a LinkedIn post: \"I expect the Committee will need to raise rates a few more times in 2027.\" She said bringing inflation down is her top priority. The Fed raised rates on December 9 to a 4.00% to 4.25% range."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-18T16:31:00Z",
-    "title": "داو جۆنز 1.57% بەرز بووەوە لە ناوەڕاستی بازاڕدا",
-    "body": "لە ناوەڕاستی بازاڕی هەینیدا داو جۆنز 1.57% بەرز بووەوە بۆ 49,741 خاڵ، S&P 500 بە 1.37% و نازداکیش بە 1.32%. پشکی بلاکبێری نزیکەی 14.5% بەرز بووەوە، بەڵام پشکی مایکرۆن و نایکی دابەزین. سوودی بەندی 10 ساڵەی ئەمریکا 4.98%ە.",
-    "title_ar": "داو جونز يرتفع 1.57% في منتصف التداول",
-    "body_ar": "ارتفع مؤشر داو جونز في منتصف تداولات الجمعة بنسبة 1.57% إلى 49,741 نقطة، فيما صعد S&P 500 بنسبة 1.37% وناسداك بنسبة 1.32%. وقفز سهم بلاكبيري نحو 14.5%، في حين تراجع سهما ميكرون ونايكي. وبلغ عائد سندات الخزانة الأمريكية لأجل 10 سنوات 4.98%.",
-    "title_en": "Dow up 1.57% at midday",
-    "body_en": "At midday on Friday the Dow was up 1.57% at 49,741, the S&P 500 rose 1.37% and the Nasdaq 1.32%. BlackBerry jumped about 14.5%, while Micron and Nike fell. The US 10-year Treasury yield stood at 4.98%."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-18T15:30:00Z",
-    "title": "باراک: بەغدا و هەولێر پێشکەوتنی ڕاستەقینەیان بەدەست هێناوە",
-    "body": "تۆم باراک، نێردەی تایبەتی ئەمریکا بۆ سووریا و عێراق، ڕایگەیاند بەغدا و هەولێر لە چارەسەرکردنی زۆرێک لە کێشەکاندا پێشکەوتنی ڕاستەقینەیان بەدەست هێناوە. داوای کرد کێشەکان بە دیالۆگ و لە چوارچێوەی دەستووردا چارەسەر بکرێن. وتیشی ئەمریکا بڕیار بەسەر عێراقدا ناسەپێنێت.",
-    "title_ar": "باراك: بغداد وأربيل حققتا تقدما حقيقيا في حل الخلافات",
-    "body_ar": "قال المبعوث الأمريكي الخاص إلى سوريا والعراق توم باراك إن بغداد وأربيل حققتا تقدما حقيقيا في حل كثير من الخلافات. ودعا إلى تسوية الخلافات عبر الحوار وضمن إطار الدستور. وأكد أن واشنطن لا تفرض قراراتها على العراق.",
-    "title_en": "Barrack: Baghdad and Erbil have made real progress",
-    "body_en": "US special envoy for Syria and Iraq Tom Barrack said Baghdad and Erbil have made genuine progress on many disputes. He urged both sides to settle differences through dialogue and within the constitution. He said the US does not impose decisions on Iraq."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-18T15:03:00Z",
-    "title": "متمانەی بەکاربەری ئەمریکا گەیشتە 56.4، بەرزترین لە 10 مانگدا",
-    "body": "خوێندنەوەی کۆتایی پێوەری متمانەی بەکاربەری زانکۆی میشیگان بۆ دیسەمبەر گەیشتە 56.4، لە 51.5ی نۆڤەمبەرەوە. چاوەڕوانی هەڵئاوسان بۆ ساڵێک دابەزی بۆ 3.5% لە 3.7%ەوە. چاوەڕوانی 5 ساڵەش دابەزی بۆ 3.2% لە 3.3%ەوە.",
-    "title_ar": "ثقة المستهلك الأمريكي تصعد إلى 56.4، أعلى مستوى في 10 أشهر",
-    "body_ar": "ارتفعت القراءة النهائية لمؤشر جامعة ميشيغان لثقة المستهلك في ديسمبر إلى 56.4 مقابل 51.5 في نوفمبر. وتراجعت توقعات التضخم لعام واحد إلى 3.5% من 3.7%. كما انخفضت توقعات التضخم لخمس سنوات إلى 3.2% من 3.3%.",
-    "title_en": "US consumer sentiment rises to 56.4, a 10-month high",
-    "body_en": "The University of Michigan final consumer sentiment reading for December rose to 56.4 from 51.5 in November. One-year inflation expectations fell to 3.5% from 3.7%. Five-year expectations eased to 3.2% from 3.3%."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-18T15:00:00Z",
-    "title": "برێنت گەیشتە 89.86 دۆلار، ئاژانسی وزە: دابینکردن کەمی کرد",
-    "body": "نرخی نەوتی برێنت هەینی 0.2% بەرز بووەوە بۆ 89.86 دۆلار بۆ هەر بەرمیلێک. ئاژانسی نێودەوڵەتی وزە دەڵێت دابینکردنی نەوتی جیهان لە نۆڤەمبەردا 2.3 ملیۆن بەرمیل لە ڕۆژێکدا کەمی کرد. هێرشەکانی سەر تانکەرەکان گەیشتوونەتە نزیک بەندەری بەسرە و کەناری سعودیە.",
-    "title_ar": "برنت عند 89.86 دولار ووكالة الطاقة تسجل تراجع الإمدادات",
-    "body_ar": "ارتفع خام برنت يوم الجمعة بنسبة 0.2% إلى 89.86 دولار للبرميل. وأفادت وكالة الطاقة الدولية بأن إمدادات النفط العالمية تراجعت في نوفمبر بمقدار 2.3 مليون برميل يوميا. وامتدت الهجمات على الناقلات إلى محيط ميناء البصرة وقبالة السواحل السعودية.",
-    "title_en": "Brent at $89.86 as IEA reports supply drop",
-    "body_en": "Brent crude rose 0.2% on Friday to $89.86 a barrel. The IEA said global oil supply fell by 2.3 million barrels a day in November. Tanker attacks have spread to areas near Iraq's Basra port and off the Saudi coast."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-18T14:19:00Z",
-    "title": "ویلیامز: ڕەنگە سوو پێویستی بە بەرزکردنەوەی زیاتر بێت",
-    "body": "جۆن ویلیامز، سەرۆکی فیدی نیویۆرک، وتی هەڵاوسان زیاتر لە داواکارییەوە دێت و ئەمە واتای سووی کەمێک بەرزترە. وتی چاوەڕێ دەکات هەڵاوسان لە 2029 بگەڕێتەوە بۆ 2%. فید لە 9ی دیسەمبەر سووی بەرزکردەوە بۆ 4% تا 4.25%.",
-    "title_ar": "ويليامز: الفائدة قد تحتاج إلى مزيد من الرفع",
-    "body_ar": "قال رئيس الاحتياطي الفيدرالي في نيويورك جون ويليامز إن التضخم بات مدفوعا بالطلب أكثر، وهو ما يستدعي فائدة أعلى بعض الشيء. وأضاف أنه يتوقع عودة التضخم إلى 2% في 2029. وكان الفيدرالي قد رفع الفائدة في 9 ديسمبر إلى نطاق 4% إلى 4.25%.",
-    "title_en": "Williams: rates likely need to move higher",
-    "body_en": "New York Fed President John Williams said inflation is now driven more by demand, which implies somewhat higher interest rates. He expects inflation to return to 2% in 2029. The Fed raised rates on December 9 to a range of 4% to 4.25%."
-  },
-  {
-    "cat": "politics",
-    "country": "ئەڵمانیا",
-    "at": "2026-12-18T13:00:00Z",
-    "title": "8 وڵات لە بەرلین داوای ڕاگرتنی هێرش بۆ سەر کەشتییەکان دەکەن",
-    "body": "وەزیرانی دەرەوەی 8 وڵات، لەوانە سعودیە و تورکیا و میسر و پاکستان، لە بەرلین داوایان کرد هێرشەکان بۆ سەر کەشتییە بازرگانییەکان ڕابگیرێن. وەزیری دەرەوەی ئەڵمانیا وتی ئێران بازرگانی جیهانی لە گەرووی هورمز بە بارمتە گرتووە. عەباس عێراقچی، وەزیری دەرەوەی ئێران، کۆبوونەوەکەی بە وروژێنەر ناوبرد.",
-    "title_ar": "8 دول تدعو في برلين إلى وقف الهجمات على السفن التجارية",
-    "body_ar": "دعا وزراء خارجية 8 دول، بينها السعودية وتركيا ومصر وباكستان، خلال اجتماع في برلين إلى وقف الهجمات على السفن التجارية. وقال وزير الخارجية الألماني إن إيران تحتجز التجارة العالمية رهينة في مضيق هرمز. في المقابل، وصف وزير الخارجية الإيراني عباس عراقجي الاجتماع بأنه استفزازي.",
-    "title_en": "8 countries in Berlin call for end to attacks on ships",
-    "body_en": "Foreign ministers of 8 countries, including Saudi Arabia, Turkey, Egypt and Pakistan, called in Berlin for an end to attacks on commercial ships. Germany's foreign minister said Iran is holding global trade hostage in the Strait of Hormuz. Iranian Foreign Minister Abbas Araghchi called the meeting provocative."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-18T11:14:00Z",
-    "title": "سەرۆک وەزیرانی عێراق سەردانی جورف ئەلسەخەری کرد",
-    "body": "عەلی زەیدی، سەرۆک وەزیرانی عێراق، هەینی سەردانی جورف ئەلسەخەری کرد. ئەمە یەکەم سەردانی سەرۆک وەزیرانێکی عێراقە بۆ ئەو شارۆچکەیە لە 2014ـەوە. میدیای فەرمی دەڵێت زیاتر لە 300 چەکداری کەتائیب حزبوڵڵا لە سەنتەرێکی تۆمارکردن لە پارێزگای موسەننا وەرگیراون.",
-    "title_ar": "رئيس الوزراء العراقي يزور جرف الصخر",
-    "body_ar": "زار رئيس الوزراء العراقي علي الزيدي جرف الصخر يوم الجمعة، في أول زيارة لرئيس وزراء عراقي إلى البلدة منذ عام 2014. وذكرت وسائل الإعلام الرسمية أن أكثر من 300 مقاتل من كتائب حزب الله استُقبلوا في مركز تسجيل بمحافظة المثنى.",
-    "title_en": "Iraqi PM visits Jurf al-Sakhar",
-    "body_en": "Iraqi Prime Minister Ali al-Zaidi visited Jurf al-Sakhar on Friday, the first visit by an Iraqi PM to the town since 2014. State media said more than 300 Kataib Hezbollah fighters were received at a registration centre in Muthanna province."
   }
 ]
