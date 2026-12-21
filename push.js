@@ -154,7 +154,7 @@ export async function pushTick(env, now = Date.now()) {
       if (!['NFP', 'CPI', 'FOMC'].includes(n.kind) || !(n.pred || n.has_pred) || !['hit', 'miss'].includes(n.result)) continue;
       if (now - Date.parse(n.at) > 36 * 3600e3) continue;
       // CPI and Core CPI come out together: one message for both
-      await addMessage(env, { id: 'review-' + n.kind + '-' + n.at, kind: 'review', title: `${n.name}: ${n.result === 'hit' ? 'پێشبینییەکەمان سەرکەوتوو بوو' : 'ئەمجارە پێشبینییەکەمان هەڵە دەرچوو'}`,
+      await addMessage(env, { id: 'review-' + n.kind + '-' + n.at, kind: 'review', title: `${n.name}: ${n.result === 'hit' ? 'پێشبینییەکەمان سەرکەوتوو بوو' : 'ئەمجارە پێشبینییەکەمان سەرنەکەوتوو بوو'}`,
         body: `${n.act ? (n.kind === 'FOMC' ? `سوود بوو بە ${n.act}. ` : `ژمارەکە ${n.act} هات. `) : ''}وردەکارییەکەی لە بەشی ئەنجامدایە`, url: '#results',
         i18n: { ar: { title: `${n.name_ar || n.name}: ${n.result === 'hit' ? 'توقعنا نجح' : 'هذه المرة لم ينجح توقعنا'}`, body: `${n.act ? (n.kind === 'FOMC' ? `أصبحت الفائدة ${n.act}. ` : `جاء الرقم ${n.act}. `) : ''}التفاصيل في قسم النتائج` },
                 en: { title: `${n.name_en || n.name}: ${n.result === 'hit' ? 'our forecast was a hit' : 'this time our forecast missed'}`, body: `${n.act ? (n.kind === 'FOMC' ? `Rates are now ${n.act}. ` : `The figure came in at ${n.act}. `) : ''}Details are in the Results section` } } });
