@@ -1,5 +1,71 @@
 [
   {
+    "cat": "economy",
+    "country": "جیهان",
+    "at": "2026-12-22T11:10:00Z",
+    "title": "زێڕ دابەزییە خوار 3600 دۆلار",
+    "body": "نرخی زێڕ نزیکەی 0.75% دابەزی و گەیشتە نزیکەی 3590 دۆلار، نزمترین ئاست لە 2ی دیسەمبەرەوە. سوودی بۆندی 10 ساڵەی ئەمریکا لە سەرووی 5% ماوەتەوە. داتای PCEی ئەمریکا سبەی چوارشەممە بڵاودەکرێتەوە.",
+    "title_ar": "الذهب يهبط دون 3600 دولار",
+    "body_ar": "تراجع سعر الذهب بنحو 0.75% إلى قرابة 3590 دولارا، وهو أدنى مستوى له منذ 2 ديسمبر. وبقي عائد سندات الخزانة الأمريكية لأجل 10 سنوات فوق 5%. وتصدر بيانات مؤشر PCE الأمريكي غدا الأربعاء.",
+    "title_en": "Gold slips below $3600",
+    "body_en": "Gold fell about 0.75% to around $3590, its lowest level since December 2. The US 10-year yield stayed above 5%. US PCE inflation data is due on Wednesday."
+  },
+  {
+    "cat": "politics",
+    "country": "ڕووسیا",
+    "at": "2026-12-22T10:00:00Z",
+    "title": "کرێملین ئاگربەستی کریسمس لەگەڵ ئۆکرانیا پشتڕاست کردەوە",
+    "body": "دیمیتری پێسکۆڤ وتەبێژی کرێملین وتی ئاگربەستی کریسمس و سەری ساڵ لەگەڵ ئۆکرانیا پشتڕاست کراوەتەوە و هیچ گۆڕانکارییەک نییە. وتیشی هێرشەکانی ئەم دواییەی سەر پردی قرم کار ناکەنە سەر ڕێککەوتنەکە.",
+    "title_ar": "الكرملين يؤكد هدنة عيد الميلاد مع أوكرانيا",
+    "body_ar": "قال المتحدث باسم الكرملين دميتري بيسكوف إن هدنة عيد الميلاد ورأس السنة مع أوكرانيا مؤكدة ولا تغيير عليها. وأضاف أن الهجمات الأخيرة على جسر القرم لن تؤثر في الاتفاق.",
+    "title_en": "Kremlin confirms Christmas ceasefire with Ukraine",
+    "body_en": "Kremlin spokesman Dmitry Peskov said the Christmas and New Year ceasefire with Ukraine is confirmed, with no changes. He said recent attacks on the Crimean bridge will not affect the deal."
+  },
+  {
+    "cat": "energy",
+    "country": "ئێران",
+    "at": "2026-12-22T09:30:00Z",
+    "title": "سوپای پاسداران: 2 کەشتیی نەوت بەر مین کەوتن لە هورمز",
+    "body": "هێزی دەریایی سوپای پاسداران وتی 2 کەشتیی نەوت لە گەرووی هورمز بەر مینی دەریایی کەوتوون، یەکێکیان ئاگری گرت و ئەوی تر تەقییەوە. ئەم بانگەشەیە هێشتا پشتڕاست نەکراوەتەوە. نرخی نەوتی برێنت نزیکەی 91 دۆلارە.",
+    "title_ar": "الحرس الثوري: ناقلتا نفط اصطدمتا بألغام في هرمز",
+    "body_ar": "أعلنت القوة البحرية للحرس الثوري الإيراني أن ناقلتي نفط اصطدمتا بألغام بحرية في مضيق هرمز، فاشتعلت النيران في إحداهما وانفجرت الأخرى. ولم يتأكد هذا الادعاء من مصدر مستقل بعد. ويتداول خام برنت قرب 91 دولارا.",
+    "title_en": "IRGC says 2 tankers hit mines in Hormuz",
+    "body_en": "Iran's IRGC Navy said 2 oil tankers hit sea mines in the Strait of Hormuz, with one catching fire and the other exploding. The claim is not yet confirmed. Brent is trading near $91."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-22T09:14:00Z",
+    "title": "عێراق بە ئەمریکا: خاکمان بۆ هێرش بەکارناهێنرێت",
+    "body": "حکومەتی عێراق بە بەرپرسی کاروباری باڵیۆزخانەی ئەمریکای ڕاگەیاند کە سوورە لەسەر ڕێگرتن لە بەکارهێنانی خاکەکەی بۆ هێرشکردنە سەر وڵاتانی تر. هەروەها وتی چەک تەنها لە دەستی دەوڵەتدا دەبێت.",
+    "title_ar": "العراق للولايات المتحدة: لن نسمح باستخدام أراضينا لمهاجمة الآخرين",
+    "body_ar": "أبلغت الحكومة العراقية القائم بالأعمال الأمريكي تصميمها على منع استخدام أراضي العراق لشن هجمات على دول أخرى. وأكدت عزمها حصر السلاح بيد الدولة.",
+    "title_en": "Iraq tells US its land won't be used for attacks",
+    "body_en": "The Iraqi government told the US charge d'affaires it is determined to stop its territory being used to attack other countries. It also said weapons must stay under state control."
+  },
+  {
+    "cat": "energy",
+    "country": "ئیمارات",
+    "at": "2026-12-22T08:00:00Z",
+    "title": "کەشتییەکی گازی شل لە نزیک خۆرفەکان پێکرا",
+    "body": "UKMTO وتی کەشتییەکی LNG لە 7 میلی دەریایی باشووری ڕۆژهەڵاتی خۆرفەکان لە ئیمارات بە تەنێکی نەناسراو پێکرا. ئاگرێک کەوتەوە و کوژێنرایەوە، هەموو کارمەندان سەلامەتن. ڕۆژی دووشەممەش کەشتییەکی نەوت لە نزیک فاو لە عێراق پێکرا.",
+    "title_ar": "استهداف ناقلة غاز مسال قبالة خورفكان",
+    "body_ar": "أفادت هيئة UKMTO بأن ناقلة غاز طبيعي مسال أصيبت بمقذوف مجهول على بعد 7 أميال بحرية جنوب شرق خورفكان في الإمارات. واندلع حريق جرى إخماده، وجميع أفراد الطاقم بخير. وكانت ناقلة نفط قد أصيبت الاثنين قبالة الفاو في العراق.",
+    "title_en": "LNG tanker hit off UAE's Khor Fakkan",
+    "body_en": "UKMTO said an LNG tanker was hit by an unknown projectile 7 nautical miles southeast of Khor Fakkan, UAE. A fire broke out and was put out, and all crew are safe. An oil tanker was also hit off Iraq's Al Faw on Monday."
+  },
+  {
+    "cat": "politics",
+    "country": "پاکستان",
+    "at": "2026-12-22T07:17:00Z",
+    "title": "پاکستان هەوڵی ئاگربەست دەدات لە هورمز و باب ئەلمەندەب",
+    "body": "شەهباز شەریف سەرۆک وەزیرانی پاکستان لە مەسقەت وتی وڵاتەکەی هەموو هەوڵێک دەدات بۆ پاراستنی کەشتییەکان لە گەرووی هورمز و باب ئەلمەندەب. پاکستان و عومان ڕۆڵی ناوبژیوانی خۆیان دووپات کردەوە.",
+    "title_ar": "باكستان تسعى لوقف إطلاق النار في هرمز وباب المندب",
+    "body_ar": "قال رئيس الوزراء الباكستاني شهباز شريف من مسقط إن بلاده تبذل قصارى جهدها لحماية السفن في مضيقي هرمز وباب المندب. وجددت باكستان وسلطنة عمان التزامهما بدور الوساطة.",
+    "title_en": "Pakistan pushes for Hormuz, Bab el-Mandeb ceasefire",
+    "body_en": "Pakistan's PM Shehbaz Sharif said in Muscat his country is doing its best to protect ships in Hormuz and Bab el-Mandeb. Pakistan and Oman reaffirmed their mediation roles."
+  },
+  {
     "cat": "energy",
     "country": "جیهان",
     "at": "2026-12-22T04:00:00Z",
@@ -42,6 +108,17 @@
     "body_ar": "أقر مجلس النواب الأمريكي بأغلبية 331 صوتا مقابل 0 حزمة قوانين للرقابة على تصدير الرقائق، بعد أن أقرها مجلس الشيوخ. وتشدد القوانين تصدير رقائق الذكاء الاصطناعي المتقدمة إلى الصين، وتلزم بوضع وسائل تتبع في الرقائق المصدرة. وتنتقل الحزمة الآن إلى الرئيس ترامب لتوقيعها.",
     "title_en": "Congress passes chip export limits",
     "body_en": "The US House voted 331 to 0 to pass a package of chip export control bills, after the Senate had approved it. The bills tighten exports of advanced AI chips to China and require tracking in exported chips. The package now goes to President Trump to sign."
+  },
+  {
+    "cat": "economy",
+    "country": "ئەمریکا",
+    "at": "2026-12-21T21:41:00Z",
+    "title": "ترەمپ باجی 100% لەسەر هاوردەی خەڵووزی ئەنتراسایت دانا",
+    "body": "ترەمپ باجی 100% لەسەر هاوردەی خەڵووزی ئەنتراسایت دانا بە بیانووی ئاسایشی نیشتمانی. بۆ ئەوروپا، یابان، کۆریای باشوور و تایوان سنوورەکە 15%ە و بۆ بەریتانیا 10%. لە 11ی جەنیوەری 2027 جێبەجێ دەکرێت.",
+    "title_ar": "ترامب يفرض رسوما بنسبة 100% على واردات فحم الأنثراسايت",
+    "body_ar": "فرض ترامب رسوما جمركية بنسبة 100% على واردات فحم الأنثراسايت بدواعي الأمن القومي. وحُدد سقف 15% لواردات الاتحاد الأوروبي واليابان وكوريا الجنوبية وتايوان، و10% لبريطانيا. ويبدأ التطبيق في 11 يناير 2027.",
+    "title_en": "Trump sets 100% tariff on anthracite coal imports",
+    "body_en": "Trump imposed a 100% tariff on anthracite coal imports, citing national security. Imports from the EU, Japan, South Korea and Taiwan are capped at 15%, and the UK at 10%. It takes effect on January 11, 2027."
   },
   {
     "cat": "economy",
@@ -119,6 +196,17 @@
     "body_ar": "اشتعلت النيران مساء الاثنين في سيارة على طريق البطحاء باتجاه البصرة في محافظة ذي قار، ما أسفر عن مقتل 4 أشخاص وإصابة السائق بجروح خطيرة. وأفادت مصادر أمنية بأن بعض القتلى ليسوا عراقيين. ونقل موقع أكسيوس عن مسؤول أمريكي أن الولايات المتحدة نفذت الضربة، فيما لم تؤكد بغداد سبب الحادث بعد.",
     "title_en": "4 killed as car blows up in Iraq's Dhi Qar",
     "body_en": "A car caught fire on the Batha to Basra road in Dhi Qar province on Monday evening, killing 4 people and leaving the driver in critical condition. Security sources said some of the dead were not Iraqi. Axios quoted a US official as saying the US carried out the strike, but Baghdad has not yet confirmed the cause."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-21T13:35:00Z",
+    "title": "پارتی و یەکێتی ئەمڕۆ لە هەولێر کۆبوونەوەی باڵا دەکەن",
+    "body": "پارتی و یەکێتی ڕۆژی سێشەممە لە هەولێر کۆبوونەوەیەکی باڵا دەکەن بە بەشداری 3 وەزیری کورد لە حکومەتی فیدراڵ و تیمی تەکنیکی حکومەتی هەرێم. گفتوگۆکان لەگەڵ بەغدا، بودجە و سنوورەکان لە بەرنامەدان.",
+    "title_ar": "اجتماع رفيع بين الديمقراطي والاتحاد الوطني في أربيل اليوم",
+    "body_ar": "يعقد الحزب الديمقراطي الكوردستاني والاتحاد الوطني الكوردستاني اجتماعا رفيعا في أربيل يوم الثلاثاء، بمشاركة 3 وزراء كورد في الحكومة الاتحادية والفريق الفني لحكومة إقليم كوردستان. وتتصدر جدول الأعمال المحادثات مع بغداد والموازنة والحدود.",
+    "title_en": "KDP and PUK hold high-level meeting in Erbil today",
+    "body_en": "The KDP and PUK hold a high-level meeting in Erbil on Tuesday with 3 Kurdish federal ministers and the KRG technical team. Talks with Baghdad, the budget and the borders are on the agenda."
   },
   {
     "cat": "economy",
@@ -350,93 +438,5 @@
     "body_ar": "أفاد مصدر لقناة كوردستان 24 بأن أربيل وبغداد توصلتا إلى تفاهم بشأن النفط والمنافذ الحدودية ونظام الأسيكودا والجمارك. ولم يتأكد ذلك رسميا بعد. وقد تأجل التصويت على موازنة 2027.",
     "title_en": "Source: Erbil and Baghdad reach understanding on all files",
     "body_en": "A source told Kurdistan24 that Erbil and Baghdad reached an understanding on oil, border crossings, the ASYCUDA customs system and customs. This is not yet officially confirmed. The vote on the 2027 budget has been delayed."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-20T10:00:00Z",
-    "title": "هەفتەی داهاتوو: داتای PCE ی ئەمریکا ڕۆژی چوارشەممە",
-    "body": "ڕۆژی چوارشەممە داتای هەڵاوسانی PCE بۆ مانگی نۆڤەمبەر و GDP ی چارەکی سێیەم بڵاودەکرێنەوە. ڕۆژی پێنجشەممە بازاڕەکانی ئەمریکا کاتژمێر 1 ی دوانیوەڕۆ بە کاتی نیویۆرک دادەخرێن، و هەینی بۆ کریسمس داخراون. زێڕ هەینی لە 3,657.75 دۆلار داخرا.",
-    "title_ar": "الأسبوع المقبل: بيانات PCE الأمريكية يوم الأربعاء",
-    "body_ar": "تصدر يوم الأربعاء بيانات تضخم PCE لشهر نوفمبر والتقدير الثالث للناتج المحلي للربع الثالث. وتغلق الأسواق الأمريكية مبكرا يوم الخميس عند الساعة 1 ظهرا بتوقيت نيويورك، وتبقى مغلقة يوم الجمعة لعطلة عيد الميلاد. وأغلق الذهب يوم الجمعة عند 3,657.75 دولار.",
-    "title_en": "Week ahead: US PCE data due Wednesday",
-    "body_en": "November PCE inflation and the third estimate of Q3 GDP are due on Wednesday. US markets close early at 1 p.m. New York time on Thursday and are shut on Friday for Christmas. Gold closed Friday at $3,657.75."
-  },
-  {
-    "cat": "energy",
-    "country": "سعودیە",
-    "at": "2026-12-20T09:00:00Z",
-    "title": "هاوپەیمانی: درۆنێکی حووسی کۆمپانیای غازی خەزین لە جیددە پێکا",
-    "body": "هاوپەیمانی بە سەرکردایەتی سعودیە ڕایگەیاند درۆنێکی حووسییەکان کۆمپانیای خەزین بۆ غازی شل لە جیددە پێکاوە. حووسییەکان هێشتا بەرپرسیارێتی هێرشەکەیان وەرنەگرتووە. ئەمە چەند کاتژمێرێک دوای ئەوە هات کە حووسییەکان بەندەرەکانی دەریای سووری سعودیەیان هەڕەشە لێکرد.",
-    "title_ar": "التحالف: مسيّرة حوثية تضرب شركة خزين للغاز في جدة",
-    "body_ar": "أعلن التحالف بقيادة السعودية أن طائرة مسيّرة أطلقها الحوثيون استهدفت شركة خزين للغاز المسال في جدة. ولم يتبنَّ الحوثيون الهجوم حتى الآن. ويأتي ذلك بعد ساعات من تهديد الحوثيين باستهداف موانئ السعودية على البحر الأحمر.",
-    "title_en": "Coalition says Houthi drone hit Khazeen gas company in Jeddah",
-    "body_en": "The Saudi-led coalition said a Houthi drone struck the Khazeen LPG company in Jeddah. The Houthis have not claimed the attack. It came hours after the Houthis threatened Saudi Red Sea ports."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-20T08:14:00Z",
-    "title": "پارتی و یەکێتی لە بەغدا هەڵوێستیان لەسەر بودجەی 2027 یەکخست",
-    "body": "پارتی و یەکێتی ئێوارەی شەممە لە بەغدا بە سەرۆکایەتی بافڵ تاڵەبانی کۆبوونەوە. بافڵ تاڵەبانی گوتی خەڵک پێویست ناکات نیگەران بێت. بەپێی ڕەشنووسەکە، بەشی هەرێم 12.67% ە بەرامبەر ڕادەستکردنی هەموو داهاتی نەوت و گومرگ و باج.",
-    "title_ar": "الحزبان الكورديان يوحّدان موقفهما في بغداد بشأن موازنة 2027",
-    "body_ar": "عقد الحزب الديمقراطي الكوردستاني والاتحاد الوطني الكوردستاني اجتماعا في بغداد مساء السبت برئاسة بافل طالباني. وقال طالباني إنه لا داعي لقلق المواطنين. وتحدد مسودة الموازنة حصة إقليم كوردستان بنسبة 12.67% مقابل تسليم جميع إيرادات النفط والجمارك والضرائب.",
-    "title_en": "KDP and PUK unify stance in Baghdad on 2027 budget",
-    "body_en": "The KDP and PUK met in Baghdad on Saturday evening, chaired by Bafel Talabani. Talabani said people have no need to worry. The draft budget sets the Region's share at 12.67% in return for handing over all oil, customs and tax revenue."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-20T08:10:00Z",
-    "title": "ڕاپۆرت: هەڵوەشاندنەوەی 3 لیوای کەتائیب حزبوڵڵا هەڵوەشێنرایەوە",
-    "body": "ڕۆژنامەی ئەلئەخبار بڵاویکردەوە کە ڕێککەوتنێکی سیاسی و ئەمنی قەیرانی جورف ئەلسەخەری کۆتایی پێهێنا. بەپێی ڕاپۆرتەکە، 3 لیواکە لەناو حەشدی شەعبیدا دەمێننەوە و بڕیاری هەڵوەشاندنەوە و مۆڵەتی 72 کاتژمێر هەڵوەشێنراوەتەوە. ئەمە هێشتا پشتڕاست نەکراوەتەوە.",
-    "title_ar": "تقرير: إلغاء قرار حل 3 ألوية مرتبطة بكتائب حزب الله",
-    "body_ar": "أفادت صحيفة الأخبار بأن تسوية سياسية وأمنية أنهت أزمة جرف الصخر. ووفق التقرير، تبقى الألوية الثلاثة ضمن الحشد الشعبي، وأُلغي قرار حلها ومهلة الـ72 ساعة. ولم يتأكد ذلك رسميا بعد.",
-    "title_en": "Report: order to dissolve 3 Kataib Hezbollah brigades cancelled",
-    "body_en": "Al-Akhbar newspaper reported that a political and security deal ended the Jurf al-Sakhar crisis. Under the report, the 3 brigades stay in the Popular Mobilization Forces, and the dissolution order and 72-hour deadline were cancelled. This is not yet confirmed."
-  },
-  {
-    "cat": "security",
-    "country": "ئۆکرانیا",
-    "at": "2026-12-20T06:00:00Z",
-    "title": "هێرشی ڕووسیا لە زاپۆریژیا 4 کوژراو و 65 برینداری لێکەوتەوە",
-    "body": "ڕووسیا شەوی ڕابردوو 311 درۆنی ئاراستەی ئۆکرانیا کرد و هێزی ئاسمانی ئۆکرانیا گوتی 230یانی خستووە یان پەکی خستوون. لە زاپۆریژیا لە ماوەی ڕۆژێکدا 4 کەس کوژران و 65 کەس بریندار بوون، 2 منداڵیان تێدایە. ژمارەکان سەرەتایین.",
-    "title_ar": "هجوم روسي يوقع 4 قتلى و65 جريحا في زابوريجيا",
-    "body_ar": "أطلقت روسيا الليلة الماضية 311 مسيّرة باتجاه أوكرانيا، وقال سلاح الجو الأوكراني إنه أسقط أو عطّل 230 منها. وفي زابوريجيا قُتل 4 أشخاص وأصيب 65 بينهم طفلان خلال يوم واحد. والأرقام أولية.",
-    "title_en": "Russian attack on Zaporizhzhia kills 4, wounds 65",
-    "body_en": "Russia launched 311 drones at Ukraine overnight, and Ukraine's air force said it downed or suppressed 230. In Zaporizhzhia 4 people were killed and 65 wounded over the past day, including 2 children. The figures are preliminary."
-  },
-  {
-    "cat": "energy",
-    "country": "ئەمریکا",
-    "at": "2026-12-20T05:00:00Z",
-    "title": "ڕوبیۆ: ڕێڕەوی هورمز نزیکەی 80% گەڕاوەتەوە",
-    "body": "مارکۆ ڕوبیۆ، وەزیری دەرەوەی ئەمریکا، بە فۆکس نیوزی گوت هاتوچۆی وزە لە گەرووی هورمز نزیکەی 80% گەڕاوەتەوە و هەموو شەوێک 20 تا 30 کەشتی نەوت دەردەچن. گوتی تەنها نەوتی ئێران ناگاتە دەرەوە. هەروەها گوتی واشنتن نزیک نییە لە ڕێککەوتنێک بۆ کۆتاییهێنان بە شەڕی ئێران.",
-    "title_ar": "روبيو: تدفقات الطاقة عبر هرمز عادت إلى نحو 80%",
-    "body_ar": "قال وزير الخارجية الأمريكي ماركو روبيو لقناة فوكس نيوز إن تدفقات الطاقة عبر مضيق هرمز عادت إلى نحو 80%، وإن ما بين 20 و30 سفينة محملة بالنفط تعبر كل ليلة. وأضاف أن النفط الإيراني وحده لا يخرج من المنطقة. كما أشار إلى أن واشنطن ليست قريبة من اتفاق لإنهاء الحرب مع إيران.",
-    "title_en": "Rubio: Hormuz energy flows back to about 80%",
-    "body_en": "US Secretary of State Marco Rubio told Fox News that energy flows through the Strait of Hormuz are back to roughly 80%, with 20 to 30 oil ships leaving every night. He said only Iranian oil is not getting out. He also said Washington is not close to a deal to end the war with Iran."
-  },
-  {
-    "cat": "security",
-    "country": "ئوردن",
-    "at": "2026-12-19T21:15:00Z",
-    "title": "ئوردن 9 کەسی تۆمەتبار بە تیرۆر لە سێدارە دا",
-    "body": "ئوردن 9 کەسی بە تاوانی تیرۆر لە سێدارە دا، لەنێویاندا 3 کەس بەهۆی هێرشی سەر کڵێسایەک لە کەرەک لە 23ی مانگی 10 کە 9 کەسی کوشت. ئەمە گەورەترین لە سێدارەدانی بەکۆمەڵە لە ساڵی 2017ەوە.",
-    "title_ar": "الأردن ينفذ حكم الإعدام بـ9 مدانين بالإرهاب",
-    "body_ar": "نفذ الأردن حكم الإعدام شنقا بـ9 مدانين في قضايا إرهاب، بينهم 3 أدينوا بالهجوم على كنيسة في الكرك في 23 تشرين الأول أسفر عن مقتل 9 أشخاص. وهو أكبر تنفيذ جماعي لأحكام الإعدام في المملكة منذ عام 2017.",
-    "title_en": "Jordan hangs 9 convicted of terrorism",
-    "body_en": "Jordan hanged 9 people convicted of terrorism, including 3 over the October 23 attack on a church in Karak that killed 9 people. It is the country's largest mass execution since 2017."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-19T21:09:00Z",
-    "title": "دەنگدان لەسەر بودجەی 2027 بۆ 26ی کانوونی یەکەم دواخرا",
-    "body": "ئەنجومەنی وەزیرانی عێراق شەممە دەنگدانی لەسەر پڕۆژەی بودجەی 2027 یەک هەفتە دواخست، ئەمە دووەم دواخستنە لە ماوەی هەفتەیەکدا. هۆکاری دواخستن ڕانەگەیەندرا. هەرێم داوای 14.14% دەکات، بەڵام ڕێژەی بەغدا 12.68%ە.",
-    "title_ar": "تأجيل التصويت على موازنة 2027 إلى 26 كانون الأول",
-    "body_ar": "أرجأ مجلس الوزراء العراقي يوم السبت التصويت على مشروع موازنة 2027 لمدة أسبوع، في ثاني تأجيل خلال أسبوع واحد، دون ذكر الأسباب. ويطالب إقليم كوردستان بحصة 14.14%، فيما تعتمد بغداد نسبة 12.68%.",
-    "title_en": "Iraq delays 2027 budget vote to December 26",
-    "body_en": "Iraq's cabinet on Saturday postponed its vote on the draft 2027 budget by one week, the second delay in a week. No reason was given. The Kurdistan Region wants a 14.14% share, while Baghdad's figure is 12.68%."
   }
 ]
