@@ -1,6 +1,72 @@
 [
   {
     "cat": "economy",
+    "country": "ئەمریکا",
+    "at": "2026-12-22T16:31:00Z",
+    "title": "نازداک 1.5% دابەزی، نڤیدیا 4.4% کەوت",
+    "body": "بازاڕەکانی ئەمریکا دابەزین دوای ئەوەی کۆنگرێس یاسای سنووردارکردنی هەناردەی چیپ بۆ چینی پەسەند کرد. نازداک 1.54% و S&P 500 بە 0.76% دابەزین. نڤیدیا 4.4% و مارڤێڵ 9.5% کەوتن.",
+    "title_ar": "ناسداك يتراجع 1.5% وإنفيديا تهبط 4.4%",
+    "body_ar": "تراجعت الأسهم الأمريكية بعد إقرار الكونغرس قانون تشديد قيود تصدير الرقائق إلى الصين. وانخفض مؤشر ناسداك 1.54% ومؤشر S&P 500 بنسبة 0.76%. وهبط سهم إنفيديا 4.4% وسهم مارفل 9.5%.",
+    "title_en": "Nasdaq falls 1.5%, Nvidia down 4.4%",
+    "body_en": "US stocks fell after Congress passed a law tightening chip exports to China. The Nasdaq dropped 1.54% and the S&P 500 fell 0.76% by midday. Nvidia lost 4.4% and Marvell 9.5%."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-22T16:30:00Z",
+    "title": "زەیدی بە نێردەی ئەمریکا: هێرش بۆ سەر هاووڵاتیان قبووڵ ناکەین",
+    "body": "سەرۆک وەزیرانی عێراق عەلی زەیدی لەگەڵ ستیڤن فەیگن، کاربەدەستی باڵیۆزخانەی ئەمریکا، کۆبووەوە. گوتی عێراق هێرش بۆ سەر هاووڵاتیان و خاکەکەی قبووڵ ناکات، ئەمەش دوای هێرشەکەی دوێنێ لە زیقار. ئەمریکا بەرپرسیارێتی هێرشەکەی وەرنەگرتووە.",
+    "title_ar": "الزيدي للقائم بالأعمال الأمريكي: لن نقبل استهداف مواطنينا",
+    "body_ar": "التقى رئيس الوزراء العراقي علي الزيدي القائم بالأعمال الأمريكي ستيفن فاغن، وأكد أن العراق لن يقبل أي اعتداء على مواطنيه أو أراضيه. ويأتي ذلك بعد الهجوم الذي وقع أمس في محافظة ذي قار. ولم تعلن واشنطن مسؤوليتها عن الهجوم.",
+    "title_en": "Iraqi PM tells US envoy attacks on citizens won't be accepted",
+    "body_en": "Iraqi PM Ali al-Zaidi met US charge d'affaires Steven Fagin and said Iraq will not accept attacks on its citizens or its land. This follows Monday's strike in Dhi Qar province. The US has not claimed responsibility for the attack."
+  },
+  {
+    "cat": "politics",
+    "country": "ئیسرائیل",
+    "at": "2026-12-22T15:30:00Z",
+    "title": "ئایزنکۆت ئەمڕۆ ترەمپ دەبینێت، ئێران سەرەکیترین بابەتە",
+    "body": "سەرۆک وەزیرانی ئیسرائیل گادی ئایزنکۆت ئەمڕۆ لە مار-ئا-لاگۆ لەگەڵ ترەمپ کۆدەبێتەوە. بەپێی بەرپرسێکی ئۆفیسەکەی، دەڵێت ڕژێمی ئێران بە هێرشی ئاسمانی ناڕووخێت و دەبێت جەخت لەسەر ڕێگرتن لە چەکی ئەتۆمی بکرێت. هەروەها داوای درێژکردنەوەی هاوکاری سەربازی ساڵانەی 3.8 ملیار دۆلار دەکات.",
+    "title_ar": "آيزنكوت يلتقي ترامب اليوم وإيران على رأس الأجندة",
+    "body_ar": "يلتقي رئيس الوزراء الإسرائيلي غادي آيزنكوت الرئيس ترامب اليوم في منتجع مار-أ-لاغو. وبحسب مسؤول في مكتبه، سيقول إن النظام الإيراني لا يمكن إسقاطه من الجو وإن الأولوية لمنع إيران من امتلاك سلاح نووي. كما سيطلب تمديد المساعدات العسكرية الأمريكية السنوية البالغة 3.8 مليار دولار.",
+    "title_en": "Eisenkot meets Trump today with Iran top of agenda",
+    "body_en": "Israeli PM Gadi Eisenkot meets Trump today at Mar-a-Lago. An official in his office said he will argue Iran's government cannot be toppled from the air and the focus should be stopping a nuclear weapon. He will also ask to extend the $3.8 billion yearly US military aid."
+  },
+  {
+    "cat": "economy",
+    "country": "ئەمریکا",
+    "at": "2026-12-22T15:00:00Z",
+    "title": "متمانەی بەکاربەری ئەمریکا دابەزی بۆ 92.2",
+    "body": "پێوەری متمانەی بەکاربەری کۆنفرانس بۆرد لە دیسەمبەردا 10.2 خاڵ دابەزی بۆ 92.2، لە 102.4ی نۆڤەمبەر. پێوەری چاوەڕوانییەکان بۆ 73.8 دابەزی. نیگەرانی لە بازاڕی کار و هەڵاوسان هۆکارە سەرەکییەکانن.",
+    "title_ar": "ثقة المستهلك الأمريكي تتراجع إلى 92.2",
+    "body_ar": "انخفض مؤشر ثقة المستهلك الصادر عن مجلس المؤتمرات 10.2 نقطة في ديسمبر إلى 92.2، مقارنة بـ 102.4 في نوفمبر. وتراجع مؤشر التوقعات إلى 73.8. ويعود التراجع أساسا إلى القلق من سوق العمل والتضخم.",
+    "title_en": "US consumer confidence drops to 92.2",
+    "body_en": "The Conference Board consumer confidence index fell 10.2 points in December to 92.2, from 102.4 in November. The expectations index dropped to 73.8. Worries about jobs and inflation were the main drivers."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-22T14:00:00Z",
+    "title": "پارتی و یەکێتی: وەک یەک تیم لەگەڵ بەغدا گفتوگۆ دەکەین",
+    "body": "پارتی و یەکێتی لە کۆبوونەوەکەی هەولێر جەختیان لە پاراستنی پشکی هەرێم لە بودجەی 2027 کردەوە. ڕێککەوتن پێشنیازێکی هاوبەش ئامادە بکەن بۆ ئەوەی مووچە نەبەسترێتەوە بە کێشە سیاسییەکان. لیژنەیەکی تەکنیکی حکوومەت چوارشەممە سەردانی بەغدا دەکات.",
+    "title_ar": "الديمقراطي والاتحاد: سنتفاوض مع بغداد كفريق واحد",
+    "body_ar": "أكد الحزب الديمقراطي الكوردستاني والاتحاد الوطني في اجتماعهما بأربيل ضرورة حماية حصة إقليم كوردستان في موازنة 2027. واتفق الطرفان على إعداد مقترح مشترك يضمن عدم ربط الرواتب بالخلافات السياسية. ويزور وفد فني من حكومة الإقليم بغداد يوم الأربعاء.",
+    "title_en": "KDP and PUK to negotiate with Baghdad as one team",
+    "body_en": "The KDP and PUK, meeting in Erbil, stressed protecting the Kurdistan Region's share in Iraq's 2027 budget. They agreed to draft a joint proposal so salaries are not tied to political disputes. A KRG technical committee visits Baghdad on Wednesday."
+  },
+  {
+    "cat": "economy",
+    "country": "جیهان",
+    "at": "2026-12-22T13:38:00Z",
+    "title": "زێڕ بۆ 3580 دۆلار دابەزی، نزمترین لە نزیکەی 3 هەفتەدا",
+    "body": "زێڕ 1.04% دابەزی بۆ 3580 دۆلار، نزمترین ئاست لە نزیکەی 3 هەفتەدا. زیو 2.49% دابەزی بۆ 40.93 دۆلار. بازاڕ ڕێژەی نزیکەی 85% دادەنێت بۆ بەرزکردنەوەی سوود لە کۆبوونەوەی ژانیوەری فیدڕاڵ.",
+    "title_ar": "الذهب يتراجع إلى 3580 دولارا، الأدنى في نحو 3 أسابيع",
+    "body_ar": "هبط الذهب 1.04% إلى 3580 دولارا، وهو أدنى مستوى في نحو 3 أسابيع. وتراجعت الفضة 2.49% إلى 40.93 دولار. وتقدر الأسواق احتمال رفع الفائدة في اجتماع الفيدرالي في يناير بنحو 85%.",
+    "title_en": "Gold falls to $3580, lowest in nearly 3 weeks",
+    "body_en": "Spot gold fell 1.04% to $3580, its lowest in nearly 3 weeks. Silver dropped 2.49% to $40.93. Markets see about an 85% chance of a Fed rate hike at the January meeting."
+  },
+  {
+    "cat": "economy",
     "country": "جیهان",
     "at": "2026-12-22T11:10:00Z",
     "title": "زێڕ دابەزییە خوار 3600 دۆلار",
@@ -64,6 +130,17 @@
     "body_ar": "قال رئيس الوزراء الباكستاني شهباز شريف من مسقط إن بلاده تبذل قصارى جهدها لحماية السفن في مضيقي هرمز وباب المندب. وجددت باكستان وسلطنة عمان التزامهما بدور الوساطة.",
     "title_en": "Pakistan pushes for Hormuz, Bab el-Mandeb ceasefire",
     "body_en": "Pakistan's PM Shehbaz Sharif said in Muscat his country is doing its best to protect ships in Hormuz and Bab el-Mandeb. Pakistan and Oman reaffirmed their mediation roles."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-22T06:52:00Z",
+    "title": "2183 خێزانی ئاوارە لە سلێمانی و هەڵەبجە فۆڕمی گەڕانەوەیان پڕکردەوە",
+    "body": "وەزارەتی کۆچ و کۆچبەرانی عێراق ڕایگەیاند 2183 خێزانی ئاوارە لە سلێمانی و هەڵەبجە بۆ گەڕانەوە ناویان تۆمار کردووە. زۆربەیان، 1328 خێزان، خەڵکی جورف ئەلسەخەری بابلن و 681 خێزانیش خەڵکی سەڵاحەدینن. تۆمارکردن لە هەولێر و دهۆک هێشتا دەستی پێنەکردووە.",
+    "title_ar": "2183 عائلة نازحة في السليمانية وحلبجة تسجل للعودة",
+    "body_ar": "أعلنت وزارة الهجرة والمهجرين العراقية أن 2183 عائلة نازحة في السليمانية وحلبجة سجلت للعودة إلى مناطقها. ومعظمها من جرف الصخر في بابل بواقع 1328 عائلة، تليها صلاح الدين بـ 681 عائلة. ولم يبدأ التسجيل بعد في أربيل ودهوك.",
+    "title_en": "2183 displaced families in Sulaymaniyah, Halabja register to return",
+    "body_en": "Iraq's Migration Ministry said 2183 displaced families in Sulaymaniyah and Halabja have registered to return home. Most, 1328 families, are from Jurf al-Sakhar in Babylon, and 681 are from Salahuddin. Registration in Erbil and Duhok has not started yet."
   },
   {
     "cat": "energy",
@@ -361,82 +438,5 @@
     "body_ar": "منح البرلمان الإيراني الثقة لحميد بوارد وزيرا للنفط بأغلبية 246 صوتا مقابل 10. ويخضع بوارد لعقوبات أمريكية منذ فبراير 2025. وكان يشغل منصب وزير النفط بالوكالة منذ أكتوبر، وترأس سابقا شركة النفط الوطنية الإيرانية.",
     "title_en": "Iran approves sanctioned Hamid Bovard as oil minister",
     "body_en": "Iran's parliament approved Hamid Bovard as oil minister by 246 votes to 10. Bovard has been under US sanctions since February 2025. He had served as acting oil minister since October and earlier headed the National Iranian Oil Company."
-  },
-  {
-    "cat": "politics",
-    "country": "ئەوروپا",
-    "at": "2026-12-20T15:00:00Z",
-    "title": "یەکێتیی ئەوروپا هێرشەکانی ئێران بۆ سەر کەشتییەکان ڕیسوا دەکات",
-    "body": "یەکێتیی ئەوروپا دوای هێرش بۆ سەر لانیکەم 8 کەشتی لە ڕۆژی شەممە، ڕایگەیاند هێرشە بەردەوامەکانی ئێران بۆ سەر کەشتییە بازرگانییەکان قبووڵ ناکرێن. داوای لە تاران کرد یەکسەر هەموو هێرشەکان ڕابگرێت. گوتیشی لەگەڵ هاوبەشەکانی بۆ وەڵامێک هەماهەنگی دەکات.",
-    "title_ar": "الاتحاد الأوروبي يدين الهجمات الإيرانية على السفن",
-    "body_ar": "دان الاتحاد الأوروبي الهجمات على السفن التجارية بعد استهداف 8 سفن على الأقل يوم السبت، معتبرا أن الهجمات الإيرانية المتواصلة غير مقبولة. ودعا طهران إلى وقف جميع الهجمات فورا. وأكد أنه ينسق مع شركائه بشأن الرد.",
-    "title_en": "EU condemns Iranian attacks on merchant ships",
-    "body_en": "The EU said continuous Iranian attacks on merchant ships are unacceptable, after at least 8 ships were attacked on Saturday. It urged Tehran to stop all attacks immediately. The EU said it is coordinating a response with partners."
-  },
-  {
-    "cat": "security",
-    "country": "ئۆکرانیا",
-    "at": "2026-12-20T14:57:00Z",
-    "title": "ئۆکرانیا دیسان پردی قرمی کردە ئامانج",
-    "body": "ئاکسیۆنۆڤ، بەرپرسی دانراوی ڕووسیا لە قرم، گوتی زیاتر لە 200 درۆن و مووشەک ئاراستەی پردی کێرچ کران و هاتوچۆ ڕاگیراوە. سوپای ئۆکرانیا هێرشەکەی پشتڕاست کردەوە و گوتی کەوانەی پردەکە و هێڵی شەمەندەفەری پێکاوە. ئەندازەی زیانەکان هێشتا پشتڕاست نەکراوەتەوە.",
-    "title_ar": "أوكرانيا تستهدف جسر القرم مجددا",
-    "body_ar": "قال سيرغي أكسيونوف، الحاكم المعين من موسكو في القرم، إن أكثر من 200 مسيّرة وصاروخ أُطلقت على جسر كيرتش، وإن حركة المرور توقفت. وأكد الجيش الأوكراني تنفيذ الهجوم، وقال إنه أصاب قوس الجسر وألحق أضرارا بخط السكة الحديد. ولم يتسنَّ التحقق بعد من حجم الأضرار.",
-    "title_en": "Ukraine strikes Crimean bridge again",
-    "body_en": "Crimea's Moscow-installed head Sergei Aksyonov said more than 200 drones and missiles were fired at the Kerch bridge and traffic was halted. Ukraine's army confirmed the attack and said it hit the bridge arch and damaged the rail tracks. The extent of the damage is not yet confirmed."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-20T13:29:00Z",
-    "title": "بەغدا و هەولێر لەسەر هەماهەنگی ئاسایشی سنوور ڕێککەوتن",
-    "body": "نووسینگەی سەرۆکوەزیرانی عێراق ڕایگەیاند بەغدا و هەولێر لەسەر هەماهەنگی ئاسایش لە سنوورە نێودەوڵەتییەکان ڕێککەوتوون، سنوورەکانی هەرێمیشی تێدایە. ناوەندێکی هاوبەشی فەرماندەیی دادەمەزرێت کە وەزارەتی ناوخۆی هەردوولا و هێزەکانی پاسەوانی هەرێم لەخۆ دەگرێت و سوپا کاروباری مەیدانی بەڕێوە دەبات. لیژنەیەکی تەکنیکی وردەکارییەکان دیاری دەکات.",
-    "title_ar": "بغداد وأربيل تتفقان على تنسيق أمن الحدود الدولية",
-    "body_ar": "أعلن مكتب رئيس الوزراء العراقي اتفاق بغداد وأربيل على تنسيق العمليات الأمنية على الحدود الدولية، بما فيها حدود إقليم كوردستان. وسيُنشأ مركز قيادة وتنسيق مشترك يضم وزارتي الداخلية الاتحادية والإقليمية وقوات حرس الإقليم، على أن يتولى الجيش قيادة العمليات الميدانية. وستحدد لجنة فنية آليات العمل.",
-    "title_en": "Baghdad and Erbil agree to coordinate border security",
-    "body_en": "The Iraqi PM's office said Baghdad and Erbil agreed to coordinate security on international borders, including the Kurdistan Region's. A joint command center will include both interior ministries and the region's guard forces, with the army leading field operations. A technical committee will set out the details."
-  },
-  {
-    "cat": "security",
-    "country": "لوبنان",
-    "at": "2026-12-20T13:00:00Z",
-    "title": "تەقەکردن لە کۆبوونەوەی حزبوڵڵا لە بەیروت کەسێکی کوشت",
-    "body": "لە کۆبوونەوەیەکی گەورەی لایەنگرانی حزبوڵڵا لە ناوەندی بەیروت، تەقەکردنی چەکدارانی نەناسراو کەسێکی کوشت و 3 کەسی برینداری کرد. نەعیم قاسم گوتی چالاکییەکانیان هیچ سنوورێکیان نییە تا ئامانجەکان بەدی دێن. هەروەها داوای لە حکومەت کرد باڵیۆزی ئەمریکا دەربکات.",
-    "title_ar": "مقتل شخص بإطلاق نار خلال تجمع لحزب الله في بيروت",
-    "body_ar": "قُتل شخص وأصيب 3 آخرون بإطلاق نار مجهول المصدر خلال تجمع حاشد لأنصار حزب الله وسط بيروت. وقال الأمين العام للحزب نعيم قاسم إن تحركهم \"بلا حدود ولا سقف\" حتى تتحقق الأهداف. كما دعا الحكومة إلى طرد السفير الأمريكي.",
-    "title_en": "1 killed by gunfire at Hezbollah rally in Beirut",
-    "body_en": "Unidentified gunfire killed 1 person and wounded 3 at a large Hezbollah rally in central Beirut. Hezbollah chief Naim Qassem said their action has no limits until its goals are met. He also called on the government to expel the US ambassador."
-  },
-  {
-    "cat": "energy",
-    "country": "ئێران",
-    "at": "2026-12-20T11:00:00Z",
-    "title": "ئێران بەهۆی کەشوهەواوە هاتووچۆی کەشتی لە هورمز ڕاگرت",
-    "body": "ئێران هاتووچۆی کەشتی لە گەرووی هورمز لە دوانیوەڕۆی شەممەوە تا بەیانی یەکشەممە قەدەغە کرد، بەهۆی بایەکی نزیکەی 60 کیلۆمەتر لە کاتژمێرێکدا و شەپۆلی سەرووی 2.5 مەتر. ئاگادارکردنەوەیەکی پرتەقاڵی بۆ کەنداو و هورمز و دەریای عومان لە درەنگانی یەکشەممەوە تا نیوەڕۆی دووشەممە دەرچووە.",
-    "title_ar": "إيران توقف حركة السفن في هرمز بسبب سوء الأحوال الجوية",
-    "body_ar": "منعت السلطات الإيرانية حركة السفن في مضيق هرمز من بعد ظهر السبت حتى صباح الأحد، بسبب رياح تقارب سرعتها 60 كم في الساعة وأمواج يتجاوز ارتفاعها 2.5 متر. وصدر إنذار برتقالي يشمل الخليج ومضيق هرمز وبحر عمان من ليل الأحد حتى ظهر الاثنين.",
-    "title_en": "Iran halts Hormuz shipping over bad weather",
-    "body_en": "Iran banned vessel traffic in the Strait of Hormuz from Saturday afternoon until Sunday morning due to winds near 60 km/h and waves over 2.5 meters. An orange warning covers the Gulf, Hormuz and the Gulf of Oman from late Sunday until noon Monday."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-20T10:55:00Z",
-    "title": "درۆنێک تانکەرێکی نەوتی لە بەندەرەکانی بەسرە پێکا",
-    "body": "شانەی ڕاگەیاندنی ئەمنیی عێراق ڕایگەیاند، درۆنێکی نەناسراو تانکەری SHT2ـی لە ناوچەی بارکردنی نەوت لە بەندەرەکانی بەسرە پێکا. پارچەکانی درۆنەکە کەوتنە سەر تانکەرێکی دیکە بە ناوی OPHELIA1. کەس زیانی پێنەگەیشتووە و ئەمە سێیەم هێرشە لە ماوەی کەمتر لە هەفتەیەکدا.",
-    "title_ar": "مسيّرة تستهدف ناقلة نفط في موانئ البصرة",
-    "body_ar": "أعلنت خلية الإعلام الأمني العراقية أن طائرة مسيّرة مجهولة أصابت الناقلة SHT2 في منطقة تحميل النفط بموانئ البصرة. وسقط حطام المسيّرة على ناقلة ثانية تدعى OPHELIA1. ولم تقع إصابات، وهذا ثالث هجوم من نوعه في أقل من أسبوع.",
-    "title_en": "Drone hits oil tanker at Iraq's Basra ports",
-    "body_en": "Iraq's security media cell said an unidentified drone hit the tanker SHT2 in the oil loading area at Basra ports. Debris fell on a second tanker, OPHELIA1. No one was hurt, and it was the third such attack in less than a week."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-20T10:02:00Z",
-    "title": "سەرچاوە: هەولێر و بەغدا لەسەر هەموو دۆسیەکان لێکتێگەیشتن",
-    "body": "سەرچاوەیەک بە کوردستان24ی ڕاگەیاند هەولێر و بەغدا لەسەر نەوت، دەروازە سنوورییەکان، سیستەمی ئەسیکودا و گومرگ گەیشتوونەتە لێکتێگەیشتن. ئەمە هێشتا بە فەرمی پشتڕاست نەکراوەتەوە. دەنگدان لەسەر بودجەی 2027 دواخراوە.",
-    "title_ar": "مصدر: أربيل وبغداد تتوصلان إلى تفاهم بشأن جميع الملفات",
-    "body_ar": "أفاد مصدر لقناة كوردستان 24 بأن أربيل وبغداد توصلتا إلى تفاهم بشأن النفط والمنافذ الحدودية ونظام الأسيكودا والجمارك. ولم يتأكد ذلك رسميا بعد. وقد تأجل التصويت على موازنة 2027.",
-    "title_en": "Source: Erbil and Baghdad reach understanding on all files",
-    "body_en": "A source told Kurdistan24 that Erbil and Baghdad reached an understanding on oil, border crossings, the ASYCUDA customs system and customs. This is not yet officially confirmed. The vote on the 2027 budget has been delayed."
   }
 ]
