@@ -18,7 +18,8 @@ Rules (set by Barham):
 - stop: beyond the nearest swing low (buy) / swing high (sell) of the last 24 hourly candles if that fits under the
   maximum and is not closer than 60% of it, else exactly the maximum.
 - result: target 1 before the stop = "hit"; the stop before target 1 = "miss". After target 1 the stop moves to the
-  entry. The result records the highest target reached. A written entry that price never reaches in 7 days = cancelled.
+  entry. The result records the highest target reached. A plan lasts one week: only the 7 days after it count; if neither target 1 nor the stop came in that week, it expires
+  with no result (state "cancel") and the app hides it.
 """
 import json, sys, os, datetime as dt
 
@@ -119,7 +120,8 @@ def check(a, cdir, now):
     sym, P = a["sym"], pip(a["sym"])
     buy = t["dir"] == "buy"
     at = ts(t["at"])
-    K = [k for k in candles(cdir, sym) if k["T"] >= at.replace(minute=0, second=0, microsecond=0) + dt.timedelta(hours=1)]
+    end = at + dt.timedelta(days=7)  # every plan expires after one week: later candles never count
+    K = [k for k in candles(cdir, sym) if at.replace(minute=0, second=0, microsecond=0) + dt.timedelta(hours=1) <= k["T"] < end]
     live = not t.get("pend")
     best, stop, res, when = 0, t["sl"], None, None
     for k in K:
@@ -145,7 +147,7 @@ def check(a, cdir, now):
     if res is None and age > dt.timedelta(days=7):
         if best:
             res, when = "hit", now
-        elif not live:
+        else:  # never opened, or open with no target and no stop in a week: expired, no result, hidden by the app
             res, when = "cancel", now
     if res is None:
         return True
