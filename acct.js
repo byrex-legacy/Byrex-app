@@ -168,10 +168,11 @@ export async function acctOf(env, sess, dev, readToken) {
   return u && u.dev === dev && !u.banned ? u : null;
 }
 
-// the bot token comes from the TG_BOT_TOKEN secret, or from the admin page (kept in KV)
+// the bot token comes from the admin page (kept in KV), or else from the TG_BOT_TOKEN secret
 let TOKC = { v: null, at: 0 };
 export async function withTok(env) {
-  if (env.TG_BOT_TOKEN || !env.KV) return env;
+  // a token set on the admin page wins over the secret, so a new bot can replace the old one from the admin page
+  if (!env.KV) return env;
   if (Date.now() - TOKC.at > 60e3) TOKC = { v: await env.KV.get('sys:tgtoken'), at: Date.now() };
   return TOKC.v ? { ...env, TG_BOT_TOKEN: TOKC.v } : env;
 }
