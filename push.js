@@ -57,7 +57,7 @@ export async function addMessage(env, m) {
   await kput(env, 'push:q', q);
 }
 
-const LOCKED = true;
+const LOCKED = false; // true = only the owner's phone gets notifications (app closed to the public)
 
 async function sendBatch(env) {
   const q = await kget(env, 'push:q', []);
@@ -83,6 +83,11 @@ async function sendBatch(env) {
 const iq = t => new Date(t + 3 * 3600e3);
 const BIAS = { up: 'بەرزبوونەوە', down: 'دابەزین', range: 'جووڵەی ناو مەودا' };
 const BIAS_AR = { up: 'صعود', down: 'هبوط', range: 'حركة ضمن نطاق' }, BIAS_EN = { up: 'up', down: 'down', range: 'moving in a range' };
+
+const PNM = { XAUUSD: ['زێڕ', 'الذهب', 'Gold'], XAGUSD: ['زیو', 'الفضة', 'Silver'], NAS100: ['نازداک', 'ناسداك', 'Nasdaq'], US30: ['داو جۆنز', 'داو جونز', 'Dow Jones'],
+  SPX500: ['S&P 500', 'S&P 500', 'S&P 500'], BTCUSD: ['بیتکۆین', 'بيتكوين', 'Bitcoin'], ETHUSD: ['ئیسیریۆم', 'إيثريوم', 'Ethereum'], DXY: ['دۆلار (DXY)', 'الدولار (DXY)', 'Dollar (DXY)'], USOIL: ['نەوت', 'النفط', 'Oil'] };
+const pnm = s => PNM[s] || [s.slice(0, 3) + '/' + s.slice(3), s.slice(0, 3) + '/' + s.slice(3), s.slice(0, 3) + '/' + s.slice(3)];
+const dm = t => { const x = iq(Date.parse(t)); return x.getUTCDate() + '/' + (x.getUTCMonth() + 1); };
 
 // called from the 5-minute cron
 const RISK = [
@@ -138,6 +143,34 @@ export async function pushTick(env, now = Date.now()) {
           i18n: { ar: { title: 'تحليل جديد للذهب', body: `نُشر تحليل جديد (${an.tf || ''}): ${BIAS_AR[an.bias] || ''}. افتحه وشاهد المستويات` }, en: { title: 'New gold analysis', body: `A new analysis is up (${an.tf || ''}): ${BIAS_EN[an.bias] || ''}. Open it to see the levels` } } });
       }
     }
+    // 2b) new analysis of another market (currencies, indices, silver...)
+    const mk = (j.markets || []).slice().sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at))[0];
+    if (mk) {
+      const lastm = await env.KV.get('push:lastmk');
+      if (!lastm) await env.KV.put('push:lastmk', mk.id);
+      else if (lastm !== mk.id && now - Date.parse(mk.created_at) < 12 * 3600e3) {
+        await env.KV.put('push:lastmk', mk.id);
+        const nm = pnm(mk.sym);
+        await addMessage(env, { id: 'ana-' + mk.id, kind: 'analysis', title: `شیکاری نوێ: ${nm[0]}`, body: `${mk.tf ? mk.tf + ': ' : ''}${BIAS[mk.bias] || ''}. بیکەرەوە و ئاستەکان ببینە`, url: '#analysis',
+          i18n: { ar: { title: `تحليل جديد: ${nm[1]}`, body: `${mk.tf ? mk.tf + ': ' : ''}${BIAS_AR[mk.bias] || ''}. افتحه وشاهد المستويات` }, en: { title: `New analysis: ${nm[2]}`, body: `${mk.tf ? mk.tf + ': ' : ''}${BIAS_EN[mk.bias] || ''}. Open it to see the levels` } } });
+      }
+    }
+    // 2c) an analysis without a tracked trade has finished: say how it ended (tracked trades already send entry, targets and stop)
+    {
+      const seen = new Set();
+      for (const a of [...(j.analyses || []), ...(j.markets || []), ...(j.archive || [])]) {
+        if (!a || !a.outcome || seen.has(a.id)) continue; seen.add(a.id);
+        if (!['hit', 'miss', 'partial'].includes(a.outcome) || !a.outcome_at || now - Date.parse(a.outcome_at) > 36 * 3600e3) continue;
+        if (await env.KV.get('tr:' + a.id)) continue;
+        const nm = pnm(a.sym), p = Math.abs(Math.round(+a.pips || 0)), when = dm(a.created_at), tf = a.tf ? a.tf + ' ' : '';
+        const pk = p ? (a.outcome === 'miss' ? ` · −${p.toLocaleString('en-US')} پیپ` : ` · +${p.toLocaleString('en-US')} پیپ`) : '';
+        const pa = p ? (a.outcome === 'miss' ? ` · −${p.toLocaleString('en-US')} نقطة` : ` · +${p.toLocaleString('en-US')} نقطة`) : '';
+        const pe = p ? (a.outcome === 'miss' ? ` · −${p.toLocaleString('en-US')} pips` : ` · +${p.toLocaleString('en-US')} pips`) : '';
+        const T = { hit: ['گەیشتە ئامانج ✅', 'وصل إلى الهدف ✅', 'hit the target ✅'], partial: ['بە بەشێک گەیشتە ئامانج', 'وصل إلى الهدف جزئياً', 'partly hit the target'], miss: ['ئەمجارە نەگەیشتە ئامانج', 'لم يصل إلى الهدف هذه المرة', 'did not reach the target this time'] }[a.outcome];
+        await addMessage(env, { id: 'out-' + a.id, kind: 'review', title: `${nm[0]}: ${T[0]}`, body: `شیکاریی ${tf}ی ${when}${pk}. وردەکارییەکەی لە بەشی ئەنجامەکاندایە`, url: '#results',
+          i18n: { ar: { title: `${nm[1]}: ${T[1]}`, body: `تحليل ${tf}بتاريخ ${when}${pa}. التفاصيل في قسم النتائج` }, en: { title: `${nm[2]}: ${T[2]}`, body: `${tf}analysis of ${when}${pe}. Details are in Results` } } });
+      }
+    }
     for (const n of j.news || []) {
       if (!['NFP', 'CPI', 'FOMC'].includes(n.kind)) continue;
       const left = Date.parse(n.at) - now;
@@ -154,10 +187,10 @@ export async function pushTick(env, now = Date.now()) {
       if (!['NFP', 'CPI', 'FOMC'].includes(n.kind) || !(n.pred || n.has_pred) || !['hit', 'miss'].includes(n.result)) continue;
       if (now - Date.parse(n.at) > 36 * 3600e3) continue;
       // CPI and Core CPI come out together: one message for both
-      await addMessage(env, { id: 'review-' + n.kind + '-' + n.at, kind: 'review', title: `${n.name}: ${n.result === 'hit' ? 'پێشبینییەکەمان سەرکەوتوو بوو' : 'ئەمجارە پێشبینییەکەمان سەرنەکەوتوو بوو'}`,
+      await addMessage(env, { id: 'review-' + n.kind + '-' + n.at, kind: 'review', title: `${n.name}: ${n.result === 'hit' ? 'پێشبینییەکەمان سەرکەوتوو بوو' : 'ئەمجارە پێشبینییەکەمان نەهاتەدی'}`,
         body: `${n.act ? (n.kind === 'FOMC' ? `سوود بوو بە ${n.act}. ` : `ژمارەکە ${n.act} هات. `) : ''}وردەکارییەکەی لە بەشی ئەنجامدایە`, url: '#results',
-        i18n: { ar: { title: `${n.name_ar || n.name}: ${n.result === 'hit' ? 'توقعنا نجح' : 'هذه المرة لم ينجح توقعنا'}`, body: `${n.act ? (n.kind === 'FOMC' ? `أصبحت الفائدة ${n.act}. ` : `جاء الرقم ${n.act}. `) : ''}التفاصيل في قسم النتائج` },
-                en: { title: `${n.name_en || n.name}: ${n.result === 'hit' ? 'our forecast was a hit' : 'this time our forecast missed'}`, body: `${n.act ? (n.kind === 'FOMC' ? `Rates are now ${n.act}. ` : `The figure came in at ${n.act}. `) : ''}Details are in the Results section` } } });
+        i18n: { ar: { title: `${n.name_ar || n.name}: ${n.result === 'hit' ? 'توقعنا نجح' : 'هذه المرة لم يتحقق توقعنا'}`, body: `${n.act ? (n.kind === 'FOMC' ? `أصبحت الفائدة ${n.act}. ` : `جاء الرقم ${n.act}. `) : ''}التفاصيل في قسم النتائج` },
+                en: { title: `${n.name_en || n.name}: ${n.result === 'hit' ? 'our forecast was a hit' : 'this time our forecast did not come true'}`, body: `${n.act ? (n.kind === 'FOMC' ? `Rates are now ${n.act}. ` : `The figure came in at ${n.act}. `) : ''}Details are in the Results section` } } });
     }
     // 4) weekly summary, Friday 20:00 Iraq time: how our predictions and analyses did this week (hits and misses, honestly)
     if (d.getUTCDay() === 5 && d.getUTCHours() === 20 && d.getUTCMinutes() < 10) {
@@ -168,14 +201,14 @@ export async function pushTick(env, now = Date.now()) {
       if (preds.length) parts.push(`پێشبینی هەواڵەکان: ${preds.filter(n => n.result === 'hit').length} لە ${preds.length} ڕاست ${preds.filter(n => n.result === 'hit').length > 1 ? 'بوون' : 'بوو'}`);
       if (anas.length) {
         const h = anas.filter(a => a.outcome === 'hit').length, p = anas.filter(a => a.outcome === 'partial').length, m = anas.filter(a => a.outcome === 'miss').length;
-        parts.push('شیکارییەکان: ' + [h && `${h} ${h > 1 ? 'گەیشتنە' : 'گەیشتە'} ئامانج`, p && `${p} بە بەشێک ${p > 1 ? 'گەیشتن' : 'گەیشت'}`, m && `${m} ${m > 1 ? 'هەڵوەشانەوە' : 'هەڵوەشایەوە'}`].filter(Boolean).join('، '));
+        parts.push('شیکارییەکان: ' + [h && `${h} ${h > 1 ? 'گەیشتنە' : 'گەیشتە'} ئامانج`, p && `${p} بە بەشێک ${p > 1 ? 'گەیشتن' : 'گەیشت'}`, m && `${m} ${m > 1 ? 'نەگەیشتنە' : 'نەگەیشتە'} ئامانج`].filter(Boolean).join('، '));
       }
       const pa = [], pe = [];
       if (preds.length) { const h = preds.filter(n => n.result === 'hit').length; pa.push(`توقعات الأخبار: ${h} من ${preds.length} نجحت`); pe.push(`News forecasts: ${h} of ${preds.length} were hits`); }
       if (anas.length) {
         const h = anas.filter(a => a.outcome === 'hit').length, p = anas.filter(a => a.outcome === 'partial').length, m = anas.filter(a => a.outcome === 'miss').length;
-        pa.push('التحليلات: ' + [h && `${h} وصلت الهدف`, p && `${p} وصلت جزئياً`, m && `${m} أُلغيت`].filter(Boolean).join('، '));
-        pe.push('Analyses: ' + [h && `${h} hit the target`, p && `${p} partly`, m && `${m} cancelled`].filter(Boolean).join(', '));
+        pa.push('التحليلات: ' + [h && `${h} وصلت الهدف`, p && `${p} وصلت جزئياً`, m && `${m} لم تصل إلى الهدف`].filter(Boolean).join('، '));
+        pe.push('Analyses: ' + [h && `${h} hit the target`, p && `${p} partly`, m && `${m} did not reach the target`].filter(Boolean).join(', '));
       }
       if (parts.length) await addMessage(env, { id: 'week-' + day, kind: 'week', title: 'کورتەی ئەم هەفتەیە', body: parts.join(' · '), url: '#results',
         i18n: { ar: { title: 'ملخص هذا الأسبوع', body: pa.join(' · ') }, en: { title: 'This week in short', body: pe.join(' · ') } } });

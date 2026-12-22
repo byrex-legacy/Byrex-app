@@ -1,22 +1,32 @@
 {
  "name": "BYREX",
  "short_name": "BYREX",
- "start_url": "./",
+ "start_url": "/",
  "display": "standalone",
- "background_color": "#131416",
- "theme_color": "#131416",
+ "background_color": "#060608",
+ "theme_color": "#060608",
  "dir": "rtl",
  "lang": "ckb",
  "icons": [
   {
    "src": "icon-192-g.png",
    "sizes": "192x192",
-   "type": "image/png"
+   "type": "image/png",
+   "purpose": "any"
   },
   {
    "src": "icon-512-g.png",
    "sizes": "512x512",
-   "type": "image/png"
+   "type": "image/png",
+   "purpose": "any"
   }
+ ],
+ "id": "/",
+ "scope": "/",
+ "orientation": "portrait",
+ "description": "ڕۆژانە نرخی زێڕ و زیو و دۆلار، شیکاری بازاڕ، هەواڵە گرنگەکان و زۆر زیاتریش.",
+ "categories": [
+  "finance",
+  "news"
  ]
 }

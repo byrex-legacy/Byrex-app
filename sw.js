@@ -1,6 +1,6 @@
 // BYREX service worker: opens fast and keeps working on weak or no internet.
 // App files and data: try the network first (max 3 s), fall back to the last saved copy.
-const CACHE = 'byrex-v8';
+const CACHE = 'byrex-v9';
 const SHELL = ['./', 'index.html', 'app.js', 'config.js', 'i18n.js', 'manifest.json', 'logo-g.png', 'icon-192-g.png',
   'px-400.woff2','px-500.woff2','px-600.woff2','px-700.woff2','pf-600.woff2','pf-700.woff2','cz-700.woff2','img/gx-bull.webp','img/gx-bars.webp','img/gx-trophy.webp','img/gx-ticker.webp', 'img/rg-stand.webp', 'img/rg-wave.webp', 'img/goldbar.webp', 'img/dollar.webp', 'img/candles.webp', 'data.json', 'world.json'];
 

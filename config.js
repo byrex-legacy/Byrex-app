@@ -1,6 +1,7 @@
 /* App settings. Leave '' for anything you don't have yet. */
 window.BYREX_CONFIG = {
   APP_NAME: 'BYREX',
+  OPEN: true,          /* true = the app is open to everyone with the link; false = only the owner and invited people ("coming soon" screen) */
   BROKER_LINK: '',      /* your partner (IB) link; while empty the Pro page shows only the monthly plan */
   MIN_DEPOSIT: '',      /* smallest broker deposit for free Pro (set with the broker link) */
   MONTHLY_PRICE:'45$', /* monthly Pro price */

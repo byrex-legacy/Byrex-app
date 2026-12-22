@@ -19,6 +19,27 @@ async function tg(env, method, body) {
   const r = await fetch(`https://api.telegram.org/bot${env.TG_BOT_TOKEN}/${method}`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
   return r.json().catch(() => ({ ok: false }));
 }
+// bot profile texts (shown before the user presses Start); set once per bot
+const BOT_DESC = {
+  ku: ['بۆتی فەرمیی BYREX\nلێرەوە بە یەک دوگمە هەژمارەکەت بۆ ئەپی BYREX دروست دەکەیت.', 'بۆتی فەرمیی ئەپی BYREX · byrex.app'],
+  ar: ['البوت الرسمي لـ BYREX\nمن هنا تنشئ حسابك في تطبيق BYREX بضغطة زر واحدة.', 'البوت الرسمي لتطبيق BYREX · byrex.app'],
+  en: ['The official BYREX bot\nCreate your BYREX app account here with one tap.', 'The official BYREX app bot · byrex.app']
+};
+async function botMeta(env) {
+  const k = 'sys:botmeta:' + (await sha(env.TG_BOT_TOKEN)).slice(0, 12);
+  if (await env.KV.get(k)) return;
+  for (const [l, d] of Object.entries(BOT_DESC)) {
+    const lc = l === 'ku' ? {} : { language_code: l };
+    await tg(env, 'setMyDescription', { description: d[0], ...lc });
+    await tg(env, 'setMyShortDescription', { short_description: d[1], ...lc });
+  }
+  await env.KV.put(k, '1');
+}
+// a photo with a caption; falls back to plain text if Telegram cannot load the photo
+async function sayPhoto(env, chat, photo, caption, extra) {
+  const r = await tg(env, 'sendPhoto', { chat_id: chat, photo, caption, parse_mode: 'HTML', ...extra });
+  if (!r.ok) await tg(env, 'sendMessage', { chat_id: chat, text: caption, parse_mode: 'HTML', ...extra });
+}
 async function botName(env) {
   let n = await env.KV.get('sys:botname');
   if (!n) { const r = await tg(env, 'getMe', {}); n = r.ok && r.result.username; if (n) await env.KV.put('sys:botname', n); }
@@ -106,6 +127,8 @@ export async function tgHook(env, req) {
   const up = await req.json().catch(() => null);
   const m = up && up.message; if (!m || !m.from || m.chat.type !== 'private') return new Response('ok');
   const uid = String(m.from.id), say = (text, extra) => tg(env, 'sendMessage', { chat_id: m.chat.id, text, ...extra });
+  const base = new URL(req.url).origin, IMG_HI = base + '/img/tg-welcome.jpg?v=1', IMG_OK = base + '/img/tg-done.jpg?v=1';
+  await botMeta(env).catch(() => {});
   let lang = m.from.language_code === 'ar' ? 'ar' : 'ku';
   const L = o => o[lang] || o.ku;
   const st = /^\/start\s+([a-f0-9]{24})$/.exec(m.text || '');
@@ -113,7 +136,12 @@ export async function tgHook(env, req) {
     const s = await getJ(env, 'lg:' + st[1]); if (s && s.lang) lang = s.lang;
     if (!s || s.st !== 'wait') { await say(L({ ku: 'ئەم لینکە بەسەرچووە. لە ئەپەکەوە دووبارە «چوونەژوورەوە بە تێلێگرام» دابگرە.', ar: 'انتهت صلاحية هذا الرابط. اضغط «الدخول عبر تيليجرام» في التطبيق مرة أخرى.', en: 'This link has expired. Tap «Sign in with Telegram» in the app again.' })); return new Response('ok'); }
     await env.KV.put('lgt:' + uid, st[1], { expirationTtl: 900 });
-    await say(L({ ku: 'بەخێربێیت بۆ BYREX\nبۆ دروستکردنی هەژمارەکەت، دوگمەی خوارەوە دابگرە بۆ ناردنی ژمارەی مۆبایلەکەت.', ar: 'أهلاً بك في BYREX\nلإنشاء حسابك، اضغط الزر في الأسفل لإرسال رقم هاتفك.', en: 'Welcome to BYREX\nTo create your account, tap the button below to send your phone number.' }), { reply_markup: { keyboard: [[{ text: L({ ku: 'ناردنی ژمارەکەم', ar: 'إرسال رقمي', en: 'Send my number' }), request_contact: true }]], resize_keyboard: true, one_time_keyboard: true } });
+    await sayPhoto(env, m.chat.id, IMG_HI, L({ ku: '<b>بەخێربێیت بۆ BYREX</b>\n\nتەنیا یەک هەنگاوت ماوە.\nدوگمەی «ناردنی ژمارەکەم» لە خوارەوە دابگرە بۆ ئەوەی هەژمارەکەت دروست بکەین.\n\nژمارەکەت لەناو ئەپەکەدا بە کەس نیشان نادرێ.', ar: '<b>أهلاً بك في BYREX</b>\n\nبقيت خطوة واحدة فقط.\nاضغط زر «إرسال رقمي» في الأسفل لننشئ حسابك.\n\nلن يظهر رقمك لأي أحد داخل التطبيق.', en: '<b>Welcome to BYREX</b>\n\nJust one step left.\nTap «Send my number» below so we can create your account.\n\nYour number is never shown to anyone in the app.' }), { reply_markup: { keyboard: [[{ text: L({ ku: 'ناردنی ژمارەکەم', ar: 'إرسال رقمي', en: 'Send my number' }), request_contact: true }]], resize_keyboard: true, one_time_keyboard: true } });
+    return new Response('ok');
+  }
+  if (/^\/start\s*$/.test(m.text || '')) {
+    lang = m.from.language_code === 'ar' ? 'ar' : m.from.language_code === 'en' ? 'en' : 'ku';
+    await sayPhoto(env, m.chat.id, IMG_HI, L({ ku: '<b>بەخێربێیت بۆ BYREX</b>\n\nئەم بۆتە بۆ چوونەژوورەوەی ئەپی BYREX ە.\nئەپەکە بکەرەوە و «چوونەژوورەوە بە تێلێگرام» دابگرە.', ar: '<b>أهلاً بك في BYREX</b>\n\nهذا البوت مخصص للدخول إلى تطبيق BYREX.\nافتح التطبيق واضغط «الدخول عبر تيليجرام».', en: '<b>Welcome to BYREX</b>\n\nThis bot is for signing in to the BYREX app.\nOpen the app and tap «Sign in with Telegram».' }), { reply_markup: { inline_keyboard: [[{ text: L({ ku: 'کردنەوەی BYREX', ar: 'فتح BYREX', en: 'Open BYREX' }), url: 'https://byrex.app' }]] } });
     return new Response('ok');
   }
   if (m.contact) {
@@ -137,7 +165,7 @@ export async function tgHook(env, req) {
     // keep what the account already had (owner mark, owner code): signing in on a new phone must not drop it
     const u = { ...(old || {}), id: uid, name, user: m.from.username || '', phone, dev: s.dev, created: old ? old.created : Date.now(), last: Date.now() };
     await Promise.all([putJ(env, 'u:' + uid, u), env.KV.put('up:' + phone, uid), env.KV.put('ud:' + s.dev, uid), putJ(env, 'lg:' + t, { ...s, st: 'ok', uid }, 900), env.KV.delete('lgt:' + uid)]);
-    await say(old ? L({ ku: 'بەخێربێیتەوە. هەژمارەکەت پشتڕاست کرایەوە، بگەڕێوە بۆ ئەپەکە.', ar: 'أهلاً بعودتك. تم تأكيد حسابك، ارجع إلى التطبيق.', en: 'Welcome back. Your account is confirmed, go back to the app.' }) : L({ ku: 'هەژمارەکەت دروست کرا. بگەڕێوە بۆ ئەپەکە.', ar: 'تم إنشاء حسابك. ارجع إلى التطبيق.', en: 'Your account is created. Go back to the app.' }), done);
+    await sayPhoto(env, m.chat.id, IMG_OK, old ? L({ ku: '<b>بەخێربێیتەوە</b>\n\nهەژمارەکەت پشتڕاست کرایەوە.\nئێستا بگەڕێوە بۆ ئەپی BYREX، خۆی دەچێتە ژوورەوە.', ar: '<b>أهلاً بعودتك</b>\n\nتم تأكيد حسابك.\nارجع الآن إلى تطبيق BYREX، وسيتم الدخول تلقائياً.', en: '<b>Welcome back</b>\n\nYour account is confirmed.\nGo back to the BYREX app now, it will sign you in by itself.' }) : L({ ku: '<b>هەژمارەکەت ئامادەیە</b>\n\nئێستا بگەڕێوە بۆ ئەپی BYREX، خۆی دەچێتە ژوورەوە.\nئەگەر ئەپەکەت داخستبوو، دووبارە بیکەرەوە.\n\nخۆشحاڵین کە لەگەڵمانیت.', ar: '<b>حسابك جاهز</b>\n\nارجع الآن إلى تطبيق BYREX، وسيتم الدخول تلقائياً.\nإذا أغلقت التطبيق، افتحه من جديد.\n\nسعداء بانضمامك إلينا.', en: '<b>Your account is ready</b>\n\nGo back to the BYREX app now, it will sign you in by itself.\nIf you closed the app, just open it again.\n\nGlad to have you with us.' }), done);
     return new Response('ok');
   }
   return new Response('ok');
