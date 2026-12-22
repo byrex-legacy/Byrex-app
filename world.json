@@ -1,5 +1,71 @@
 [
   {
+    "cat": "energy",
+    "country": "جیهان",
+    "at": "2026-12-22T04:00:00Z",
+    "title": "نەوتی برێنت لە دەوری 90.6 دۆلار جێگیرە",
+    "body": "نرخی نەوتی برێنت بەیانی سێشەممە نزیکەی 90.6 دۆلار بوو و نەوتی ئەمریکی WTI نزیکەی 81.6 دۆلار. هێرش بۆ سەر کەشتییەکان لە گەرووی هورمز نرخەکەی بەرز ڕادەگرێت، بەڵام زیادبوونی هەناردەی نەوتی سعودیە ڕێگری لە بەرزبوونەوەی زیاتر دەکات.",
+    "title_ar": "خام برنت يستقر قرب 90.6 دولار",
+    "body_ar": "استقر سعر خام برنت صباح الثلاثاء قرب 90.6 دولار للبرميل، فيما سجل الخام الأمريكي غرب تكساس نحو 81.6 دولار. وتدعم الهجمات على السفن في مضيق هرمز الأسعار، لكن ارتفاع صادرات النفط السعودية يحد من صعودها.",
+    "title_en": "Brent steady near $90.6",
+    "body_en": "Brent crude traded near $90.6 a barrel on Tuesday morning, with US WTI near $81.6. Attacks on ships in the Strait of Hormuz support prices, while higher Saudi oil exports limit gains."
+  },
+  {
+    "cat": "security",
+    "country": "کوێت",
+    "at": "2026-12-22T03:00:00Z",
+    "title": "سوپای پاسداران دەڵێت سیستەمی پاتریۆتی لە کوێت کردە ئامانج",
+    "body": "سوپای پاسداران دەڵێت سیستەمێکی پاتریۆتی لە بنکەی ئاسمانی عەلی سالم لە کوێت کردە ئامانج، وەک وەڵامی هێرشێکی ئەمریکا لە ناوچەی جاسک. سوپای کوێت دەڵێت بەرگری ئاسمانی مووشەک و درۆنی دوژمنی تێکشکاند. بانگەشەکەی ئێران هێشتا پشتڕاست نەکراوەتەوە و زیانەکان ڕوون نین.",
+    "title_ar": "الحرس الثوري يعلن استهداف منظومة باتريوت في الكويت",
+    "body_ar": "أعلن الحرس الثوري الإيراني أنه استهدف منظومة باتريوت في قاعدة علي السالم الجوية بالكويت، ردا على ما وصفه بهجوم أمريكي في منطقة جاسك. وقال الجيش الكويتي إن دفاعاته الجوية تصدت لتهديدات صاروخية وطائرات مسيرة معادية. ولم يتأكد بعد الادعاء الإيراني، ولم تعلن حصيلة للأضرار.",
+    "title_en": "IRGC says it hit Patriot system in Kuwait",
+    "body_en": "Iran's Revolutionary Guards said they targeted a Patriot system at Kuwait's Ali Al Salem air base, in response to what they called a US strike in the Jask area. Kuwait's military said its air defenses intercepted hostile missiles and drones. The Iranian claim is not yet confirmed and no damage has been reported."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-22T00:30:00Z",
+    "title": "بەرپرسێکی ئەمریکی: ئەمریکا لە پشت هێرشەکەی زیقار بوو",
+    "body": "بەرپرسێکی ئەمریکی بە ئەکسیۆسی ڕاگەیاند کە ئەمریکا هێرشە درۆنییەکەی سەر ڕێگای بەغدا بەسرەی ئەنجامداوە. هێرشەکە لە پارێزگای زیقار 4 کەسی کوشت کە 3یان ئێرانی بوون. عێراق هێرشەکەی ئیدانە کرد و فەرمانی لێکۆڵینەوەی دا.",
+    "title_ar": "مسؤول أمريكي: واشنطن وراء ضربة ذي قار",
+    "body_ar": "قال مسؤول أمريكي لموقع أكسيوس إن الولايات المتحدة نفذت الضربة بطائرة مسيرة على طريق بغداد البصرة. وأسفرت الضربة في محافظة ذي قار عن مقتل 4 أشخاص بينهم 3 إيرانيين. ودان العراق الهجوم وأمر بفتح تحقيق.",
+    "title_en": "US official: US behind Dhi Qar drone strike",
+    "body_en": "A US official told Axios the United States carried out the drone strike on the Baghdad-Basra highway. The strike in Dhi Qar province killed 4 people, including 3 Iranians. Iraq condemned the attack and ordered an investigation."
+  },
+  {
+    "cat": "tech",
+    "country": "ئەمریکا",
+    "at": "2026-12-21T22:00:00Z",
+    "title": "کۆنگرێس یاسای سنووردارکردنی هەناردەی چیپ پەسەند کرد",
+    "body": "ئەنجومەنی نوێنەرانی ئەمریکا بە 331 دەنگ بەرامبەر 0 پاکێجی یاساکانی کۆنترۆڵی هەناردەی چیپی پەسەند کرد، دوای ئەوەی ئەنجومەنی پیرانیش پەسەندی کردبوو. یاساکان هەناردەی چیپی پێشکەوتووی AI بۆ چین توندتر دەکەن و داوای سیستەمی شوێنکەوتن لە چیپە هەناردەکراوەکان دەکەن. ئێستا بۆ واژۆکردن دەچێتە لای ترەمپ.",
+    "title_ar": "الكونغرس يقر قيودا على تصدير الرقائق",
+    "body_ar": "أقر مجلس النواب الأمريكي بأغلبية 331 صوتا مقابل 0 حزمة قوانين للرقابة على تصدير الرقائق، بعد أن أقرها مجلس الشيوخ. وتشدد القوانين تصدير رقائق الذكاء الاصطناعي المتقدمة إلى الصين، وتلزم بوضع وسائل تتبع في الرقائق المصدرة. وتنتقل الحزمة الآن إلى الرئيس ترامب لتوقيعها.",
+    "title_en": "Congress passes chip export limits",
+    "body_en": "The US House voted 331 to 0 to pass a package of chip export control bills, after the Senate had approved it. The bills tighten exports of advanced AI chips to China and require tracking in exported chips. The package now goes to President Trump to sign."
+  },
+  {
+    "cat": "economy",
+    "country": "جیهان",
+    "at": "2026-12-21T21:30:00Z",
+    "title": "ئاڵتوون 1.09% دابەزی و بە 3617 دۆلار داخرا",
+    "body": "نرخی ئاڵتوون دووشەممە 1.09% دابەزی و نزیکەی 3617.10 دۆلار داخرا. سوودی بۆندی 10 ساڵەی ئەمریکا گەیشتە 5.008%، بەرزترین ئاست لە 4ی دیسەمبەرەوە. بازاڕەکان زیاتر لە 80% ئەگەری بەرزکردنەوەی سوود لە کۆبوونەوەی 27ی کانوونی دووەمی فیدڕاڵ دەبینن.",
+    "title_ar": "الذهب يتراجع 1.09% ويغلق عند 3617 دولارا",
+    "body_ar": "تراجع الذهب 1.09% يوم الاثنين ليغلق قرب 3617.10 دولار للأونصة. وارتفع عائد السندات الأمريكية لأجل 10 سنوات إلى 5.008%، وهو الأعلى منذ 4 ديسمبر. وتسعّر الأسواق احتمالا يفوق 80% لرفع الفائدة في اجتماع الاحتياطي الفيدرالي يوم 27 يناير.",
+    "title_en": "Gold falls 1.09% to close at $3617",
+    "body_en": "Gold fell 1.09% on Monday to close near $3617.10 an ounce. The US 10-year yield rose to 5.008%, its highest since December 4. Markets see more than an 80% chance of a Fed rate hike at the January 27 meeting."
+  },
+  {
+    "cat": "economy",
+    "country": "ئەمریکا",
+    "at": "2026-12-21T21:05:00Z",
+    "title": "بازاڕی ئەمریکا بۆ ڕۆژی چوارەم بەرزبووەوە",
+    "body": "پێوەری S&P 500 دووشەممە 0.7% بەرزبووەوە و گەیشتە 7349.16. داو جۆنز 0.5% زیادی کرد بۆ 49799.83 و نازداک 0.5% بۆ 25017.28. سوودی بۆندی 10 ساڵە لە 5.01% داخرا.",
+    "title_ar": "الأسهم الأمريكية ترتفع لليوم الرابع",
+    "body_ar": "ارتفع مؤشر S&P 500 بنسبة 0.7% يوم الاثنين إلى 7349.16 نقطة. وصعد داو جونز 0.5% إلى 49799.83 نقطة، وناسداك 0.5% إلى 25017.28 نقطة. وأغلق عائد السندات لأجل 10 سنوات عند 5.01%.",
+    "title_en": "US stocks rise for a 4th day",
+    "body_en": "The S&P 500 rose 0.7% on Monday to 7349.16. The Dow gained 0.5% to 49799.83 and the Nasdaq rose 0.5% to 25017.28. The 10-year yield closed at 5.01%."
+  },
+  {
     "cat": "tech",
     "country": "ئەمریکا",
     "at": "2026-12-21T17:24:00Z",
@@ -372,71 +438,5 @@
     "body_ar": "أرجأ مجلس الوزراء العراقي يوم السبت التصويت على مشروع موازنة 2027 لمدة أسبوع، في ثاني تأجيل خلال أسبوع واحد، دون ذكر الأسباب. ويطالب إقليم كوردستان بحصة 14.14%، فيما تعتمد بغداد نسبة 12.68%.",
     "title_en": "Iraq delays 2027 budget vote to December 26",
     "body_en": "Iraq's cabinet on Saturday postponed its vote on the draft 2027 budget by one week, the second delay in a week. No reason was given. The Kurdistan Region wants a 14.14% share, while Baghdad's figure is 12.68%."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-19T21:00:00Z",
-    "title": "بەغدا 4 ملیۆن لیتر نەوتی سپی بۆ هەرێم تەرخان دەکات",
-    "body": "ئەنجومەنی وەزیرانی عێراق بڕیاریدا 4 ملیۆن لیتر نەوتی سپی بۆ هەر 4 پارێزگای هەرێم دابین بکرێت، بۆ هەر پارێزگایەک 1 ملیۆن لیتر تا کۆتایی مانگی 3. ئەمە جیایە لە 50 ملیۆن لیترەکەی پێشووی زستان.",
-    "title_ar": "بغداد تخصص 4 ملايين لتر من النفط الأبيض لإقليم كوردستان",
-    "body_ar": "قرر مجلس الوزراء العراقي تزويد محافظات إقليم كوردستان الأربع بـ4 ملايين لتر من النفط الأبيض، بواقع مليون لتر لكل محافظة حتى نهاية آذار. وتأتي هذه الكمية إضافة إلى 50 مليون لتر خُصصت سابقا لفصل الشتاء.",
-    "title_en": "Baghdad allocates 4 million liters of kerosene to Kurdistan",
-    "body_en": "Iraq's cabinet ordered 4 million liters of kerosene for the Kurdistan Region's 4 governorates, 1 million liters each, through the end of March. This is on top of the 50 million liters allocated earlier for winter."
-  },
-  {
-    "cat": "security",
-    "country": "سعودیە",
-    "at": "2026-12-19T20:00:00Z",
-    "title": "حووسییەکان هەڕەشە لە بەندەرەکانی سعودیە دەکەن",
-    "body": "هاوپەیمانی بە سەرکردایەتی سعودیە گوتی مووشەکێکی کرووز و درۆنێکی حووسییەکانی ڕووەو ناوچەی ڕیاز تێکشکاند، بێ زیانی گیانی. حووسییەکان هەڕەشەی هێرشیان کرد بۆ بەندەری جەدە و هەموو بەندەرەکانی سعودیە لە دەریای سوور. ئەمە دوای ئەوە هات کە هاوپەیمانی بەندەری ڕەئس عیسای لە یەمەن کردە ئامانج.",
-    "title_ar": "الحوثيون يهددون موانئ السعودية على البحر الأحمر",
-    "body_ar": "أعلن التحالف بقيادة السعودية اعتراض صاروخ كروز وطائرة مسيرة أطلقهما الحوثيون باتجاه منطقة الرياض، دون إصابات أو أضرار. وهدد الحوثيون بمهاجمة ميناء جدة وجميع الموانئ السعودية على البحر الأحمر، بعد أن أعلن التحالف استهداف ميناء رأس عيسى غربي اليمن.",
-    "title_en": "Houthis threaten Saudi Red Sea ports",
-    "body_en": "The Saudi-led coalition said it intercepted a Houthi cruise missile and a drone aimed at the Riyadh region, with no casualties or damage. The Houthis threatened to attack Jeddah port and all Saudi Red Sea ports, after the coalition said it struck targets at Yemen's Ras Isa port."
-  },
-  {
-    "cat": "security",
-    "country": "ئێران",
-    "at": "2026-12-19T16:54:00Z",
-    "title": "AFP: هیچ بەڵگەیەک نییە کە کەشتییەکان بەر مین کەوتبن",
-    "body": "AFP نزیکەی 200 هێرشی سەر کەشتی لە ناوچەی هورمز پشکنیوە. هیچ بەڵگەیەکی نەدۆزیوەتەوە کە پاڵپشتی قسەی تاران بکات دەربارەی بەرکەوتنی کەشتییەکان بە مینی دەریایی.",
-    "title_ar": "فرانس برس: لا دليل على أن السفن اصطدمت بألغام",
-    "body_ar": "راجعت وكالة فرانس برس نحو 200 هجوم على السفن في منطقة هرمز. ولم تجد أي دليل يدعم تأكيدات طهران المتكررة بأن السفن اصطدمت بألغام بحرية.",
-    "title_en": "AFP finds no evidence ships hit mines in Hormuz",
-    "body_en": "AFP reviewed about 200 attacks on ships in the Hormuz area. It found no evidence to support Tehran's repeated claims that the vessels struck naval mines."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-19T16:18:00Z",
-    "title": "ئەمریکا: پشتگیری چارەسەری کێشەکانی بەغدا و هەولێر دەکەین بە دیالۆگ",
-    "body": "وتەبێژێکی وەزارەتی دەرەوەی ئەمریکا بە کوردستان24ی گوت واشنتن پشتگیری چارەسەری کێشەکانی بەغدا و هەولێر دەکات بە دیالۆگ و لە چوارچێوەی دەستوور. لە پڕۆژەی بودجەی 2027دا بەغدا 12.7% بۆ هەرێم دیاری کردووە، بەڵام هەولێر داوای 14.14% دەکات.",
-    "title_ar": "واشنطن تدعم حل خلافات بغداد وأربيل بالحوار",
-    "body_ar": "قال متحدث باسم وزارة الخارجية الأمريكية لكوردستان24 إن واشنطن تدعم حل القضايا العالقة بين بغداد وأربيل عبر الحوار ووفق الدستور العراقي. ويخصص مشروع موازنة 2027 لإقليم كوردستان 12.7% فيما تطالب أربيل بـ14.14%.",
-    "title_en": "US backs dialogue to settle Baghdad-Erbil disputes",
-    "body_en": "A US State Department spokesperson told Kurdistan24 that Washington supports resolving Baghdad-Erbil issues through dialogue and under the Iraqi constitution. The 2027 draft budget gives the Kurdistan Region 12.7%, while Erbil wants 14.14%."
-  },
-  {
-    "cat": "security",
-    "country": "ئێران",
-    "at": "2026-12-19T16:10:00Z",
-    "title": "سوپای پاسداران: 4 تانکەری نەوت لە هورمز ئاگریان گرت",
-    "body": "بەپێی میدیای فەرمی ئێران، هێزی دەریایی سوپای پاسداران دەڵێت 4 تانکەر لە کاتی گواستنەوەی نەوت لە کەشتییەکەوە بۆ کەشتییەکی تر تەقینەوەیان تێدا ڕوویدا و ئاگریان گرت. ڕۆیتەرز نەیتوانیوە هەواڵەکە پشتڕاست بکاتەوە.",
-    "title_ar": "الحرس الثوري: اشتعال 4 ناقلات نفط في هرمز",
-    "body_ar": "قالت البحرية التابعة للحرس الثوري الإيراني، بحسب وسائل الإعلام الرسمية، إن 4 ناقلات اشتعلت فيها النيران إثر انفجارات خلال عمليات نقل نفط بين السفن في مضيق هرمز. ولم تتمكن رويترز من التحقق من الخبر.",
-    "title_en": "IRGC says 4 tankers on fire in Hormuz",
-    "body_en": "Iran's IRGC navy said 4 tankers caught fire after explosions during ship-to-ship oil transfers in the Strait of Hormuz, Iranian state media reported. Reuters could not verify the report."
-  },
-  {
-    "cat": "security",
-    "country": "ئێران",
-    "at": "2026-12-19T15:45:00Z",
-    "title": "سەرۆک ئەرکانی ئێران: سەربازانی ئەمریکا لە مەترسیی گەورەتردان",
-    "body": "عەلی عەبدوڵڵاهی، سەرۆکی ئەرکانی هێزە چەکدارەکانی ئێران، گوتی ئەگەر شەڕ دەست پێبکاتەوە، ژیانی سەربازانی ئەمریکا لە مەترسییەکی زۆر گەورەتردا دەبێت. گوتی شەڕی پێشوو زیانی بە کۆگاکانی تەقەمەنیی ئەمریکا گەیاندووە.",
-    "title_ar": "رئيس الأركان الإيراني: الجنود الأمريكيون أمام خطر أكبر",
-    "body_ar": "قال رئيس هيئة الأركان العامة للقوات المسلحة الإيرانية علي عبداللهي إن حياة الجنود الأمريكيين ستكون معرضة لخطر أكبر بكثير إذا استؤنفت الحرب. وادعى أن الحرب السابقة ألحقت أضرارا بمستودعات الذخيرة الأمريكية.",
-    "title_en": "Iran army chief: US troops would face greater risk",
-    "body_en": "Iran's armed forces chief of staff Ali Abdollahi said the lives of US troops would face much greater danger if the war resumes. He claimed the last war damaged US ammunition depots."
   }
 ]
