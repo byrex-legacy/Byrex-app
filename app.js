@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261223d';
+const APPV='20261223e';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -2076,8 +2076,8 @@ function rxDrag(f){let p=null;try{p=JSON.parse(localStorage.getItem('byx_rxpos')
  f.addEventListener('pointerup',up);f.addEventListener('pointercancel',up);f.style.touchAction='none'}
 // a short bubble so people know Rexo is their helper (a few times, then rarely)
 function rxHello(){const f=$('rxfab');if(!f||f.hidden||document.querySelector('.tr2')||sessionStorage.getItem('byx_rxh'))return;const n=+(ls.get('byx_rxhn')||0);if(n>=6&&Math.random()>.25)return;
- sessionStorage.setItem('byx_rxh','1');ls.set('byx_rxhn',String(n+1));const L=n===0?['سڵاو، من ڕێکسۆم 👋','یاریدەدەرت لەناو BYREX. هەر پرسیارێکت هەبوو دەستم لێ بدە.']:n===1?['دەتوانیت ڕامبکێشیت','بمبە بۆ هەر شوێنێک کە پێت خۆشە.']:['پرسیارت هەیە؟','من لێرەم، دەستم لێ بدە و بنووسە.'];
- const b=document.createElement('span');b.className='rxb '+(f.dataset.side==='r'?'r':'l');b.innerHTML=`<b>${trS(L[0])}</b><small>${trS(L[1])}</small>`;f.appendChild(b);setTimeout(()=>{b.classList.add('out');setTimeout(()=>b.remove(),400)},6500)}
+ sessionStorage.setItem('byx_rxh','1');ls.set('byx_rxhn',String(n+1));const L=n===0?['سڵاو، من ڕێکسۆم 👋','یاریدەدەرت لەناو BYREX. هەر پرسیارێکت هەبوو دەستم لێ بدە.']:n===1?['دەتوانیت جووڵە بە شوێنەکەم بکەیت','']:['پرسیارت هەیە؟','من لێرەم، دەستم لێ بدە و بنووسە.'];
+ const b=document.createElement('span');b.className='rxb '+(f.dataset.side==='r'?'r':'l');b.innerHTML=`<b>${trS(L[0])}</b>${L[1]?`<small>${trS(L[1])}</small>`:''}`;f.appendChild(b);setTimeout(()=>{b.classList.add('out');setTimeout(()=>b.remove(),400)},6500)}
 async function chPeek(){if(!ls.get('byx_sess'))return;const j=await api('chat/peek',{sess:ls.get('byx_sess'),dev:devId()});if(j.ok&&j.n){const d=$('rxdot');if(d)d.hidden=false;toast('تیمی بایڕێکس وەڵامی دایتەوە، ڕێکسۆ بکەرەوە')}}
 // ---------- first-time tour ----------
 const TOUR=[['wave','سڵاو، من ڕێکسۆم','با بە چەند چرکەیەک ئەپەکەت پیشان بدەم.'],
