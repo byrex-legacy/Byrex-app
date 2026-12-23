@@ -14,7 +14,7 @@ Rules (set by Barham):
   written current price of the chart (market entry at the time of the post).
 - session analyses (Asian, London, NY session charts): no trade plan, they are shown as analyses only.
 - short analyses (H1 to H4): stop under 100 pips (95 at most), targets 80, 150 and 300 pips.
-- longer analyses (H6 and up, daily, 2D, 3D, weekly): stop under 200 pips (195 at most), targets 150, 300 and 600 pips.
+- longer analyses (H6 and up, daily, 2D, 3D, weekly): stop under 200 pips (195 at most), targets 200, 300 and 600 pips (target 1 is at least as far as the stop can be).
 - stop: beyond the nearest swing low (buy) / swing high (sell) of the last 24 hourly candles if that fits under the
   maximum and is not closer than 60% of it, else exactly the maximum.
 - result: target 1 before the stop = "hit"; the stop before target 1 = "miss". After target 1 the stop moves to the
@@ -25,8 +25,8 @@ import json, sys, os, datetime as dt
 
 PIP = {"XAUUSD": 0.1, "XAGUSD": 0.01, "DXY": 0.01, "USOIL": 0.01, "NAS100": 1, "US30": 1, "SPX500": 1, "BTCUSD": 1, "ETHUSD": 1}
 # short analyses (sessions, H1 to H4): stop under 100 pips, targets 80/150/300
-# longer analyses (H6 and up, daily, 2D, 3D, weekly): stop under 200 pips, targets 150/300/600
-TIERS = {"short": (95, (80, 150, 300)), "long": (195, (150, 300, 600))}
+# longer analyses (H6 and up, daily, 2D, 3D, weekly): stop under 200 pips, targets 200/300/600
+TIERS = {"short": (95, (80, 150, 300)), "long": (195, (200, 300, 600))}
 
 
 def tier(tf):
