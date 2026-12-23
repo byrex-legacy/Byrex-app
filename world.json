@@ -1,5 +1,82 @@
 [
   {
+    "cat": "tech",
+    "country": "ئەمریکا",
+    "at": "2026-12-23T02:10:00Z",
+    "title": "ترەمپ هێشتا یاسای سنووردارکردنی چیپ واژۆ ناکات",
+    "body": "ترەمپ دەربارەی یاسای ڕێگری لە فرۆشتنی چیپی پێشکەوتووی AI بە چین گوتی: «دەبینین. ئێستا سەیری دەکەم.» ئەو بە وۆڵ ستریت جۆرناڵی گوت لەوانەیە یاساکە زیان بە پیشەسازی چیپی ئەمریکا بگەیەنێت. S&P Global پلەی قەرزی Nvidia ی یەک پلە دابەزاند بۆ AA-.",
+    "title_ar": "ترامب يتريث في توقيع قانون قيود الرقائق",
+    "body_ar": "قال ترامب عن قانون حظر بيع رقائق الذكاء الاصطناعي المتقدمة إلى الصين: «سنرى. أنا أدرسه الآن». وأبلغ صحيفة وول ستريت جورنال أن القانون قد يضر بصناعة الرقائق الأمريكية. وخفضت S&P Global التصنيف الائتماني لشركة Nvidia درجة واحدة إلى AA-.",
+    "title_en": "Trump holds off on signing chip export bill",
+    "body_en": "Asked about the bill banning advanced AI chip sales to China, Trump said: \"We'll see. I'm looking at it now.\" He told the Wall Street Journal the bill could hurt the US chip industry. S&P Global cut Nvidia's credit rating by one notch to AA-."
+  },
+  {
+    "cat": "economy",
+    "country": "جیهان",
+    "at": "2026-12-23T02:00:00Z",
+    "title": "بازاڕەکانی ئاسیا بە تێکەڵی دەستیان پێکرد",
+    "body": "هانگ سێنگ لە سەرەتای مامەڵەدا 1.8% بەرزبووەوە و کۆسپی زیاتر لە 1% بەرزبووەوە، بەڵام نیکەی 0.4% دابەزی. پێوەری دۆلار لە 106.16 بوو، نزیک بەرزترین ئاستی 21 مانگ. ئەمڕۆ ئەمریکا داتای PCE ی نۆڤەمبەر بڵاودەکاتەوە و چاوەڕوانی 3.7% دەکرێت.",
+    "title_ar": "أداء متباين للأسواق الآسيوية",
+    "body_ar": "ارتفع مؤشر هانغ سنغ 1.8% في مستهل التداول وصعد مؤشر كوسبي بأكثر من 1%، فيما تراجع نيكاي 0.4%. واستقر مؤشر الدولار عند 106.16 قرب أعلى مستوى له في 21 شهرا. وتصدر الولايات المتحدة اليوم بيانات مؤشر PCE لشهر نوفمبر وسط توقعات ببلوغه 3.7%.",
+    "title_en": "Asian markets open mixed",
+    "body_en": "Hong Kong's Hang Seng rose 1.8% in early trade and South Korea's KOSPI gained over 1%, while Japan's Nikkei fell 0.4%. The dollar index stood at 106.16, near a 21-month high. The US releases November PCE inflation today, expected at 3.7%."
+  },
+  {
+    "cat": "politics",
+    "country": "ئەمریکا",
+    "at": "2026-12-22T23:00:00Z",
+    "title": "ترەمپ دوای دیداری ئایزنکۆت: پلانی دەستبەجێمان بۆ ئێران نییە",
+    "body": "ترەمپ لە مار-ئا-لاگۆ لەگەڵ گادی ئایزنکۆت، سەرۆک وەزیرانی ئیسرائیل کۆبووەوە و گوتی «هیچ پلانێکی دەستبەجێ» بۆ ئێران نییە. ئەمە یەکەم دیداریان بوو لەوەتەی ئایزنکۆت لە 10ی دیسەمبەر دەستی بەکار کرد. ترەمپ گوتی پشتگیری ئیسرائیل دەکات ئەگەر حەماس چەک دانەنێت.",
+    "title_ar": "ترامب بعد لقاء آيزنكوت: لا خطة فورية تجاه إيران",
+    "body_ar": "التقى ترامب رئيس الوزراء الإسرائيلي غادي آيزنكوت في منتجع مارالاغو، وقال إنه «لا توجد خطة فورية» بشأن إيران. وهذا أول لقاء بينهما منذ تولي آيزنكوت منصبه في 10 ديسمبر. وأكد ترامب أنه سيدعم إسرائيل إذا لم تنزع حماس سلاحها.",
+    "title_en": "Trump after Eisenkot meeting: no immediate Iran plan",
+    "body_en": "Trump met Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago and said there is \"no immediate plan\" on Iran. It was their first meeting since Eisenkot took office on December 10. Trump said he would back Israel if Hamas does not disarm."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-22T20:00:00Z",
+    "title": "ئێران: هێرشی ذی قار بێ وەڵام نامێنێتەوە",
+    "body": "محەمەد موخبیر، ڕاوێژکاری ڕێبەری ئێران، گوتی هێرشەکەی سەر هاووڵاتیانی ئێران لە عێراق بێ وەڵام نامێنێتەوە. کونسوڵخانەی ئێران لە بەسرە گوتی 3 ئێرانی لە هێرشی درۆن بۆ سەر ئۆتۆمبێلێک لە ذی قار کوژران. ئێران ئەمریکا تۆمەتبار دەکات و پێنتاگۆن لێدوانی نەدا.",
+    "title_ar": "إيران: هجوم ذي قار لن يمر دون رد",
+    "body_ar": "قال محمد مخبر، مستشار المرشد الإيراني، إن الهجوم على مواطنين إيرانيين في العراق لن يمر دون رد. وأفادت القنصلية الإيرانية في البصرة بمقتل 3 إيرانيين في غارة بطائرة مسيرة استهدفت سيارة في ذي قار. وتحمّل طهران واشنطن المسؤولية، فيما امتنع البنتاغون عن التعليق.",
+    "title_en": "Iran says Dhi Qar attack will not go unanswered",
+    "body_en": "Mohammad Mokhber, an adviser to Iran's supreme leader, said the attack on Iranians in Iraq will not go unanswered. Iran's consulate in Basra said 3 Iranians were killed in a drone strike on a car in Dhi Qar. Iran blames the US, and the Pentagon declined to comment."
+  },
+  {
+    "cat": "energy",
+    "country": "جیهان",
+    "at": "2026-12-22T19:30:00Z",
+    "title": "برێنت 3.6% بەرزبووەوە بۆ 93.90 دۆلار",
+    "body": "نەوتی برێنت 3.29 دۆلار بەرزبووەوە و لە 93.90 دۆلار داخرا، WTI یش گەیشتە 84.34 دۆلار. هۆکار هێرش بوو بۆ سەر تانکەرەکان، لەوانە تانکەرێکی پەنەمایی لە بەندەری بەسرە. حووسییەکان گوتیان دامەزراوەی وزەی سعودیەیان پێکاوە، سعودیە هێشتا وەڵامی نەداوەتەوە.",
+    "title_ar": "برنت يقفز 3.6% إلى 93.90 دولارا",
+    "body_ar": "ارتفع خام برنت 3.29 دولار ليغلق عند 93.90 دولارا للبرميل، فيما بلغ خام غرب تكساس 84.34 دولارا. وجاء الصعود إثر هجمات على ناقلات نفط، بينها ناقلة ترفع علم بنما في ميناء البصرة. وأعلن الحوثيون استهداف منشآت طاقة سعودية، ولم تعلق الرياض بعد.",
+    "title_en": "Brent jumps 3.6% to $93.90",
+    "body_en": "Brent crude rose $3.29 to settle at $93.90 a barrel, and WTI reached $84.34. Attacks on tankers drove the move, including a Panama-flagged tanker hit at Iraq's Basra port. The Houthis said they struck Saudi energy sites. Saudi Arabia has not yet responded."
+  },
+  {
+    "cat": "economy",
+    "country": "ئەمریکا",
+    "at": "2026-12-22T19:00:00Z",
+    "title": "زێڕ بۆ ڕۆژی سێیەم دابەزی و گەیشتە 3599 دۆلار",
+    "body": "زێڕ بۆ سێیەم ڕۆژ لەسەر یەک دابەزی و نرخی ئێستا گەیشتە 3599.71 دۆلار. داهاتی بۆندی 10 ساڵەی ئەمریکا لە 5.02% مایەوە. بەرزبوونی نەوت ترسی هەڵاوسانی زیاد کرد.",
+    "title_ar": "الذهب يتراجع لليوم الثالث إلى 3599 دولارا",
+    "body_ar": "تراجع الذهب لليوم الثالث على التوالي ليبلغ في السوق الفورية 3599.71 دولارا للأونصة. واستقر عائد السندات الأمريكية لأجل 10 سنوات عند 5.02%. وأدى صعود النفط إلى تجدد المخاوف من التضخم.",
+    "title_en": "Gold falls for a 3rd day to $3599",
+    "body_en": "Gold fell for a third straight day, with spot at $3599.71 an ounce. The US 10-year yield held at 5.02%. Higher oil prices revived inflation worries."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-22T16:54:00Z",
+    "title": "پەرلەمانتارێکی کورد: پشکی هەرێم دەبێت 14.14% بێت",
+    "body": "مازن غەریب، پەرلەمانتاری کورد، گوتی پشکی هەرێم لە پڕۆژەی بودجەی 2027 مووچە داپۆشێت و دەبێت بکرێتە 14.14%. وەزیرانی کورد ئەمڕۆ پێشنیارەکانیان دەدەنە بەغدا. ئەنجومەنی وەزیرانی عێراق دەنگدان لەسەر بودجە بۆ 26ی دیسەمبەر دواخستووە.",
+    "title_ar": "نائب كوردي: حصة الإقليم يجب أن تبلغ 14.14%",
+    "body_ar": "قال النائب الكوردي مازن غريب إن حصة إقليم كوردستان في مشروع موازنة 2027 لا تغطي الرواتب، ويجب رفعها إلى 14.14%. ويسلم الوزراء الكورد مقترحاتهم إلى بغداد اليوم. وكان مجلس الوزراء العراقي قد أرجأ التصويت على الموازنة إلى 26 ديسمبر.",
+    "title_en": "Kurdish MP: Region's share must be 14.14%",
+    "body_en": "Kurdish MP Mazen Gharib said the Region's share in the draft 2027 budget does not cover salaries and must rise to 14.14%. Kurdish ministers deliver their proposals to Baghdad today. Iraq's cabinet has delayed its budget vote to December 26."
+  },
+  {
     "cat": "economy",
     "country": "ئەمریکا",
     "at": "2026-12-22T16:31:00Z",
@@ -361,82 +438,5 @@
     "body_ar": "أعلنت إيران تقنين الغاز وتقليص ساعات العمل في الدوائر الحكومية لمواجهة نقص الطاقة. وقال وزير الخارجية عباس عراقجي إن الحصار والعقوبات ألحقا الضرر بالإيرانيين، لكن الولايات المتحدة لم تحقق أهدافها.",
     "title_en": "Iran rations gas and cuts office hours",
     "body_en": "Iran announced gas rationing and shorter office hours to deal with energy shortages. Foreign Minister Abbas Araghchi said the blockade and sanctions have hurt Iranians but the US has failed to reach its goals."
-  },
-  {
-    "cat": "security",
-    "country": "سعودیە",
-    "at": "2026-12-21T06:00:00Z",
-    "title": "هێرش بۆ سەر بەندەری جازان کرێکارێکی کوشت",
-    "body": "وەزارەتی وزەی سعودیە گوتی هێرشێک بۆ سەر سەکۆیەکی بەندەری جازان کرێکارێکی فلیپینی کوشت و 2 کەسی بریندار کرد. هاوپەیمانی بە سەرکردایەتی سعودیە حووسییەکانی تۆمەتبار کرد و یەحیا سەریع، وتەبێژی حووسییەکان، گوتی بەندەرەکەیان کردووەتە ئامانج.",
-    "title_ar": "مقتل عامل في هجوم على ميناء جازان السعودي",
-    "body_ar": "قالت وزارة الطاقة السعودية إن هجوما على رصيف في ميناء جازان أسفر عن مقتل عامل فلبيني وإصابة شخصين. واتهم التحالف بقيادة السعودية جماعة الحوثي بتنفيذه، فيما أعلن المتحدث باسم الحوثيين يحيى سريع استهداف الميناء.",
-    "title_en": "Strike on Saudi Jazan port kills a worker",
-    "body_en": "Saudi Arabia's Energy Ministry said a strike on a pier at Jazan port killed a Filipino worker and injured 2 people. The Saudi-led coalition blamed the Houthis, and Houthi spokesman Yahya Saree said the group targeted the port."
-  },
-  {
-    "cat": "economy",
-    "country": "جیهان",
-    "at": "2026-12-21T04:30:00Z",
-    "title": "بازاڕەکانی ئاسیا بەرز بوونەوە و برێنت گەیشتە 90.52 دۆلار",
-    "body": "نیکەی ژاپۆن 1.3% و کۆسپی کۆریای باشوور 1.8% بەرز بوونەوە، دوای باشترین 3 ڕۆژی S&P 500 لە ئەپریلی 2025ەوە. نەوتی برێنت 0.6% بەرزبووەوە بۆ 90.52 دۆلار بۆ هەر بەرمیلێک. دۆلار بەرامبەر یەن نزیکەی 161.73 جێگیر بوو.",
-    "title_ar": "الأسهم الآسيوية ترتفع وبرنت عند 90.52 دولارا",
-    "body_ar": "ارتفع مؤشر نيكاي الياباني 1.3% ومؤشر كوسبي الكوري الجنوبي 1.8%، بعد أفضل 3 أيام لمؤشر S&P 500 منذ أبريل 2025. وصعد خام برنت 0.6% إلى 90.52 دولارا للبرميل. واستقر الدولار قرب 161.73 ين.",
-    "title_en": "Asian stocks rise, Brent at $90.52",
-    "body_en": "Japan's Nikkei rose 1.3% and South Korea's Kospi gained 1.8%, after the S&P 500's best 3-day run since April 2025. Brent crude rose 0.6% to $90.52 a barrel. The dollar was steady near 161.73 yen."
-  },
-  {
-    "cat": "energy",
-    "country": "ئێران",
-    "at": "2026-12-21T03:22:00Z",
-    "title": "2 کەشتی لە گەرووی هورمز بە تەنی نەناسراو پێکران",
-    "body": "دەزگای UKMTOی بەریتانی ڕایگەیاند، کەشتییەکی بار و تانکەرێکی نەوت لە دوو ڕووداوی جیادا لە گەرووی هورمز بە تەنی نەناسراو پێکران. ئاگر لە کەشتیی بارەکە کەوتەوە و ئاگری تانکەرەکە کوژێنرایەوە. هیچ قوربانییەک تۆمار نەکراوە و هێشتا دیار نییە کێ لە پشتیەوەیە.",
-    "title_ar": "استهداف سفينتين بمقذوفات مجهولة في مضيق هرمز",
-    "body_ar": "أفادت هيئة عمليات التجارة البحرية البريطانية (UKMTO) بأن سفينة بضائع سائبة وناقلة نفط أصيبتا بمقذوفات مجهولة في حادثين منفصلين بمضيق هرمز. واندلع حريق على متن سفينة البضائع، فيما أُخمد الحريق في ناقلة النفط. ولم تُسجَّل إصابات، ولم تُعرف بعد الجهة المسؤولة.",
-    "title_en": "2 ships hit by unknown projectiles in Hormuz",
-    "body_en": "UK agency UKMTO said a bulk carrier and an oil tanker were hit by unknown projectiles in two separate incidents in the Strait of Hormuz. The bulk carrier caught fire, while the fire on the tanker was put out. No casualties were reported and it is not yet known who was behind the attacks."
-  },
-  {
-    "cat": "politics",
-    "country": "ئەمریکا",
-    "at": "2026-12-21T02:00:00Z",
-    "title": "ترەمپ سێشەممە لە مار-ئە-لاگۆ پێشوازی لە ئایزنکۆت دەکات",
-    "body": "کۆشکی سپی ڕایگەیاند ترەمپ ڕۆژی سێشەممە کاتژمێر 5ی ئێوارە بە کاتی ڕۆژهەڵاتی ئەمریکا لەگەڵ گادی ئایزنکۆت، سەرۆک وەزیرانی ئیسرائیل، کۆدەبێتەوە. ئێران لە سەرووی ئەجێنداکەیە، لەگەڵ غەززە و لوبنان و سووریا و سعودیە. ئەمە یەکەم دیداریانە لەوەتەی ئایزنکۆت بووەتە سەرۆک وەزیران.",
-    "title_ar": "ترامب يستقبل آيزنكوت في مارالاغو الثلاثاء",
-    "body_ar": "أعلن البيت الأبيض أن ترامب سيلتقي رئيس الوزراء الإسرائيلي غادي آيزنكوت يوم الثلاثاء عند الساعة 5 مساء بتوقيت شرق الولايات المتحدة في مارالاغو. ويتصدر الملف الإيراني جدول الأعمال، إلى جانب غزة ولبنان وسوريا والسعودية. وهو أول لقاء بينهما منذ تولي آيزنكوت رئاسة الحكومة.",
-    "title_en": "Trump to host Eisenkot at Mar-a-Lago on Tuesday",
-    "body_en": "The White House said Trump will meet Israeli Prime Minister Gadi Eisenkot on Tuesday at 5 pm US Eastern time at Mar-a-Lago. Iran tops the agenda, along with Gaza, Lebanon, Syria and Saudi Arabia. It is their first meeting since Eisenkot became prime minister."
-  },
-  {
-    "cat": "politics",
-    "country": "ئەمریکا",
-    "at": "2026-12-20T22:00:00Z",
-    "title": "ئەنجومەنی پیرانی ئەمریکا یاسای بەرگری 1.15 تریلیۆن دۆلاری ڕەت کردەوە",
-    "body": "ئەنجومەنی پیران یەکشەممە دژی پێشخستنی یاسای سیاسەت و خەرجی بەرگری بە بڕی 1.15 تریلیۆن دۆلار دەنگی دا. زۆربەی دیموکراتەکان دژی بوون چونکە یاساکە سنووری بۆ کاری سەربازی دژی ئێران دانەنابوو.",
-    "title_ar": "مجلس الشيوخ الأمريكي يرفض تمرير مشروع الدفاع بقيمة 1.15 تريليون دولار",
-    "body_ar": "صوّت مجلس الشيوخ الأمريكي يوم الأحد ضد المضي في مشروع قانون السياسة الدفاعية والإنفاق بقيمة 1.15 تريليون دولار. وعارضه معظم الديمقراطيين لأنه خلا من بنود تقيد العمليات العسكرية ضد إيران.",
-    "title_en": "US Senate blocks $1.15 trillion defense bill",
-    "body_en": "The US Senate voted on Sunday against advancing a $1.15 trillion defense policy and spending bill. Most Democrats opposed it because it lacked language restricting military operations against Iran."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-20T17:00:00Z",
-    "title": "ڕووبیۆ: ئەمریکا پابەندی هاوکاری لەگەڵ هەرێمی کوردستانە",
-    "body": "مارکۆ ڕووبیۆ، وەزیری دەرەوەی ئەمریکا، لە دوو نامەدا بۆ نێچیرڤان بارزانی و مەسرور بارزانی پابەندیی واشنتۆنی بە هاوکاری لەگەڵ هەرێم دووپات کردەوە. ستایشی پێشکەوتنی بەرچاوی چاکسازی لە پێشمەرگەدا کرد. گوتی دەیەوێت پەیوەندیی نزیک لەگەڵ هەردوو بەغدا و هەولێر بپارێزێت.",
-    "title_ar": "روبيو يؤكد التزام واشنطن بالتعاون مع إقليم كوردستان",
-    "body_ar": "أكد وزير الخارجية الأمريكي ماركو روبيو، في رسالتين إلى نيجيرفان بارزاني ومسرور بارزاني، التزام واشنطن بالتعاون مع إقليم كوردستان. وأشاد بالتقدم الكبير في إصلاح قوات البيشمركة. وقال إنه يريد الحفاظ على علاقات وثيقة مع بغداد وأربيل معا.",
-    "title_en": "Rubio reaffirms US commitment to Kurdistan Region",
-    "body_en": "US Secretary of State Marco Rubio reaffirmed Washington's commitment to cooperation with the Kurdistan Region in letters to Nechirvan Barzani and Masrour Barzani. He praised significant progress in Peshmerga reforms. He said he wants close ties with both Baghdad and Erbil."
-  },
-  {
-    "cat": "energy",
-    "country": "ئێران",
-    "at": "2026-12-20T16:30:00Z",
-    "title": "پەرلەمانی ئێران متمانەی بە حەمید بووەرد دا بۆ وەزارەتی نەوت",
-    "body": "پەرلەمانی ئێران بە 246 دەنگ بەرامبەر 10 دەنگ متمانەی بە حەمید بووەرد دا وەک وەزیری نەوت. بووەرد لە فێبریوەری 2025ەوە لە ژێر سزای ئەمریکادایە. لە ئۆکتۆبەرەوە وەزیری نەوتی بە وەکالەت بووە و پێشتر سەرۆکی کۆمپانیای نیشتمانیی نەوتی ئێران بووە.",
-    "title_ar": "البرلمان الإيراني يمنح الثقة لحميد بوارد وزيرا للنفط",
-    "body_ar": "منح البرلمان الإيراني الثقة لحميد بوارد وزيرا للنفط بأغلبية 246 صوتا مقابل 10. ويخضع بوارد لعقوبات أمريكية منذ فبراير 2025. وكان يشغل منصب وزير النفط بالوكالة منذ أكتوبر، وترأس سابقا شركة النفط الوطنية الإيرانية.",
-    "title_en": "Iran approves sanctioned Hamid Bovard as oil minister",
-    "body_en": "Iran's parliament approved Hamid Bovard as oil minister by 246 votes to 10. Bovard has been under US sanctions since February 2025. He had served as acting oil minister since October and earlier headed the National Iranian Oil Company."
   }
 ]
