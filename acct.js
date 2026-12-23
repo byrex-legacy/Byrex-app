@@ -45,12 +45,22 @@ async function botName(env) {
   if (!n) { const r = await tg(env, 'getMe', {}); n = r.ok && r.result.username; if (n) await env.KV.put('sys:botname', n); }
   return n || null;
 }
-const pubUser = (u, beta) => u && { name: u.name, phone: mask(u.phone), since: u.created, owner: !!u.owner, beta: !!beta, av: u.av || '' };
+const pubUser = (u, beta) => u && { name: u.name, phone: mask(u.phone), since: u.created, owner: !!u.owner, beta: !!beta, av: u.av || '', wm: u.wm || '' };
 // people the owner let into the app while it is closed to everybody else
 const INV_MAX = 5;
 const betaList = async env => (await getJ(env, 'sys:beta')) || [];
 const isBeta = (list, u) => !!u && list.some(x => x.p === u.phone);
 // the owner is the account named in sys:owner; put the mark back if a new sign-in dropped it
+// watermark code: a short code shown faintly over Pro content, so a leaked screenshot can be traced
+// to its account by the owner, without showing the person's name or number to anybody
+const WMA = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
+async function wmCode(env, u) {
+  if (!u || u.wm) return u;
+  const h = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode('byrex-wm:' + u.id)));
+  let c = ''; for (let i = 0; i < 5; i++) c += WMA[h[i] % WMA.length];
+  if (await env.KV.get('wm:' + c)) { c = c.slice(0, 4) + WMA[h[6] % WMA.length] + WMA[h[7] % WMA.length]; }
+  u.wm = c; await env.KV.put('wm:' + c, u.id); await putJ(env, 'u:' + u.id, u); return u;
+}
 async function healOwner(env, u) { if (u && !u.owner && await env.KV.get('sys:owner') === u.id) { u.owner = true; await putJ(env, 'u:' + u.id, u); } return u; }
 
 // app side
@@ -70,7 +80,7 @@ export async function acctApi(env, req, sub, makeToken, readToken) {
     if (!s || s.dev !== b.dev) return J({ ok: false, err: 'expired' });
     if (s.st === 'wait') return J({ ok: true, wait: true });
     if (s.st !== 'ok') return J({ ok: false, err: s.st });
-    const u = await healOwner(env, await getJ(env, 'u:' + s.uid));
+    const u = await wmCode(env, await healOwner(env, await getJ(env, 'u:' + s.uid)));
     await env.KV.delete('lg:' + b.token);
     return J({ ok: true, sess: await makeToken(env, { k: 'acct', u: s.uid, dev: s.dev, t: Date.now() }), user: pubUser(u, isBeta(await betaList(env), u)) });
   }
@@ -79,8 +89,19 @@ export async function acctApi(env, req, sub, makeToken, readToken) {
     if (!t || t.k !== 'acct' || t.dev !== b.dev) return J({ ok: false, err: 'sess' });
     const u = await getJ(env, 'u:' + t.u);
     if (!u || u.dev !== b.dev || u.banned) return J({ ok: false, err: u && u.banned ? 'banned' : 'sess' });
-    await healOwner(env, u);
+    await healOwner(env, u); await wmCode(env, u);
     return J({ ok: true, user: pubUser(u, isBeta(await betaList(env), u)) });
+  }
+  if (sub === 'wmfind') {
+    // owner only: whose screenshot is this? (the code seen on a leaked picture)
+    const me = await acctOf(env, b.sess, b.dev, readToken);
+    if (!me) return J({ ok: false, err: 'login' });
+    if (!me.owner || await env.KV.get('sys:owner') !== me.id) return J({ ok: false, err: 'not_owner' });
+    const c = String(b.code || '').toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 6);
+    const uid = c && await env.KV.get('wm:' + c);
+    const u = uid && await getJ(env, 'u:' + uid);
+    if (!u) return J({ ok: false, err: 'none' });
+    return J({ ok: true, who: { name: u.name || '', phone: u.phone || '', tg: u.user || '', since: u.created || '' } });
   }
   if (sub === 'invite') {
     // owner only: let a few named people in while the app is closed. Keyed by phone, so it also works
