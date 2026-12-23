@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261223i';
+const APPV='20261223j';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -1722,6 +1722,20 @@ html.lt .nbg.b2{color:#A86800}
 .p30{display:block;margin-top:4px;font-style:normal;font-size:11.5px;font-weight:800;color:#1a1408;background:linear-gradient(180deg,#F3D58E,#C9A04E);padding:3px 9px;border-radius:99px;white-space:nowrap}
 .p30.b{display:inline-block;margin:6px 0 4px;font-size:12.5px;padding:4px 12px}
 .gx-ph .pct{top:64px!important}
+.csn{position:relative;overflow:hidden;margin-top:8px;padding:22px 18px 22px;border-radius:26px;text-align:center;background:linear-gradient(180deg,rgba(228,194,122,.12),rgba(228,194,122,.02));border:1px solid rgba(228,194,122,.25)}
+.csn-g{position:absolute;inset:auto 0 0;height:60%;background:radial-gradient(60% 100% at 50% 100%,rgba(228,194,122,.22),transparent 70%);pointer-events:none}
+.csn img{position:relative;height:170px;display:block;margin:0 auto 6px;filter:drop-shadow(0 10px 22px rgba(0,0,0,.5))}
+.csn-b{position:relative;display:inline-block;font-size:12px;font-weight:800;color:#1a1408;background:linear-gradient(180deg,#F3D58E,#C9A04E);padding:4px 12px;border-radius:99px;margin-bottom:10px}
+.csn b{position:relative;display:block;font-size:20px;font-weight:800;color:var(--acc);margin-bottom:8px}
+.csn p{position:relative;margin:0;font-size:14px;line-height:1.8;opacity:.85}
+.csl{display:flex;flex-direction:column;gap:8px}
+.csr{display:flex;align-items:center;gap:12px;padding:12px;border-radius:18px;background:rgba(var(--inkc),.03);border:1px solid var(--ln)}
+.csr-i{flex:none;width:42px;height:42px;border-radius:14px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,var(--a),var(--b))}
+.csr div{flex:1;min-width:0}
+.csr b{display:block;font-size:15px}
+.csr small{display:block;font-size:12.5px;opacity:.7;line-height:1.6;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.csr-l{flex:none;opacity:.5}
+.ntag.soon{background:rgba(228,194,122,.16)!important;color:var(--acc)!important}
 `;
 document.head.insertAdjacentHTML('beforeend','<style>'+CSS+'</style>');
 
@@ -2165,7 +2179,7 @@ function tour(first){if(document.querySelector('.tr2'))return;if(location.hash&&
  o.onclick=async e=>{if(e.target.closest('[data-sk]')){end();return}if(e.target.closest('[data-push]')){await pushOn();place();return}if(e.target.closest('[data-nx]')){if(i<S.length-1){i++;go()}else end()}};
  addEventListener('resize',()=>{if(o.isConnected)place()});requestAnimationFrame(()=>{o.classList.add('on');go()})}
 function openMenu(){const o=document.createElement('div');o.className='agr';const it=(h,i,t,s,c)=>`<a class="mnu-i${c?' '+c:''}" href="${h}"><span>${ic(i,19,2)}</span><div><b>${t}</b><small>${s}</small></div></a>`;
- o.innerHTML=`<div class="agr-s mnu"><i class="mnu-g"></i>${(ACC()||{}).owner?it('/admin','gear','بەڕێوەبردن','کۆدەکان، کڕیاران، ئاگادارییەکان','g'):''}${PRO()?'':it('#pro','star','BYREX پڕۆ','ئاستەکان، ئامانج و پێشبینی بازاڕ','g')}${it('#course','star','کۆرسی BYREX','یەکەم وانەکان ئامادەن','g')}${it('#room','chat','چاتی گشتی','قسە لەگەڵ ترەیدەرەکانی تر')}${it('#rexo','chat','قسە لەگەڵ ڕێکسۆ','پرسیار بکە، یان نامە بۆ تیمی بایڕێکس بنێرە')}${it('#settings','sliders','ڕێکخستن','ئاگادارییەکان، پڕۆکەم، هاوڕێکەت بهێنە')}${it('#inbox','bell','ئاگادارییەکان','دوایین ئاگادارییەکان')}${it('https://t.me/byrexsupport','tg','پشتگیری','لە تێلێگرام پرسیار بکە')}${it('#tour','info','ڕێنمایی ئەپەکە','ڕێکسۆ ئەپەکەت پیشان دەدات')}${it('#profile','globe','زمان','کوردی · العربية · English')}${it('#about','info','دەربارەی ئێمە','BYREX کێیە')}</div>`;
+ o.innerHTML=`<div class="agr-s mnu"><i class="mnu-g"></i>${(ACC()||{}).owner?it('/admin','gear','بەڕێوەبردن','کۆدەکان، کڕیاران، ئاگادارییەکان','g'):''}${PRO()?'':it('#pro','star','BYREX پڕۆ','ئاستەکان، ئامانج و پێشبینی بازاڕ','g')}${it('#course','star','کۆرسی BYREX','بەم زووانە','g')}${it('#room','chat','چاتی گشتی','قسە لەگەڵ ترەیدەرەکانی تر')}${it('#rexo','chat','قسە لەگەڵ ڕێکسۆ','پرسیار بکە، یان نامە بۆ تیمی بایڕێکس بنێرە')}${it('#settings','sliders','ڕێکخستن','ئاگادارییەکان، پڕۆکەم، هاوڕێکەت بهێنە')}${it('#inbox','bell','ئاگادارییەکان','دوایین ئاگادارییەکان')}${it('https://t.me/byrexsupport','tg','پشتگیری','لە تێلێگرام پرسیار بکە')}${it('#tour','info','ڕێنمایی ئەپەکە','ڕێکسۆ ئەپەکەت پیشان دەدات')}${it('#profile','globe','زمان','کوردی · العربية · English')}${it('#about','info','دەربارەی ئێمە','BYREX کێیە')}</div>`;
  document.body.appendChild(o);o.onclick=e=>{if(e.target===o||e.target.closest('a'))o.remove()};o.querySelectorAll('a[href^="https"]').forEach(a=>{a.target='_blank';a.rel='noopener'})}
 let VTAP=0,VT0=0;async function ownerClaim(){const pw=prompt('پاسوۆردی بەڕێوەبردن:');if(!pw)return;try{const r=await fetch('/api/admin/owner',{method:'POST',headers:{'x-admin':pw,'content-type':'application/json'},body:JSON.stringify({sess:ls.get('byx_sess')||'',dev:devId()})});const j=await r.json().catch(()=>({}));alert(j.ok?'تۆ ئێستا خاوەنی ئەپەکەیت ✓\nئەپەکە دابخە و بیکەرەوە':j.err==='login'?'سەرەتا بە تێلێگرام بچۆ ژوورەوە':j.err==='locked'?'زۆر هەوڵی هەڵە درا، 15 خولەک چاوەڕێ بکە':'پاسوۆرد هەڵەیە')}catch(e){alert('ئینتەرنێت نییە')}}
 document.addEventListener('click',e=>{{if(e.target.closest('[data-les]')){CVIEW=2;render();scrollTo(0,0);return}if(e.target.closest('[data-lback]')){const hh=location.hash.slice(1);if(hh==='pa'||hh==='past'||hh==='oa'){if(history.length>1)history.back();else location.hash=hh==='pa'?'#past':'#analysis';return}CVIEW=1;render();scrollTo(0,0);return}if(e.target.closest('[data-cback]')){CVIEW=0;render();scrollTo(0,0);return}const lb=e.target.closest('[data-clv]');if(lb){CLV=+lb.dataset.clv;render();return}const cb=e.target.closest('[data-crs]');if(cb){CSEL=cb.dataset.crs;CLV=0;CVIEW=1;render();scrollTo(0,0);return}}{const pd=e.target.closest('[data-pdel]');if(pd){e.preventDefault();e.stopPropagation();if(confirm2(pd))return}}{const wc=e.target.closest('[data-wc]');if(wc){WC=wc.dataset.wc;const el=$('mq');if(el&&QD)el.innerHTML=qHTML(PSEG)}}if(e.target.closest('[data-ver]')){const t=Date.now();VTAP=t-VT0<1500?VTAP+1:1;VT0=t;if(VTAP>=5){VTAP=0;ownerClaim()}}if(e.target.closest('[data-menu]'))openMenu();{const fs=e.target.closest('.tvfs');if(fs)tvFull(fs.closest('.tvw'))}{const rs=e.target.closest('[data-rshare]');if(rs){const a=allAna().find(x=>x.id===rs.dataset.rshare);if(a)resultStory(a)}}if(e.target.closest('[data-pid]')){PID=e.target.closest('[data-pid]').dataset.pid;try{sessionStorage.setItem('byx_pid',PID)}catch(_){}}
@@ -2539,7 +2553,7 @@ function vHome(){const l=light(),st=trackStats(),nb=nextBig(),la=D.latestFull||D
   ${nb?`<a class="gx-wd" href="#news"><img class="gx-im" src="img/gx-ticker.webp" alt=""><h4>هەواڵی داهاتوو</h4><p>${nmK(nb.name)} · <span class="ltr">${esc(fTime(nb.at))}</span></p><div class="gx-cd" id="hnc" data-at="${esc(nb.at)}">${cdHTML(nb.at)}</div></a>`:''}
   <div class="ntl"><b>بازاڕەکان</b><a href="#chart">هەمووی${chev}</a></div><div class="ng" id="hsp">${nRows()}</div>
   <div class="ntl"><b>بەشەکان</b></div><div class="ng">
-  ${row('#course','',sv(cap),'کۆرسەکان','لە سەرەتاوە تا ئاستی پێشکەوتوو','<span class="ntag">نوێ</span>')}
+  ${row('#course','',sv(cap),'کۆرسەکان','لە سەرەتاوە تا ئاستی پێشکەوتوو','<span class="ntag soon">بەم زووانە</span>')}
   ${row('#room','',ic('chat',20,1.9),'چاتی گشتی','قسە لەگەڵ ترەیدەرەکانی تر','<span class="nlive"><i></i>زیندوو</span>')}
   ${ana}
   ${row('#rexo','','<img src="img/rx-av4.png" alt="">','ڕێکسۆ','پرسیارت هەیە؟ لێرە بنووسە','')}</div>`}
@@ -2756,7 +2770,12 @@ function vLesson(){const sel=COURSES.find(c=>c.id===CSEL)||COURSES[0],all=sel.L.
  return `<div class="bar"><button type="button" class="ib" data-lback aria-label="گەڕانەوە">${ic('back',18,2.2)}</button><b style="font-size:19px;flex:1">${sel.t}</b></div>
  <div class="lsh" style="--a:${sel.c};--b:${sel.c2}"><span class="lsh-c">${sel.t} · وانەی <span class="ltr">${n}</span></span><h1>${t}</h1><p>${ok?'دەست لە ▶ بدە. وێنەکان و نووسینەکە پێکەوە دەجووڵێن.':'ئەم وانەیە بۆ بەشداربووانی پڕۆیە.'}</p></div>
  ${ok?`<div id="lsn" style="--a:${sel.c};--b:${sel.c2}"></div>${LANG!=='ku'?`<p class="cd-f">${trS('وانەکان ئێستا تەنها بە کوردین.')}</p>`:''}`:`<div class="lsl" style="--a:${sel.c};--b:${sel.c2}"><span class="lsl-i">${ic('star',26,2)}</span><b>بە پڕۆ هەموو وانەکان دەکرێنەوە</b><small>3 ڕۆژ پڕۆ بە خۆڕایی تاقی بکەرەوە</small><a class="btn pri" href="#pro">پڕۆ</a></div>`}`}
-function vCourse(){const n=c=>c.L.reduce((t,x)=>t+x[1].length,0);if(CVIEW===2)return vLesson();
+function vCourse(){if(CFG.COURSE_SOON!==false)return vCourseSoon();return vCourse2()}
+function vCourseSoon(){return `<div class="bar"><a class="ib" href="#home" aria-label="گەڕانەوە">${ic('back',18,2.2)}</a><b style="font-size:19px;flex:1">کۆرسەکان</b></div>
+ <div class="csn an"><div class="csn-g"></div><img src="img/rx-think.webp" alt=""><span class="csn-b">بەم زووانە</span><b>کۆرسەکانی BYREX بەم زووانە دێن</b><p>کۆرسی تایبەت لە سەرەتاوە تا ئاستی پێشکەوتوو، بە کوردی و بە سادەیی. کە ئامادە بوو یەکسەر ئاگادارت دەکەینەوە.</p></div>
+ <div class="ntl"><b>ئەو کۆرسانەی دێن</b></div>
+ <div class="csl">${COURSES.map((c,k)=>`<div class="csr an" style="--a:${c.c};--b:${c.c2};animation-delay:${k*.06}s"><span class="csr-i">${ic(c.ic,20,2)}</span><div><b>${c.t}</b><small>${c.d}</small></div><span class="csr-l">${ic('lock',14,2.4)}</span></div>`).join('')}</div>`}
+function vCourse2(){const n=c=>c.L.reduce((t,x)=>t+x[1].length,0);if(CVIEW===2)return vLesson();
  if(CVIEW){const sel=COURSES.find(c=>c.id===CSEL)||COURSES[0],all=sel.L.flatMap(x=>x[1]),lv=sel.L.length>1?[sel.L[Math.min(CLV,sel.L.length-1)]]:sel.L;
   return `<div class="bar"><button type="button" class="ib" data-cback aria-label="گەڕانەوە">${ic('back',18,2.2)}</button><b style="font-size:19px;flex:1">${sel.t}</b></div>
   <div class="cx an" style="--a:${sel.c};--b:${sel.c2}"><div class="cx-g"></div><span class="cx-i">${ic(sel.ic,30,2)}</span><b>${sel.t}</b><p>${sel.d}</p>
