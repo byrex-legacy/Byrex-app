@@ -1,5 +1,71 @@
 [
   {
+    "cat": "economy",
+    "country": "جیهان",
+    "at": "2026-12-23T10:39:00Z",
+    "title": "زێڕ لە نزیک 3600 دۆلار جێگیرە، چاوەڕێی داتای PCE",
+    "body": "زێڕ لە نزیک 3600 دۆلار بۆ هەر ئۆنسەیەک جێگیرە، پێش بڵاوبوونەوەی داتای هەڵاوسانی PCE ی ئەمریکا لە کاتژمێر 16:30 بە کاتی هەرێم. بەپێی CME FedWatch، نزیکەی 83% ئەگەری بەرزکردنەوەی سوود لە کانوونی دووەم هەیە. ئیندێکسی دۆلار لە نزیک 106.25 دایە.",
+    "title_ar": "الذهب يستقر قرب 3600 دولار بانتظار بيانات PCE",
+    "body_ar": "يستقر الذهب قرب 3600 دولار للأونصة قبيل صدور بيانات التضخم الأمريكية PCE عند الساعة 16:30 بتوقيت الإقليم. وتشير أداة CME FedWatch إلى احتمال يقارب 83% لرفع الفائدة في كانون الثاني. ويتداول مؤشر الدولار قرب 106.25.",
+    "title_en": "Gold holds near $3600 ahead of PCE data",
+    "body_en": "Gold is steady near $3600 an ounce ahead of US PCE inflation data at 16:30 Kurdistan time (13:30 GMT). CME FedWatch shows about an 83% chance of a rate hike in January. The dollar index is near 106.25."
+  },
+  {
+    "cat": "security",
+    "country": "ئۆکرانیا",
+    "at": "2026-12-23T09:28:00Z",
+    "title": "هێرشی ڕووسیا پێش ئاگربەستی کریسمس 9 کەسی کوشت",
+    "body": "پێش دەستپێکردنی ئاگربەستی کریسمس، هێرشی مووشەک و درۆنی ڕووسیا لە زاپۆریژیا 7 کەس و لە کیێڤ 2 کەسی کوشت. لە کیێڤ 20 کەس برینداربوون، لەوانە منداڵێکی 8 ساڵ. ئاگربەستەکە بە نێوەندگیری ئەمریکا ڕێکخراوە.",
+    "title_ar": "هجمات روسية تقتل 9 في أوكرانيا قبيل هدنة الميلاد",
+    "body_ar": "قتلت هجمات روسية بالصواريخ والمسيّرات 7 أشخاص في زابوريجيا وشخصين في كييف، قبيل بدء هدنة عيد الميلاد. وأصيب 20 شخصاً في كييف، بينهم طفل في الثامنة. وتأتي الهدنة بوساطة أمريكية.",
+    "title_en": "Russian strikes kill 9 before Christmas truce",
+    "body_en": "Russian missile and drone strikes killed 7 people in Zaporizhzhia and 2 in Kyiv shortly before the Christmas ceasefire. In Kyiv 20 people were hurt, including an 8-year-old child. The truce was mediated by the US."
+  },
+  {
+    "cat": "security",
+    "country": "لوبنان",
+    "at": "2026-12-23T08:57:00Z",
+    "title": "لایەنگرانی حیزبوڵڵا ڕێگاکانی بەیرووتیان داخست",
+    "body": "لایەنگرانی حیزبوڵڵا ئەمڕۆ ڕێگا سەرەکییەکانی بەیرووت، لەوانە ڕێگای فڕۆکەخانە، بە تایەی سووتاو و بەربەست داخست. ناڕەزایەتییەکان دژی هەوڵی حکومەتن بۆ چەکداماڵینی حیزبوڵڵا. ڕۆژی یەکشەممە ناڕازییەک بە تەقە کوژرا.",
+    "title_ar": "أنصار حزب الله يقطعون طرق بيروت",
+    "body_ar": "قطع أنصار حزب الله اليوم طرقاً رئيسية في بيروت، بينها طريق المطار، بالإطارات المشتعلة والحواجز. وتأتي الاحتجاجات رفضاً لمساعي الحكومة نزع سلاح الحزب. وكان محتج قد قُتل بالرصاص يوم الأحد.",
+    "title_en": "Hezbollah supporters block roads in Beirut",
+    "body_en": "Hezbollah supporters blocked main roads in Beirut today, including the airport road, with burning tires and barriers. The protests oppose the government's push to disarm the group. A protester was shot dead on Sunday."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-23T08:14:00Z",
+    "title": "عێراق دوو لیژنە بۆ هێرشی سەر نەوتهەڵگرەکان پێکدەهێنێت",
+    "body": "سەرۆک وەزیران عەلی زەیدی دوو لیژنەی پێکهێنا بۆ لێکۆڵینەوە لە هێرشی درۆن بۆ سەر نەوتهەڵگرەکان لە نزیک بەسرە. لیژنەیەک بە سەرۆکایەتی هادی عامری سەردانی ئێران دەکات، لیژنەکەی تر دەبێت لە ماوەی 24 کاتژمێردا ئەنجام ڕابگەیەنێت. لانیکەم 7 نەوتهەڵگر لە هەفتەی ڕابردووەوە کراونەتە ئامانج.",
+    "title_ar": "العراق يشكّل لجنتين للتحقيق في استهداف ناقلات النفط",
+    "body_ar": "شكّل رئيس الوزراء علي الزيدي لجنتين للتحقيق في هجمات المسيّرات على ناقلات النفط قرب البصرة. وتزور لجنة برئاسة هادي العامري إيران، فيما يتعيّن على الثانية تقديم نتائجها خلال 24 ساعة. وتعرّضت 7 ناقلات على الأقل للهجوم منذ الأسبوع الماضي.",
+    "title_en": "Iraq forms 2 committees over tanker attacks",
+    "body_en": "PM Ali al-Zaidi set up two committees to investigate drone attacks on oil tankers near Basra. One, led by Hadi al-Amiri, will visit Iran, and the other must report within 24 hours. At least 7 tankers have been hit since last week."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-23T06:55:00Z",
+    "title": "شاندی هەرێم ئەمڕۆ لە بەغدا لەسەر بودجەی 2027 کۆدەبێتەوە",
+    "body": "شاندێکی تەکنیکی حکومەتی هەرێم ئەمڕۆ لەگەڵ ئەنجومەنی ئابووری عێراق لەسەر پشکی هەرێم لە بودجەی 2027 کۆدەبێتەوە. پێشنیازی هەرێم گەرەنتی مووچە، چارەسەری کێشەی نەوت و ژوورێکی هاوبەشی ئۆپەراسیۆن لەگەڵ پێشمەرگە لەخۆدەگرێت. ئامانج ئەوەیە دۆسیەکە تا شەممە یەکلا بکرێتەوە.",
+    "title_ar": "وفد فني من الإقليم يبحث في بغداد حصته من موازنة 2027",
+    "body_ar": "يلتقي وفد فني من حكومة إقليم كوردستان اليوم المجلس الاقتصادي العراقي لبحث حصة الإقليم من موازنة 2027. ويتضمن مقترح الإقليم آلية تضمن الرواتب، وحلّ الخلافات النفطية، وغرفة عمليات مشتركة مع البيشمركة. ويُنتظر حسم الملف بحلول السبت.",
+    "title_en": "KRG delegation meets Baghdad council on 2027 budget",
+    "body_en": "A KRG technical delegation meets Iraq's Economic Council today on the Region's share of the 2027 budget. The KRG proposal covers a salary guarantee, a fix for oil disputes and a joint operations room with the Peshmerga. The aim is to settle the file by Saturday."
+  },
+  {
+    "cat": "energy",
+    "country": "جیهان",
+    "at": "2026-12-23T04:05:00Z",
+    "title": "برێنت 0.6% دابەزی بۆ 93.3 دۆلار",
+    "body": "نرخی برێنت 0.6% دابەزی بۆ 93.3 دۆلار و WTI بۆ 84.1 دۆلار، دوای ئەوەی ترەمپ گوتی پلانی دەستبەجێی بۆ ئێران نییە. ڕۆژی سێشەممە هەردووکیان زیاتر لە 3% بەرزبوونەوە. ڕاپرسییەکی ڕۆیتەرز پێشبینی کەمبوونەوەی نزیکەی 800 هەزار بەرمیل لە کۆگاکانی نەوتی ئەمریکا دەکات.",
+    "title_ar": "برنت يتراجع 0.6% إلى 93.3 دولار",
+    "body_ar": "تراجع خام برنت 0.6% إلى 93.3 دولار للبرميل، ونزل خام غرب تكساس إلى 84.1 دولار، بعد قول ترامب إنه لا خطة فورية لديه بشأن إيران. وكان الخامان قد ارتفعا أكثر من 3% يوم الثلاثاء. ويتوقع استطلاع لرويترز تراجع مخزونات النفط الأمريكية بنحو 800 ألف برميل.",
+    "title_en": "Brent eases 0.6% to $93.3",
+    "body_en": "Brent fell 0.6% to $93.3 a barrel and WTI to $84.1 after Trump said he has no immediate plan on Iran. Both rose more than 3% on Tuesday. A Reuters poll expects US crude stocks to have fallen by about 800,000 barrels."
+  },
+  {
     "cat": "tech",
     "country": "ئەمریکا",
     "at": "2026-12-23T02:10:00Z",
@@ -372,71 +438,5 @@
     "body_ar": "تراجع سعر الذهب يوم الاثنين بنسبة 0.81% إلى 3643.84 دولارا للأونصة، مقارنة بإغلاق سابق عند 3673.70 دولارا. وتترقب الأسواق بيانات التضخم الأمريكية PCE المقرر صدورها يوم الأربعاء.",
     "title_en": "Gold falls 0.81% to $3643",
     "body_en": "Gold fell 0.81% on Monday to $3643.84 an ounce, from a previous close of $3673.70. Markets are waiting for US PCE inflation data due on Wednesday."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-21T10:56:00Z",
-    "title": "بەغدا و هەولێر ڕێککەوتن سوپا لە سنوورەکانی تورکیا و ئێران دابنرێت",
-    "body": "حکومەتی عێراق و هەرێمی کوردستان ڕێککەوتن سوپای عێراق لەسەر سنوورە نێودەوڵەتییەکان، لەوانە سنووری هەرێم لەگەڵ تورکیا و ئێران، جێگیر بکرێت. فەرماندەیەکی هاوبەش بە سەرۆکایەتی سەرۆک وەزیران عەلی زەیدی پێکدێت و هێزەکانی فیدراڵ و هەرێم تێیدا بەشدارن. لیژنەیەکی تەکنیکی ئەرکەکان دابەش دەکات.",
-    "title_ar": "بغداد وأربيل تتفقان على نشر الجيش عند الحدود مع تركيا وإيران",
-    "body_ar": "اتفقت الحكومة العراقية وحكومة إقليم كوردستان على نشر الجيش العراقي على الحدود الدولية، بما فيها حدود الإقليم مع تركيا وإيران. وستتولى قيادة عمليات مشتركة برئاسة رئيس الوزراء علي الزيدي الإشراف على الملف بمشاركة القوات الاتحادية وقوات الإقليم. وستقسم لجنة فنية المهام بين الجانبين.",
-    "title_en": "Baghdad and Erbil agree to deploy army on Turkey, Iran borders",
-    "body_en": "Iraq and the Kurdistan Region agreed to deploy the Iraqi army along the international borders, including the Region's borders with Turkey and Iran. A joint command led by Prime Minister Ali al-Zaidi will include federal and Kurdish forces. A technical committee will divide the duties."
-  },
-  {
-    "cat": "security",
-    "country": "فەلەستین",
-    "at": "2026-12-21T10:00:00Z",
-    "title": "هێرشی ئیسرائیل لە غەززە بەلایەنی کەمەوە 6 کەسی کوشت",
-    "body": "بەپێی بەرپرسانی تەندروستی، هێرشەکانی ئیسرائیل لە غەززە دوێنێ شەو و ئەمڕۆ بەلایەنی کەمەوە 6 کەسیان کوشت. ژان نۆێل بارۆ، وەزیری دەرەوەی فەرەنسا، سەردانی دەروازەی کەرەم شالۆمی کرد بۆ ناردنی 7 بارهەڵگر چادر.",
-    "title_ar": "غارات إسرائيلية تقتل 6 أشخاص على الأقل في غزة",
-    "body_ar": "قال مسؤولو الصحة إن غارات إسرائيلية على غزة خلال الليل وصباح اليوم أسفرت عن مقتل 6 أشخاص على الأقل. وزار وزير الخارجية الفرنسي جان نويل بارو معبر كرم أبو سالم للإشراف على إرسال 7 شاحنات محملة بالخيام.",
-    "title_en": "Israeli strikes kill at least 6 in Gaza",
-    "body_en": "Health officials said Israeli strikes on Gaza overnight and on Monday killed at least 6 people. French Foreign Minister Jean-Noel Barrot visited the Kerem Shalom crossing to send 7 trucks of tents."
-  },
-  {
-    "cat": "politics",
-    "country": "لوبنان",
-    "at": "2026-12-21T09:30:00Z",
-    "title": "لوبنان فەرماندەی پێشووی سوپای لەسەر تەقینەوەی بەندەری بەیرووت گرت",
-    "body": "دەسەڵاتدارانی لوبنان ژان قەهوەجی، فەرماندەی پێشووی سوپا، و 3 ئەفسەری باڵای پێشوویان لەسەر تەقینەوەی 2020ی بەندەری بەیرووت دەستگیر کرد. دادوەر تارق بیتار فەرمانی گرتنی بە غیابی بۆ عەباس ئیبراهیم دەرکرد. تەقینەوەکە بەلایەنی کەمەوە 218 کەسی کوشت.",
-    "title_ar": "لبنان يوقف قائد الجيش السابق في قضية انفجار مرفأ بيروت",
-    "body_ar": "أوقفت السلطات اللبنانية قائد الجيش السابق جان قهوجي و3 ضباط كبار سابقين في قضية انفجار مرفأ بيروت عام 2020. وأصدر القاضي طارق البيطار مذكرة توقيف غيابية بحق المدير العام السابق للأمن العام عباس إبراهيم. وأودى الانفجار بحياة 218 شخصا على الأقل.",
-    "title_en": "Lebanon arrests ex-army chief over Beirut port blast",
-    "body_en": "Lebanese authorities arrested former army chief Jean Kahwaji and 3 other former senior officers over the 2020 Beirut port blast. Judge Tarek Bitar issued an arrest warrant in absentia for Abbas Ibrahim. The blast killed at least 218 people."
-  },
-  {
-    "cat": "security",
-    "country": "ئەمریکا",
-    "at": "2026-12-21T09:00:00Z",
-    "title": "ئەمریکا: 174 کەشتی لە گەمارۆی ئێران گەڕێندرانەوە",
-    "body": "فەرماندەیی ناوەندی ئەمریکا دەڵێت تا یەکشەممە 174 کەشتی بازرگانی ڕێگایان گۆڕدراوە و 7 کەشتی کە ویستوویانە گەمارۆی بەندەرەکانی ئێران بشکێنن پەکخراون. ڕووبیۆ گوتی ئەمریکا لە چارەسەرێک لەگەڵ ئێران نزیک نییە.",
-    "title_ar": "واشنطن: تحويل مسار 174 سفينة ضمن حصار الموانئ الإيرانية",
-    "body_ar": "أعلنت القيادة المركزية الأمريكية أنها حولت مسار 174 سفينة تجارية حتى يوم الأحد، وعطلت 7 سفن حاولت كسر الحصار المفروض على الموانئ الإيرانية. وقال وزير الخارجية ماركو روبيو إن الولايات المتحدة ليست أقرب إلى تسوية مع إيران.",
-    "title_en": "US says 174 ships redirected under Iran port blockade",
-    "body_en": "US Central Command said it had redirected 174 commercial vessels as of Sunday and disabled 7 that tried to break the blockade of Iranian ports. Secretary of State Marco Rubio said the US is no closer to a resolution with Iran."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەوروپا",
-    "at": "2026-12-21T08:10:00Z",
-    "title": "بازاڕی پشکی ئەوروپا بە کەمی بەرزبووەوە",
-    "body": "پێوەری STOXX 600 تا کاتژمێر 08:10 بە کاتی گرینچ 0.12% بەرزبووەوە بۆ 644.52 خاڵ. کەرتی بەرگری نزیکەی 1.7% و تەکنەلۆژیا نزیکەی 0.9% بەرزبوونەوە. وەبەرهێنەران چاوەڕێی داتای هەڵاوسانی ئەمریکان لەم هەفتەیەدا.",
-    "title_ar": "الأسهم الأوروبية ترتفع بشكل طفيف",
-    "body_ar": "ارتفع مؤشر STOXX 600 بنسبة 0.12% إلى 644.52 نقطة بحلول الساعة 08:10 بتوقيت غرينتش. وقاد قطاع الدفاع المكاسب بارتفاع نحو 1.7%، فيما صعد قطاع التكنولوجيا نحو 0.9%. ويترقب المستثمرون بيانات التضخم الأمريكية هذا الأسبوع.",
-    "title_en": "European shares edge higher",
-    "body_en": "The STOXX 600 rose 0.12% to 644.52 points by 08:10 GMT. Defence stocks led with a gain of about 1.7%, and tech rose about 0.9%. Investors are waiting for US inflation data this week."
-  },
-  {
-    "cat": "energy",
-    "country": "ئێران",
-    "at": "2026-12-21T07:30:00Z",
-    "title": "ئێران سنووری بۆ گاز دانا و کاتی دەوامی کەمکردەوە",
-    "body": "ئێران ڕاشنی گاز و کەمکردنەوەی کاتژمێرەکانی دەوامی فەرمانگەکانی ڕاگەیاند بۆ ڕووبەڕووبوونەوەی کەمیی وزە. عەباس عێراقچی گوتی گەمارۆ و سزاکان زیانیان بە ئێرانییەکان گەیاندووە، بەڵام ئەمریکا نەگەیشتووەتە ئامانجەکانی.",
-    "title_ar": "إيران تقنن الغاز وتقلص ساعات الدوام الرسمي",
-    "body_ar": "أعلنت إيران تقنين الغاز وتقليص ساعات العمل في الدوائر الحكومية لمواجهة نقص الطاقة. وقال وزير الخارجية عباس عراقجي إن الحصار والعقوبات ألحقا الضرر بالإيرانيين، لكن الولايات المتحدة لم تحقق أهدافها.",
-    "title_en": "Iran rations gas and cuts office hours",
-    "body_en": "Iran announced gas rationing and shorter office hours to deal with energy shortages. Foreign Minister Abbas Araghchi said the blockade and sanctions have hurt Iranians but the US has failed to reach its goals."
   }
 ]
