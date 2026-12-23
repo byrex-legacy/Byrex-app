@@ -1,13 +1,13 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261223k';
+const APPV='20261224a';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
 const PERR={login:'سەرەتا بە تێلێگرام بچۆ ژوورەوە',acct:'ئەم کۆدە هی هەژمارێکی ترە',not_found:'ئەم کۆدە هەڵەیە، جارێکی تر بینووسەرەوە',off:'ئەم کۆدە ڕاگیراوە. نامەیەکمان بۆ بنێرە لە پشتگیری، یارمەتیت دەدەین',expired:'ماوەی ئەم کۆدە تەواو بووە',not_yet:'ئەم کۆدە هێشتا کاتی نەهاتووە',used:'ئەم کۆدە پێشتر لەسەر دوو مۆبایل بەکارهاتووە. نامەیەکمان بۆ بنێرە لە پشتگیری، یارمەتیت دەدەین',reset:'کۆدەکەت لەم مۆبایلە لابرا',net:'وا دیارە ئینتەرنێتت نیە، دووبارە هەوڵ بدەرەوە',server:'ببورە، کێشەیەک دروست بوو. دووبارە هەوڵ بدەرەوە'};
 function devId(){let d=ls.get('byx_dev');if(!d||d.length<16){const a=new Uint8Array(16);crypto.getRandomValues(a);d=[...a].map(x=>x.toString(16).padStart(2,'0')).join('');ls.set('byx_dev',d)}return d}
-async function api(path,body){try{const r=await fetch('/api/'+path,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)});const j=await r.json().catch(()=>null);return j||{ok:false,err:'server'}}catch(e){return {ok:false,err:'net'}}}
+async function api(path,body,ms){const ac=typeof AbortController!=='undefined'?new AbortController():null,tm=ac?setTimeout(()=>ac.abort(),ms||20000):0;try{const r=await fetch('/api/'+path,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body),signal:ac?ac.signal:undefined});clearTimeout(tm);const j=await r.json().catch(()=>null);return j||{ok:false,err:'server'}}catch(e){return {ok:false,err:'net'}}}
 // Pro by payment screenshot: shrink the image, send it, then poll until the owner approves
 function shrinkImg(f){return new Promise((ok,no)=>{const r=new FileReader();r.onerror=no;r.onload=()=>{const im=new Image();im.onerror=no;im.onload=()=>{const k=Math.min(1,1400/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);let q=.8,d=c.toDataURL('image/jpeg',q);while(d.length>850000&&q>.35){q-=.15;d=c.toDataURL('image/jpeg',q)}ok(d)};im.src=r.result};r.readAsDataURL(f)})}
 function prsShow(st,why){const e=$('prs');if(!e)return;const M={wait:['wait','نێردرا ✓ چاوەڕێی پشکنینین. کە پڕۆکەت چالاک کرا ئاگادارت دەکەینەوە'],no:['no','داواکارییەکەت قبووڵ نەکرا'+(why?': '+why:'')+'. دەتوانیت وێنەیەکی تر بنێریت'],ok:['ok','پڕۆکەت چالاک کرا ✓']};const m=M[st];e.className='prs'+(m?' '+m[0]:'');e.textContent=m?m[1]:'';const b=$('psend');if(b)b.hidden=st==='wait'}
@@ -1738,6 +1738,7 @@ html.lt .nbg.b2{color:#A86800}
 .ntag.soon{background:rgba(228,194,122,.16)!important;color:var(--acc)!important}
 .panel.stg,.panel.calc,.panel.lgp,.panel.pcd{padding-inline:16px!important}
 .panel.stg[style*="padding:4px"]{padding-block:4px!important}
+.acs-h{display:block;font-size:12.5px;line-height:1.7;opacity:.65;margin:-4px 0 12px;text-align:center}
 `;
 document.head.insertAdjacentHTML('beforeend','<style>'+CSS+'</style>');
 
@@ -1809,7 +1810,7 @@ function installGuide(force){const st=window.matchMedia('(display-mode: standalo
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();window.BIP=e});
 
 if('serviceWorker' in navigator&&!window.BYREX_PREVIEW&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
-async function load(){try{const r=new URLSearchParams(location.search).get('r');if(r&&/^R[A-Z0-9]{5}$/i.test(r)){if(!ls.get('byx_ref'))ls.set('byx_ref',r.toUpperCase());history.replaceState(null,'',location.pathname+location.hash)}}catch(e){}splash();setTimeout(()=>{if(GATE&&!ls.get('byx_sess'))return;if(!onboard())installGuide()},2600);setTimeout(loadInbox,3000);
+async function load(){try{const r=new URLSearchParams(location.search).get('r');if(r&&/^R[A-Z0-9]{5}$/i.test(r)){if(!ls.get('byx_ref'))ls.set('byx_ref',r.toUpperCase());history.replaceState(null,'',location.pathname+location.hash)}}catch(e){}splash();setTimeout(()=>{if(GATE&&!ls.get('byx_sess'))return;welcomeFlow()},2600);setTimeout(loadInbox,3000);
  try{const j=await getJ('world.json');D.world=Array.isArray(j)?j:(j.items||[]);if(LANG!=='ku')D.world.forEach(w=>{for(const k of ['title','body'])if(w[k+'_'+LANG])w[k]=w[k+'_'+LANG]})}catch(e){}
  if(PREVIEW&&!(D.world||[]).length){D.worldDemo=true;D.world=Object.keys(WCAT).map(k=>({cat:k,country:'',title:'ناونیشانی هەواڵەکە لێرە دەرئەکەوێت',body:'کورتەی هەواڵەکە بە دوو سێ ڕستەی سادە لێرە ئەنووسرێت.'}))}
  try{useData(await getData())}catch(e){}
@@ -1996,8 +1997,8 @@ let PENDT=0;
 async function pendPoll(){clearTimeout(PENDT);if(ls.get('byx_sess'))return;let p=null;try{p=JSON.parse(ls.get('byx_pend')||'null')}catch(e){}
  if(!p||!p.t||Date.now()-p.at>88e4){if(p)localStorage.removeItem('byx_pend');return}
  if(document.querySelector('.agr .acs')||document.visibilityState!=='visible'){PENDT=setTimeout(pendPoll,2500);return}
- const r=await api('acct/poll',{token:p.t,dev:devId()});
- if(r.ok&&r.sess){localStorage.removeItem('byx_pend');ls.set('byx_sess',r.sess);ls.set('byx_user',JSON.stringify(r.user||{}));toast('هەژمارەکەت ئامادەیە');GATE=false;$('app').innerHTML='';render();setTimeout(()=>{if(!giftNew()&&!onboard())installGuide()},1200);ownerPro();invJoin();return}
+ const r=await api('acct/poll',{token:p.t,dev:devId()},8000);
+ if(r.ok&&r.sess){localStorage.removeItem('byx_pend');ls.set('byx_sess',r.sess);ls.set('byx_user',JSON.stringify(r.user||{}));toast('هەژمارەکەت ئامادەیە');GATE=false;$('app').innerHTML='';render();setTimeout(welcomeFlow,1200);ownerPro();invJoin();return}
  if(!r.ok&&r.err!=='net'){localStorage.removeItem('byx_pend');return}
  PENDT=setTimeout(pendPoll,2500)}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')pendPoll()});
@@ -2006,17 +2007,17 @@ async function accLogin(){const j=await api('acct/start',{dev:devId(),lang:LANG}
  const openTg=()=>{let gone=false;const v=()=>{if(document.visibilityState==='hidden')gone=true};document.addEventListener('visibilitychange',v);location.href=j.app;setTimeout(()=>{document.removeEventListener('visibilitychange',v);if(!gone&&document.visibilityState==='visible')location.href=j.link},1600)};openTg();
  const o=document.createElement('div');o.className='agr';o.innerHTML=`<div class="agr-s acs"><i class="mnu-g"></i><span class="acs-i">${ic('tg',26,1.9)}</span><b>لە تێلێگرام هەژمارەکەت دروست بکە</b>
  <div class="acs-st"><div><span class="ltr">1</span>لە بۆتەکە <b class="ltr">START</b> دابگرە</div><div><span class="ltr">2</span>دوگمەی «ناردنی ژمارەکەم» دابگرە</div><div><span class="ltr">3</span>بگەڕێوە بۆ ئێرە، خۆکارانە دەچیتە ژوورەوە</div></div>
- <div class="acs-w"><i></i>چاوەڕێین...</div><div class="acs-e" id="acsE" hidden></div>
+ <div class="acs-w"><i></i>چاوەڕێین...</div><small class="acs-h">دوای ناردنی ژمارەکەت لە تێلێگرام، بگەڕێوە ئێرە. دەکرێ تا یەک خولەک بخایەنێ.</small><div class="acs-e" id="acsE" hidden></div>
  <button type="button" class="btn pri" data-tgo>${ic('tg',18,1.9)}کردنەوەی تێلێگرام</button><button type="button" class="btn gh" data-x style="margin-top:8px">داخستن</button></div>`;
  document.body.appendChild(o);o.querySelector('[data-tgo]').onclick=openTg;let live=true;const end=()=>{live=false;o.remove();document.removeEventListener('visibilitychange',vis)};
  o.onclick=e=>{if(e.target===o||e.target.closest('[data-x]'))end()};
- const t0=Date.now();let busy=false;const poll=async()=>{if(!live||busy)return;busy=true;const r=await api('acct/poll',{token:j.token,dev:devId()});busy=false;if(!live)return;
-  if(r.ok&&r.sess){ls.del?ls.del('byx_pend'):localStorage.removeItem('byx_pend');ls.set('byx_sess',r.sess);ls.set('byx_user',JSON.stringify(r.user||{}));end();toast('هەژمارەکەت ئامادەیە');GATE=false;$('app').innerHTML='';render();setTimeout(()=>{if(!giftNew()&&!onboard())installGuide()},1200);ownerPro();invJoin();return}
+ const t0=Date.now();let busy=0,PT=0;const poll=async()=>{if(!live)return;if(busy&&Date.now()-busy<9000)return;clearTimeout(PT);const me=busy=Date.now();const r=await api('acct/poll',{token:j.token,dev:devId()},8000);if(busy!==me)return;busy=0;if(!live)return;
+  if(r.ok&&r.sess){ls.del?ls.del('byx_pend'):localStorage.removeItem('byx_pend');ls.set('byx_sess',r.sess);ls.set('byx_user',JSON.stringify(r.user||{}));end();toast('هەژمارەکەت ئامادەیە');GATE=false;$('app').innerHTML='';render();setTimeout(welcomeFlow,1200);ownerPro();invJoin();return}
   if(!r.ok&&r.err==='expired'&&ls.get('byx_sess')){end();return}
   if(!r.ok&&r.err!=='net'){const e=$('acsE');e.hidden=false;e.textContent=ACCERR[r.err]||ACCERR.server;o.querySelector('.acs-w').hidden=true;live=false;return}
   if(Date.now()-t0>9e5){const e=$('acsE');e.hidden=false;e.textContent=ACCERR.expired;o.querySelector('.acs-w').hidden=true;live=false;return}
-  setTimeout(poll,2500)};
- const vis=()=>{if(document.visibilityState==='visible')poll()};document.addEventListener('visibilitychange',vis);setTimeout(poll,2500)}
+  PT=setTimeout(poll,2500)};
+ const vis=()=>{if(document.visibilityState==='visible'){busy=0;poll()}};document.addEventListener('visibilitychange',vis);window.addEventListener('pageshow',vis);window.addEventListener('focus',vis);PT=setTimeout(poll,2500)}
 async function ownerPro(){const u=ACC();if(!u||!u.owner||PRO())return;const j=await api('owner',{sess:ls.get('byx_sess'),dev:devId()});if(j.ok){ls.del('byx_ended');ls.set('byx_tok',j.token);ls.set('byx_exp',String(j.exp));ls.del('byx_until');D.pro=true;await reloadData();render()}}
 async function accCheck(){const s=ls.get('byx_sess');if(!s)return;const last=+ls.get('byx_acc_ck')||0,me=ACC()||{};if(Date.now()-last<36e5&&(me.owner||me.beta||!LOCKED_APP)){ownerPro();return}
  const j=await api('acct/me',{sess:s,dev:devId()});if(j.ok){const w=ACC()||{};ls.set('byx_user',JSON.stringify(j.user));ls.set('byx_acc_ck',String(Date.now()));if(j.user.owner!==w.owner||j.user.beta!==w.beta)render();ownerPro();invJoin()}else if(j.err==='sess'||j.err==='banned'){ls.set('byx_sess','');ls.set('byx_user','');if(j.err==='banned')toast(ACCERR.banned);GATE=null;gateCheck()}}
@@ -2029,8 +2030,9 @@ async function trialStart(o){o=o||{};if(!ls.get('byx_sess')){accLogin();return}
   toast(ACCERR[j.err]||ACCERR.server)};
  if(!ls.get('byx_agree'))agree(()=>run());else run()}
 const TRIALOK=()=>!PRO()&&!ls.get('byx_trial');
+let WFL=0;function welcomeFlow(){if(WFL||document.querySelector('.gfw,.tr2,.igw'))return;WFL=1;if(!giftNew()&&!onboard())installGuide()}
 function giftNew(){const u=ACC()||{};if(!TRIALOK()||ls.get('byx_gift')||!u.since||Date.now()-u.since>36e5)return false;ls.set('byx_gift','1');
- const next=()=>{if(!onboard())installGuide()};
+ const next=()=>{if(!ls.get('byx_tour')){try{localStorage.setItem('byx_ob','1')}catch(e){}tour(true)}else installGuide()};
  const o=document.createElement('div');o.className='agr gfw';o.innerHTML=`<div class="agr-s gf" role="dialog" aria-modal="true" aria-labelledby="gfT"><div class="gf-h"><img src="img/rx-win.webp" alt=""><span class="gf-tag">🎁 ${T3('دیاری','هدية','Gift')}</span></div><b id="gfT" class="gf-t">${T3('3 ڕۆژ پڕۆ بە خۆڕایی بۆ تۆ','3 أيام برو مجاناً لك','3 days of Pro, free for you')}</b><p class="gf-p">${T3('وەک بەخێرهاتن، 3 ڕۆژ هەموو بەشەکانی پڕۆ بۆ تۆ کراوەن: خاڵی داخڵبوون، ئامانجەکان، و پێشبینیی زێڕ پێش هەواڵە گەورەکان.','ترحيباً بك، كل أقسام برو مفتوحة لك 3 أيام: نقاط الدخول، الأهداف، وتوقع الذهب قبل الأخبار الكبيرة.','As a welcome, every Pro section is open to you for 3 days: entry points, targets, and our gold call before big news.')}</p><button type="button" class="gf-b" data-gfy>${T3('وەرگرتنی دیارییەکە','استلم الهدية','Claim the gift')}</button><button type="button" class="gf-n" data-gfn>${T3('دواتر','لاحقاً','Later')}</button></div>`;
  document.body.appendChild(o);const close=()=>{o.classList.add('out');setTimeout(()=>o.remove(),250)};
  o.addEventListener('click',e=>{if(e.target.closest('[data-gfy]')){close();trialStart({after:()=>setTimeout(next,700)})}else if(e.target.closest('[data-gfn]')||e.target===o){close();setTimeout(next,400)}});return true}
@@ -2040,13 +2042,13 @@ function trialCard(){return TRIALOK()?`<button type="button" class="trc card an"
 let CH={m:[],mode:'rx',busy:false,poll:null,loaded:false};
 const CHIPS=['پڕۆ چییە و چەندە؟','چۆن پارە بدەم؟','تاقیکردنەوەی خۆڕایی','ئەنجامەکان لە کوێن؟','چۆن ڕیسکەکەم کۆنترۆڵ بکەم؟'];
 function chMsg(m,last){if(m.f==='u')return `<div class="cm u"><p data-nt>${esc(m.x)}</p></div>`;
- const tm=m.f==='team';return `<div class="cm r${tm?' tm':''}"><img src="${tm?'logo-g.png':'img/rx-av4.png'}" alt=""><div><small>${tm?'تیمی بایڕێکس':'ڕێکسۆ'}</small><p data-nt>${esc(m.x)}</p>${m.esc&&last&&CH.mode!=='team'?`<button type="button" class="cesc" data-team>${ic('tg',15,2)}ناردن بۆ تیمی بایڕێکس</button>`:''}</div></div>`}
+ const tm=m.f==='team';return `<div class="cm r${tm?' tm':''}"><img src="${tm?'logo-g.png':'img/rx-av4.png'}" alt=""><div><small>${tm?'تیمی بایڕێکس':'ڕێکسۆ'}</small><p data-nt>${esc(m.x)}</p>${m.esc&&last?`<button type="button" class="cesc" data-team>${ic('tg',15,2)}نامە بۆ پشتگیری BYREX لە تێلێگرام</button>`:''}</div></div>`}
 function chList(){const u=ACC()||{},nm=u.name?esc(String(u.name).split(' ')[0]):'';
- const hi=`<div class="cm r"><img src="img/rx-av4.png" alt=""><div><small>ڕێکسۆ</small><p>سڵاو${nm?' '+nm:''}! من ڕێکسۆم، هاوڕێی ترەیدەرەکانی بایڕێکس. دەربارەی ئەپەکە، پڕۆ، یان ترەیدینگ و ڕیسک هەر پرسیارێکت هەیە بینووسە. ئەگەر شتێک پێویستی بە تیمەکەمان بوو، خۆم دەینێرم بۆیان.</p></div></div>`;
+ const hi=`<div class="cm r"><img src="img/rx-av4.png" alt=""><div><small>ڕێکسۆ</small><p>سڵاو${nm?' '+nm:''}! من ڕێکسۆم، هاوڕێی ترەیدەرەکانی بایڕێکس. دەربارەی ئەپەکە، پڕۆ، یان ترەیدینگ و ڕیسک هەر پرسیارێکت هەیە بینووسە. ئەگەر شتێک پێویستی بە تیمەکەمان بوو، لە تێلێگرام نامە بۆ پشتگیری BYREX بنێرە.</p></div></div>`;
  const lastRx=CH.m.map(m=>m.f).lastIndexOf('rx');
  return hi+CH.m.map((m,i)=>chMsg(m,i===lastRx&&i===CH.m.length-1)).join('')+(CH.busy?'<div class="cm r typ"><img src="img/rx-av4.png" alt=""><div><p><i></i><i></i><i></i></p></div></div>':'')}
-function chPaint(scroll){const el=$('cms');if(!el)return;el.innerHTML=chList();const st=$('chs');if(st)st.textContent=CH.mode==='team'?'تیمی بایڕێکس لەگەڵتە':'هاوڕێی ترەیدەرەکان';
- const bn=$('ctb');if(bn)bn.hidden=CH.mode!=='team';const it=$('cit');if(it)it.placeholder=CH.mode==='team'?'نامە بۆ تیمی بایڕێکس...':'پرسیارەکەت بنووسە...';
+function chPaint(scroll){const el=$('cms');if(!el)return;el.innerHTML=chList();const st=$('chs');if(st)st.textContent='هاوڕێی ترەیدەرەکان';
+ const bn=$('ctb');if(bn)bn.hidden=true;const it=$('cit');if(it)it.placeholder='پرسیارەکەت بنووسە...';
  if(scroll!==false)requestAnimationFrame(()=>window.scrollTo({top:document.body.scrollHeight,behavior:CH.loaded?'smooth':'auto'}))}
 // ---------- public chat (rooms) ----------
 const RM={room:'all',m:[],busy:false,poll:0,owner:false,muted:false,loaded:false};
@@ -2114,7 +2116,7 @@ function rmBind(){const f=$('rmf');if(f)f.onsubmit=e=>{e.preventDefault();const 
 function vRexo(){return `<div class="chd"><a class="ib" href="#home" aria-label="گەڕانەوە">${ic('back',18,2)}</a><span class="hav rx"><img src="img/rx-av4.png" alt="ڕێکسۆ"><i class="on"></i></span><div class="hnm" style="flex:1"><b>ڕێکسۆ</b><small id="chs">هاوڕێی ترەیدەرەکان</small></div></div>
  <div class="ctb" id="ctb" hidden><span>ئێستا لەگەڵ تیمی بایڕێکسیت</span><button type="button" class="btn gh sm" data-bot>گەڕانەوە بۆ ڕێکسۆ</button></div>
  <div class="cms" id="cms">${chList()}</div>
- <div class="cbar"><div class="cqs">${CHIPS.map(c=>`<button type="button" data-q="${esc(c)}">${c}</button>`).join('')}<button type="button" data-team>${ic('tg',14,2)}قسە لەگەڵ تیمی بایڕێکس</button></div>
+ <div class="cbar"><div class="cqs">${CHIPS.map(c=>`<button type="button" data-q="${esc(c)}">${c}</button>`).join('')}<button type="button" data-team>${ic('tg',14,2)}پشتگیری BYREX لە تێلێگرام</button></div>
  <form class="cin" id="cin"><input id="cit" placeholder="پرسیارەکەت بنووسە..." autocomplete="off" maxlength="800" enterkeyhint="send"><button type="submit" aria-label="ناردن">${ic('send',20,2)}</button></form></div>`}
 async function chLoad(){if(!ls.get('byx_sess'))return;const j=await api('chat/list',{sess:ls.get('byx_sess'),dev:devId()});if(j.ok){const ch=j.m.length!==CH.m.length;CH.m=j.m;CH.mode=j.mode;if(ch||!CH.loaded)chPaint();CH.loaded=true;const d=$('rxdot');if(d)d.hidden=true}}
 async function chSend(text,team,ctx){if(CH.busy)return;text=(text||'').trim();if(!text&&!team)return;if(!ls.get('byx_sess')){accLogin();return}
@@ -2123,7 +2125,7 @@ async function chSend(text,team,ctx){if(CH.busy)return;text=(text||'').trim();if
  if(j.ok){CH.m=j.m;CH.mode=j.mode}else{CH.m.push({f:'rx',x:j.err==='limit'?'ئەمڕۆ زۆر نامەت نارد، سبەی دووبارە بنووسە.':'نامەکە نەگەیشت، ئینتەرنێتەکەت بپشکنە و دووبارە هەوڵ بدەرەوە.',at:new Date().toISOString()})}chPaint()}
 function chBind(){const f=$('cin');if(!f)return;f.onsubmit=e=>{e.preventDefault();const i=$('cit'),v=i.value;i.value='';chSend(v)};
  $('vw').onclick=async e=>{const q=e.target.closest('[data-q]');if(q){chSend(q.dataset.q);return}
-  if(e.target.closest('[data-team]')){const i=$('cit');const v=i?i.value:'';if(i)i.value='';chSend(v,true);return}
+  if(e.target.closest('[data-team]')){const i=$('cit');let v=i?i.value.trim():'';if(i)i.value='';if(!v){const lu=[...CH.m].reverse().find(m=>m.f==='u');v=lu?lu.x:''}location.href='https://t.me/byrexsupport'+(v?'?text='+encodeURIComponent(v):'');return}
   if(e.target.closest('[data-bot]')){const j=await api('chat/bot',{sess:ls.get('byx_sess'),dev:devId(),lang:LANG});if(j.ok){CH.m=j.m;CH.mode=j.mode;chPaint()}}};
  chPaint(false);chLoad();clearInterval(CH.poll);CH.poll=setInterval(()=>{if(location.hash!=='#rexo'){clearInterval(CH.poll);return}if(document.visibilityState==='visible')chLoad()},8000)}
 async function pushDev(){if(ls.get('byx_psd')==='L'+LANG||!('serviceWorker' in navigator))return;try{const r=await navigator.serviceWorker.ready;const sub=await r.pushManager.getSubscription();if(sub){await fetch('/api/push/sub',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({sub,dev:devId(),lang:LANG})});ls.set('byx_psd','L'+LANG)}}catch(e){}}
@@ -2863,7 +2865,7 @@ function render(){gate();try{wmApply()}catch(e){}let h=location.hash.slice(1);if
  const vw=$('vw');vw.classList.remove('enter');vw.innerHTML=VIEWS[h]();void vw.offsetWidth;vw.classList.add('enter');
  document.querySelectorAll('.tab a').forEach(a=>{if(a.dataset.t===(TABOF[h]||h))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  const g=$('greet');if(g){const hr=+iq(Date.now()).hour;g.textContent=hr<12?'بەیانیت باش':hr<18?'ڕۆژت باش':'ئێوارەت باش'}
- if(h==='home'||h==='chart'||h==='profile')mountQuotes();if(h==='inbox'){paintInbox();loadInbox()}if(h==='news')mountWorld();if(h==='chart')mountChart();if(h==='analysis'||h==='home'||h==='oa'||h==='pa')mountAna();if(h==='home')homeChat();if(h==='home')homeWeek();if(h==='rexo')chBind();if(h==='room')rmBind();if(h==='settings')betBind();if(h==='course'&&CVIEW===2)mountLesson();if(h==='home'&&ls.get('byx_sess')&&!ls.get('byx_tour')&&!PREVIEW)setTimeout(()=>{if(!document.querySelector('.agr'))tour()},900);
+ if(h==='home'||h==='chart'||h==='profile')mountQuotes();if(h==='inbox'){paintInbox();loadInbox()}if(h==='news')mountWorld();if(h==='chart')mountChart();if(h==='analysis'||h==='home'||h==='oa'||h==='pa')mountAna();if(h==='home')homeChat();if(h==='home')homeWeek();if(h==='rexo')chBind();if(h==='room')rmBind();if(h==='settings')betBind();if(h==='course'&&CVIEW===2)mountLesson();if(h==='home'&&ls.get('byx_sess')&&!ls.get('byx_tour')&&!PREVIEW)setTimeout(()=>{if(WFL||document.querySelector('.agr,.tr2'))return;WFL=1;if(!giftNew())tour()},900);
  bind(h);tick()}
 function bind(h){setTimeout(runCounts,120);
  document.querySelectorAll('[data-as],[data-mf],[data-ac]').forEach(b=>b.onclick=e=>{if(b.dataset.ac)AC=b.dataset.ac;else if(b.dataset.mf)AC=CATOF(b.dataset.mf);else if(b.dataset.as==='gold')AC='mt';else if(b.dataset.as==='mk'){const c=CATS.map(x=>x[0]).find(c=>c!=='mt'&&D.markets.some(a=>CATOF(a.sym)===c));AC=c||'fx'}if(b.dataset.as)AS=b.dataset.as;if(b.dataset.mf!=null)MF=b.dataset.mf;if(h==='analysis'){e.preventDefault();render();if(b.closest('.mkf')||b.closest('.acat'))return;window.scrollTo(0,0)}});
