@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261223c';
+const APPV='20261223d';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -1669,6 +1669,13 @@ button.lx-av{position:relative;cursor:pointer;background:none;font:inherit;color
 .rxb.out{opacity:0;transition:opacity .35s}
 @keyframes rxbi{from{opacity:0;transform:translateY(-50%) scale(.9)}to{opacity:1;transform:translateY(-50%)}}
 html.lt .rxb{background:#FFF8EA;border-color:rgba(160,115,40,.35)}html.lt .rxb b{color:#8A5E16}html.lt .rxb small{color:#2A1F0E}
+.rxfab{border:0!important;overflow:visible!important;animation:rxgl 2.6s ease-in-out infinite!important;box-shadow:0 10px 24px -10px rgba(0,0,0,.8),0 0 14px 1px rgba(228,194,122,.35)!important}
+.rxfab img{width:100%!important;height:100%!important;border-radius:50%;position:relative;z-index:1;display:block}
+.rxfab::before{content:'';position:absolute;inset:-4px;border-radius:50%;background:conic-gradient(from 0deg,rgba(216,174,94,.38) 0 45%,rgba(228,194,122,.85) 66%,#FFE9B0 82%,#fff 88%,#FFE9B0 92%,rgba(216,174,94,.38) 100%);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3.4px),#000 calc(100% - 3px));mask:radial-gradient(farthest-side,transparent calc(100% - 3.4px),#000 calc(100% - 3px));filter:drop-shadow(0 0 4px rgba(255,220,140,.9));animation:rxsp 2s linear infinite;pointer-events:none;z-index:2}
+.rxfab::after{inset:-4px!important;border:1.5px solid rgba(255,227,160,.75)!important;box-shadow:0 0 12px rgba(228,194,122,.55);animation:rxpl 2.6s ease-out infinite!important}
+@keyframes rxsp{to{transform:rotate(360deg)}}
+@keyframes rxgl{0%,100%{box-shadow:0 10px 24px -10px rgba(0,0,0,.8),0 0 10px 0 rgba(228,194,122,.28)}50%{box-shadow:0 10px 24px -10px rgba(0,0,0,.8),0 0 22px 4px rgba(228,194,122,.6)}}
+.rxfab.drg{animation:none!important}
 `;
 document.head.insertAdjacentHTML('beforeend','<style>'+CSS+'</style>');
 
