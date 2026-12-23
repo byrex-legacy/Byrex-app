@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261223h';
+const APPV='20261223i';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -1719,6 +1719,9 @@ html.lt .lx-nr.n3 .tm b{color:#D63C42!important}
 html.lt .lx-nr.n2 .tm b{color:#C27A00!important}
 html.lt .nbg.b3{color:#C8323A}
 html.lt .nbg.b2{color:#A86800}
+.p30{display:block;margin-top:4px;font-style:normal;font-size:11.5px;font-weight:800;color:#1a1408;background:linear-gradient(180deg,#F3D58E,#C9A04E);padding:3px 9px;border-radius:99px;white-space:nowrap}
+.p30.b{display:inline-block;margin:6px 0 4px;font-size:12.5px;padding:4px 12px}
+.gx-ph .pct{top:64px!important}
 `;
 document.head.insertAdjacentHTML('beforeend','<style>'+CSS+'</style>');
 
@@ -2718,7 +2721,7 @@ function vSettings(){const st=pushState(),off=npOff(),n=proLeft(),u=+ls.get('byx
  <div style="margin-top:22px">${supportCard()}</div>${legalLinks()}<p class="fine" data-ver>وەشانی <span class="ltr">${APPV}</span> · ئەپەکە خۆی نوێ دەبێتەوە</p>`}
 function vPro(){const BL=CFG.BROKER_LINK||'',MD=CFG.MIN_DEPOSIT||'',MP=CFG.MONTHLY_PRICE||'',SP=CFG.SALE_PRICE||'',SALE=SP&&Date.now()<Date.parse((CFG.SALE_UNTIL||'2000-01-01')+'T00:00:00+03:00');
  return `<div class="hd"><h1><span class="ltr">BYREX</span> <span class="g">پڕۆ</span></h1><a class="ib" href="#profile" aria-label="داخستن">${ic('x',18,2)}</a></div>
- <div class="phero prhero gx-ph"><span class="tg">ئاستەکان، ئامانج و پێشبینی بازاڕ</span>${MP?`<div class="pct">${SALE?`<s class="ltr">${esc(MP)}</s>`:''}<b class="ltr">${esc(SALE?SP:MP)}</b><small>مانگانە</small></div>`:''}<img class="gx-im" src="img/gx-bull.webp" alt=""></div>
+ <div class="phero prhero gx-ph"><span class="tg">ئاستەکان، ئامانج و پێشبینی بازاڕ</span>${MP?`<div class="pct">${SALE?`<s class="ltr">${esc(MP)}</s>`:''}<b class="ltr">${esc(SALE?SP:MP)}</b><small>مانگانە</small>${SALE?`<em class="p30">${T3('بۆ 30 کەسی یەکەم','لأول 30 شخصاً','For the first 30 people')}</em>`:''}</div>`:''}<img class="gx-im" src="img/gx-bull.webp" alt=""></div>
  <p class="sub" style="margin-top:14px">ئاستەکان، ئامانج، پێشبینی ئاڕاستەی زێڕ، و کۆرسی تایبەت</p>
  ${trialCard()}
  <div class="prc"><div class="prc-h"><span></span><b>بێ پڕۆ</b><b class="g">پڕۆ</b></div>${[['نرخەکان و چارتی زیندوو',1],['هەواڵی جیهان و خشتەی هەفتە',1],['مەیلی بازاڕ',1],['شیکارییە کۆنەکان و ئەنجامەکان',1]].map(r=>`<div class="prc-r"><span>${r[0]}</span><i class="y">${ic('check',15,2.6)}</i><i class="y g">${ic('check',15,2.6)}</i></div>`).join('')}
@@ -2732,7 +2735,7 @@ function vPro(){const BL=CFG.BROKER_LINK||'',MD=CFG.MIN_DEPOSIT||'',MP=CFG.MONTH
   <input class="in" id="accNo" inputmode="numeric" placeholder="ژمارەی هەژمار" aria-label="ژمارەی هەژمار">
   <button type="button" class="btn gh" id="accSend">${ic('tg',18,1.8)}ناردن بۆ پشکنین</button></div></div>`:''}
  <div id="wB"${BL?' hidden':''}><div class="panel form" style="margin-top:${BL?10:16}px">
-  ${MP?`<div style="text-align:center"><small class="mut" style="display:block">مانگانە</small><div class="prp">${SALE?`<s>${esc(MP)}</s>`:''}<b>${esc(SALE?SP:MP)}</b></div><small class="mut" style="font-size:12px">پارەی بەشداربوون ناگەڕێتەوە</small></div>`:''}
+  ${MP?`<div style="text-align:center"><small class="mut" style="display:block">مانگانە</small><div class="prp">${SALE?`<s>${esc(MP)}</s>`:''}<b>${esc(SALE?SP:MP)}</b></div>${SALE?`<span class="p30 b">${T3('بۆ 30 کەسی یەکەم','لأول 30 شخصاً','For the first 30 people')}</span>`:''}<small class="mut" style="font-size:12px;display:block">پارەی بەشداربوون ناگەڕێتەوە</small></div>`:''}
   <div class="stp2"><span class="n">1</span><div><b>ڕێگای پارەدان هەڵبژێرە</b><small>ژمارەی پارەدانت بە تایبەتی لە تێلێگرام بۆ دێت</small></div></div>
   <div class="fg3" style="grid-template-columns:1fr 1fr">${['FIB','Qi Card'].map(m=>`<button type="button" class="btn gh ltr" data-pay="${m}" style="font-size:13px">${m}</button>`).join('')}</div>
   <div class="stp2"><span class="n">2</span><div><b>وێنەی پارەدانەکە لێرە بنێرە</b><small>دوای پشکنین پڕۆکەت خۆکارانە چالاک دەبێت، کۆدت ناوێت</small></div></div>

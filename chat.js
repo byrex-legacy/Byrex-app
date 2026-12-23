@@ -20,9 +20,9 @@ const FAQ = [
     ar: 'آسف على هذه المشكلة. سأرسلها إلى فريق بايركس ليحلّوها بأنفسهم.',
     en: "Sorry about that. I'll send this to the BYREX team so they can sort it out." }, 1],
   [/پڕۆ|pro|پرۆ|نرخ|چەند|پارە|دۆلار|\$|برو|سعر|كم|price|cost/i, {
-    ku: 'پڕۆ مانگانە 25 دۆلارە. ئاستەکانی شیکاری، ئامانج، پێشبینی ئاڕاستەی زێڕ و کۆرسی تایبەتی تێدایە. بۆ بەشداربوون بڕۆ بۆ پەڕەی پڕۆ.',
-    ar: 'برو بـ 25 دولاراً شهرياً. فيه مستويات التحليل والأهداف وتوقع اتجاه الذهب ودورة خاصة. للاشتراك اذهب إلى صفحة برو.',
-    en: 'Pro is 25 dollars a month. It includes analysis levels, targets, gold direction forecasts and a special course. Go to the Pro page to join.' }],
+    ku: 'پڕۆ مانگانە 20 دۆلارە بۆ 30 کەسی یەکەم (نرخی ئاسایی 50 دۆلارە). ئاستەکانی شیکاری، ئامانج، پێشبینی ئاڕاستەی زێڕ و کۆرسی تایبەتی تێدایە. بۆ بەشداربوون بڕۆ بۆ پەڕەی پڕۆ.',
+    ar: 'برو بـ 20 دولاراً شهرياً لأول 30 شخصاً (السعر العادي 50 دولاراً). فيه مستويات التحليل والأهداف وتوقع اتجاه الذهب ودورة خاصة. للاشتراك اذهب إلى صفحة برو.',
+    en: 'Pro is 20 dollars a month for the first 30 people (the normal price is 50 dollars). It includes analysis levels, targets, gold direction forecasts and a special course. Go to the Pro page to join.' }],
   [/تاقی|خۆڕایی|بەخۆڕایی|ترایل|trial|free|تجربة|مجان/i, {
     ku: 'دەتوانیت 3 ڕۆژ پڕۆ بە خۆڕایی تاقی بکەیتەوە، تەنها یەک جار. لە پەڕەی پڕۆفایل یان پەڕەی پڕۆ «3 ڕۆژ پڕۆ بە خۆڕایی» دابگرە.',
     ar: 'يمكنك تجربة برو 3 أيام مجاناً، مرة واحدة فقط. اضغط «3 أيام برو مجاناً» في الملف الشخصي أو صفحة برو.',
@@ -70,7 +70,7 @@ WHAT YOU KNOW ABOUT THE APP (only these facts, do not invent others):
 - "هەواڵ" tab: important US economic news of the week (CPI, NFP, FOMC and others) with Iraq times, our gold prediction for big news (Pro), and world news.
 - Results page: every prediction and analysis, right and wrong, shown openly.
 - Profile tab: account, Pro days left, notifications settings, invite a friend (a free Pro month for each friend who joins Pro).
-- Pro costs 25 dollars a month (45 dollars before the discount). Pro includes analysis levels and targets, gold direction predictions before big news, and a special course (coming soon).
+- Pro costs 20 dollars a month for the first 30 people who join; the normal price is 50 dollars a month. Do not say how many places are left (you do not know). Pro includes analysis levels and targets, gold direction predictions before big news, and a special course (coming soon).
 - Free trial: 3 days of Pro, only once per account, from the Profile or Pro page.
 - Payment: FIB or Qi Card. The user chooses on the Pro page, pays, then sends the payment screenshot on Telegram to @byrexsupport; we send a code that they enter on the Pro page.
 - Notifications: daily quote, new analysis, 30 minutes before big news, results.
