@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261223a';
+const APPV='20261223b';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -2009,7 +2009,7 @@ async function rmSend(v){v=(v||'').replace(/\s+/g,' ').trim();if(!v||RM.busy)ret
  if(j.ok){RM.m=j.m;rmPaint(true);if(n)n.hidden=true}else if(j.err==='banned'){RM.muted=true;RM.ban=j.ban||null;RM.m=RM.m.filter(m=>!m.me);rmPaint(true);const i=$('rmt');if(i)i.value='';if(n){n.textContent=RMERR.banned;n.hidden=false}}else{const i=$('rmt');if(i&&!i.value)i.value=v;if(n){n.textContent=RMERR[j.err]||'نامەکە نەنێردرا.';n.hidden=false}}}
 function vRoom(){const me=ls.get('byx_sess');
  return `<div class="chd"><a class="ib" href="#home" aria-label="گەڕانەوە">${ic('back',18,2)}</a><span class="hav rmh">${ic('chat',20,2)}</span><div class="hnm" style="flex:1"><b>چاتی گشتی</b><small>قسە لەگەڵ ترەیدەرەکانی تر</small></div><button type="button" class="ib" id="rmbans" data-rbans aria-label="دەرکراوەکان"${RM.owner?'':' hidden'}>${ic('shield',18,2)}</button></div>
- <div class="rmr">${ic('shield',14,2.2)}<span>ڕێز لە یەکتر بگرە. ڕیکلام، لینک، سیگناڵ، جنێو و هەر شتێکی نایاسایی = دەرکردنی یەکسەر لە چات.</span></div>
+ <div class="rmr">${ic('shield',14,2.2)}<span>ڕێز لە یەکتر بگرن. ڕیکلام، لینک، سیگناڵ، جنێو و هەر شتێکی نایاسایی = دەرکردنی یەکسەر لە چات.</span></div>
  ${me?`<div class="rml" id="rmm">${rmList()}</div><div class="rmmt" id="rmmt" hidden>ناتوانیت لە چاتی گشتی بنووسیت، چونکە یاساکانی چاتت شکاندووە.</div>
  <div class="cbar"><div class="rmerr" id="rmn" hidden></div><form class="cin" id="rmf"><input id="rmt" placeholder="نامەکەت بنووسە..." autocomplete="off" maxlength="300" enterkeyhint="send"><button type="submit" aria-label="ناردن">${ic('send',20,2)}</button></form></div>`
  :`<div class="rm-e" style="margin-top:30px">${ic('chat',30,1.8)}<b>بۆ بەشداربوون لە چاتەکە بچۆ ژوورەوە</b><small>بە هەژماری تێلێگرامەکەت، بە یەک کلیک</small><button type="button" class="btn pri" data-rlogin style="margin-top:12px">${ic('tg',18,1.8)}چوونەژوورەوە</button></div>`}`}
@@ -2136,7 +2136,7 @@ const KFULL={};
 // TradingView-style chart of an analysis: real candles, price axis, level lines with price tags, projected arrow
 const TVN={XAUUSD:'Gold Spot / U.S. Dollar',XAGUSD:'Silver / U.S. Dollar',BTCUSD:'Bitcoin / U.S. Dollar',ETHUSD:'Ethereum / U.S. Dollar',NAS100:'Nasdaq 100',US30:'Dow Jones 30',SPX500:'S&P 500',DXY:'U.S. Dollar Index',USOIL:'Crude Oil'};
 const ZCOL={buy:'#089981',sell:'#E0454F',liq:'#C62828',imb:'#7E57C2',fvg:'#7E57C2',ob:'#E8890C',range:'#2962FF'};
-const LABPR=(t,inv)=>{t=String(t);return /کڕین|فرۆشتن|داخڵبوون|دەرفەت/.test(t)?0:/ئامانج/.test(t)?1:inv?2:/ئاستی گرنگ/.test(t)?3:/ستۆپەکان|کۆبوونەوە|بۆشایی|Liquidity|IMB/.test(t)?5:6};
+const LABPR=(t,inv)=>{t=String(t);return /کڕین|فرۆشتن|داخڵبوون|دەرفەت/.test(t)?0:/ئامانج/.test(t)?1:inv?2:/ئاستی گرنگ/.test(t)?3:/ستۆپەکان|لیکویدیتی|کۆبوونەوە|بۆشایی|Liquidity|IMB/.test(t)?5:6};
 function tvChart(a,KF,opt){opt=opt||{};const TRD=a.trade,L=TRD?[]:(a.levels||[]),pp=(TRD?[]:(a.path||[])).map(Number),dg=DG(a.sym),f=v=>Number(v).toLocaleString('en-US',{minimumFractionDigits:dg,maximumFractionDigits:dg}),fw=v=>{const d=Math.max(dg,(String(v).split('.')[1]||'').length);return Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})};
  const W=opt.w||360,H=330,AX=64,X1=W-AX,T=26,B=H-24,done=!!a.outcome,NK=Math.round((/^H\d+$/i.test(a.tf||'')?48:34)*(W/360)*.8+((W/360)>1?0:(/^H\d+$/i.test(a.tf||'')?48:34)*.2));
  let K=null,ci=-1,oi=-1;
@@ -2158,7 +2158,7 @@ function tvChart(a,KF,opt){opt=opt||{};const TRD=a.trade,L=TRD?[]:(a.levels||[])
  g+=`<text x="${(px0+X1)/2}" y="${(T+B)/2+8}" fill="#E8E4DA" fill-opacity=".045" font-size="24" font-weight="700" text-anchor="middle">${esc(TVN[a.sym]||symL(a.sym))}</text>`;
  // levels
  const tg=pp.length>1?pp[pp.length-1]:null;
- L.forEach(x=>{const y=Y(+x.p),lq=/Liquidity|کۆبوونەوەی ستۆپ/.test(x.lk||x.l||''),isT=x.tp||(!x.wr&&/ئامانج/.test(x.lk||x.l||'')),c=x.wr?'#9598A1':lq||x.inv?'#E88770':isT?'#7FD19B':'#F4ECDB';if(x.wr){g+=`<line x1="0" x2="${X1}" y1="${y}" y2="${y}" stroke="${c}" stroke-width=".8" stroke-dasharray="2 3"/>`;tags.push({y,c,t:fw(x.p)});return}
+ L.forEach(x=>{const y=Y(+x.p),lq=/Liquidity|لیکویدیتی|کۆبوونەوەی ستۆپ/i.test(x.lk||x.l||''),isT=x.tp||(!x.wr&&/ئامانج/.test(x.lk||x.l||'')),c=x.wr?'#9598A1':lq||x.inv?'#E88770':isT?'#7FD19B':'#F4ECDB';if(x.wr){g+=`<line x1="0" x2="${X1}" y1="${y}" y2="${y}" stroke="${c}" stroke-width=".8" stroke-dasharray="2 3"/>`;tags.push({y,c,t:fw(x.p)});return}
   g+=`<line x1="0" x2="${X1}" y1="${y}" y2="${y}" stroke="${c}" stroke-width="${lq?1:.9}" ${lq?'':'stroke-dasharray="3 3"'} stroke-opacity=".85"/>`;
   const lab=String(x.l||'').replace(/\s*\(.*?\)\s*/g,' ').trim();if(lab)labs.push({y,c,t:lab,pr:LABPR(x.l||x.lk||'',x.inv)});
   tags.push({y,c,t:fw(x.p)})});
