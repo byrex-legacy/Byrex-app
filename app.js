@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261223g';
+const APPV='20261223h';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -1703,6 +1703,22 @@ html[dir=ltr] .rxex svg{transform:none}
 .ztr-r{align-items:flex-start}
 .ztr-r svg{margin-top:4px}
 .ztr-r b.ztr-rt{display:block;font-size:14px;font-weight:800;margin-bottom:2px}
+.lx-nr.n3,.lx-nr.n2{border-bottom:0;margin:6px 0;padding:12px 10px;border-radius:16px;border-inline-start:3px solid}
+.lx-nr.n3{background:linear-gradient(90deg,rgba(229,72,77,.13),rgba(229,72,77,.04));border-color:#E5484D;box-shadow:inset 0 0 0 1px rgba(229,72,77,.18)}
+html[dir=rtl] .lx-nr.n3{background:linear-gradient(270deg,rgba(229,72,77,.13),rgba(229,72,77,.04))}
+.lx-nr.n2{background:linear-gradient(90deg,rgba(245,165,36,.1),rgba(245,165,36,.03));border-color:#F5A524;box-shadow:inset 0 0 0 1px rgba(245,165,36,.14)}
+html[dir=rtl] .lx-nr.n2{background:linear-gradient(270deg,rgba(245,165,36,.1),rgba(245,165,36,.03))}
+.lx-nr.n3 .tm b{color:#FF7A7E!important}
+.lx-nr.n2 .tm b{color:#F7B84B!important}
+.lx-nr .im.i3 em{background:#FF6369!important}
+.lx-nr .im.i2 em:nth-child(-n+2){background:#F5A524!important}
+.nbg{display:inline-block;margin-top:4px;font-size:11px;font-weight:700;padding:2px 9px;border-radius:99px}
+.nbg.b3{color:#FF8A8E;background:rgba(229,72,77,.16)}
+.nbg.b2{color:#F7B84B;background:rgba(245,165,36,.14)}
+html.lt .lx-nr.n3 .tm b{color:#D63C42!important}
+html.lt .lx-nr.n2 .tm b{color:#C27A00!important}
+html.lt .nbg.b3{color:#C8323A}
+html.lt .nbg.b2{color:#A86800}
 `;
 document.head.insertAdjacentHTML('beforeend','<style>'+CSS+'</style>');
 
@@ -2422,8 +2438,8 @@ function newsRow(n){const now=Date.now(),past=Date.parse(n.at)<=now,p=predFor(n)
  if(big&&!past){predH=p?`<div class="prow" style="border-radius:18px"><i class="wm" aria-hidden="true"></i><div class="zp ${p.pred}"><span class="zp-i">${ic(pr[2],18,2.6)}</span><div><small>پێشبینی ئێمە</small><b>${pr[0]}</b></div></div>${p.note?`<div class="zn-rd">${esc(p.note)}</div>`:''}</div>`:(n.pred&&!PRO()?`<a class="zp lk" href="#pro"><span class="zp-i">${ic('lock',16,2.4)}</span><div><small>پێشبینی ئێمە</small><b>بۆ ئەندامانی پڕۆیە</b></div></a>`:'')}
  else if(big&&past&&pr){const r=OUT[n.result];predH=r?`<div class="zr ${r[1]}"><span class="zr-i">${n.result==='hit'?ic('check',20,3):ic('x',20,3)}</span><div><b>${n.result==='hit'?'پێشبینییەکەمان سەرکەوتوو بوو':'پێشبینییەکەمان نەهاتەدی'}</b><small>پێشبینیمان: ${pr[0]}</small></div></div>`:`<div class="zp ${p.pred}"><span class="zp-i">${ic(pr[2],18,2.6)}</span><div><small>پێشبینیمان بوو</small><b>${pr[0]}</b></div><span class="zp-w">چاوەڕێی ئەنجامین</span></div>`}
  const rs=past&&big&&pr&&OUT[n.result],a=num(n.act),f=num(n.fc),dir=n.act&&a!=null&&f!=null?(a>f?'hi':a<f?'lo':'eq'):'',cur=n.cur||'USD';
- return `<div class="lx-nr${past?' old':''}"><div class="tm"><b class="ltr">${esc(fTime(n.at))}</b><small class="ltr">${esc(cur)}</small></div>
- <div class="bd"><h3><span class="nm">${nmK(n.name)}</span><i class="im i${im}" title="${IMPW[im]}"><em></em><em></em><em></em></i></h3>
+ return `<div class="lx-nr${past?' old':''} n${im}"><div class="tm"><b class="ltr">${esc(fTime(n.at))}</b><small class="ltr">${esc(cur)}</small></div>
+ <div class="bd"><h3><span class="nm">${nmK(n.name)}</span><i class="im i${im}" title="${IMPW[im]}"><em></em><em></em><em></em></i></h3>${im>=2?`<span class="nbg b${im}">${im>=3?T3('زۆر گرنگ','مهم جداً','High impact'):T3('گرنگ','مهم','Medium impact')}</span>`:''}
  <div class="v"><span>پێشوو <b class="ltr">${esc(n.prev||'—')}</b></span><span>چاوەڕوانکراو <b class="ltr">${esc(n.fc||'—')}</b></span>${n.act?`<span class="act ${dir}">ئەنجام <b class="ltr">${esc(n.act)}</b></span>`:''}</div>
  ${rd?`<div class="zn-rd">${rd}</div>`:''}${predH}</div></div>`}
 function accStats(days){const since=days?Date.now()-days*864e5:0;
