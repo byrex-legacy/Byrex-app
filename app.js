@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261223j';
+const APPV='20261223k';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -1736,6 +1736,8 @@ html.lt .nbg.b2{color:#A86800}
 .csr small{display:block;font-size:12.5px;opacity:.7;line-height:1.6;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .csr-l{flex:none;opacity:.5}
 .ntag.soon{background:rgba(228,194,122,.16)!important;color:var(--acc)!important}
+.panel.stg,.panel.calc,.panel.lgp,.panel.pcd{padding-inline:16px!important}
+.panel.stg[style*="padding:4px"]{padding-block:4px!important}
 `;
 document.head.insertAdjacentHTML('beforeend','<style>'+CSS+'</style>');
 
