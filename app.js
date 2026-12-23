@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261223e';
+const APPV='20261223f';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -1676,6 +1676,16 @@ html.lt .rxb{background:#FFF8EA;border-color:rgba(160,115,40,.35)}html.lt .rxb b
 @keyframes rxsp{to{transform:rotate(360deg)}}
 @keyframes rxgl{0%,100%{box-shadow:0 10px 24px -10px rgba(0,0,0,.8),0 0 10px 0 rgba(228,194,122,.28)}50%{box-shadow:0 10px 24px -10px rgba(0,0,0,.8),0 0 22px 4px rgba(228,194,122,.6)}}
 .rxfab.drg{animation:none!important}
+.gfw.out{opacity:0;transition:opacity .25s}
+.gf{text-align:center;padding-top:0!important;overflow:hidden;position:relative}
+.gf-h{position:relative;height:184px;margin:0 -18px 6px;background:radial-gradient(60% 90% at 50% 100%,rgba(228,194,122,.35),transparent 70%)}
+.gf-h img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:164px;filter:drop-shadow(0 10px 24px rgba(0,0,0,.6));animation:gfu .6s cubic-bezier(.2,.9,.2,1)}
+.gf-tag{position:absolute;top:16px;right:18px;font-size:12px;font-weight:700;color:#1a1408;background:linear-gradient(180deg,#F3D58E,#C9A04E);padding:5px 11px;border-radius:99px}
+.gf-t{display:block;font-size:21px;font-weight:800;margin:10px 0 8px;color:var(--acc)}
+.gf-p{font-size:14px;line-height:1.75;opacity:.85;margin:0 4px 18px}
+.gf-b{width:100%;height:52px;border:0;border-radius:16px;font:inherit;font-size:16px;font-weight:800;color:#1a1408;background:linear-gradient(180deg,#F3D58E,#C9A04E);box-shadow:0 10px 26px -10px rgba(228,194,122,.8)}
+.gf-n{width:100%;height:44px;margin-top:6px;border:0;background:none;font:inherit;font-size:14px;color:inherit;opacity:.6}
+@keyframes gfu{from{transform:translateX(-50%) translateY(30px);opacity:0}}
 `;
 document.head.insertAdjacentHTML('beforeend','<style>'+CSS+'</style>');
 
@@ -1935,7 +1945,7 @@ async function pendPoll(){clearTimeout(PENDT);if(ls.get('byx_sess'))return;let p
  if(!p||!p.t||Date.now()-p.at>88e4){if(p)localStorage.removeItem('byx_pend');return}
  if(document.querySelector('.agr .acs')||document.visibilityState!=='visible'){PENDT=setTimeout(pendPoll,2500);return}
  const r=await api('acct/poll',{token:p.t,dev:devId()});
- if(r.ok&&r.sess){localStorage.removeItem('byx_pend');ls.set('byx_sess',r.sess);ls.set('byx_user',JSON.stringify(r.user||{}));toast('هەژمارەکەت ئامادەیە');GATE=false;$('app').innerHTML='';render();setTimeout(()=>{if(!onboard())installGuide()},1200);ownerPro();invJoin();return}
+ if(r.ok&&r.sess){localStorage.removeItem('byx_pend');ls.set('byx_sess',r.sess);ls.set('byx_user',JSON.stringify(r.user||{}));toast('هەژمارەکەت ئامادەیە');GATE=false;$('app').innerHTML='';render();setTimeout(()=>{if(!giftNew()&&!onboard())installGuide()},1200);ownerPro();invJoin();return}
  if(!r.ok&&r.err!=='net'){localStorage.removeItem('byx_pend');return}
  PENDT=setTimeout(pendPoll,2500)}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')pendPoll()});
@@ -1949,7 +1959,7 @@ async function accLogin(){const j=await api('acct/start',{dev:devId(),lang:LANG}
  document.body.appendChild(o);o.querySelector('[data-tgo]').onclick=openTg;let live=true;const end=()=>{live=false;o.remove();document.removeEventListener('visibilitychange',vis)};
  o.onclick=e=>{if(e.target===o||e.target.closest('[data-x]'))end()};
  const t0=Date.now();let busy=false;const poll=async()=>{if(!live||busy)return;busy=true;const r=await api('acct/poll',{token:j.token,dev:devId()});busy=false;if(!live)return;
-  if(r.ok&&r.sess){ls.del?ls.del('byx_pend'):localStorage.removeItem('byx_pend');ls.set('byx_sess',r.sess);ls.set('byx_user',JSON.stringify(r.user||{}));end();toast('هەژمارەکەت ئامادەیە');GATE=false;$('app').innerHTML='';render();setTimeout(()=>{if(!onboard())installGuide()},1200);ownerPro();invJoin();return}
+  if(r.ok&&r.sess){ls.del?ls.del('byx_pend'):localStorage.removeItem('byx_pend');ls.set('byx_sess',r.sess);ls.set('byx_user',JSON.stringify(r.user||{}));end();toast('هەژمارەکەت ئامادەیە');GATE=false;$('app').innerHTML='';render();setTimeout(()=>{if(!giftNew()&&!onboard())installGuide()},1200);ownerPro();invJoin();return}
   if(!r.ok&&r.err==='expired'&&ls.get('byx_sess')){end();return}
   if(!r.ok&&r.err!=='net'){const e=$('acsE');e.hidden=false;e.textContent=ACCERR[r.err]||ACCERR.server;o.querySelector('.acs-w').hidden=true;live=false;return}
   if(Date.now()-t0>9e5){const e=$('acsE');e.hidden=false;e.textContent=ACCERR.expired;o.querySelector('.acs-w').hidden=true;live=false;return}
@@ -1958,15 +1968,21 @@ async function accLogin(){const j=await api('acct/start',{dev:devId(),lang:LANG}
 async function ownerPro(){const u=ACC();if(!u||!u.owner||PRO())return;const j=await api('owner',{sess:ls.get('byx_sess'),dev:devId()});if(j.ok){ls.del('byx_ended');ls.set('byx_tok',j.token);ls.set('byx_exp',String(j.exp));ls.del('byx_until');D.pro=true;await reloadData();render()}}
 async function accCheck(){const s=ls.get('byx_sess');if(!s)return;const last=+ls.get('byx_acc_ck')||0,me=ACC()||{};if(Date.now()-last<36e5&&(me.owner||me.beta||!LOCKED_APP)){ownerPro();return}
  const j=await api('acct/me',{sess:s,dev:devId()});if(j.ok){const w=ACC()||{};ls.set('byx_user',JSON.stringify(j.user));ls.set('byx_acc_ck',String(Date.now()));if(j.user.owner!==w.owner||j.user.beta!==w.beta)render();ownerPro();invJoin()}else if(j.err==='sess'||j.err==='banned'){ls.set('byx_sess','');ls.set('byx_user','');if(j.err==='banned')toast(ACCERR.banned);GATE=null;gateCheck()}}
-async function trialStart(){if(!ls.get('byx_sess')){accLogin();return}
+async function trialStart(o){o=o||{};if(!ls.get('byx_sess')){accLogin();return}
  const run=async()=>{const j=await api('trial',{sess:ls.get('byx_sess'),dev:devId(),agree:ls.get('byx_agree')||''});
-  if(j.ok){ls.set('byx_trial','1');ls.del('byx_ended');ls.set('byx_tok',j.token);ls.set('byx_exp',String(j.exp));ls.set('byx_until',String(j.until));D.pro=true;toast('3 ڕۆژ پڕۆت بۆ کرایەوە');await reloadData();location.hash='#analysis';render();return}
+  if(j.ok){ls.set('byx_trial','1');ls.del('byx_ended');ls.set('byx_tok',j.token);ls.set('byx_exp',String(j.exp));ls.set('byx_until',String(j.until));D.pro=true;toast('3 ڕۆژ پڕۆت بۆ کرایەوە');await reloadData();if(o.after){render();o.after()}else{location.hash='#analysis';render()}return}
   if(j.err==='agree'){ls.del('byx_agree');agree(()=>run());return}
-  if(j.err==='trial_used'){ls.set('byx_trial','1');toast('تاقیکردنەوەی خۆڕایی تەنها یەک جارە و پێشتر بەکارهاتووە');render();return}
+  if(j.err==='trial_used'){ls.set('byx_trial','1');toast('تاقیکردنەوەی خۆڕایی تەنها یەک جارە و پێشتر بەکارهاتووە');render();if(o.after)o.after();return}
   if(j.err==='login'){accLogin();return}
   toast(ACCERR[j.err]||ACCERR.server)};
  if(!ls.get('byx_agree'))agree(()=>run());else run()}
 const TRIALOK=()=>!PRO()&&!ls.get('byx_trial');
+function giftNew(){const u=ACC()||{};if(!TRIALOK()||ls.get('byx_gift')||!u.since||Date.now()-u.since>36e5)return false;ls.set('byx_gift','1');
+ const next=()=>{if(!onboard())installGuide()};
+ const o=document.createElement('div');o.className='agr gfw';o.innerHTML=`<div class="agr-s gf" role="dialog" aria-modal="true" aria-labelledby="gfT"><div class="gf-h"><img src="img/rx-win.webp" alt=""><span class="gf-tag">🎁 ${T3('دیاری','هدية','Gift')}</span></div><b id="gfT" class="gf-t">${T3('3 ڕۆژ پڕۆ بە خۆڕایی بۆ تۆ','3 أيام برو مجاناً لك','3 days of Pro, free for you')}</b><p class="gf-p">${T3('وەک بەخێرهاتن، 3 ڕۆژ هەموو بەشەکانی پڕۆ بۆ تۆ کراوەن: خاڵی داخڵبوون، ئامانجەکان، و پێشبینیی زێڕ پێش هەواڵە گەورەکان.','ترحيباً بك، كل أقسام برو مفتوحة لك 3 أيام: نقاط الدخول، الأهداف، وتوقع الذهب قبل الأخبار الكبيرة.','As a welcome, every Pro section is open to you for 3 days: entry points, targets, and our gold call before big news.')}</p><button type="button" class="gf-b" data-gfy>${T3('وەرگرتنی دیارییەکە','استلم الهدية','Claim the gift')}</button><button type="button" class="gf-n" data-gfn>${T3('دواتر','لاحقاً','Later')}</button></div>`;
+ document.body.appendChild(o);const close=()=>{o.classList.add('out');setTimeout(()=>o.remove(),250)};
+ o.addEventListener('click',e=>{if(e.target.closest('[data-gfy]')){close();trialStart({after:()=>setTimeout(next,700)})}else if(e.target.closest('[data-gfn]')||e.target===o){close();setTimeout(next,400)}});return true}
+
 function trialCard(){return TRIALOK()?`<button type="button" class="trc card an" data-trial><span class="trc-i">${ic('star',20,2)}</span><div><b>3 ڕۆژ پڕۆ بە خۆڕایی</b><small>ئاستەکان، ئامانج و پێشبینییەکان تاقی بکەرەوە</small></div><span class="trc-b">دەستپێکردن</span></button>`:''}
 // ---------- Rexo chat ----------
 let CH={m:[],mode:'rx',busy:false,poll:null,loaded:false};
