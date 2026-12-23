@@ -45,7 +45,7 @@ async function botName(env) {
   if (!n) { const r = await tg(env, 'getMe', {}); n = r.ok && r.result.username; if (n) await env.KV.put('sys:botname', n); }
   return n || null;
 }
-const pubUser = (u, beta) => u && { name: u.name, phone: mask(u.phone), since: u.created, owner: !!u.owner, beta: !!beta };
+const pubUser = (u, beta) => u && { name: u.name, phone: mask(u.phone), since: u.created, owner: !!u.owner, beta: !!beta, av: u.av || '' };
 // people the owner let into the app while it is closed to everybody else
 const INV_MAX = 5;
 const betaList = async env => (await getJ(env, 'sys:beta')) || [];

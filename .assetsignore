@@ -13,3 +13,7 @@ signals.js
 quotes.js
 push.js
 quotes_psy.js
+acct.js
+room.js
+chat.js
+avatar.js

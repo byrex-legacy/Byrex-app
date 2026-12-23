@@ -13,6 +13,8 @@
     { "binding": "KV", "id": "2385e04131b2496e9ca2aed23d423216" }
   ],
   "keep_vars": true,
+  // Workers AI: checks profile pictures before they are shown (avatar.js)
+  "ai": { "binding": "AI" },
   // only byrex.app: the workers.dev link and preview links are switched off
   "workers_dev": false,
   "preview_urls": false,

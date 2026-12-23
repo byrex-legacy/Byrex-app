@@ -39,7 +39,7 @@ export const _violation = violation; // for tests
 const last = new Map(); // uid -> time of last message (per worker instance; the room itself is also checked)
 
 async function isOwner(env, u) { return !!(u && u.owner && u.id === await env.KV.get('sys:owner')); }
-const pub = (m, me) => ({ id: m.id, n: m.n, o: m.o || 0, x: m.x, at: m.at, me: m.u === me ? 1 : 0, u: m.u });
+const pub = (m, me) => ({ id: m.id, n: m.n, o: m.o || 0, a: m.a || '', x: m.x, at: m.at, me: m.u === me ? 1 : 0, u: m.u });
 
 export async function roomApi(env, req, sub, readToken) {
   const b = await req.json().catch(() => ({}));
@@ -75,7 +75,7 @@ export async function roomApi(env, req, sub, readToken) {
     if (!own && ((last.get(u.id) || 0) > now - GAP || (mine && Date.parse(mine.at) > now - GAP))) return J({ ok: false, err: 'slow' });
     last.set(u.id, now);
     const name = String(u.name || 'ترەیدەر').split(' ').slice(0, 2).join(' ').slice(0, 24);
-    R.push({ id: now.toString(36) + Math.random().toString(36).slice(2, 6), u: u.id, n: own ? 'BYREX' : name, o: own ? 1 : 0, x, at: new Date(now).toISOString() });
+    R.push({ id: now.toString(36) + Math.random().toString(36).slice(2, 6), u: u.id, n: own ? 'BYREX' : name, o: own ? 1 : 0, a: u.av || '', x, at: new Date(now).toISOString() });
     const out = R.slice(-KEEP);
     await env.KV.put(key, JSON.stringify(out));
     return J({ ok: true, m: out.map(m => pub(m, u.id)).map(m => own ? m : { ...m, u: undefined }) });
