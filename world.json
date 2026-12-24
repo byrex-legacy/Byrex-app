@@ -1,5 +1,82 @@
 [
   {
+    "cat": "energy",
+    "country": "جیهان",
+    "at": "2026-12-24T04:17:00Z",
+    "title": "برێنت لە بازاڕی ئاسیا بۆ 90.05 دۆلار دابەزی",
+    "body": "نرخی بەرمیلێک نەوتی برێنت بەیانی پێنجشەممە 0.66% دابەزی بۆ 90.05 دۆلار، و نەوتی ئەمریکی WTI بە ڕێژەی 0.38% دابەزی بۆ 80.98 دۆلار. ڕۆژی چوارشەممە برێنت 3.5% دابەزیبوو، دوای ئەوەی ترەمپ گوتی پلانی دەستبەجێی بۆ هێرشی سەربازی لەسەر ئێران نییە.",
+    "title_ar": "برنت يتراجع إلى 90.05 دولار في التعاملات الآسيوية",
+    "body_ar": "تراجع سعر خام برنت صباح الخميس بنسبة 0.66% إلى 90.05 دولار للبرميل، فيما انخفض الخام الأمريكي WTI بنسبة 0.38% إلى 80.98 دولار. وكان برنت قد هبط 3.5% يوم الأربعاء بعد أن قال ترامب إنه لا توجد خطة فورية لعمل عسكري ضد إيران.",
+    "title_en": "Brent slips to $90.05 in Asian trade",
+    "body_en": "Brent crude fell 0.66% to $90.05 a barrel on Thursday morning, while US WTI fell 0.38% to $80.98. Brent dropped 3.5% on Wednesday after Trump said there was no immediate plan for military action against Iran."
+  },
+  {
+    "cat": "security",
+    "country": "سعودیە",
+    "at": "2026-12-24T04:00:00Z",
+    "title": "هاوپەیمانی سعودی 4 درۆنی حووسی بەرەو ڕیاز خستە خوارەوە",
+    "body": "ئەو هاوپەیمانییەی سعودیە سەرکردایەتی دەکات ڕایگەیاند 4 درۆنی حووسییەکانی تێکشکاندووە کە بەرەو ناوچەی ڕیاز هاوێژرابوون. پارچەی درۆنەکان لە سعودیە کەوتنە خوارەوە و کەس بریندار نەبووە. بەحرەینیش یەکەم ئاگاداریی خۆی لە مانگی 11ەوە ڕاگەیاند.",
+    "title_ar": "التحالف بقيادة السعودية يعترض 4 مسيّرات حوثية باتجاه الرياض",
+    "body_ar": "أعلن التحالف بقيادة السعودية اعتراض وتدمير 4 طائرات مسيّرة أطلقها الحوثيون باتجاه منطقة الرياض. وسقطت شظايا في السعودية دون تسجيل إصابات. كما أطلقت البحرين أول إنذار لها منذ نوفمبر.",
+    "title_en": "Saudi-led coalition downs 4 Houthi drones aimed at Riyadh",
+    "body_en": "The Saudi-led coalition says it intercepted and destroyed 4 Houthi drones launched toward the Riyadh region. Debris fell in Saudi Arabia with no injuries reported. Bahrain also issued its first alert since November."
+  },
+  {
+    "cat": "security",
+    "country": "ئێران",
+    "at": "2026-12-24T02:30:00Z",
+    "title": "ئێران: 4 تانکەر لە گەرووی هورمز بەر مین کەوتن",
+    "body": "ئێران دەڵێت لانیکەم 4 تانکەری نەوت ڕۆژی چوارشەممە لە کاتی تێپەڕینیان بە گەرووی هورمز بەر مینی دەریایی کەوتن و ئاگریان گرت. ئەم هەواڵە هێشتا پشتڕاست نەکراوەتەوە. ناوی تانکەرەکان و ژمارەی قوربانی بڵاو نەکراوەتەوە.",
+    "title_ar": "إيران: 4 ناقلات اصطدمت بألغام في مضيق هرمز",
+    "body_ar": "قالت إيران إن 4 ناقلات نفط على الأقل اصطدمت بألغام بحرية واشتعلت فيها النيران أثناء عبورها مضيق هرمز يوم الأربعاء. ولم يتأكد الخبر بعد من مصدر مستقل. ولم تُكشف أسماء الناقلات ولا أي حصيلة للضحايا.",
+    "title_en": "Iran says 4 tankers hit mines in Hormuz",
+    "body_en": "Iran says at least 4 oil tankers hit sea mines and caught fire while crossing the Strait of Hormuz on Wednesday. The claim is not yet independently confirmed. No tanker names or casualty figures were given."
+  },
+  {
+    "cat": "economy",
+    "country": "ئەمریکا",
+    "at": "2026-12-23T22:02:00Z",
+    "title": "ئەمریکا و چین ئاگربەستی بازرگانی 6 مانگ درێژ دەکەنەوە",
+    "body": "ترەمپ ڕایگەیاند ئاگربەستی بازرگانی لەگەڵ چین 6 مانگی تر درێژ دەکرێتەوە، تا مانگی 7ی 2027. ئاگربەستەکە باجی گومرگی بە نزمی دەهێڵێتەوە و سنووری هەناردەی کانزا دەگمەنەکان سووک دەکات. چین هێشتا درێژکردنەوەکەی پشتڕاست نەکردووەتەوە.",
+    "title_ar": "واشنطن تعلن تمديد الهدنة التجارية مع الصين 6 أشهر",
+    "body_ar": "أعلن الرئيس الأمريكي دونالد ترامب تمديد الهدنة التجارية مع الصين 6 أشهر إضافية حتى يوليو 2027. وتُبقي الهدنة على رسوم جمركية أقل وتخفف القيود على صادرات المعادن النادرة. ولم تؤكد بكين التمديد حتى الآن.",
+    "title_en": "US says China trade truce extended 6 months",
+    "body_en": "President Trump said the trade truce with China is extended by 6 months, to July 2027. The truce keeps tariffs lower and eases limits on rare earth exports. Beijing has not yet confirmed the extension."
+  },
+  {
+    "cat": "economy",
+    "country": "جیهان",
+    "at": "2026-12-23T22:00:00Z",
+    "title": "زێڕ دوای داتای لاوازی ئەمریکا بەرز بووەوە بۆ 3620 دۆلار",
+    "body": "نرخی ئۆنسەیەک زێڕ ڕۆژی چوارشەممە نزیکەی 0.6% بەرز بووەوە و لە دەوروبەری 3620 دۆلار داخرا. لە ئەمریکا داواکاریی کاڵا بەردەوامەکان 1.6% و فرۆشی خانووی نوێ 11% دابەزین. بازاڕەکانی ئەمریکا ئەمڕۆ بەهۆی ئێوارەی کریسمس زووتر دادەخرێن.",
+    "title_ar": "الذهب يرتفع إلى نحو 3620 دولارا بعد بيانات أمريكية ضعيفة",
+    "body_ar": "ارتفع سعر أونصة الذهب نحو 0.6% يوم الأربعاء ليغلق قرب 3620 دولارا. وتراجعت طلبيات السلع المعمرة في الولايات المتحدة 1.6% ومبيعات المنازل الجديدة 11%. وتغلق الأسواق الأمريكية اليوم مبكرا عشية عيد الميلاد.",
+    "title_en": "Gold rises to about $3620 after weak US data",
+    "body_en": "Gold rose about 0.6% on Wednesday to close near $3620 an ounce. US durable goods orders fell 1.6% and new home sales dropped 11%. US markets close early today for Christmas Eve."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-23T21:00:00Z",
+    "title": "وەزارەتی نەوتی عێراق: هەناردەی نەوت بەردەوامە",
+    "body": "گوتەبێژی وەزارەتی نەوت گوتی هەناردەی نەوت سەرەڕای هێرشی درۆن بۆ سەر تانکەرەکان لە نزیک بەسرە بەردەوامە، بەڵام هێرشی زیاتر زیان بە بارکردنی داهاتوو دەگەیەنێت. پێشتر بەرپرسێکی ئەمنی گوتبووی عێراق ڕۆژی چوارشەممە نەیتوانی نەوت هەناردە بکات. هێشتا لایەنی هێرشکەر دیاری نەکراوە.",
+    "title_ar": "وزارة النفط العراقية: الصادرات مستمرة رغم الهجمات",
+    "body_ar": "قال المتحدث باسم وزارة النفط إن صادرات النفط مستمرة رغم هجمات المسيّرات على ناقلات قرب البصرة، محذرا من أن أي هجمات جديدة ستضر بالشحنات المقبلة. وكان مسؤول أمني قد قال إن العراق لم يتمكن من تصدير النفط يوم الأربعاء. ولم تُحدَّد الجهة المنفذة بعد.",
+    "title_en": "Iraq oil ministry says exports continue despite attacks",
+    "body_en": "The oil ministry spokesman said exports are continuing despite drone attacks on tankers near Basra, but warned more attacks would hurt future shipments. Earlier, a security official said Iraq could not export oil on Wednesday. The attacker has not been identified."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-23T20:00:00Z",
+    "title": "وەزیری دارایی عێراق بەڵێنی مووچەی مانگی 12ی هەرێمی دا",
+    "body": "وەزیری دارایی عێراق فالح ساری بە شاندی حکوومەتی هەرێمی گوت مووچەی مانگی 12 دەدرێت. داوای هەرێم بۆ بەرزکردنەوەی پشکی بودجە لە 12.67% بۆ 14.14% پەسەند نەکرا، چونکە وەزیر دەڵێت ئەو دەسەڵاتەی نییە. ئەنجومەنی وەزیران بڕیارە ڕۆژی شەممە پڕۆژەی بودجەی 2027 پەسەند بکات.",
+    "title_ar": "وزير المالية العراقي يتعهد بصرف رواتب ديسمبر لإقليم كوردستان",
+    "body_ar": "تعهد وزير المالية العراقي فالح ساري لوفد حكومة إقليم كوردستان بصرف رواتب شهر ديسمبر. ولم تتم الموافقة على طلب الإقليم رفع حصته في الموازنة من 12.67% إلى 14.14%، إذ قال الوزير إنه لا يملك هذه الصلاحية. ومن المقرر أن يقر مجلس الوزراء مشروع موازنة 2027 يوم السبت.",
+    "title_en": "Iraq finance minister pledges December salaries for Region",
+    "body_en": "Iraqi Finance Minister Falih Sari told the KRG delegation that December salaries will be paid. The Region's request to raise its budget share from 12.67% to 14.14% was not approved, as the minister said he lacks the authority. The cabinet is due to approve the 2027 draft budget on Saturday."
+  },
+  {
     "cat": "kurdistan",
     "country": "عێراق",
     "at": "2026-12-23T17:50:00Z",
@@ -361,82 +438,5 @@
     "body_ar": "أعلنت وزارة الهجرة والمهجرين العراقية أن 2183 عائلة نازحة في السليمانية وحلبجة سجلت للعودة إلى مناطقها. ومعظمها من جرف الصخر في بابل بواقع 1328 عائلة، تليها صلاح الدين بـ 681 عائلة. ولم يبدأ التسجيل بعد في أربيل ودهوك.",
     "title_en": "2183 displaced families in Sulaymaniyah, Halabja register to return",
     "body_en": "Iraq's Migration Ministry said 2183 displaced families in Sulaymaniyah and Halabja have registered to return home. Most, 1328 families, are from Jurf al-Sakhar in Babylon, and 681 are from Salahuddin. Registration in Erbil and Duhok has not started yet."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-22T04:00:00Z",
-    "title": "نەوتی برێنت لە دەوری 90.6 دۆلار جێگیرە",
-    "body": "نرخی نەوتی برێنت بەیانی سێشەممە نزیکەی 90.6 دۆلار بوو و نەوتی ئەمریکی WTI نزیکەی 81.6 دۆلار. هێرش بۆ سەر کەشتییەکان لە گەرووی هورمز نرخەکەی بەرز ڕادەگرێت، بەڵام زیادبوونی هەناردەی نەوتی سعودیە ڕێگری لە بەرزبوونەوەی زیاتر دەکات.",
-    "title_ar": "خام برنت يستقر قرب 90.6 دولار",
-    "body_ar": "استقر سعر خام برنت صباح الثلاثاء قرب 90.6 دولار للبرميل، فيما سجل الخام الأمريكي غرب تكساس نحو 81.6 دولار. وتدعم الهجمات على السفن في مضيق هرمز الأسعار، لكن ارتفاع صادرات النفط السعودية يحد من صعودها.",
-    "title_en": "Brent steady near $90.6",
-    "body_en": "Brent crude traded near $90.6 a barrel on Tuesday morning, with US WTI near $81.6. Attacks on ships in the Strait of Hormuz support prices, while higher Saudi oil exports limit gains."
-  },
-  {
-    "cat": "security",
-    "country": "کوێت",
-    "at": "2026-12-22T03:00:00Z",
-    "title": "سوپای پاسداران دەڵێت سیستەمی پاتریۆتی لە کوێت کردە ئامانج",
-    "body": "سوپای پاسداران دەڵێت سیستەمێکی پاتریۆتی لە بنکەی ئاسمانی عەلی سالم لە کوێت کردە ئامانج، وەک وەڵامی هێرشێکی ئەمریکا لە ناوچەی جاسک. سوپای کوێت دەڵێت بەرگری ئاسمانی مووشەک و درۆنی دوژمنی تێکشکاند. بانگەشەکەی ئێران هێشتا پشتڕاست نەکراوەتەوە و زیانەکان ڕوون نین.",
-    "title_ar": "الحرس الثوري يعلن استهداف منظومة باتريوت في الكويت",
-    "body_ar": "أعلن الحرس الثوري الإيراني أنه استهدف منظومة باتريوت في قاعدة علي السالم الجوية بالكويت، ردا على ما وصفه بهجوم أمريكي في منطقة جاسك. وقال الجيش الكويتي إن دفاعاته الجوية تصدت لتهديدات صاروخية وطائرات مسيرة معادية. ولم يتأكد بعد الادعاء الإيراني، ولم تعلن حصيلة للأضرار.",
-    "title_en": "IRGC says it hit Patriot system in Kuwait",
-    "body_en": "Iran's Revolutionary Guards said they targeted a Patriot system at Kuwait's Ali Al Salem air base, in response to what they called a US strike in the Jask area. Kuwait's military said its air defenses intercepted hostile missiles and drones. The Iranian claim is not yet confirmed and no damage has been reported."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-22T00:30:00Z",
-    "title": "بەرپرسێکی ئەمریکی: ئەمریکا لە پشت هێرشەکەی زیقار بوو",
-    "body": "بەرپرسێکی ئەمریکی بە ئەکسیۆسی ڕاگەیاند کە ئەمریکا هێرشە درۆنییەکەی سەر ڕێگای بەغدا بەسرەی ئەنجامداوە. هێرشەکە لە پارێزگای زیقار 4 کەسی کوشت کە 3یان ئێرانی بوون. عێراق هێرشەکەی ئیدانە کرد و فەرمانی لێکۆڵینەوەی دا.",
-    "title_ar": "مسؤول أمريكي: واشنطن وراء ضربة ذي قار",
-    "body_ar": "قال مسؤول أمريكي لموقع أكسيوس إن الولايات المتحدة نفذت الضربة بطائرة مسيرة على طريق بغداد البصرة. وأسفرت الضربة في محافظة ذي قار عن مقتل 4 أشخاص بينهم 3 إيرانيين. ودان العراق الهجوم وأمر بفتح تحقيق.",
-    "title_en": "US official: US behind Dhi Qar drone strike",
-    "body_en": "A US official told Axios the United States carried out the drone strike on the Baghdad-Basra highway. The strike in Dhi Qar province killed 4 people, including 3 Iranians. Iraq condemned the attack and ordered an investigation."
-  },
-  {
-    "cat": "tech",
-    "country": "ئەمریکا",
-    "at": "2026-12-21T22:00:00Z",
-    "title": "کۆنگرێس یاسای سنووردارکردنی هەناردەی چیپ پەسەند کرد",
-    "body": "ئەنجومەنی نوێنەرانی ئەمریکا بە 331 دەنگ بەرامبەر 0 پاکێجی یاساکانی کۆنترۆڵی هەناردەی چیپی پەسەند کرد، دوای ئەوەی ئەنجومەنی پیرانیش پەسەندی کردبوو. یاساکان هەناردەی چیپی پێشکەوتووی AI بۆ چین توندتر دەکەن و داوای سیستەمی شوێنکەوتن لە چیپە هەناردەکراوەکان دەکەن. ئێستا بۆ واژۆکردن دەچێتە لای ترەمپ.",
-    "title_ar": "الكونغرس يقر قيودا على تصدير الرقائق",
-    "body_ar": "أقر مجلس النواب الأمريكي بأغلبية 331 صوتا مقابل 0 حزمة قوانين للرقابة على تصدير الرقائق، بعد أن أقرها مجلس الشيوخ. وتشدد القوانين تصدير رقائق الذكاء الاصطناعي المتقدمة إلى الصين، وتلزم بوضع وسائل تتبع في الرقائق المصدرة. وتنتقل الحزمة الآن إلى الرئيس ترامب لتوقيعها.",
-    "title_en": "Congress passes chip export limits",
-    "body_en": "The US House voted 331 to 0 to pass a package of chip export control bills, after the Senate had approved it. The bills tighten exports of advanced AI chips to China and require tracking in exported chips. The package now goes to President Trump to sign."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-21T21:41:00Z",
-    "title": "ترەمپ باجی 100% لەسەر هاوردەی خەڵووزی ئەنتراسایت دانا",
-    "body": "ترەمپ باجی 100% لەسەر هاوردەی خەڵووزی ئەنتراسایت دانا بە بیانووی ئاسایشی نیشتمانی. بۆ ئەوروپا، یابان، کۆریای باشوور و تایوان سنوورەکە 15%ە و بۆ بەریتانیا 10%. لە 11ی جەنیوەری 2027 جێبەجێ دەکرێت.",
-    "title_ar": "ترامب يفرض رسوما بنسبة 100% على واردات فحم الأنثراسايت",
-    "body_ar": "فرض ترامب رسوما جمركية بنسبة 100% على واردات فحم الأنثراسايت بدواعي الأمن القومي. وحُدد سقف 15% لواردات الاتحاد الأوروبي واليابان وكوريا الجنوبية وتايوان، و10% لبريطانيا. ويبدأ التطبيق في 11 يناير 2027.",
-    "title_en": "Trump sets 100% tariff on anthracite coal imports",
-    "body_en": "Trump imposed a 100% tariff on anthracite coal imports, citing national security. Imports from the EU, Japan, South Korea and Taiwan are capped at 15%, and the UK at 10%. It takes effect on January 11, 2027."
-  },
-  {
-    "cat": "economy",
-    "country": "جیهان",
-    "at": "2026-12-21T21:30:00Z",
-    "title": "ئاڵتوون 1.09% دابەزی و بە 3617 دۆلار داخرا",
-    "body": "نرخی ئاڵتوون دووشەممە 1.09% دابەزی و نزیکەی 3617.10 دۆلار داخرا. سوودی بۆندی 10 ساڵەی ئەمریکا گەیشتە 5.008%، بەرزترین ئاست لە 4ی دیسەمبەرەوە. بازاڕەکان زیاتر لە 80% ئەگەری بەرزکردنەوەی سوود لە کۆبوونەوەی 27ی کانوونی دووەمی فیدڕاڵ دەبینن.",
-    "title_ar": "الذهب يتراجع 1.09% ويغلق عند 3617 دولارا",
-    "body_ar": "تراجع الذهب 1.09% يوم الاثنين ليغلق قرب 3617.10 دولار للأونصة. وارتفع عائد السندات الأمريكية لأجل 10 سنوات إلى 5.008%، وهو الأعلى منذ 4 ديسمبر. وتسعّر الأسواق احتمالا يفوق 80% لرفع الفائدة في اجتماع الاحتياطي الفيدرالي يوم 27 يناير.",
-    "title_en": "Gold falls 1.09% to close at $3617",
-    "body_en": "Gold fell 1.09% on Monday to close near $3617.10 an ounce. The US 10-year yield rose to 5.008%, its highest since December 4. Markets see more than an 80% chance of a Fed rate hike at the January 27 meeting."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-21T21:05:00Z",
-    "title": "بازاڕی ئەمریکا بۆ ڕۆژی چوارەم بەرزبووەوە",
-    "body": "پێوەری S&P 500 دووشەممە 0.7% بەرزبووەوە و گەیشتە 7349.16. داو جۆنز 0.5% زیادی کرد بۆ 49799.83 و نازداک 0.5% بۆ 25017.28. سوودی بۆندی 10 ساڵە لە 5.01% داخرا.",
-    "title_ar": "الأسهم الأمريكية ترتفع لليوم الرابع",
-    "body_ar": "ارتفع مؤشر S&P 500 بنسبة 0.7% يوم الاثنين إلى 7349.16 نقطة. وصعد داو جونز 0.5% إلى 49799.83 نقطة، وناسداك 0.5% إلى 25017.28 نقطة. وأغلق عائد السندات لأجل 10 سنوات عند 5.01%.",
-    "title_en": "US stocks rise for a 4th day",
-    "body_en": "The S&P 500 rose 0.7% on Monday to 7349.16. The Dow gained 0.5% to 49799.83 and the Nasdaq rose 0.5% to 25017.28. The 10-year yield closed at 5.01%."
   }
 ]
