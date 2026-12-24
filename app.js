@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261224f';
+const APPV='20261224g';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -1789,6 +1789,17 @@ html[dir=rtl] .hr-dots i.on::after{transform-origin:right}
 .ares-t{flex:1;min-width:0}.ares-t b{display:block;font-size:15px}.ares-t small{display:block;font-size:12.5px;opacity:.7}
 .ares .nchev{opacity:.6}
 .nfl{background-size:cover!important;background-position:center!important;background-repeat:no-repeat!important}
+.nq-i.nq-im{background:radial-gradient(circle at 50% 35%,#2b2217,#0b0907)!important;border:1.5px solid rgba(228,194,122,.55)!important;overflow:hidden;padding:4px!important;box-shadow:0 4px 12px -4px rgba(0,0,0,.6),inset 0 0 10px rgba(228,194,122,.15)}
+.nq-im img{width:100%;height:100%;object-fit:contain;display:block;filter:drop-shadow(0 2px 3px rgba(0,0,0,.6))}
+.gx-lg{margin-left:0!important;margin-right:auto!important}
+html[dir=ltr] .gx-lg{order:-1!important}
+.nl-i.i3d,.csr-i.i3d,.cx-i.i3d{background:radial-gradient(circle at 50% 30%,#2a2116,#0a0806 72%)!important;border:1.5px solid rgba(228,194,122,.5)!important;box-shadow:0 6px 14px -6px rgba(0,0,0,.7),inset 0 0 12px rgba(228,194,122,.14)!important;padding:5px!important;overflow:hidden;border-radius:50%!important}
+.csr-i.i3d{width:50px!important;height:50px!important}
+.cx-i.i3d{width:76px!important;height:76px!important;padding:8px!important}
+.nl-i.i3d{width:46px!important;height:46px!important}
+.i3d .i3d-im{width:100%!important;height:100%!important;object-fit:contain!important;border-radius:0!important;box-shadow:none!important;filter:drop-shadow(0 3px 4px rgba(0,0,0,.55))}
+html.lt .nl-i.i3d,html.lt .csr-i.i3d,html.lt .cx-i.i3d{background:radial-gradient(circle at 50% 30%,#2a2116,#0a0806 72%)!important}
+html.lt .nl-i.i3d,html.lt .csr-i.i3d,html.lt .cx-i.i3d{box-shadow:0 2px 5px rgba(60,40,10,.22),inset 0 0 10px rgba(228,194,122,.14)!important}
 `;
 document.head.insertAdjacentHTML('beforeend','<style>'+CSS+'</style>');
 
@@ -2590,7 +2601,7 @@ function nSpark(v,c,W=72,H=30){if(!v||v.length<3)return '';const [d,l]=nPath(nSm
 function nHero(v){if(!v||v.length<3)return '';const W=342,H=104,[d,l]=nPath(nSm(v,30),W-10,H,12);
  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" width="100%" height="${H}" aria-hidden="true"><defs><linearGradient id="nhg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D8AE5E" stop-opacity=".22"/><stop offset="1" stop-color="#D8AE5E" stop-opacity="0"/></linearGradient></defs><path d="${d} L${W-10} ${H} L0 ${H}Z" fill="url(#nhg)"/><path class="nb-ln" d="${d}" fill="none" stroke="#D8AE5E" stroke-width="2.2" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="nb-d" style="top:${(l[1]/H*100).toFixed(1)}%"></i>`}
 function nRows(){const N=v=>Number(v).toLocaleString('en-US'),z=QD&&QD.iqd,o=[];
- const row=(at,img,nm,sub,sp,up,pr,ch)=>`<a class="nq" href="#chart"${at}><span class="nq-i lxc">${({dollar:'$',silverbar:'Ag',btc3d:'₿'})[img]||''}</span><span class="nq-n"><b>${nm}</b><small>${sub}</small></span><span class="nq-g">${nSpark(sp,up?'#7FD19B':'#E88770')}</span><span class="nq-p"><b class="ltr">${pr}</b>${ch?`<small class="ltr ${up?'u':'d'}">${ch}</small>`:''}</span></a>`;
+ const row=(at,img,nm,sub,sp,up,pr,ch)=>`<a class="nq" href="#chart"${at}>${({dollar:'usd',silverbar:'silver',btc3d:'btc'})[img]?`<span class="nq-i nq-im"><img src="img/th-${({dollar:'usd',silverbar:'silver',btc3d:'btc'})[img]}.webp" alt=""></span>`:`<span class="nq-i lxc"></span>`}<span class="nq-n"><b>${nm}</b><small>${sub}</small></span><span class="nq-g">${nSpark(sp,up?'#7FD19B':'#E88770')}</span><span class="nq-p"><b class="ltr">${pr}</b>${ch?`<small class="ltr ${up?'u':'d'}">${ch}</small>`:''}</span></a>`;
  const q=(s,img,nm,sub,dg)=>{const x=qx(s);if(!x||x.p==null)return;const up=(x.chg||0)>=0;o.push(row(` data-qs="${s}"`,img,nm,`<span class="ltr">${sub}</span>`,x.spark,up,'$'+Number(x.p).toLocaleString('en-US',{minimumFractionDigits:dg,maximumFractionDigits:dg}),x.chg==null?'':(up?'+':'-')+Math.abs(x.chg).toFixed(2)+'%'))};
  if(z&&z.p){const d=qDelta(z.hist);o.push(row(' data-goseg="local"','dollar','دۆلار','100 دۆلار بە دینار',z.hist,d>=0,N(z.p),d?(d>0?'+':'-')+N(Math.abs(d)):''))}
  q('XAGUSD','silverbar','زیو','XAG/USD',2);q('BTCUSD','btc3d','بیتکۆین','BTC/USD',0);
@@ -2617,9 +2628,9 @@ function hxQ(){const h=$('hrx');if(!h)return;const N=v=>Number(v).toLocaleString
 function vHome(){const l=light(),st=trackStats(),nb=nextBig(),la=D.latestFull||D.done||null,G=QD&&QD.gold_iq,N=v=>Number(v).toLocaleString('en-US'),ss=sessTxt();
  const sv=p=>`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`,cap='<path d="M2.5 9.5 12 5l9.5 4.5L12 14z"/><path d="M6.5 11.6V16c1.5 1.4 3.4 2.1 5.5 2.1s4-.7 5.5-2.1v-4.4"/><path d="M21.5 9.5v4.8"/>';
  const chev='<svg class="nchev" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>';
- const row=(href,at,ico,t,s,r)=>`<a class="nl" href="${href}"${at||''}><span class="nl-i">${ico}</span><span class="nl-b"><b>${t}</b><small>${s}</small></span><span class="nl-r">${r||''}${chev}</span></a>`;
+ const row=(href,at,ico,t,s,r)=>`<a class="nl" href="${href}"${at||''}><span class="nl-i${/i3d-im/.test(ico)?' i3d':''}">${ico}</span><span class="nl-b"><b>${t}</b><small>${s}</small></span><span class="nl-r">${r||''}${chev}</span></a>`;
  let ana='';if(la){const b=BIAS[la.bias]||BIAS.range,o=la.outcome,pm=la.pips!=null?+la.pips:(m=>m?+m[1].replace(/,/g,''):null)(/([\d,]+)\s*پیپ/.exec(la._on||''));
-  ana=row('#analysis',` data-ac="${CATOF(la.sym)}"`,sv(TI.analysis),`دوایین شیکاری`,`${NAME[la.sym]||esc(la.sym)}${la.tf?` <span class="ltr">${esc(la.tf)}</span>`:''} · ${b[0]}`,o?(o==='hit'&&pm?`<b class="ltr u">+${N0(pm)}</b><span>پیپ</span>`:`<span>${OUT[o][0]}</span>`):`<span>کراوەیە</span>`)}
+  ana=row('#analysis',` data-ac="${CATOF(la.sym)}"`,I3D('gx-nas',1),`دوایین شیکاری`,`${NAME[la.sym]||esc(la.sym)}${la.tf?` <span class="ltr">${esc(la.tf)}</span>`:''} · ${b[0]}`,o?(o==='hit'&&pm?`<b class="ltr u">+${N0(pm)}</b><span>پیپ</span>`:`<span>${OUT[o][0]}</span>`):`<span>کراوەیە</span>`)}
  const TS=(()=>{const A=DONE(),Nn=D.news.filter(x=>x.result&&x.pred),all=A.map(x=>x.outcome).concat(Nn.map(x=>x.result));return {h:all.filter(x=>x==='hit').length,n:all.length,pips:A.reduce((t,x)=>t+SPIPS(x),0),open:allAna().filter(x=>!x.outcome).length,na:A.length,ah:A.filter(x=>x.outcome==='hit').length,nn:Nn.length,nh:Nn.filter(x=>x.result==='hit').length,best:Math.max(0,...A.filter(x=>x.outcome!=='miss').map(x=>Math.abs(PIPS(x)||0)))}})();
  return `<div class="nh gxh"><span class="gx-lg"><img src="logo-g.png" alt=""><b>BYREX</b></span><button type="button" class="ib lgb" data-lgm aria-label="زمان" data-nt>${({ku:'KU',ar:'ع',en:'EN'})[LANG]}</button><button type="button" class="ib nthm" data-thm aria-label="ڕووناک و تاریک"><svg class="t-mn" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="t-sn" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></button>${ADMIN?`<a class="ib" href="#admin" aria-label="بەڕێوەبردن">${ic('gear',19,1.7)}</a>`:''}<a class="ib bell" href="#inbox" aria-label="ئاگادارییەکان">${ic('bell',20,1.7)}<i id="bdot" hidden></i></a><button type="button" class="ib" data-menu aria-label="مێنیو">${ic('menu',20,1.9)}</button></div>${renewBar()}
   <div class="gx-hero hrx" id="hrx" data-k="XAUUSD"><div class="hr-tr">
@@ -2639,9 +2650,10 @@ function vHome(){const l=light(),st=trackStats(),nb=nextBig(),la=D.latestFull||D
   ${nb?`<a class="gx-wd" href="#news"><img class="gx-im" src="img/gx-ticker.webp" alt=""><h4>هەواڵی داهاتوو</h4><p>${nmK(nb.name)} · <span class="ltr">${esc(fTime(nb.at))}</span></p><div class="gx-cd" id="hnc" data-at="${esc(nb.at)}">${cdHTML(nb.at)}</div></a>`:''}
   <div class="ntl"><b>بازاڕەکان</b><a href="#chart">هەمووی${chev}</a></div><div class="ng" id="hsp">${nRows()}</div>
   <div class="ntl"><b>بەشەکان</b></div><div class="ng">
-  ${row('#course','',sv(cap),'کۆرسەکان','لە سەرەتاوە تا ئاستی پێشکەوتوو','<span class="ntag soon">بەم زووانە</span>')}
-  ${row('#room','',ic('chat',20,1.9),'چاتی گشتی','قسە لەگەڵ ترەیدەرەکانی تر','<span class="nlive"><i></i>زیندوو</span>')}
+  ${row('#course','',I3D('s-course'),'کۆرسەکان','لە سەرەتاوە تا ئاستی پێشکەوتوو','<span class="ntag soon">بەم زووانە</span>')}
+  ${row('#room','',I3D('s-chat'),'چاتی گشتی','قسە لەگەڵ ترەیدەرەکانی تر','<span class="nlive"><i></i>زیندوو</span>')}
   ${ana}
+  ${row('#inbox','',I3D('s-bell'),'ئاگادارییەکان','شیکاری نوێ و هەواڵە گرنگەکان','')}
   ${row('#rexo','','<img src="img/rx-av4.png" alt="">','ڕێکسۆ','پرسیارت هەیە؟ لێرە بنووسە','')}</div>`}
 // countdown to the next big news: days, hours, minutes
 function cdHTML(at){const ms=Math.max(0,Date.parse(at)-Date.now()),d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);
@@ -2651,6 +2663,7 @@ function homeAna(a){const b=BIAS[a.bias]||BIAS.range,o=a.outcome,pm=a.pips!=null
  const cls=o==='hit'?'hit':o==='miss'?'miss':o?'part':'open';
  return `<a class="ha ${cls} an" href="#analysis" data-ac="${CATOF(a.sym)}">${coinH(a.sym)}<div class="ha-b"><b>${NAME[a.sym]||esc(a.sym)}${a.tf?` <span class="tfc ltr">${esc(a.tf)}</span>`:''}</b><small><span class="pill ${b[1]}">${ic(b[2],12,2.4)}${b[0]}</span> ${esc(fDate(a.created_at))}</small></div>
  ${o?`<div class="ha-r">${o==='hit'&&pm?`<b class="ltr">+${N0(pm)}</b><small>پیپ</small>`:`<b>${OUT[o][0]}</b>`}</div>`:`<div class="ha-r op"><b>کراوەیە</b><small>${PRO()?'ئاستەکان ببینە':'پڕۆ'}</small></div>`}</a>`}
+const I3D=(n,g)=>`<img class="i3d-im" src="img/${g?n:'ic-'+n}.webp" alt="">`,CIC=c=>`<img class="i3d-im" src="img/ic-c-${c.id}.webp" alt="">`;
 const N0=v=>Number(v).toLocaleString('en-US');
 // market ticker (scrolls on its own)
 function tickHTML(){const z=QD&&QD.iqd,F=(v,dg)=>Number(v).toLocaleString('en-US',{minimumFractionDigits:dg,maximumFractionDigits:dg}),it=[];
@@ -2860,11 +2873,11 @@ function vCourse(){if(CFG.COURSE_SOON!==false)return vCourseSoon();return vCours
 function vCourseSoon(){return `${nTop('کۆرسەکان')}
  <div class="csn an"><div class="csn-g"></div><img src="img/rx-think.webp" alt=""><span class="csn-b">بەم زووانە</span><b>کۆرسەکانی BYREX بەم زووانە دێن</b><p>کۆرسی تایبەت لە سەرەتاوە تا ئاستی پێشکەوتوو، بە کوردی و بە سادەیی. کە ئامادە بوو یەکسەر ئاگادارت دەکەینەوە.</p></div>
  <div class="ntl"><b>ئەو کۆرسانەی دێن</b></div>
- <div class="csl">${COURSES.map((c,k)=>`<div class="csr an" style="--a:${c.c};--b:${c.c2};animation-delay:${k*.06}s"><span class="csr-i">${ic(c.ic,20,2)}</span><div><b>${c.t}</b><small>${c.d}</small></div><span class="csr-l">${ic('lock',14,2.4)}</span></div>`).join('')}</div>`}
+ <div class="csl">${COURSES.map((c,k)=>`<div class="csr an" style="--a:${c.c};--b:${c.c2};animation-delay:${k*.06}s"><span class="csr-i i3d">${CIC(c)}</span><div><b>${c.t}</b><small>${c.d}</small></div><span class="csr-l">${ic('lock',14,2.4)}</span></div>`).join('')}</div>`}
 function vCourse2(){const n=c=>c.L.reduce((t,x)=>t+x[1].length,0);if(CVIEW===2)return vLesson();
  if(CVIEW){const sel=COURSES.find(c=>c.id===CSEL)||COURSES[0],all=sel.L.flatMap(x=>x[1]),lv=sel.L.length>1?[sel.L[Math.min(CLV,sel.L.length-1)]]:sel.L;
   return `<div class="bar"><button type="button" class="ib" data-cback aria-label="گەڕانەوە">${ic('back',18,2.2)}</button><b style="font-size:19px;flex:1">${sel.t}</b></div>
-  <div class="cx an" style="--a:${sel.c};--b:${sel.c2}"><div class="cx-g"></div><span class="cx-i">${ic(sel.ic,30,2)}</span><b>${sel.t}</b><p>${sel.d}</p>
+  <div class="cx an" style="--a:${sel.c};--b:${sel.c2}"><div class="cx-g"></div><span class="cx-i i3d">${CIC(sel)}</span><b>${sel.t}</b><p>${sel.d}</p>
    <div class="cx-m"><span><b class="ltr">${n(sel)}</b> وانە</span><span class="cok">${ic('play',12,2.4)}<span class="ltr">1</span> وانە ئامادەیە</span><span class="${sel.free?'cfree':'cpro'}">${sel.free?'بەخۆڕایی':'پڕۆ'}</span></div></div>
   ${sel.L.length>1?`<div class="cl-t" style="--a:${sel.c};--b:${sel.c2}">${sel.L.map(([l],k)=>`<button type="button" data-clv="${k}" aria-pressed="${k===CLV}">${l}</button>`).join('')}</div>`:''}
   <div class="cls" style="--a:${sel.c};--b:${sel.c2}">${lv.map(([l,ls])=>ls.map((t,k)=>`${t===LES[sel.id]?`<button type="button" class="cr cr-on an" data-les style="animation-delay:${k*.04}s"><span class="cr-n ltr">${all.indexOf(t)+1}</span><b>${t}</b><span class="cr-p">${ic('play',14,2.4)}</span></button>`:`<div class="cr an" style="animation-delay:${k*.04}s"><span class="cr-n ltr">${all.indexOf(t)+1}</span><b>${t}</b><span class="cr-s">بەم زووانە</span></div>`}`).join('')).join('')}</div>
