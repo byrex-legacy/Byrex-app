@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261224e';
+const APPV='20261224f';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -1788,6 +1788,7 @@ html[dir=rtl] .hr-dots i.on::after{transform-origin:right}
 .ares-i{flex:none;width:42px;height:42px;border-radius:14px;display:grid;place-items:center;color:#1a1408;background:linear-gradient(180deg,#F3D58E,#C9A04E)}
 .ares-t{flex:1;min-width:0}.ares-t b{display:block;font-size:15px}.ares-t small{display:block;font-size:12.5px;opacity:.7}
 .ares .nchev{opacity:.6}
+.nfl{background-size:cover!important;background-position:center!important;background-repeat:no-repeat!important}
 `;
 document.head.insertAdjacentHTML('beforeend','<style>'+CSS+'</style>');
 
