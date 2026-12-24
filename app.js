@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261224b';
+const APPV='20261224c';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -1749,11 +1749,11 @@ html.lt .nbg.b2{color:#A86800}
 .hr-im{position:absolute;z-index:0;pointer-events:none;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
 .hr-s:not(.on) .hr-im{transform:scale(.94)}
 .hr-au{width:236px;left:-70px;bottom:34px}
-.hr-ag{height:178px;left:-58px;bottom:46px}
+.hr-silver{height:186px;left:-70px;bottom:40px}
 .hr-usd{height:136px;left:-44px;bottom:56px}
-.hr-btc{height:178px;left:-26px;bottom:46px}
+.hr-btc{height:164px;left:-30px;bottom:50px}
 .hr-nas{height:170px;left:-30px;bottom:48px}
-.gx-hero>.hr-bar,.gx-hero>.hr-dots{position:absolute!important}
+.gx-hero>.hr-bar,.gx-hero>.hr-dots,.gx-hero>.hr-sw{position:absolute!important}.gx-hero>.hr-sw{inset:0;display:block;width:auto;height:auto;background:none!important;border:0!important}
 .hr-dots{position:absolute;left:14px;top:14px;z-index:4;display:flex;gap:5px;padding:6px 8px;border-radius:99px;background:rgba(7,6,5,.5);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
 .hr-dots i{width:6px;height:6px;border-radius:99px;background:rgba(244,236,219,.3);transition:all .35s}
 .hr-dots i.on{width:18px;background:#E4C27A}
@@ -1765,6 +1765,23 @@ html.lt .nbg.b2{color:#A86800}
 @media (prefers-reduced-motion:reduce){.hr-s,.hr-im{transition:none}}
 html[dir=ltr] .hr-s{direction:rtl}
 html[dir=ltr] .hr-s .gx-tag,html[dir=ltr] .hr-s .gx-lt{unicode-bidi:plaintext}
+.hr-s{transition:opacity .6s ease!important;transform:none!important}
+.hr-s .hr-im{opacity:0;transform:translateX(-46px) scale(.86) rotate(-3deg)!important;filter:blur(8px);transition:transform 1.1s cubic-bezier(.16,1,.3,1),opacity .8s ease,filter .8s ease!important}
+.hr-s.on .hr-im{opacity:1;transform:none!important;filter:none}
+.hr-s .gx-tag,.hr-s .gx-px,.hr-s .gx-cg,.hr-s .gx-lt{opacity:0;transform:translateY(16px);transition:transform .8s cubic-bezier(.16,1,.3,1),opacity .6s ease}
+.hr-s.on .gx-tag,.hr-s.on .gx-px,.hr-s.on .gx-cg,.hr-s.on .gx-lt{opacity:1;transform:none}
+.hr-s.on .gx-tag{transition-delay:.08s}.hr-s.on .gx-px{transition-delay:.16s}.hr-s.on .gx-cg{transition-delay:.26s}.hr-s.on .gx-lt{transition-delay:.34s}
+.hr-sw{position:absolute;inset:0;z-index:2;pointer-events:none;overflow:hidden;border-radius:inherit}
+.hr-sw::before{content:"";position:absolute;top:-20%;bottom:-20%;width:38%;left:-45%;background:linear-gradient(100deg,transparent,rgba(255,226,160,.16) 45%,rgba(255,240,205,.28) 50%,rgba(255,226,160,.16) 55%,transparent);transform:skewX(-16deg)}
+.hr-sw.go::before{animation:hrsw 1.3s cubic-bezier(.4,0,.2,1)}
+@keyframes hrsw{from{left:-45%}to{left:115%}}
+.hr-dots i{position:relative;overflow:hidden}
+.hr-dots i.on{width:22px!important;background:rgba(244,236,219,.28)!important}
+.hr-dots i.on::after{content:"";position:absolute;inset:0;background:#E4C27A;border-radius:inherit;transform-origin:left;animation:hrdot 6s linear forwards}
+html[dir=rtl] .hr-dots i.on::after{transform-origin:right}
+@keyframes hrdot{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.hr-s .hr-im,.hr-s .gx-tag,.hr-s .gx-px,.hr-s .gx-cg,.hr-s .gx-lt{transition:none!important}.hr-sw.go::before,.hr-dots i.on::after{animation:none}}
+.hrx.pz .hr-dots i.on::after{animation-play-state:paused}
 `;
 document.head.insertAdjacentHTML('beforeend','<style>'+CSS+'</style>');
 
@@ -2563,13 +2580,14 @@ function nRows(){const N=v=>Number(v).toLocaleString('en-US'),z=QD&&QD.iqd,o=[];
  if(z&&z.p){const d=qDelta(z.hist);o.push(row(' data-goseg="local"','dollar','دۆلار','100 دۆلار بە دینار',z.hist,d>=0,N(z.p),d?(d>0?'+':'-')+N(Math.abs(d)):''))}
  q('XAGUSD','silverbar','زیو','XAG/USD',2);q('BTCUSD','btc3d','بیتکۆین','BTC/USD',0);
  return o.join('')}
-const HXS=[['XAUUSD','au','نرخی زێڕ','XAU/USD'],['XAGUSD','ag','نرخی زیو','XAG/USD'],['IQD','usd','100 دۆلار بە دینار','USD/IQD'],['BTCUSD','btc','بیتکۆین','BTC/USD'],['NAS100','nas','ناسداک','NAS100']];
+const HXS=[['XAUUSD','au','نرخی زێڕ','XAU/USD'],['XAGUSD','silver','نرخی زیو','XAG/USD'],['IQD','usd','100 دۆلار بە دینار','USD/IQD'],['BTCUSD','btc','بیتکۆین','BTC/USD'],['NAS100','nas','ناسداک','NAS100']];
 let HXI=0,HXT=0,HXP=0;
-function hxGo(i){const h=$('hrx');if(!h)return;const S=h.querySelectorAll('.hr-s'),n=S.length;HXI=(i+n)%n;S.forEach((x,k)=>{x.classList.toggle('on',k===HXI);x.setAttribute('aria-hidden',k===HXI?'false':'true');x.tabIndex=k===HXI?0:-1});h.querySelectorAll('.hr-dots i').forEach((x,k)=>x.classList.toggle('on',k===HXI));const k=HXS[HXI][0];h.dataset.k=k;
+function hxGo(i){const h=$('hrx');if(!h)return;const S=h.querySelectorAll('.hr-s'),n=S.length;HXI=(i+n)%n;S.forEach((x,k)=>{x.classList.toggle('on',k===HXI);x.setAttribute('aria-hidden',k===HXI?'false':'true');x.tabIndex=k===HXI?0:-1});h.querySelectorAll('.hr-dots i').forEach((x,k)=>{x.classList.remove('on');if(k===HXI){void x.offsetWidth;x.classList.add('on')}});const sw=h.querySelector('.hr-sw');if(sw){sw.classList.remove('go');void sw.offsetWidth;sw.classList.add('go')}const k=HXS[HXI][0];h.dataset.k=k;if(!h.classList.contains('pz'))hxSched(6000);
  const bar=$('hrbar');if(bar)bar.innerHTML=k==='BTCUSD'?`<span>${ic('clock',14,2)}${T3('بیتکۆین هەموو ڕۆژێک و هەموو کاتێک کراوەیە','بيتكوين مفتوح كل يوم وفي كل وقت','Bitcoin trades every day, around the clock')}</span>`:k==='IQD'?`<span>${ic('clock',14,2)}${(()=>{const z=QD&&QD.iqd;return z&&z.t?T3('نوێکراوە ','آخر تحديث ','Updated ')+fTime(z.t):T3('نرخی بازاڕی کوردستان','سعر سوق كردستان','Kurdistan market price')})()}</span>`:''}
-function hxTick(){if(!$('hrx')){clearInterval(HXT);HXT=0;return}if(document.hidden||Date.now()<HXP)return;hxGo(HXI+1)}
-function hxBind(){const h=$('hrx');if(!h)return;HXI=0;clearInterval(HXT);HXT=setInterval(hxTick,6000);let x0=null,y0=0,sw=false;
- const st=(x,y)=>{x0=x;y0=y;sw=false;HXP=Date.now()+15000},en=(x,y)=>{if(x0==null)return;const dx=x-x0,dy=y-y0;x0=null;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.2){sw=true;setTimeout(()=>sw=false,450);hxGo(HXI+((dx<0)===(document.documentElement.dir==='rtl')?-1:1))}};
+function hxSched(ms){clearTimeout(HXT);HXT=setTimeout(hxTick,ms)}
+function hxTick(){const h=$('hrx');if(!h){HXT=0;return}if(document.hidden){hxSched(2000);return}if(Date.now()<HXP){hxSched(HXP-Date.now()+50);return}if(h.classList.contains('pz')){h.classList.remove('pz');hxGo(HXI);return}hxGo(HXI+1)}
+function hxBind(){const h=$('hrx');if(!h)return;HXI=0;h.querySelectorAll('.hr-im').forEach(im=>{im.onerror=()=>{if(!im.dataset.r){im.dataset.r=1;im.src=im.src.split('?')[0]+'?r='+Date.now()}}});hxSched(6000);let x0=null,y0=0,sw=false;
+ const st=(x,y)=>{x0=x;y0=y;sw=false;HXP=Date.now()+15000;h.classList.add('pz');hxSched(15050)},en=(x,y)=>{if(x0==null)return;const dx=x-x0,dy=y-y0;x0=null;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)*1.2){sw=true;setTimeout(()=>sw=false,450);hxGo(HXI+((dx<0)===(document.documentElement.dir==='rtl')?-1:1))}};
  h.addEventListener('touchstart',e=>{const t=e.touches[0];st(t.clientX,t.clientY)},{passive:true});h.addEventListener('touchend',e=>{const t=e.changedTouches[0];en(t.clientX,t.clientY)},{passive:true});
  h.addEventListener('mousedown',e=>st(e.clientX,e.clientY));h.addEventListener('mouseup',e=>en(e.clientX,e.clientY));h.addEventListener('dragstart',e=>e.preventDefault());
  h.addEventListener('click',e=>{if(sw){e.preventDefault();sw=false;return}const a=e.target.closest('[data-hs]');if(!a)return;const k=a.dataset.hs;if(k==='IQD')PSEG='local';else if(CSN.some(x=>x[0]===k))CS=k});hxQ()}
@@ -2597,7 +2615,7 @@ function vHome(){const l=light(),st=trackStats(),nb=nextBig(),la=D.latestFull||D
   ${HXS.slice(1).map(x=>`<a class="hr-s" href="#chart" data-hs="${x[0]}" aria-hidden="true" tabindex="-1"><img class="hr-im hr-${x[1]}" src="img/gx-${x[1]}.webp" alt=""><span class="gx-tag">${x[2]} <span class="ltr">${x[3]}</span></span>
   <b class="gx-px ltr hrv">—</b><div class="gx-cg"><span class="chg hrc" style="visibility:hidden"></span><span class="ltr hrd"></span></div>
   <div class="gx-lt hrl">${x[0]==='BTCUSD'?'<i class="g"></i>بازاڕ کراوەیە':x[0]==='IQD'?'<i class="g"></i>نرخی بازاڕی کوردستان':`<i class="${l[0]}"></i>${l[1]}`}</div></a>`).join('')}
-  </div><div class="hr-dots" aria-hidden="true">${HXS.map((x,i)=>`<i${i?'':' class="on"'}></i>`).join('')}</div><span id="lsess" hidden>${ss}</span><div id="hgl" hidden></div>
+  </div><i class="hr-sw" aria-hidden="true"></i><div class="hr-dots" aria-hidden="true">${HXS.map((x,i)=>`<i${i?'':' class="on"'}></i>`).join('')}</div><span id="lsess" hidden>${ss}</span><div id="hgl" hidden></div>
   <div class="nss gx-ss" id="lsegs">${sessSeg()}</div><div class="hr-bar" id="hrbar"></div></div>
   <div class="gx-st"><a href="#results"><b class="ltr gx-gt">${TS.pips?(TS.pips>0?'+':'−')+N(Math.abs(TS.pips)):'—'}</b><small>پیپی شیکارییەکان بە خاڵی داخڵبوونەوە</small></a><a href="#past"><b class="ltr">${TS.na?TS.ah+'/'+TS.na:'—'}</b><small>شیکاری سەرکەوتوو</small></a><a href="#results"><b class="ltr">${TS.nn?TS.nh+'/'+TS.nn:'—'}</b><small>پێشبینیی هەواڵ سەرکەوتوو</small></a></div>
   <div class="gx-duo"><a class="gx-sq" href="#chart" data-goseg="local"><img class="gx-im" src="img/gx-bars.webp" alt=""><h4>زێڕی ناوخۆ</h4><p>مسقاڵی 21</p><div class="v"><b class="ltr" id="hk21">${G&&G.k21?N(G.k21):'—'}</b><small>دینار</small></div></a>
