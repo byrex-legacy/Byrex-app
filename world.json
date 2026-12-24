@@ -1,5 +1,60 @@
 [
   {
+    "cat": "security",
+    "country": "لوبنان",
+    "at": "2026-12-24T09:56:00Z",
+    "title": "حیزبوڵڵا خۆپیشاندانەکان بۆ 2 ڕۆژ ڕادەگرێت",
+    "body": "حیزبوڵڵا ڕایگەیاند بۆ جەژنی کریسمس خۆپیشاندان و داخستنی ڕێگاکان بۆ 2 ڕۆژ ڕادەگرێت. لایەنگرانی ئەو حیزبە زیاتر لە 3 هەفتەیە ڕێگاکان دادەخەن.",
+    "title_ar": "حزب الله يعلق الاحتجاجات يومين بمناسبة الميلاد",
+    "body_ar": "أعلن حزب الله تعليق الاحتجاجات وقطع الطرق لمدة يومين بمناسبة عيد الميلاد. ويواصل أنصار الحزب الاحتجاج وإغلاق الطرق منذ أكثر من 3 أسابيع.",
+    "title_en": "Hezbollah pauses protests for 2 days over Christmas",
+    "body_en": "Hezbollah announced a 2-day pause in protests and roadblocks for Christmas. Its supporters have been blocking roads for more than 3 weeks."
+  },
+  {
+    "cat": "energy",
+    "country": "ئێران",
+    "at": "2026-12-24T09:45:00Z",
+    "title": "سوپای پاسداران: 3 تانکەری تر بە مین لە هورمز تەقینەوە",
+    "body": "سوپای پاسداران ڕایگەیاند ئەمڕۆ 3 تانکەری نەوت لە گەرووی هورمز بەر مین کەوتن و ئاگریان گرت. سوپای ئێران دەڵێت لە 2 ڕۆژدا 11 کەشتی بەر مین کەوتوون. ئەم ژمارانە هێشتا بە سەربەخۆیی پشتڕاست نەکراونەتەوە.",
+    "title_ar": "الحرس الثوري: انفجار 3 ناقلات أخرى بألغام في هرمز",
+    "body_ar": "أعلن الحرس الثوري الإيراني اليوم أن 3 ناقلات نفط اصطدمت بألغام بحرية في مضيق هرمز واشتعلت فيها النيران. ويقول الجيش الإيراني إن 11 سفينة أصيبت خلال يومين. ولم يتأكد بعد من هذه الأرقام بشكل مستقل.",
+    "title_en": "IRGC says 3 more tankers hit mines in Hormuz",
+    "body_en": "Iran's Revolutionary Guard said 3 oil tankers hit sea mines in the Strait of Hormuz today and caught fire. Iran's army says 11 ships have been hit in 2 days. The figures are not yet independently confirmed."
+  },
+  {
+    "cat": "economy",
+    "country": "جیهان",
+    "at": "2026-12-24T07:16:00Z",
+    "title": "بازاڕەکانی ئاسیا بەرزبوونەوە، نیکەی 0.7% زیادی کرد",
+    "body": "پشکەکانی ئاسیا دوای درێژکردنەوەی ئاگربەستی بازرگانی ئەمریکا و چین بەرزبوونەوە. نیکەی 0.7% زیادی کرد بۆ 60615 و تایوان 2.1% بەرزبووەوە. دۆلار بەرامبەر یەن گەیشتە 161.92.",
+    "title_ar": "الأسهم الآسيوية ترتفع ونيكاي يصعد 0.7%",
+    "body_ar": "ارتفعت الأسهم الآسيوية بعد تمديد الهدنة التجارية بين الولايات المتحدة والصين. وصعد مؤشر نيكاي 0.7% إلى 60615، فيما ارتفع مؤشر تايوان 2.1%. وبلغ الدولار 161.92 ين.",
+    "title_en": "Asian shares rise, Nikkei up 0.7%",
+    "body_en": "Asian shares rose after the US-China trade truce was extended. The Nikkei gained 0.7% to 60615 and Taiwan's index rose 2.1%. The dollar traded at 161.92 yen."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-24T07:00:00Z",
+    "title": "کۆبوونەوەی شاندی هەرێم و زەیدی بێ ڕێککەوتن کۆتایی هات",
+    "body": "کۆبوونەوەی شاندی حکومەتی هەرێم لەگەڵ سەرۆک وەزیرانی عێراق علی زەیدی شەوی چوارشەممە بێ ڕێککەوتن تەواو بوو. هەرێم دەیەوێت پشکی بودجەی لە 12.67% بۆ 14.14% بەرز بکرێتەوە. ئەنجومەنی وەزیران شەممە دەنگ لەسەر پڕۆژەی بودجەی 2027 دەدات.",
+    "title_ar": "اجتماع وفد الإقليم مع الزيدي ينتهي دون اتفاق",
+    "body_ar": "انتهى اجتماع وفد حكومة إقليم كوردستان مع رئيس الوزراء العراقي علي الزيدي مساء الأربعاء دون التوصل إلى اتفاق. ويطالب الإقليم برفع حصته في الموازنة من 12.67% إلى 14.14%. ومن المقرر أن يصوت مجلس الوزراء السبت على مشروع موازنة 2027.",
+    "title_en": "KRG talks with PM Zaidi end without deal",
+    "body_en": "A KRG delegation's meeting with Iraqi PM Ali al-Zaidi late Wednesday ended without agreement. The Region wants its budget share raised from 12.67% to 14.14%. The cabinet is due to vote on the 2027 draft budget on Saturday."
+  },
+  {
+    "cat": "security",
+    "country": "سعودیە",
+    "at": "2026-12-24T04:36:00Z",
+    "title": "سعودیە مووشەکێکی حووسییەکانی خستە خوارەوە",
+    "body": "هاوپەیمانی بە سەرکردایەتی سعودیە ڕایگەیاند مووشەکێکی بالیستی حووسییەکانی بەرەو ڕۆژهەڵاتی وڵات خستووەتە خوارەوە و کەس بریندار نەبووە. حووسییەکان دەڵێن پاڵاوگەی یەنبوع و وێستگەیەکی کارەبا و پاڵاوگەیەک لە ڕیازیان کردووەتە ئامانج. ئەم بانگەشەیە هێشتا پشتڕاست نەکراوەتەوە.",
+    "title_ar": "السعودية تعترض صاروخا أطلقه الحوثيون",
+    "body_ar": "أعلن التحالف بقيادة السعودية اعتراض صاروخ باليستي أطلقه الحوثيون باتجاه شرق المملكة دون وقوع إصابات. ويقول الحوثيون إنهم استهدفوا مصفاة ينبع ومحطة كهرباء ومصفاة في الرياض. ولم يتأكد بعد من هذه الادعاءات.",
+    "title_en": "Saudi Arabia intercepts Houthi missile",
+    "body_en": "The Saudi-led coalition said it intercepted a Houthi ballistic missile fired toward the east of the kingdom, with no injuries. The Houthis say they targeted the Yanbu refinery and a power station and refinery in Riyadh. The claims are not yet confirmed."
+  },
+  {
     "cat": "energy",
     "country": "جیهان",
     "at": "2026-12-24T04:17:00Z",
@@ -20,6 +75,17 @@
     "body_ar": "أعلن التحالف بقيادة السعودية اعتراض وتدمير 4 طائرات مسيّرة أطلقها الحوثيون باتجاه منطقة الرياض. وسقطت شظايا في السعودية دون تسجيل إصابات. كما أطلقت البحرين أول إنذار لها منذ نوفمبر.",
     "title_en": "Saudi-led coalition downs 4 Houthi drones aimed at Riyadh",
     "body_en": "The Saudi-led coalition says it intercepted and destroyed 4 Houthi drones launched toward the Riyadh region. Debris fell in Saudi Arabia with no injuries reported. Bahrain also issued its first alert since November."
+  },
+  {
+    "cat": "energy",
+    "country": "ئەمریکا",
+    "at": "2026-12-24T03:00:00Z",
+    "title": "ترەمپ: نەوتی زیاتر لە پێش جەنگ بە هورمزدا تێدەپەڕێت",
+    "body": "دۆناڵد ترەمپ وتی ئێستا نەوتی زیاتر لە پێش دەستپێکردنی جەنگ لە فێبرایەر بە گەرووی هورمزدا تێدەپەڕێت. هەروەها ستایشی گەمارۆی دەریایی ئەمریکای سەر ئێرانی کرد. ئێران دەڵێت گەرووەکە بۆ ئەو کەشتیانەی یاسای پێڕەو ناکەن داخراوە.",
+    "title_ar": "ترامب: النفط العابر لهرمز يفوق مستويات ما قبل الحرب",
+    "body_ar": "قال دونالد ترامب إن كميات النفط التي تعبر مضيق هرمز تفوق حاليا ما كانت عليه قبل اندلاع الحرب في فبراير. وأشاد بالحصار البحري الأمريكي المفروض على إيران. في المقابل تقول إيران إن المضيق مغلق أمام السفن المخالفة.",
+    "title_en": "Trump says more oil flows via Hormuz than before war",
+    "body_en": "Donald Trump said more oil now passes through the Strait of Hormuz than before the war began in February. He also praised the US naval blockade of Iran. Iran says the strait is closed to ships that break its rules."
   },
   {
     "cat": "security",
@@ -53,6 +119,17 @@
     "body_ar": "ارتفع سعر أونصة الذهب نحو 0.6% يوم الأربعاء ليغلق قرب 3620 دولارا. وتراجعت طلبيات السلع المعمرة في الولايات المتحدة 1.6% ومبيعات المنازل الجديدة 11%. وتغلق الأسواق الأمريكية اليوم مبكرا عشية عيد الميلاد.",
     "title_en": "Gold rises to about $3620 after weak US data",
     "body_en": "Gold rose about 0.6% on Wednesday to close near $3620 an ounce. US durable goods orders fell 1.6% and new home sales dropped 11%. US markets close early today for Christmas Eve."
+  },
+  {
+    "cat": "security",
+    "country": "ئۆکرانیا",
+    "at": "2026-12-23T21:01:00Z",
+    "title": "ئاگربەستی کریسمس دوای کوشتنی 20 کەس دەستی پێکرد",
+    "body": "ئاگربەستی 48 کاتژمێری نێوان ڕووسیا و ئۆکرانیا شەوی چوارشەممە دەستی پێکرد. پێش ئاگربەستەکە هێرشەکانی ڕووسیا لانیکەم 20 کەسیان کوشت. ئەمە یەکەمی 3 ئاگربەستی جەژنە کە ئەمریکا ڕێکی خستووە.",
+    "title_ar": "هدنة الميلاد تبدأ بعد مقتل 20 شخصا",
+    "body_ar": "بدأت هدنة مدتها 48 ساعة بين روسيا وأوكرانيا مساء الأربعاء. وقبل سريانها أسفرت الهجمات الروسية عن مقتل 20 شخصا على الأقل. وهذه أولى 3 هدنات للأعياد بوساطة أمريكية.",
+    "title_en": "Christmas truce begins after strikes kill 20",
+    "body_en": "A 48-hour truce between Russia and Ukraine began on Wednesday night. Russian strikes before it killed at least 20 people. It is the first of 3 US-brokered holiday truces."
   },
   {
     "cat": "kurdistan",
@@ -361,82 +438,5 @@
     "body_ar": "هبط الذهب 1.04% إلى 3580 دولارا، وهو أدنى مستوى في نحو 3 أسابيع. وتراجعت الفضة 2.49% إلى 40.93 دولار. وتقدر الأسواق احتمال رفع الفائدة في اجتماع الفيدرالي في يناير بنحو 85%.",
     "title_en": "Gold falls to $3580, lowest in nearly 3 weeks",
     "body_en": "Spot gold fell 1.04% to $3580, its lowest in nearly 3 weeks. Silver dropped 2.49% to $40.93. Markets see about an 85% chance of a Fed rate hike at the January meeting."
-  },
-  {
-    "cat": "economy",
-    "country": "جیهان",
-    "at": "2026-12-22T11:10:00Z",
-    "title": "زێڕ دابەزییە خوار 3600 دۆلار",
-    "body": "نرخی زێڕ نزیکەی 0.75% دابەزی و گەیشتە نزیکەی 3590 دۆلار، نزمترین ئاست لە 2ی دیسەمبەرەوە. سوودی بۆندی 10 ساڵەی ئەمریکا لە سەرووی 5% ماوەتەوە. داتای PCEی ئەمریکا سبەی چوارشەممە بڵاودەکرێتەوە.",
-    "title_ar": "الذهب يهبط دون 3600 دولار",
-    "body_ar": "تراجع سعر الذهب بنحو 0.75% إلى قرابة 3590 دولارا، وهو أدنى مستوى له منذ 2 ديسمبر. وبقي عائد سندات الخزانة الأمريكية لأجل 10 سنوات فوق 5%. وتصدر بيانات مؤشر PCE الأمريكي غدا الأربعاء.",
-    "title_en": "Gold slips below $3600",
-    "body_en": "Gold fell about 0.75% to around $3590, its lowest level since December 2. The US 10-year yield stayed above 5%. US PCE inflation data is due on Wednesday."
-  },
-  {
-    "cat": "politics",
-    "country": "ڕووسیا",
-    "at": "2026-12-22T10:00:00Z",
-    "title": "کرێملین ئاگربەستی کریسمس لەگەڵ ئۆکرانیا پشتڕاست کردەوە",
-    "body": "دیمیتری پێسکۆڤ وتەبێژی کرێملین وتی ئاگربەستی کریسمس و سەری ساڵ لەگەڵ ئۆکرانیا پشتڕاست کراوەتەوە و هیچ گۆڕانکارییەک نییە. وتیشی هێرشەکانی ئەم دواییەی سەر پردی قرم کار ناکەنە سەر ڕێککەوتنەکە.",
-    "title_ar": "الكرملين يؤكد هدنة عيد الميلاد مع أوكرانيا",
-    "body_ar": "قال المتحدث باسم الكرملين دميتري بيسكوف إن هدنة عيد الميلاد ورأس السنة مع أوكرانيا مؤكدة ولا تغيير عليها. وأضاف أن الهجمات الأخيرة على جسر القرم لن تؤثر في الاتفاق.",
-    "title_en": "Kremlin confirms Christmas ceasefire with Ukraine",
-    "body_en": "Kremlin spokesman Dmitry Peskov said the Christmas and New Year ceasefire with Ukraine is confirmed, with no changes. He said recent attacks on the Crimean bridge will not affect the deal."
-  },
-  {
-    "cat": "energy",
-    "country": "ئێران",
-    "at": "2026-12-22T09:30:00Z",
-    "title": "سوپای پاسداران: 2 کەشتیی نەوت بەر مین کەوتن لە هورمز",
-    "body": "هێزی دەریایی سوپای پاسداران وتی 2 کەشتیی نەوت لە گەرووی هورمز بەر مینی دەریایی کەوتوون، یەکێکیان ئاگری گرت و ئەوی تر تەقییەوە. ئەم بانگەشەیە هێشتا پشتڕاست نەکراوەتەوە. نرخی نەوتی برێنت نزیکەی 91 دۆلارە.",
-    "title_ar": "الحرس الثوري: ناقلتا نفط اصطدمتا بألغام في هرمز",
-    "body_ar": "أعلنت القوة البحرية للحرس الثوري الإيراني أن ناقلتي نفط اصطدمتا بألغام بحرية في مضيق هرمز، فاشتعلت النيران في إحداهما وانفجرت الأخرى. ولم يتأكد هذا الادعاء من مصدر مستقل بعد. ويتداول خام برنت قرب 91 دولارا.",
-    "title_en": "IRGC says 2 tankers hit mines in Hormuz",
-    "body_en": "Iran's IRGC Navy said 2 oil tankers hit sea mines in the Strait of Hormuz, with one catching fire and the other exploding. The claim is not yet confirmed. Brent is trading near $91."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-22T09:14:00Z",
-    "title": "عێراق بە ئەمریکا: خاکمان بۆ هێرش بەکارناهێنرێت",
-    "body": "حکومەتی عێراق بە بەرپرسی کاروباری باڵیۆزخانەی ئەمریکای ڕاگەیاند کە سوورە لەسەر ڕێگرتن لە بەکارهێنانی خاکەکەی بۆ هێرشکردنە سەر وڵاتانی تر. هەروەها وتی چەک تەنها لە دەستی دەوڵەتدا دەبێت.",
-    "title_ar": "العراق للولايات المتحدة: لن نسمح باستخدام أراضينا لمهاجمة الآخرين",
-    "body_ar": "أبلغت الحكومة العراقية القائم بالأعمال الأمريكي تصميمها على منع استخدام أراضي العراق لشن هجمات على دول أخرى. وأكدت عزمها حصر السلاح بيد الدولة.",
-    "title_en": "Iraq tells US its land won't be used for attacks",
-    "body_en": "The Iraqi government told the US charge d'affaires it is determined to stop its territory being used to attack other countries. It also said weapons must stay under state control."
-  },
-  {
-    "cat": "energy",
-    "country": "ئیمارات",
-    "at": "2026-12-22T08:00:00Z",
-    "title": "کەشتییەکی گازی شل لە نزیک خۆرفەکان پێکرا",
-    "body": "UKMTO وتی کەشتییەکی LNG لە 7 میلی دەریایی باشووری ڕۆژهەڵاتی خۆرفەکان لە ئیمارات بە تەنێکی نەناسراو پێکرا. ئاگرێک کەوتەوە و کوژێنرایەوە، هەموو کارمەندان سەلامەتن. ڕۆژی دووشەممەش کەشتییەکی نەوت لە نزیک فاو لە عێراق پێکرا.",
-    "title_ar": "استهداف ناقلة غاز مسال قبالة خورفكان",
-    "body_ar": "أفادت هيئة UKMTO بأن ناقلة غاز طبيعي مسال أصيبت بمقذوف مجهول على بعد 7 أميال بحرية جنوب شرق خورفكان في الإمارات. واندلع حريق جرى إخماده، وجميع أفراد الطاقم بخير. وكانت ناقلة نفط قد أصيبت الاثنين قبالة الفاو في العراق.",
-    "title_en": "LNG tanker hit off UAE's Khor Fakkan",
-    "body_en": "UKMTO said an LNG tanker was hit by an unknown projectile 7 nautical miles southeast of Khor Fakkan, UAE. A fire broke out and was put out, and all crew are safe. An oil tanker was also hit off Iraq's Al Faw on Monday."
-  },
-  {
-    "cat": "politics",
-    "country": "پاکستان",
-    "at": "2026-12-22T07:17:00Z",
-    "title": "پاکستان هەوڵی ئاگربەست دەدات لە هورمز و باب ئەلمەندەب",
-    "body": "شەهباز شەریف سەرۆک وەزیرانی پاکستان لە مەسقەت وتی وڵاتەکەی هەموو هەوڵێک دەدات بۆ پاراستنی کەشتییەکان لە گەرووی هورمز و باب ئەلمەندەب. پاکستان و عومان ڕۆڵی ناوبژیوانی خۆیان دووپات کردەوە.",
-    "title_ar": "باكستان تسعى لوقف إطلاق النار في هرمز وباب المندب",
-    "body_ar": "قال رئيس الوزراء الباكستاني شهباز شريف من مسقط إن بلاده تبذل قصارى جهدها لحماية السفن في مضيقي هرمز وباب المندب. وجددت باكستان وسلطنة عمان التزامهما بدور الوساطة.",
-    "title_en": "Pakistan pushes for Hormuz, Bab el-Mandeb ceasefire",
-    "body_en": "Pakistan's PM Shehbaz Sharif said in Muscat his country is doing its best to protect ships in Hormuz and Bab el-Mandeb. Pakistan and Oman reaffirmed their mediation roles."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-22T06:52:00Z",
-    "title": "2183 خێزانی ئاوارە لە سلێمانی و هەڵەبجە فۆڕمی گەڕانەوەیان پڕکردەوە",
-    "body": "وەزارەتی کۆچ و کۆچبەرانی عێراق ڕایگەیاند 2183 خێزانی ئاوارە لە سلێمانی و هەڵەبجە بۆ گەڕانەوە ناویان تۆمار کردووە. زۆربەیان، 1328 خێزان، خەڵکی جورف ئەلسەخەری بابلن و 681 خێزانیش خەڵکی سەڵاحەدینن. تۆمارکردن لە هەولێر و دهۆک هێشتا دەستی پێنەکردووە.",
-    "title_ar": "2183 عائلة نازحة في السليمانية وحلبجة تسجل للعودة",
-    "body_ar": "أعلنت وزارة الهجرة والمهجرين العراقية أن 2183 عائلة نازحة في السليمانية وحلبجة سجلت للعودة إلى مناطقها. ومعظمها من جرف الصخر في بابل بواقع 1328 عائلة، تليها صلاح الدين بـ 681 عائلة. ولم يبدأ التسجيل بعد في أربيل ودهوك.",
-    "title_en": "2183 displaced families in Sulaymaniyah, Halabja register to return",
-    "body_en": "Iraq's Migration Ministry said 2183 displaced families in Sulaymaniyah and Halabja have registered to return home. Most, 1328 families, are from Jurf al-Sakhar in Babylon, and 681 are from Salahuddin. Registration in Erbil and Duhok has not started yet."
   }
 ]
