@@ -1,5 +1,60 @@
 [
   {
+    "cat": "economy",
+    "country": "ئەمریکا",
+    "at": "2026-12-24T16:50:00Z",
+    "title": "بازاڕەکانی ئەمریکا لە ڕۆژی پێش کریسمس بەرز بوونەوە",
+    "body": "لە دانیشتنێکی کورتی ڕۆژی پێش کریسمسدا، تا نیوەڕۆ داو جۆنز 0.70% بەرز بووەوە بۆ 50456 خاڵ. S&P 500 بە 0.65% و نەسداک بە 0.74% بەرز بوونەوە. بازاڕەکان کاتژمێر 1ی پاشنیوەڕۆی نیویۆرک دادەخرێن.",
+    "title_ar": "الأسهم الأمريكية ترتفع في جلسة مختصرة عشية عيد الميلاد",
+    "body_ar": "ارتفع مؤشر داو جونز بحلول منتصف النهار 0.70% إلى 50456 نقطة في جلسة مختصرة عشية عيد الميلاد. وصعد مؤشر S&P 500 بنسبة 0.65% وناسداك بنسبة 0.74%. وتغلق الأسواق عند الساعة 1 ظهرا بتوقيت نيويورك.",
+    "title_en": "US stocks rise in short Christmas Eve session",
+    "body_en": "By midday the Dow was up 0.70% at 50456 in a shortened Christmas Eve session. The S&P 500 rose 0.65% and the Nasdaq 0.74%. Markets close at 1 pm New York time."
+  },
+  {
+    "cat": "security",
+    "country": "ئۆکرانیا",
+    "at": "2026-12-24T12:30:00Z",
+    "title": "ڕووسیا و ئۆکرانیا یەکتر بە شکاندنی ئاگربەستی کریسمس تۆمەتبار دەکەن",
+    "body": "وەزارەتی بەرگریی ڕووسیا دەڵێت هێزەکانی ئۆکرانیا هێرشیان بەردەوام بووە. زێلێنسکی دەڵێت ڕووسیا درۆن و تۆپخانەی بەکارهێناوە و خەڵک کوژراون. ئاگربەستەکە شەوی کریسمس کۆتایی دێت و هیچ لایەنێک پشتڕاست نەکراوەتەوە.",
+    "title_ar": "روسيا وأوكرانيا تتبادلان الاتهامات بخرق هدنة عيد الميلاد",
+    "body_ar": "قالت وزارة الدفاع الروسية إن القوات الأوكرانية واصلت هجماتها. واتهم زيلينسكي روسيا باستخدام المسيّرات والمدفعية مما أوقع قتلى وجرحى. وتنتهي الهدنة ليلة عيد الميلاد، ولم يتأكد بعد أي من الاتهامين.",
+    "title_en": "Russia and Ukraine accuse each other of breaking Christmas truce",
+    "body_en": "Russia's defense ministry said Ukrainian forces kept attacking its positions. Zelensky said Russia used drones and artillery and people were killed. The truce ends on Christmas night, and neither claim is confirmed yet."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-24T12:00:00Z",
+    "title": "زەیدی: بەنزینی 450 دینار بۆ هەرێم بە ڕاگرتنی قاچاخ بەستراوە",
+    "body": "سەرۆک وەزیرانی عێراق علی زەیدی دەڵێت دابەزاندنی نرخی بەنزین لە هەرێمی کوردستان بۆ 450 دینار بەستراوە بە ڕاگرتنی قاچاخ و پاراستنی سنوور. گوتیشی پاراستنی سنوور تەنها کاری حکوومەتی فیدراڵە. ئەنجومەنی وەزیران شەممە دەنگ لەسەر بودجەی 2027 دەدات.",
+    "title_ar": "الزيدي يربط خفض سعر البنزين في إقليم كوردستان إلى 450 دينارا بوقف التهريب",
+    "body_ar": "قال رئيس الوزراء العراقي علي الزيدي إن خفض سعر البنزين في إقليم كوردستان إلى 450 دينارا للتر مرهون بمنع التهريب وضبط الحدود. وأكد أن حماية الحدود من اختصاص الحكومة الاتحادية حصرا. ويصوت مجلس الوزراء يوم السبت على موازنة 2027.",
+    "title_en": "Zaidi ties 450-dinar gasoline in Region to ending smuggling",
+    "body_en": "Iraqi PM Ali al-Zaidi said cutting the gasoline price in the Kurdistan Region to 450 dinars a liter depends on stopping smuggling and securing the borders. He said border protection is solely a federal job. The cabinet votes on the 2027 budget on Saturday."
+  },
+  {
+    "cat": "economy",
+    "country": "جیهان",
+    "at": "2026-12-24T11:00:00Z",
+    "title": "زێڕ 0.84% بەرز بووەوە بۆ 3647 دۆلار",
+    "body": "نرخی زێڕ بەیانی پێنجشەممە 0.84% بەرز بووەوە بۆ 3647.41 دۆلار بۆ هەر ئۆنسەیەک. نرخی داخستنی پێشوو 3616.99 دۆلار بوو. بازرگانی بەهۆی کریسمسەوە کەمە.",
+    "title_ar": "الذهب يرتفع 0.84% إلى 3647 دولارا",
+    "body_ar": "ارتفع سعر الذهب صباح الخميس 0.84% إلى 3647.41 دولارا للأوقية. وكان سعر الإغلاق السابق 3616.99 دولارا. وتبقى التداولات ضعيفة بسبب عطلة عيد الميلاد.",
+    "title_en": "Gold rises 0.84% to $3647",
+    "body_en": "Gold rose 0.84% on Thursday morning to $3647.41 an ounce. The previous close was $3616.99. Trading is thin because of the Christmas holiday."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-24T10:30:00Z",
+    "title": "بانکی ناوەندیی عێراق: ئەمریکا سنووری کارتی مانگانە 10000 دۆلار پشتگیری دەکات",
+    "body": "بانکی ناوەندیی عێراق دەڵێت وەزارەتی داراییی ئەمریکا پشتگیری بەرزکردنەوەی سنووری کارتی بانکی بۆ 10000 دۆلار لە مانگێکدا دەکات. سنووری ئێستا 5 ملیۆن دینارە. هەروەها سنووردارکردنی دراوی جگە لە دۆلار لەسەر 3 بانک لابرا.",
+    "title_ar": "المركزي العراقي: واشنطن تدعم رفع سقف البطاقات إلى 10000 دولار شهريا",
+    "body_ar": "قال البنك المركزي العراقي إن وزارة الخزانة الأمريكية تدعم رفع السقف الشهري للبطاقات المصرفية إلى 10000 دولار. ويبلغ السقف الحالي 5 ملايين دينار. كما رُفعت القيود عن تعامل 3 مصارف بالعملات غير الدولار.",
+    "title_en": "Iraq central bank: US backs $10000 monthly card limit",
+    "body_en": "Iraq's central bank said the US Treasury supports raising the monthly limit on bank cards to $10000. The current limit is 5 million dinars. Curbs on non-dollar dealings were also lifted for 3 banks."
+  },
+  {
     "cat": "security",
     "country": "لوبنان",
     "at": "2026-12-24T09:56:00Z",
@@ -152,6 +207,17 @@
     "body_ar": "تعهد وزير المالية العراقي فالح ساري لوفد حكومة إقليم كوردستان بصرف رواتب شهر ديسمبر. ولم تتم الموافقة على طلب الإقليم رفع حصته في الموازنة من 12.67% إلى 14.14%، إذ قال الوزير إنه لا يملك هذه الصلاحية. ومن المقرر أن يقر مجلس الوزراء مشروع موازنة 2027 يوم السبت.",
     "title_en": "Iraq finance minister pledges December salaries for Region",
     "body_en": "Iraqi Finance Minister Falih Sari told the KRG delegation that December salaries will be paid. The Region's request to raise its budget share from 12.67% to 14.14% was not approved, as the minister said he lacks the authority. The cabinet is due to approve the 2027 draft budget on Saturday."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-23T19:30:00Z",
+    "title": "لیژنەی بەسرە: هێرشی سەر نەوتکێشەکان لە ناو عێراقەوە نەبووە",
+    "body": "لیژنەیەکی لێکۆڵینەوەی ئەنجومەنی پارێزگای بەسرە دەڵێت هێرشەکانی سەر نەوتکێشەکان لە خاکی عێراقەوە ئەنجام نەدراون. لیژنەکە نەیگوت هێرشەکان لە کوێوە بوون. هیچ لایەنێک بەرپرسیارێتی هەڵنەگرتووە.",
+    "title_ar": "لجنة في البصرة: الهجمات على الناقلات لم تنطلق من داخل العراق",
+    "body_ar": "أكدت لجنة تحقيقية تابعة لمجلس محافظة البصرة أن الهجمات على ناقلات النفط لم تنطلق من الأراضي العراقية. ولم تحدد اللجنة مصدر الهجمات. ولم تتبنَّ أي جهة المسؤولية حتى الآن.",
+    "title_en": "Basra panel says tanker attacks not launched from Iraq",
+    "body_en": "An investigative committee of the Basra provincial council said the attacks on oil tankers were not launched from Iraqi territory. It did not say where they came from. No group has claimed responsibility."
   },
   {
     "cat": "kurdistan",
@@ -372,71 +438,5 @@
     "body_ar": "قال النائب الكوردي مازن غريب إن حصة إقليم كوردستان في مشروع موازنة 2027 لا تغطي الرواتب، ويجب رفعها إلى 14.14%. ويسلم الوزراء الكورد مقترحاتهم إلى بغداد اليوم. وكان مجلس الوزراء العراقي قد أرجأ التصويت على الموازنة إلى 26 ديسمبر.",
     "title_en": "Kurdish MP: Region's share must be 14.14%",
     "body_en": "Kurdish MP Mazen Gharib said the Region's share in the draft 2027 budget does not cover salaries and must rise to 14.14%. Kurdish ministers deliver their proposals to Baghdad today. Iraq's cabinet has delayed its budget vote to December 26."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-22T16:31:00Z",
-    "title": "نازداک 1.5% دابەزی، نڤیدیا 4.4% کەوت",
-    "body": "بازاڕەکانی ئەمریکا دابەزین دوای ئەوەی کۆنگرێس یاسای سنووردارکردنی هەناردەی چیپ بۆ چینی پەسەند کرد. نازداک 1.54% و S&P 500 بە 0.76% دابەزین. نڤیدیا 4.4% و مارڤێڵ 9.5% کەوتن.",
-    "title_ar": "ناسداك يتراجع 1.5% وإنفيديا تهبط 4.4%",
-    "body_ar": "تراجعت الأسهم الأمريكية بعد إقرار الكونغرس قانون تشديد قيود تصدير الرقائق إلى الصين. وانخفض مؤشر ناسداك 1.54% ومؤشر S&P 500 بنسبة 0.76%. وهبط سهم إنفيديا 4.4% وسهم مارفل 9.5%.",
-    "title_en": "Nasdaq falls 1.5%, Nvidia down 4.4%",
-    "body_en": "US stocks fell after Congress passed a law tightening chip exports to China. The Nasdaq dropped 1.54% and the S&P 500 fell 0.76% by midday. Nvidia lost 4.4% and Marvell 9.5%."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-22T16:30:00Z",
-    "title": "زەیدی بە نێردەی ئەمریکا: هێرش بۆ سەر هاووڵاتیان قبووڵ ناکەین",
-    "body": "سەرۆک وەزیرانی عێراق عەلی زەیدی لەگەڵ ستیڤن فەیگن، کاربەدەستی باڵیۆزخانەی ئەمریکا، کۆبووەوە. گوتی عێراق هێرش بۆ سەر هاووڵاتیان و خاکەکەی قبووڵ ناکات، ئەمەش دوای هێرشەکەی دوێنێ لە زیقار. ئەمریکا بەرپرسیارێتی هێرشەکەی وەرنەگرتووە.",
-    "title_ar": "الزيدي للقائم بالأعمال الأمريكي: لن نقبل استهداف مواطنينا",
-    "body_ar": "التقى رئيس الوزراء العراقي علي الزيدي القائم بالأعمال الأمريكي ستيفن فاغن، وأكد أن العراق لن يقبل أي اعتداء على مواطنيه أو أراضيه. ويأتي ذلك بعد الهجوم الذي وقع أمس في محافظة ذي قار. ولم تعلن واشنطن مسؤوليتها عن الهجوم.",
-    "title_en": "Iraqi PM tells US envoy attacks on citizens won't be accepted",
-    "body_en": "Iraqi PM Ali al-Zaidi met US charge d'affaires Steven Fagin and said Iraq will not accept attacks on its citizens or its land. This follows Monday's strike in Dhi Qar province. The US has not claimed responsibility for the attack."
-  },
-  {
-    "cat": "politics",
-    "country": "ئیسرائیل",
-    "at": "2026-12-22T15:30:00Z",
-    "title": "ئایزنکۆت ئەمڕۆ ترەمپ دەبینێت، ئێران سەرەکیترین بابەتە",
-    "body": "سەرۆک وەزیرانی ئیسرائیل گادی ئایزنکۆت ئەمڕۆ لە مار-ئا-لاگۆ لەگەڵ ترەمپ کۆدەبێتەوە. بەپێی بەرپرسێکی ئۆفیسەکەی، دەڵێت ڕژێمی ئێران بە هێرشی ئاسمانی ناڕووخێت و دەبێت جەخت لەسەر ڕێگرتن لە چەکی ئەتۆمی بکرێت. هەروەها داوای درێژکردنەوەی هاوکاری سەربازی ساڵانەی 3.8 ملیار دۆلار دەکات.",
-    "title_ar": "آيزنكوت يلتقي ترامب اليوم وإيران على رأس الأجندة",
-    "body_ar": "يلتقي رئيس الوزراء الإسرائيلي غادي آيزنكوت الرئيس ترامب اليوم في منتجع مار-أ-لاغو. وبحسب مسؤول في مكتبه، سيقول إن النظام الإيراني لا يمكن إسقاطه من الجو وإن الأولوية لمنع إيران من امتلاك سلاح نووي. كما سيطلب تمديد المساعدات العسكرية الأمريكية السنوية البالغة 3.8 مليار دولار.",
-    "title_en": "Eisenkot meets Trump today with Iran top of agenda",
-    "body_en": "Israeli PM Gadi Eisenkot meets Trump today at Mar-a-Lago. An official in his office said he will argue Iran's government cannot be toppled from the air and the focus should be stopping a nuclear weapon. He will also ask to extend the $3.8 billion yearly US military aid."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-22T15:00:00Z",
-    "title": "متمانەی بەکاربەری ئەمریکا دابەزی بۆ 92.2",
-    "body": "پێوەری متمانەی بەکاربەری کۆنفرانس بۆرد لە دیسەمبەردا 10.2 خاڵ دابەزی بۆ 92.2، لە 102.4ی نۆڤەمبەر. پێوەری چاوەڕوانییەکان بۆ 73.8 دابەزی. نیگەرانی لە بازاڕی کار و هەڵاوسان هۆکارە سەرەکییەکانن.",
-    "title_ar": "ثقة المستهلك الأمريكي تتراجع إلى 92.2",
-    "body_ar": "انخفض مؤشر ثقة المستهلك الصادر عن مجلس المؤتمرات 10.2 نقطة في ديسمبر إلى 92.2، مقارنة بـ 102.4 في نوفمبر. وتراجع مؤشر التوقعات إلى 73.8. ويعود التراجع أساسا إلى القلق من سوق العمل والتضخم.",
-    "title_en": "US consumer confidence drops to 92.2",
-    "body_en": "The Conference Board consumer confidence index fell 10.2 points in December to 92.2, from 102.4 in November. The expectations index dropped to 73.8. Worries about jobs and inflation were the main drivers."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-22T14:00:00Z",
-    "title": "پارتی و یەکێتی: وەک یەک تیم لەگەڵ بەغدا گفتوگۆ دەکەین",
-    "body": "پارتی و یەکێتی لە کۆبوونەوەکەی هەولێر جەختیان لە پاراستنی پشکی هەرێم لە بودجەی 2027 کردەوە. ڕێککەوتن پێشنیازێکی هاوبەش ئامادە بکەن بۆ ئەوەی مووچە نەبەسترێتەوە بە کێشە سیاسییەکان. لیژنەیەکی تەکنیکی حکوومەت چوارشەممە سەردانی بەغدا دەکات.",
-    "title_ar": "الديمقراطي والاتحاد: سنتفاوض مع بغداد كفريق واحد",
-    "body_ar": "أكد الحزب الديمقراطي الكوردستاني والاتحاد الوطني في اجتماعهما بأربيل ضرورة حماية حصة إقليم كوردستان في موازنة 2027. واتفق الطرفان على إعداد مقترح مشترك يضمن عدم ربط الرواتب بالخلافات السياسية. ويزور وفد فني من حكومة الإقليم بغداد يوم الأربعاء.",
-    "title_en": "KDP and PUK to negotiate with Baghdad as one team",
-    "body_en": "The KDP and PUK, meeting in Erbil, stressed protecting the Kurdistan Region's share in Iraq's 2027 budget. They agreed to draft a joint proposal so salaries are not tied to political disputes. A KRG technical committee visits Baghdad on Wednesday."
-  },
-  {
-    "cat": "economy",
-    "country": "جیهان",
-    "at": "2026-12-22T13:38:00Z",
-    "title": "زێڕ بۆ 3580 دۆلار دابەزی، نزمترین لە نزیکەی 3 هەفتەدا",
-    "body": "زێڕ 1.04% دابەزی بۆ 3580 دۆلار، نزمترین ئاست لە نزیکەی 3 هەفتەدا. زیو 2.49% دابەزی بۆ 40.93 دۆلار. بازاڕ ڕێژەی نزیکەی 85% دادەنێت بۆ بەرزکردنەوەی سوود لە کۆبوونەوەی ژانیوەری فیدڕاڵ.",
-    "title_ar": "الذهب يتراجع إلى 3580 دولارا، الأدنى في نحو 3 أسابيع",
-    "body_ar": "هبط الذهب 1.04% إلى 3580 دولارا، وهو أدنى مستوى في نحو 3 أسابيع. وتراجعت الفضة 2.49% إلى 40.93 دولار. وتقدر الأسواق احتمال رفع الفائدة في اجتماع الفيدرالي في يناير بنحو 85%.",
-    "title_en": "Gold falls to $3580, lowest in nearly 3 weeks",
-    "body_en": "Spot gold fell 1.04% to $3580, its lowest in nearly 3 weeks. Silver dropped 2.49% to $40.93. Markets see about an 85% chance of a Fed rate hike at the January meeting."
   }
 ]
