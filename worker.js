@@ -321,6 +321,7 @@ async function tradeTick(env, now = Date.now()) {
           st.hold = 0;
         }
         st.done = 1;
+        st.res = st.best ? { o: 'hit', p: tps[st.best - 1], n: st.best, at: new Date(b.t).toISOString() } : { o: 'miss', p: -Math.round(Math.abs(t.entry - t.sl) / P), n: 0, at: new Date(b.t).toISOString() };
         if (st.best) await say('be', [`${nm[0]}: گەڕایەوە سەر ئینتری`, `مامەڵەکە بێ زەرەر داخرا. ئامانجی ${st.best} گیرابوو (+${tps[st.best - 1]} پیپ)`], [`${nm[1]}: عاد إلى نقطة الدخول`, `أُغلقت الصفقة بلا خسارة بعد الوصول إلى الهدف ${st.best} (+${tps[st.best - 1]} نقطة)`], [`${nm[2]}: back to the entry`, `The trade closed with no loss after target ${st.best} (+${tps[st.best - 1]} pips)`]);
         else { const sp = Math.round(Math.abs(t.entry - t.sl) / P); await say('sl', [`${nm[0]}: ستۆپی گرت`, `ئەمجارە بە زەرەر داخرا (-${sp} پیپ)`], [`${nm[1]}: ضرب وقف الخسارة`, `أُغلقت هذه المرة بخسارة (-${sp} نقطة)`], [`${nm[2]}: stop hit`, `This one closed at a loss (-${sp} pips)`]); }
         break;
@@ -331,9 +332,16 @@ async function tradeTick(env, now = Date.now()) {
           await say('tp' + (i + 1), [`${nm[0]}: گەیشتە ئامانجی ${i + 1} ✅`, `+${tps[i]} پیپ قازانج.${i === 0 ? ' ستۆپ دەبەینە سەر ئینتری' : ''}`], [`${nm[1]}: وصل إلى الهدف ${i + 1} ✅`, `ربح +${tps[i]} نقطة.${i === 0 ? ' ننقل الوقف إلى نقطة الدخول' : ''}`], [`${nm[2]}: target ${i + 1} reached ✅`, `+${tps[i]} pips.${i === 0 ? ' We move the stop to the entry' : ''}`]);
         }
       }
-      if (st.best === 3) { st.done = 1; break; }
+      if (st.best === 3) { st.done = 1; st.res = { o: 'hit', p: tps[2], n: 3, at: new Date(b.t).toISOString() }; break; }
     }
     await env.KV.put(k, JSON.stringify(st), { expirationTtl: 14 * 864e5 });
+    // the one result the app shows: the same check that sent the notifications (5-minute candles)
+    if (st.res && !(await env.KV.get('trres:' + a.id))) {
+      await env.KV.put('trres:' + a.id, JSON.stringify(st.res));
+      const L = JSON.parse(await env.KV.get('trres:list') || '{}'); L[a.id] = st.res;
+      const ks = Object.keys(L); if (ks.length > 300) for (const x of ks.slice(0, ks.length - 300)) delete L[x];
+      await env.KV.put('trres:list', JSON.stringify(L));
+    }
   }
 }
 
@@ -615,6 +623,7 @@ export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
     const p = url.pathname;
+    if (p === '/api/trades') return new Response(await env.KV.get('trres:list') ? JSON.stringify({ ok: true, r: JSON.parse(await env.KV.get('trres:list')) }) : '{"ok":true,"r":{}}', { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'public, max-age=60' } });
     if (p === '/api/quotes') {
       try { return await liveQuotes(req, ctx); } catch (e) { return json({ ok: false, err: 'server' }, 500); }
     }

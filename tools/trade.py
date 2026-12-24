@@ -121,9 +121,17 @@ def check(a, cdir, now):
     buy = t["dir"] == "buy"
     at = ts(t["at"])
     end = at + dt.timedelta(days=7)  # every plan expires after one week: later candles never count
-    K = [k for k in candles(cdir, sym) if at.replace(minute=0, second=0, microsecond=0) + dt.timedelta(hours=1) <= k["T"] < end]
+    h0 = at.replace(minute=0, second=0, microsecond=0)
+    K = [k for k in candles(cdir, sym) if h0 + dt.timedelta(hours=1) <= k["T"] < end]
     live = not t.get("pend")
     best, stop, res, when = 0, t["sl"], None, None
+    # the hour the trade opened in: part of it came after the entry, so if that candle touched the stop it counts
+    # as a stop (the careful reading, the same answer the app's live 5-minute check gives)
+    if live:
+        k0 = next((k for k in candles(cdir, sym) if k["T"] == h0), None)
+        if k0 and ((buy and k0["l"] <= stop) or (not buy and k0["h"] >= stop)):
+            K = []
+            res, when = "miss", k0["T"]
     for k in K:
         if not live:
             if k["l"] <= t["entry"] <= k["h"]:

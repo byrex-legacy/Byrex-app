@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261224d';
+const APPV='20261224e';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -1862,7 +1862,7 @@ if('serviceWorker' in navigator&&!window.BYREX_PREVIEW&&location.protocol==='htt
 async function load(){try{const r=new URLSearchParams(location.search).get('r');if(r&&/^R[A-Z0-9]{5}$/i.test(r)){if(!ls.get('byx_ref'))ls.set('byx_ref',r.toUpperCase());history.replaceState(null,'',location.pathname+location.hash)}}catch(e){}splash();setTimeout(()=>{if(GATE&&!ls.get('byx_sess'))return;welcomeFlow()},2600);setTimeout(loadInbox,3000);
  try{const j=await getJ('world.json');D.world=Array.isArray(j)?j:(j.items||[]);if(LANG!=='ku')D.world.forEach(w=>{for(const k of ['title','body'])if(w[k+'_'+LANG])w[k]=w[k+'_'+LANG]})}catch(e){}
  if(PREVIEW&&!(D.world||[]).length){D.worldDemo=true;D.world=Object.keys(WCAT).map(k=>({cat:k,country:'',title:'ناونیشانی هەواڵەکە لێرە دەرئەکەوێت',body:'کورتەی هەواڵەکە بە دوو سێ ڕستەی سادە لێرە ئەنووسرێت.'}))}
- try{useData(await getData())}catch(e){}
+ try{await Promise.race([loadTRR(),new Promise(r=>setTimeout(r,2500))]);useData(await getData())}catch(e){}
  if(PREVIEW&&!D.news.length)D.news=DEMO_NEWS;
  ls.del('byx_code');if(D.cpro)D.pro=true;proCheck().then(()=>{if(D.pro&&D.cpro===false)reloadData()});
 }
@@ -1895,10 +1895,17 @@ const TGT=t=>typeof t==='string'?t.replace(/ئامانجی ژمارەدار(ی)?
 function locData(j){for(const a of [...(j.analyses||[]),...(j.markets||[])]){for(const k of ['target_note','target_note_ar','target_note_en','main','main_ar','main_en','body','body_ar','body_en'])if(a[k])a[k]=TGT(a[k]);a._on=a.outcome_note;(a.levels||[]).forEach(v=>{for(const k of ['l','l_ar','l_en'])if(v[k])v[k]=v[k].replace(/ئاستی گرنگی (سەرەوە|خوارەوە)/,'ئاستی گرنگ').replace(/مستوى مهم في (الأعلى|الأسفل)/,'مستوى مهم').replace(/Key level (above|below)/,'Key level').replace(/مستوى مهم في (الأسفل|الأعلى)/,'مستوى مهم').replace(/Key level (below|above)/,'Key level')})}(j.notes||[]).forEach(n=>{n._tk=n.title});if(LANG==='ku')return j;const S='_'+LANG,F=(o,ks)=>{if(o)for(const k of ks)if(o[k+S])o[k]=o[k+S]};
  for(const a of [...(j.analyses||[]),...(j.markets||[])]){a._on=a.outcome_note;(a.levels||[]).forEach(v=>{v.lk=v.l});F(a,['body','main','invalid','target_note','outcome_note','title']);(a.levels||[]).forEach(v=>F(v,['l']));(a.zones||[]).forEach(z=>F(z,['l']))}
  (j.notes||[]).forEach(n=>F(n,['title','text']));(j.news||[]).forEach(n=>F(n,['name','pred_note','note']));return j}
-function useData(j){j=locData(j);try{j=JSON.parse(JSON.stringify(j).replace(/ڕاست دەرچوون/g,'سەرکەوتوو بوون').replace(/ڕاست دەرچوو/g,'سەرکەوتوو بوو'))}catch(e){}const OLD=x=>!x.outcome&&Date.now()-Date.parse(x.created_at)>7*864e5;const an=(j.analyses||[]).filter(x=>!OLD(x)).sort((x,y)=>Date.parse(y.created_at)-Date.parse(x.created_at));D.cpro=j.pro;
+let TRR={};const TRR_FROM=Date.parse('2026-12-24T15:30:00Z');
+async function loadTRR(){try{const r=await fetch('/api/trades',{cache:'no-store'});const j=await r.json();if(j&&j.ok&&j.r){TRR=j.r;return true}}catch(e){}return false}
+function applyTRR(j){const NT={hit:['{d}: نرخ گەیشتە ئامانجی {n}، واتە {p} پیپ قازانج.','{d}: وصل السعر إلى الهدف {n}، أي ربح {p} نقطة.','{d}: price reached target {n}, a gain of {p} pips.'],miss:['{d}: نرخ پێش ئامانجی یەکەم ستۆپی گرت، واتە {p} پیپ زەرەر.','{d}: ضرب السعر وقف الخسارة قبل الهدف الأول، أي خسارة {p} نقطة.','{d}: price hit the stop before target 1, a loss of {p} pips.']};
+ for(const x of [...(j.analyses||[]),...(j.markets||[]),...(j.archive||[])]){const r=x&&TRR[x.id];if(!r||Date.parse(x.created_at)<TRR_FROM)continue;
+  const w=new Date(r.at),dd=w.getUTCDate()+'/'+(w.getUTCMonth()+1),p=Math.abs(+r.p).toLocaleString('en-US'),F=t=>t.replace('{d}',dd).replace('{n}',r.n).replace('{p}',p);
+  x.outcome=r.o;x.pips=+r.p;x.outcome_at=r.at;[x.outcome_note,x.outcome_note_ar,x.outcome_note_en]=NT[r.o].map(F)}
+ return j}
+function useData(j){j=locData(applyTRR(j));try{j=JSON.parse(JSON.stringify(j).replace(/ڕاست دەرچوون/g,'سەرکەوتوو بوون').replace(/ڕاست دەرچوو/g,'سەرکەوتوو بوو'))}catch(e){}const OLD=x=>!x.outcome&&Date.now()-Date.parse(x.created_at)>7*864e5;const an=(j.analyses||[]).filter(x=>!OLD(x)).sort((x,y)=>Date.parse(y.created_at)-Date.parse(x.created_at));D.cpro=j.pro;
  const act=an.filter(x=>!x.outcome),fin=an.filter(x=>x.outcome);D.done=fin[0]||null;D.latestFull=act[0]||null;D.teaser=act[0]?{sym:act[0].sym,bias:act[0].bias,tf:act[0].tf,created_at:act[0].created_at,has:act[0].has||hasOf(act[0])}:null;D.analyses=[...act.slice(1),...fin];D.markets=(j.markets||[]).filter(x=>!OLD(x)).sort((x,y)=>Date.parse(y.updated_at||y.created_at)-Date.parse(x.updated_at||x.created_at));D.archive=(j.archive||[]).filter(x=>x&&x.outcome);D.notes=(j.notes||[]).slice().sort((x,y)=>Date.parse(y.at)-Date.parse(x.at));D.news=(j.news||[]).slice().sort((x,y)=>Date.parse(x.at)-Date.parse(y.at))}
 const hasOf=a=>{const L=a.levels||[];return a.levels?{tg:(a.path||[]).length>1,buy:L.some(x=>!x.inv&&/کڕین|فرۆشتن/.test(x.lk||x.l||'')),stp:L.some(x=>x.inv),lv:L.length>0}:null};
-async function reloadData(){try{useData(await getData());render()}catch(e){}}
+async function reloadData(){try{await Promise.race([loadTRR(),new Promise(r=>setTimeout(r,2500))]);useData(await getData());render()}catch(e){}}
 const PRO=()=>!!D.pro;
 const latest=()=>PRO()&&D.latestFull&&!D.latestFull.locked?D.latestFull:null;
 const predFor=n=>{if(!n.pred||n.pred==='locked')return null;if(Date.parse(n.at)<=Date.now()||PRO())return {pred:n.pred,note:n.pred_note};return null};
@@ -2299,7 +2306,7 @@ function tvChart(a,KF,opt){opt=opt||{};const TRD=a.trade,L=TRD?[]:(a.levels||[])
  const W=opt.w||360,H=330,AX=64,X1=W-AX,T=26,B=H-24,done=!!a.outcome,NK=Math.round((/^H\d+$/i.test(a.tf||'')?48:34)*(W/360)*.8+((W/360)>1?0:(/^H\d+$/i.test(a.tf||'')?48:34)*.2));
  let K=null,ci=-1,oi=-1;
  if(KF&&KF.length){const ix=ts=>{const t=Date.parse(ts);let i=KF.findIndex(k=>Date.parse(k.t.length<11?k.t+'T23:59:59Z':k.t)>=t);return i<0?KF.length-1:i};
-  let end=KF.length;if(done&&a.outcome_at){const od=(m=>m?`${new Date(a.created_at).getUTCFullYear()}-${String(m[2]).padStart(2,'0')}-${String(m[1]).padStart(2,'0')}T12:00:00Z`:null)(/^\s*(\d{1,2})\/(\d{1,2})\s*:/.exec(a._on||''));end=Math.min(KF.length,ix(od||a.outcome_at)+3)}
+  let end=KF.length;if(done&&(a.outcome_at||a.updated_at)){const od=(m=>m?`${new Date(a.created_at).getUTCFullYear()}-${String(m[2]).padStart(2,'0')}-${String(m[1]).padStart(2,'0')}T12:00:00Z`:null)(/^\s*(\d{1,2})\/(\d{1,2})\s*:/.exec(a._on||''));{const ot=Date.parse(od||a.outcome_at||a.updated_at);let li=-1;KF.forEach((k,i)=>{if(Date.parse(k.t.length<11?k.t+'T00:00:00Z':k.t)<=ot)li=i});end=Math.min(KF.length,(li<0?ix(od||a.outcome_at||a.updated_at):li)+1)}}
   const st=Math.max(0,end-NK);K=KF.slice(st,end);ci=ix(a.created_at)-st;if(ci<0||ci>=K.length)ci=-1}
  const n=K?K.length:0,FUT=done?0.06:0.2,px0=4,px1=X1-(X1*FUT),stp=n?(px1-px0)/n:0;
  const P=done?+a.price:(K&&n?K[n-1].c:+a.price);
