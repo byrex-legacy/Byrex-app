@@ -8,6 +8,7 @@
 //   and a reminder 30 minutes before NFP, CPI and FOMC.
 
 import { QUOTES } from './quotes_psy.js';
+import { tellOwner } from './acct.js';
 
 const enc = new TextEncoder();
 const b64u = buf => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
@@ -170,6 +171,19 @@ export async function pushTick(env, now = Date.now()) {
         await addMessage(env, { id: 'out-' + a.id, kind: 'review', title: `${nm[0]}: ${T[0]}`, body: `شیکاریی ${tf}ی ${when}${pk}. وردەکارییەکەی لە بەشی ئەنجامەکاندایە`, url: '#results',
           i18n: { ar: { title: `${nm[1]}: ${T[1]}`, body: `تحليل ${tf}بتاريخ ${when}${pa}. التفاصيل في قسم النتائج` }, en: { title: `${nm[2]}: ${T[2]}`, body: `${tf}analysis of ${when}${pe}. Details are in Results` } } });
       }
+    }
+    // 2d) announcements written by the scheduled tasks (e.g. year-end break): one notification each, within 2 days
+    for (const a of j.announce || []) {
+      if (!a || !a.id || !a.title || !a.at || now - Date.parse(a.at) > 48 * 3600e3 || Date.parse(a.at) > now + 6e4) continue;
+      await addMessage(env, { id: 'ann-' + a.id, kind: 'news', title: a.title, body: a.body || '', url: a.url || '#analysis',
+        i18n: { ar: { title: a.title_ar || a.title, body: a.body_ar || a.body || '' }, en: { title: a.title_en || a.title, body: a.body_en || a.body || '' } } });
+    }
+    // 2e) private alerts for the owner (sent once each on Telegram)
+    for (const o of j.owner_alert || []) {
+      if (!o || !o.id || !o.text || !o.at || now - Date.parse(o.at) > 72 * 3600e3) continue;
+      if (await env.KV.get('oa:' + o.id)) continue;
+      await env.KV.put('oa:' + o.id, '1', { expirationTtl: 30 * 86400 });
+      await tellOwner(env, o.text).catch(() => false);
     }
     for (const n of j.news || []) {
       if (!['NFP', 'CPI', 'FOMC'].includes(n.kind)) continue;

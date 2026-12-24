@@ -36,6 +36,13 @@ async function botMeta(env) {
   await env.KV.put(k, '1');
 }
 // a photo with a caption; falls back to plain text if Telegram cannot load the photo
+// a private Telegram message to the owner (BYREX bot), e.g. when the analysis sources go quiet
+export async function tellOwner(env, text) {
+  const oid = await env.KV.get('sys:owner');
+  if (!oid || !text) return false;
+  const r = await tg(await withTok(env), 'sendMessage', { chat_id: oid, text: String(text).slice(0, 3500) });
+  return !!(r && r.ok);
+}
 async function sayPhoto(env, chat, photo, caption, extra) {
   const r = await tg(env, 'sendPhoto', { chat_id: chat, photo, caption, parse_mode: 'HTML', ...extra });
   if (!r.ok) await tg(env, 'sendMessage', { chat_id: chat, text: caption, parse_mode: 'HTML', ...extra });
