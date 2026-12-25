@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261225a';
+const APPV='20261225b';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -1833,6 +1833,27 @@ html.lt .az-sg>div{background:rgba(12,16,3,.04)}html.lt .az-sg b{color:#9A7428}
 html.lt .az-seg{background:rgba(255,255,255,.8)}html.lt .az-n{background:#fff;border-color:rgba(12,16,3,.07)}
 html.lt .az-n.an{background:linear-gradient(135deg,rgba(201,160,78,.2),#fff)}html.lt .az-nm,html.lt .az-sh span{color:#9A7428}
 @media (prefers-reduced-motion:reduce){.az-b{animation:none}}
+.hm-now{display:block;margin-top:14px;padding:16px;border-radius:22px;background:radial-gradient(120% 130% at 100% 0,rgba(228,194,122,.18),transparent 62%),#100E0B;border:1px solid rgba(228,194,122,.28);color:inherit;text-decoration:none;position:relative;overflow:hidden}
+.hm-k{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:#E4C27A;margin-bottom:10px}
+.hm-k>i{width:7px;height:7px;border-radius:50%;background:#2DD4A0;box-shadow:0 0 0 0 rgba(45,212,160,.6);animation:hmP 2s infinite}
+@keyframes hmP{70%{box-shadow:0 0 0 7px rgba(45,212,160,0)}100%{box-shadow:0 0 0 0 rgba(45,212,160,0)}}
+.hm-m{display:flex;align-items:center;gap:12px}.hm-m b{display:block;font-size:16.5px}.hm-m b .ltr{font-size:12px;opacity:.6;font-weight:600}.hm-m small{display:block;margin-top:3px;font-size:12.5px;opacity:.65}
+.hm-t{display:block;font-size:16px;line-height:1.5}.hm-p{margin:6px 0 0;font-size:13px;line-height:1.75;opacity:.72;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hm-tm{display:block;margin-top:2px;font-size:12.5px;opacity:.6}
+.hm-now .gx-cd{margin-top:12px}
+.hm-go{display:flex;align-items:center;justify-content:center;gap:4px;margin-top:14px;padding:11px;border-radius:14px;background:linear-gradient(180deg,#F3D58E,#C9A04E);color:#1a1408;font-weight:700;font-size:14px}
+.hm-go .nchev{width:15px;height:15px}
+.hm-res{display:flex;align-items:center;gap:12px;margin-top:12px;padding:12px 14px;border-radius:20px;background:rgba(var(--inkc),.05);border:1px solid rgba(var(--inkc),.08);color:inherit;text-decoration:none}
+.hm-res img{width:44px;height:44px;object-fit:contain;flex:none;filter:drop-shadow(0 4px 6px rgba(0,0,0,.5))}
+.hm-rb{flex:1;min-width:0}.hm-rb b{display:block;font-size:14.5px}.hm-rb small{display:block;margin-top:2px;font-size:12px;opacity:.65}
+.hm-rp{text-align:center}.hm-rp b{display:block;font-family:PF,serif;font-size:20px;line-height:1.1}.hm-rp small{font-size:11px;opacity:.6}
+.hm-res .nchev,.hm-chat .nchev{opacity:.45;flex:none}
+.hm-chat{display:flex;align-items:center;gap:10px;margin-top:10px;padding:10px 14px;border-radius:18px;background:rgba(var(--inkc),.05);border:1px solid rgba(var(--inkc),.08);color:inherit;text-decoration:none}
+.hm-chat .i3d-im{width:30px;height:30px;object-fit:contain;flex:none}.hm-chat b{flex:1;font-size:14px}
+html.lt .hm-now{background:radial-gradient(120% 130% at 100% 0,rgba(201,160,78,.2),transparent 62%),#fff;border-color:rgba(201,160,78,.35)}
+html.lt .hm-k{color:#9A7428}html.lt .hm-res,html.lt .hm-chat{background:#fff;border-color:rgba(12,16,3,.07)}
+@media (prefers-reduced-motion:reduce){.hm-k>i{animation:none}}
+html.lt .hm-res img{background:#0d0b08;border-radius:12px;padding:3px}
 `;
 document.head.insertAdjacentHTML('beforeend','<style>'+CSS+'</style>');
 
@@ -2634,8 +2655,9 @@ function nSpark(v,c,W=72,H=30){if(!v||v.length<3)return '';const [d,l]=nPath(nSm
 function nHero(v){if(!v||v.length<3)return '';const W=342,H=104,[d,l]=nPath(nSm(v,30),W-10,H,12);
  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" width="100%" height="${H}" aria-hidden="true"><defs><linearGradient id="nhg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D8AE5E" stop-opacity=".22"/><stop offset="1" stop-color="#D8AE5E" stop-opacity="0"/></linearGradient></defs><path d="${d} L${W-10} ${H} L0 ${H}Z" fill="url(#nhg)"/><path class="nb-ln" d="${d}" fill="none" stroke="#D8AE5E" stroke-width="2.2" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><i class="nb-d" style="top:${(l[1]/H*100).toFixed(1)}%"></i>`}
 function nRows(){const N=v=>Number(v).toLocaleString('en-US'),z=QD&&QD.iqd,o=[];
- const row=(at,img,nm,sub,sp,up,pr,ch)=>`<a class="nq" href="#chart"${at}>${({dollar:'usd',silverbar:'silver',btc3d:'btc'})[img]?`<span class="nq-i nq-im"><img src="img/th-${({dollar:'usd',silverbar:'silver',btc3d:'btc'})[img]}.webp" alt=""></span>`:`<span class="nq-i lxc"></span>`}<span class="nq-n"><b>${nm}</b><small>${sub}</small></span><span class="nq-g">${nSpark(sp,up?'#7FD19B':'#E88770')}</span><span class="nq-p"><b class="ltr">${pr}</b>${ch?`<small class="ltr ${up?'u':'d'}">${ch}</small>`:''}</span></a>`;
+ const row=(at,img,nm,sub,sp,up,pr,ch)=>`<a class="nq" href="#chart"${at}>${({dollar:'usd',silverbar:'silver',btc3d:'btc',goldbar:'gold'})[img]?`<span class="nq-i nq-im"><img src="img/th-${({dollar:'usd',silverbar:'silver',btc3d:'btc',goldbar:'gold'})[img]}.webp" alt=""></span>`:`<span class="nq-i lxc"></span>`}<span class="nq-n"><b>${nm}</b><small>${sub}</small></span><span class="nq-g">${nSpark(sp,up?'#7FD19B':'#E88770')}</span><span class="nq-p"><b class="ltr">${pr}</b>${ch?`<small class="ltr ${up?'u':'d'}">${ch}</small>`:''}</span></a>`;
  const q=(s,img,nm,sub,dg)=>{const x=qx(s);if(!x||x.p==null)return;const up=(x.chg||0)>=0;o.push(row(` data-qs="${s}"`,img,nm,`<span class="ltr">${sub}</span>`,x.spark,up,'$'+Number(x.p).toLocaleString('en-US',{minimumFractionDigits:dg,maximumFractionDigits:dg}),x.chg==null?'':(up?'+':'-')+Math.abs(x.chg).toFixed(2)+'%'))};
+ {const G=QD&&QD.gold_iq;if(G&&G.k21){const d=qDelta(G.hist||[]);o.push(row(' data-goseg="local"','goldbar','زێڕی ناوخۆ','مسقاڵی 21 بە دینار',G.hist||[],d>=0,N(G.k21),d?(d>0?'+':'-')+N(Math.abs(d)):''))}}
  if(z&&z.p){const d=qDelta(z.hist);o.push(row(' data-goseg="local"','dollar','دۆلار','100 دۆلار بە دینار',z.hist,d>=0,N(z.p),d?(d>0?'+':'-')+N(Math.abs(d)):''))}
  q('XAGUSD','silverbar','زیو','XAG/USD',2);q('BTCUSD','btc3d','بیتکۆین','BTC/USD',0);
  return o.join('')}
@@ -2676,18 +2698,17 @@ function vHome(){const l=light(),st=trackStats(),nb=nextBig(),la=D.latestFull||D
   <div class="gx-lt hrl">${x[0]==='BTCUSD'?'<i class="g"></i>بازاڕ کراوەیە':x[0]==='IQD'?'<i class="g"></i>نرخی بازاڕی کوردستان':`<i class="${l[0]}"></i>${l[1]}`}</div></a>`).join('')}
   </div><i class="hr-sw" aria-hidden="true"></i><div class="hr-dots" aria-hidden="true">${HXS.map((x,i)=>`<i${i?'':' class="on"'}></i>`).join('')}</div><span id="lsess" hidden>${ss}</span><div id="hgl" hidden></div>
   <div class="nss gx-ss" id="lsegs">${sessSeg()}</div><div class="hr-bar" id="hrbar"></div></div>
-  <div class="gx-st"><a href="#results"><b class="ltr gx-gt">${TS.pips?(TS.pips>0?'+':'−')+N(Math.abs(TS.pips)):'—'}</b><small>پیپی شیکارییەکان بە خاڵی داخڵبوونەوە</small></a><a href="#past"><b class="ltr">${TS.na?TS.ah+'/'+TS.na:'—'}</b><small>شیکاری سەرکەوتوو</small></a><a href="#results"><b class="ltr">${TS.nn?TS.nh+'/'+TS.nn:'—'}</b><small>پێشبینیی هەواڵ سەرکەوتوو</small></a></div>
-  <div class="gx-duo"><a class="gx-sq" href="#chart" data-goseg="local"><img class="gx-im" src="img/gx-bars.webp" alt=""><h4>زێڕی ناوخۆ</h4><p>مسقاڵی 21</p><div class="v"><b class="ltr" id="hk21">${G&&G.k21?N(G.k21):'—'}</b><small>دینار</small></div></a>
-  <a class="gx-sq" href="#past"><img class="gx-im" src="img/gx-trophy.webp" alt=""><h4>ئەنجامەکان</h4><p>باشترین ئەنجام</p><div class="v"><b class="ltr gx-gt">${TS.best?'+'+N(TS.best):'—'}</b><small>پیپ</small></div></a></div><span id="hk18" hidden></span>
-  <a class="hl" href="#room" id="hchat"><div class="hl-h"><span class="hl-t">${ic('chat',17,2)}چاتی گشتی</span><span class="hl-live"><i></i>LIVE</span></div><div class="hl-m" id="hcm">${hcRows(RM.m,true)}</div><div class="hl-in"><span>شتێک بنووسە...</span><i>${ic('send',15,2.2)}</i></div></a>
-  ${nb?`<a class="gx-wd" href="#news"><img class="gx-im" src="img/gx-ticker.webp" alt=""><h4>هەواڵی داهاتوو</h4><p>${nmK(nb.name)} · <span class="ltr">${esc(fTime(nb.at))}</span></p><div class="gx-cd" id="hnc" data-at="${esc(nb.at)}">${cdHTML(nb.at)}</div></a>`:''}
-  <div class="ntl"><b>بازاڕەکان</b><a href="#chart">هەمووی${chev}</a></div><div class="ng" id="hsp">${nRows()}</div>
-  <div class="ntl"><b>بەشەکان</b></div><div class="ng">
-  ${row('#course','',I3D('s-course'),'کۆرسەکان','لە سەرەتاوە تا ئاستی پێشکەوتوو','<span class="ntag soon">بەم زووانە</span>')}
-  ${row('#room','',I3D('s-chat'),'چاتی گشتی','قسە لەگەڵ ترەیدەرەکانی تر','<span class="nlive"><i></i>زیندوو</span>')}
-  ${ana}
-  ${row('#inbox','',I3D('s-bell'),'ئاگادارییەکان','شیکاری نوێ و هەواڵە گرنگەکان','')}
-  ${row('#rexo','','<img src="img/rx-av4.png" alt="">','ڕێکسۆ','پرسیارت هەیە؟ لێرە بنووسە','')}</div>`}
+  ${hmNow(nb)}
+  <a class="hm-res" href="#results"><img src="img/gx-trophy.webp" alt=""><span class="hm-rb"><b>ئەنجامەکانمان</b><small><span class="ltr">${TS.na?TS.ah+'/'+TS.na:'—'}</span> شیکاری گەیشتە ئامانج</small></span><span class="hm-rp"><b class="ltr gx-gt">${TS.pips?(TS.pips>0?'+':'−')+N(Math.abs(TS.pips)):'—'}</b><small>پیپ</small></span>${chev}</a>
+  <a class="hm-chat" href="#room">${I3D('s-chat')}<b>چاتی گشتی</b><span class="nlive"><i></i>زیندوو</span>${chev}</a>
+  <div class="ntl"><b>نرخەکان</b><a href="#chart">هەمووی${chev}</a></div><div class="ng" id="hsp">${nRows()}</div>`}
+// the one card that matters right now: an open analysis, a fresh notice from us, or the next big news
+function hmNow(nb){const op=allAna().filter(a=>!a.outcome).sort((x,y)=>Date.parse(y.created_at)-Date.parse(x.created_at)),a=op.find(x=>CATOF(x.sym)==='mt')||op[0];
+ const an=D.notes.filter(n=>/^byrex-/.test(n.id||'')&&Date.now()-Date.parse(n.at)<3*864e5)[0];
+ if(a){const b=BIAS[a.bias]||BIAS.range;return `<a class="hm-now" href="#analysis" data-ac="${CATOF(a.sym)}"><span class="hm-k"><i></i>شیکاریی چالاک</span><div class="hm-m">${coinH(a.sym)}<div><b>${NAME[a.sym]||esc(a.sym)}${a.tf?` <span class="ltr">${esc(TFL(a.tf))}</span>`:''}</b><small>${b[0]} · ${esc(fDate(a.created_at))}</small></div></div><span class="hm-go">بینینی شیکارییەکە${NCHEV}</span></a>`}
+ if(an)return `<a class="hm-now an" href="#analysis" data-aseg="now"><span class="hm-k">${ic('bell',13,2.4)}ئاگاداری</span><b class="hm-t">${esc(nTxt(an,'title'))}</b><p class="hm-p">${esc(nTxt(an,'text'))}</p><span class="hm-go">زیاتر بخوێنەرەوە${NCHEV}</span></a>`;
+ if(nb)return `<a class="hm-now nw" href="#news"><span class="hm-k">${ic('news',13,2.2)}${(nb.imp||0)>=3?'هەواڵی گەورەی داهاتوو':'هەواڵی داهاتوو'}</span><b class="hm-t">${nmK(nb.name)}</b><small class="ltr hm-tm">${esc(fTime(nb.at))}</small><div class="gx-cd" id="hnc" data-at="${esc(nb.at)}">${cdHTML(nb.at)}</div></a>`;
+ return ''}
 // countdown to the next big news: days, hours, minutes
 function cdHTML(at){const ms=Math.max(0,Date.parse(at)-Date.now()),d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);
  return [[d,'ڕۆژ'],[h,'کاتژمێر'],[m,'خولەک']].filter((x,k)=>k>0||x[0]>0).map(x=>`<span><b>${String(x[0]).padStart(2,'0')}</b><small>${x[1]}</small></span>`).join('')}
@@ -2695,7 +2716,7 @@ function cdHTML(at){const ms=Math.max(0,Date.parse(at)-Date.now()),d=Math.floor(
 function homeAna(a){const b=BIAS[a.bias]||BIAS.range,o=a.outcome,pm=a.pips!=null?+a.pips:(m=>m?+m[1].replace(/,/g,''):null)(/([\d,]+)\s*پیپ/.exec(a._on||''));
  const cls=o==='hit'?'hit':o==='miss'?'miss':o?'part':'open';
  return `<a class="ha ${cls} an" href="#analysis" data-ac="${CATOF(a.sym)}">${coinH(a.sym)}<div class="ha-b"><b>${NAME[a.sym]||esc(a.sym)}${a.tf?` <span class="tfc ltr">${esc(TFL(a.tf))}</span>`:''}</b><small><span class="pill ${b[1]}">${ic(b[2],12,2.4)}${b[0]}</span> ${esc(fDate(a.created_at))}</small></div>
- ${o?`<div class="ha-r">${o==='hit'&&pm?`<b class="ltr">+${N0(pm)}</b><small>پیپ</small>`:`<b>${OUT[o][0]}</b>`}</div>`:`<div class="ha-r op"><b>کراوەیە</b><small>${PRO()?'ئاستەکان ببینە':'پڕۆ'}</small></div>`}</a>`}
+ ${o?`<div class="ha-r">${o==='hit'&&pm?`<b class="ltr">+${N0(pm)}</b><small>پیپ</small>`:`<b>${OUT[o][0]}</b>`}</div>`:`<div class="ha-r op"><b>چالاکە</b><small>${PRO()?'ئاستەکان ببینە':'پڕۆ'}</small></div>`}</a>`}
 const I3D=(n,g)=>`<img class="i3d-im" src="img/${g?n:'ic-'+n}.webp" alt="">`,CIC=c=>`<img class="i3d-im" src="img/ic-c-${c.id}.webp" alt="">`;
 const N0=v=>Number(v).toLocaleString('en-US');
 // market ticker (scrolls on its own)
@@ -2733,7 +2754,7 @@ const DONE=()=>{const m=new Map();[...(D.archive||[]),...D.analyses,...D.markets
 let PID=(()=>{try{return sessionStorage.getItem('byx_pid')||''}catch(e){return ''}})();
 const allAna=()=>[D.latestFull,...D.analyses,...D.markets].filter(Boolean);
 function anaRow(a){const b=BIAS[a.bias]||BIAS.range,o=OUT[a.outcome];
- return `<details class="lrd"><summary class="lr">${coinH(a.sym)}<div class="lrt"><b>${NAME[a.sym]||esc(a.sym)} · ${b[0]}</b><small>${a.tf?`<span class="ltr">${esc(TFL(a.tf))}</span> · `:''}${esc(fDate(a.created_at))}</small></div>${o?`<span class="badge ${o[1]}">${o[0]}</span>`:`<span class="badge op">کراوەیە</span>`}<i class="lrc">${ic('back',16,2)}</i></summary>${a.outcome?doneCard(a,1):anaCard(a,!!a.locked)}</details>`}
+ return `<details class="lrd"><summary class="lr">${coinH(a.sym)}<div class="lrt"><b>${NAME[a.sym]||esc(a.sym)} · ${b[0]}</b><small>${a.tf?`<span class="ltr">${esc(TFL(a.tf))}</span> · `:''}${esc(fDate(a.created_at))}</small></div>${o?`<span class="badge ${o[1]}">${o[0]}</span>`:`<span class="badge op">چالاکە</span>`}<i class="lrc">${ic('back',16,2)}</i></summary>${a.outcome?doneCard(a,1):anaCard(a,!!a.locked)}</details>`}
 const TFL=tf=>/^bigger picture$/i.test(tf||'')?T3('تایمفرەیمی گەورە','الإطار الكبير','Bigger Picture'):tf;
 let ASEG=(()=>{try{return sessionStorage.getItem('byx_aseg')||'now'}catch(e){return 'now'}})(),NF='all';
 const wkOf=at=>{const d=new Date(Date.parse(at)+108e5),dw=(d.getUTCDay()+6)%7,m=Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),d.getUTCDate()-dw);return m};
@@ -2755,12 +2776,12 @@ function vAnalysis(){const all=allAna(),D0=DONE(),open=all.filter(a=>!a.outcome)
  else if(ASEG==='notes'){const L=NF==='mk'?nm:NF==='ls'?nl:mk;
   body=`<div class="nseg az-cat">${[['all','هەمووی',mk.length],['mk','بازاڕ',nm.length],['ls','وانەکان',nl.length]].map(x=>`<button type="button" data-nf="${x[0]}" aria-pressed="${NF===x[0]}">${x[1]}<i class="ltr">${x[2]}</i></button>`).join('')}</div>`+(L.length?`<div class="az-nl">${L.slice(0,30).map(azNote).join('')}</div>`:`<div class="az-e">${ic('info',22,2)}<b>هێشتا تێبینی نییە</b></div>`)}
  else{const L=open.filter(a=>CATOF(a.sym)===AC),last=D0.find(a=>CATOF(a.sym)===AC);
-  body=(ann.length?`<div class="az-nl">${ann.map(azNote).join('')}</div>`:'')+cats(oc)+(L.length?anaCard(L[0],!!L[0].locked)+(L.length>1?`<div class="ntl"><b>شیکارییە کراوەکانی تر</b></div><div class="ng">${L.slice(1).map(openRow).join('')}</div>`:'')
-   :`<div class="az-e"><img src="img/rg-think.webp" alt=""><b>ئێستا هیچ شیکارییەکی کراوە نییە</b><small>بازاڕ دەخوێنینەوە و کە دەرفەتێکی ڕوون هات، لێرە دایدەنێین و ئاگادارت دەکەینەوە</small></div>`)
-   +(!L.length&&open.length?`<div class="ntl"><b>کراوەکان لە بازاڕەکانی تر</b></div><div class="ng">${open.slice(0,4).map(openRow).join('')}</div>`:'')+(last?`<div class="ntl"><b>دوایین ئەنجام</b><a href="#analysis" data-aseg="done">هەمووی${NCHEV}</a></div><div class="ng">${doneRow(last)}</div>`:'')}
+  body=(ann.length?`<div class="az-nl">${ann.map(azNote).join('')}</div>`:'')+cats(oc)+(L.length?anaCard(L[0],!!L[0].locked)+(L.length>1?`<div class="ntl"><b>شیکارییە چالاکەکانی تر</b></div><div class="ng">${L.slice(1).map(openRow).join('')}</div>`:'')
+   :`<div class="az-e"><img src="img/rg-think.webp" alt=""><b>ئێستا هیچ شیکارییەکی چالاک نییە</b><small>بازاڕ دەخوێنینەوە و کە دەرفەتێکی ڕوون هات، لێرە دایدەنێین و ئاگادارت دەکەینەوە</small></div>`)
+   +(!L.length&&open.length?`<div class="ntl"><b>شیکاریی چالاک لە بازاڕەکانی تر</b></div><div class="ng">${open.slice(0,4).map(openRow).join('')}</div>`:'')+(last?`<div class="ntl"><b>دوایین ئەنجام</b><a href="#analysis" data-aseg="done">هەمووی${NCHEV}</a></div><div class="ng">${doneRow(last)}</div>`:'')}
  return `${nTop('شیکاری')}${sum}${seg}<div class="az-b">${body}</div>`}
 const NCHEV='<svg class="nchev" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>';
-function openRow(a){const b=BIAS[a.bias]||BIAS.range;return `<a class="nq" href="#oa" data-pid="${esc(a.id)}"><span class="nq-i">${coinH(a.sym)}</span><span class="nq-n"><b>${NAME[a.sym]||esc(a.sym)}${a.tf?` <span class="ltr dim">${esc(TFL(a.tf))}</span>`:''}</b><small>${b[0]} · ${esc(fDate(a.created_at))}</small></span><span class="nq-p"><b class="o-open">کراوەیە</b></span>${NCHEV}</a>`}
+function openRow(a){const b=BIAS[a.bias]||BIAS.range;return `<a class="nq" href="#oa" data-pid="${esc(a.id)}"><span class="nq-i">${coinH(a.sym)}</span><span class="nq-n"><b>${NAME[a.sym]||esc(a.sym)}${a.tf?` <span class="ltr dim">${esc(TFL(a.tf))}</span>`:''}</b><small>${b[0]} · ${esc(fDate(a.created_at))}</small></span><span class="nq-p"><b class="o-open">چالاکە</b></span>${NCHEV}</a>`}
 function doneRow(a){const o=a.outcome,b=BIAS[a.bias]||BIAS.range,pm=a.pips!=null?+a.pips:(m=>m?+m[1].replace(/,/g,''):null)(/([\d,]+)\s*پیپ/.exec(a.outcome_note||''));
  return `<a class="nq az-r" href="#pa" data-pid="${esc(a.id)}"><span class="nq-i">${coinH(a.sym)}</span><span class="nq-n"><b>${NAME[a.sym]||esc(a.sym)}${a.tf?` <span class="ltr dim">${esc(TFL(a.tf))}</span>`:''}</b><small>${b[0]} · ${esc(fDate(a.created_at))}</small></span><span class="nq-p">${pm&&o!=='partial'?`<b class="ltr ${o==='miss'?'d':'u'}">${o==='miss'?'−':'+'}${N0(Math.abs(pm))}</b><small class="dim">پیپ</small>`:''}<em class="az-c ${o}">${o==='hit'?'گەیشتە ئامانج':o==='miss'?'سەرنەکەوتوو':'بەشێکی گەیشت'}</em></span>${NCHEV}</a>`}
 function noteRow(n){return `<div class="nq nqn"><span class="nq-i nk-${esc(n.kind||'tip')}">${ic(n.kind==='plan'?'chart':'info',18,2)}</span><span class="nq-n"><b>${esc(nTxt(n,'title'))}</b><small>${esc(nTxt(n,'text'))}</small></span><span class="nq-d ltr">${(o=>`${+o.day}/${+o.month}`)(iq(n.at))}</span></div>`}
