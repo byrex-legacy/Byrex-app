@@ -1,5 +1,38 @@
 [
   {
+    "cat": "security",
+    "country": "فەلەستین",
+    "at": "2026-12-25T11:08:00Z",
+    "title": "ئیسرائیل لە 3 شوێنی غەززە هێرشی ئاسمانی کرد",
+    "body": "ئیسرائیل شەوی ڕابردوو لە 3 شوێنی غەززە هێرشی ئاسمانی کرد و هیچ قوربانییەک ڕاپۆرت نەکرا. سوپای ئیسرائیل دەڵێت شوێنی دروستکردن و هەڵگرتنی چەکی حەماسی کردووەتە ئامانج. بەگوێرەی وەزارەتی تەندروستی غەززە، لە 10ی کانوونی یەکەمەوە لانیکەم 70 فەلەستینی کوژراون.",
+    "title_ar": "غارات إسرائيلية على 3 مواقع في غزة",
+    "body_ar": "شنت إسرائيل الليلة الماضية غارات على 3 مواقع في قطاع غزة دون الإبلاغ عن إصابات. وقال الجيش الإسرائيلي إنه استهدف منشآت لتصنيع وتخزين أسلحة تابعة لحماس. وبحسب وزارة الصحة في غزة، قُتل ما لا يقل عن 70 فلسطينياً منذ 10 كانون الأول.",
+    "title_en": "Israel strikes 3 sites in Gaza",
+    "body_en": "Israel carried out overnight air strikes on 3 sites in Gaza, with no casualties reported. The Israeli military said it hit Hamas weapons production and storage sites. Gaza's health ministry says at least 70 Palestinians have been killed since December 10."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-25T07:15:00Z",
+    "title": "زەیدی: 6 مانگ بۆ چارەسەری چەکی دەرەوەی دەوڵەت",
+    "body": "سەرۆکوەزیرانی عێراق عەلی زەیدی ڕایگەیاند هێزە ئەمنییەکان لە هەموو عێراق بڵاو دەکرێنەوە و هیچ ناوچەیەک لە دەرەوەی کۆنترۆڵی فەرمی نامێنێتەوە. ئامانجی داناوە لە ماوەی 6 مانگدا کێشەی چەکی دەرەوەی دەوڵەت چارەسەر بکات و گرووپە چەکدارەکان لە حەشدی شەعبی جیا بکاتەوە. هێشتا پلانێکی تەواوی جێبەجێکردن بڵاو نەکراوەتەوە.",
+    "title_ar": "الزيدي يحدد 6 أشهر لإنهاء ملف السلاح المنفلت",
+    "body_ar": "أعلن رئيس الوزراء العراقي علي الزيدي نشر القوات الأمنية في جميع أنحاء العراق بحيث لا تبقى أي منطقة خارج السيطرة الرسمية. وحدد هدفاً لحل مشكلة السلاح المنفلت خلال 6 أشهر وفصل الفصائل المسلحة عن الحشد الشعبي. ولم تُعلن الحكومة حتى الآن خطة تنفيذ مفصلة.",
+    "title_en": "Zaidi sets 6-month target to end uncontrolled weapons",
+    "body_en": "Iraqi PM Ali al-Zaidi said security forces will deploy across Iraq, leaving no area outside state control. He set a 6-month target to solve the problem of uncontrolled weapons and separate armed groups from the PMF. No detailed plan has been published yet."
+  },
+  {
+    "cat": "security",
+    "country": "ئۆکرانیا",
+    "at": "2026-12-25T06:51:00Z",
+    "title": "پوتین: ئاگربەستی کریسمس بەردەوامە",
+    "body": "ڤلادیمیر پوتین وتی هیچ هێرشێکی قووڵ لە هیچ لایەک نەکراوە و پێشێلکارییە بچووکەکان گرنگ نین. زێلێنسکی وتی ڕووسیا هێرشی دوورمەودای ڕاگرتووە، بەڵام لە هێڵی بەرەکان درۆن و تۆپی بەکارهێناوە. ئاگربەستە 2 ڕۆژییەکە شەوی هەینی کاتژمێر 23:01ی کاتی کیێڤ کۆتایی دێت.",
+    "title_ar": "بوتين: هدنة عيد الميلاد صامدة",
+    "body_ar": "قال فلاديمير بوتين إنه لم تُسجل ضربات في العمق لدى أي من الطرفين، وإن الخروقات الصغيرة لا أهمية لها. وقال زيلينسكي إن روسيا أوقفت الضربات بعيدة المدى لكنها استخدمت المسيّرات والمدفعية على خطوط المواجهة. وتنتهي الهدنة الممتدة ليومين ليل الجمعة عند الساعة 23:01 بتوقيت كييف.",
+    "title_en": "Putin says Christmas truce is holding",
+    "body_en": "Vladimir Putin said there were no deep strikes by either side and that minor violations are of no significance. Zelensky said Russia held off long-range strikes but used drones and artillery on the front line. The 2-day truce ends Friday at 23:01 Kyiv time."
+  },
+  {
     "cat": "economy",
     "country": "یابان",
     "at": "2026-12-25T04:34:00Z",
@@ -11,6 +44,17 @@
     "body_en": "Tokyo's Nikkei 225 fell 0.6% to 60247.34. The Shanghai Composite dropped 0.4% to 3568.51. The dollar slipped to 161.90 yen."
   },
   {
+    "cat": "security",
+    "country": "ئێران",
+    "at": "2026-12-24T23:56:00Z",
+    "title": "ئێران دەڵێت 3 درۆنی ئەمریکی خستووەتە خوارەوە",
+    "body": "ئێران ڕایگەیاند 3 درۆنی ئەمریکی خستووەتە خوارەوە یان پەکی خستوون، لەوانە درۆنێکی MQ-9 لە باشووری جاسک. ئەمریکا ئەم زیانانەی پشتڕاست نەکردووەتەوە.",
+    "title_ar": "إيران تقول إنها أسقطت 3 مسيّرات أمريكية",
+    "body_ar": "أعلنت إيران أنها أسقطت أو عطّلت 3 طائرات مسيّرة أمريكية، بينها طائرة MQ-9 جنوب جاسك. ولم تؤكد الولايات المتحدة هذه الخسائر.",
+    "title_en": "Iran says it downed 3 US drones",
+    "body_en": "Iran said it shot down or disabled 3 US drones, including an MQ-9 south of Jask. The US has not confirmed the losses."
+  },
+  {
     "cat": "politics",
     "country": "ئەمریکا",
     "at": "2026-12-24T23:00:00Z",
@@ -20,6 +64,17 @@
     "body_ar": "قال ترامب في مار إيه لاغو إن إيران لن تبقى طويلا إذا لم تحسن التصرف. وأضاف أن الولايات المتحدة تسيطر على مضيق هرمز. لكنه أكد أنه لا توجد خطة فورية لعمل عسكري جديد.",
     "title_en": "Trump: Iran won't be around long if it doesn't behave",
     "body_en": "Speaking at Mar-a-Lago, Trump said Iran \"won't be around very long\" if it does not behave. He also said the US controls the Strait of Hormuz. He added there is no immediate plan for new military action."
+  },
+  {
+    "cat": "energy",
+    "country": "ئێران",
+    "at": "2026-12-24T19:30:00Z",
+    "title": "ئێران: 12 پاپۆڕ لە 2 ڕۆژدا بەر مین کەوتوون",
+    "body": "هێزی دەریایی ئێران ڕایگەیاند پاپۆڕێکی نەوتهەڵگری تر لە گەرووی هورمز بەر مین کەوت و ئاگری گرت. بەگوێرەی ئێران ژمارەکە لە 2 ڕۆژدا گەیشتووەتە 12 پاپۆڕ. ئەم ژمارانە هێشتا پشتڕاست نەکراونەتەوە.",
+    "title_ar": "إيران: 12 سفينة اصطدمت بألغام خلال يومين",
+    "body_ar": "قالت البحرية الإيرانية إن ناقلة نفط أخرى اصطدمت بلغم بحري في مضيق هرمز واشتعلت فيها النيران. وبحسب طهران ارتفع العدد إلى 12 سفينة خلال يومين. ولم يتسنَّ التحقق من هذه الأرقام بشكل مستقل.",
+    "title_en": "Iran says 12 ships hit mines in 2 days",
+    "body_en": "Iran's navy said another tanker hit a sea mine in the Strait of Hormuz and caught fire. Iran says this brings the total to 12 ships in 2 days. The figures are not independently confirmed."
   },
   {
     "cat": "energy",
@@ -66,6 +121,17 @@
     "body_en": "By midday the Dow was up 0.70% at 50456 in a shortened Christmas Eve session. The S&P 500 rose 0.65% and the Nasdaq 0.74%. Markets close at 1 pm New York time."
   },
   {
+    "cat": "security",
+    "country": "عومان",
+    "at": "2026-12-24T16:34:00Z",
+    "title": "هێرش بۆ سەر پاپۆڕێک لە نزیک خەسەب، کارمەندەکان سەلامەتن",
+    "body": "UKMTO ڕایگەیاند پاپۆڕێکی نەوتهەڵگر لە 19 میلی دەریایی باکووری ڕۆژهەڵاتی خەسەب لە عومان هێرشی کرایە سەر کاتێک لە گەرووی هورمز دەردەچوو. هەموو کارمەندەکان سەلامەتن. هەر ئەم هەفتەیە پاپۆڕێکی گازی سرووشتی قەتەریش پێکرابوو.",
+    "title_ar": "هجوم على ناقلة قرب خصب وسلامة الطاقم",
+    "body_ar": "أفادت هيئة UKMTO بتعرض ناقلة لهجوم على بعد 19 ميلاً بحرياً شمال شرق خصب في عُمان أثناء خروجها من مضيق هرمز. وأكدت أن جميع أفراد الطاقم بخير. وكانت ناقلة غاز قطرية قد استُهدفت في وقت سابق هذا الأسبوع.",
+    "title_en": "Tanker attacked near Khasab, crew safe",
+    "body_en": "UKMTO said a tanker was attacked 19 nautical miles northeast of Khasab, Oman, while leaving the Strait of Hormuz. All crew are safe. A Qatari LNG tanker was also hit earlier this week."
+  },
+  {
     "cat": "kurdistan",
     "country": "هەرێمی کوردستان",
     "at": "2026-12-24T14:41:00Z",
@@ -86,6 +152,28 @@
     "body_ar": "قالت هيئة UKMTO إن مقذوفا أصاب ناقلة راسية على بعد 22 ميلا بحريا شمال صحار، مع أنباء عن عدة إصابات. وقرب شناص أصيب زورق قطر مرافق لناقلة، وجميع أفراد الطاقم بخير. ولم تعلن أي جهة مسؤوليتها.",
     "title_en": "Two tankers targeted off Oman",
     "body_en": "UKMTO said a projectile hit a tanker anchored 22 nautical miles north of Sohar, with multiple casualties reported. Near Shinas, a tug attached to a tanker was hit and all crew are safe. No one has claimed responsibility."
+  },
+  {
+    "cat": "security",
+    "country": "عومان",
+    "at": "2026-12-24T12:39:00Z",
+    "title": "2 دەریاوانی هیندی ون بوون لە هێرشێک لە کەنارەکانی عومان",
+    "body": "پاپۆڕی نەوتهەڵگری MT Al Tarf لە نزیک شیناس لە کەنداوی عومان بە تەنێکی هاوێژراو پێکرا. وەزیری بەندەرەکانی هیندستان ڕایگەیاند 2 دەریاوانی هیندی ون بوون و 3 بریندار بوون. پاسەوانی کەناراوی عومان بەدوایاندا دەگەڕێت.",
+    "title_ar": "فقدان بحارين هنديين في هجوم على ناقلة قبالة عُمان",
+    "body_ar": "أصيبت ناقلة النفط \"إم تي الطرف\" بمقذوف قرب شناص في خليج عُمان. وقال وزير الموانئ الهندي إن بحارين هنديين مفقودان وأصيب 3 آخرون. ويواصل خفر السواحل العُماني عمليات البحث عنهما.",
+    "title_en": "2 Indian sailors missing after tanker hit off Oman",
+    "body_en": "The tanker MT Al Tarf was hit by a projectile near Shinas in the Gulf of Oman. India's ports minister said 2 Indian sailors are missing and 3 are injured. Oman's coast guard is searching for them."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-24T12:37:00Z",
+    "title": "پۆلیسی فیدراڵ ئاڵای کوردستان لە کەرکووک دادەگرێت",
+    "body": "پۆلیسی کەرکووک ڕۆژی پێنجشەممە ئاڵای کوردستانی لە گەڕەکی شۆڕجە داگرت، بە فەرمانی فەرماندەیی ئۆپەراسیۆنەکانی کەرکووک. ئاڵاکە بۆ ڕۆژی ئاڵای کوردستان لە 17ی کانوونی یەکەم هەڵکرابوو. شاخەوان عەبدوڵڵا، پەرلەمانتاری پارتی، ئەم کارەی بە جیاکاری ناوبرد.",
+    "title_ar": "الشرطة الاتحادية تزيل أعلام كوردستان في كركوك",
+    "body_ar": "أزالت شرطة كركوك يوم الخميس علم كوردستان من حي الشورجة بأمر من قيادة عمليات كركوك. وكان العلم قد رُفع بمناسبة يوم علم كوردستان في 17 كانون الأول. ووصف النائب عن الحزب الديمقراطي الكوردستاني شاخوان عبد الله الخطوة بأنها تمييز.",
+    "title_en": "Federal police remove Kurdistan flags in Kirkuk",
+    "body_en": "Kirkuk police on Thursday took down a Kurdistan flag in the Shorja district on orders from the Kirkuk Operations Command. The flag had been raised for Kurdistan Flag Day on December 17. KDP MP Shakhawan Abdullah called the move discrimination."
   },
   {
     "cat": "security",
@@ -350,93 +438,5 @@
     "body_ar": "ارتفع مؤشر PCE الأساسي للتضخم في الولايات المتحدة إلى 3.4% على أساس سنوي في تشرين الثاني، مقارنة بـ3.3% في الشهر السابق. وعلى أساس شهري ارتفع 0.2% بما يتوافق مع التوقعات. وبلغ المؤشر العام 3.8% سنوياً، فيما استقر الذهب قرب 3599 دولاراً.",
     "title_en": "US core PCE inflation rises to 3.4%",
     "body_en": "US core PCE inflation rose to 3.4% year on year in November, up from 3.3%. It rose 0.2% on the month, in line with forecasts. Headline PCE was 3.8% year on year, and gold held near $3599."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-23T13:30:00Z",
-    "title": "گەشەی ئابووری ئەمریکا لە چارەکی سێیەم 4.3% مایەوە",
-    "body": "خەمڵاندنی سێیەمی حکومەتی ئەمریکا گەشەی چارەکی سێیەمی بە 4.3% ی ساڵانە هێشتەوە، بێ گۆڕانکاری. ئەمە خێراترین گەشەیە لە چارەکی سێیەمی 2023 ەوە. خەرجی هاووڵاتیان بە ڕێژەی 3.9% زیادی کرد.",
-    "title_ar": "النمو الأمريكي في الربع الثالث يبقى عند 4.3%",
-    "body_ar": "أبقى التقدير الثالث للحكومة الأمريكية نمو الاقتصاد في الربع الثالث عند 4.3% بالمعدل السنوي دون تعديل. ويعد ذلك أسرع نمو منذ الربع الثالث من 2023. وارتفع إنفاق المستهلكين بنسبة 3.9%.",
-    "title_en": "US Q3 growth unrevised at 4.3%",
-    "body_en": "The third US government estimate kept third-quarter growth at a 4.3% annual rate, unchanged. It is the fastest pace since the third quarter of 2023. Consumer spending rose at a 3.9% rate."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-23T12:56:00Z",
-    "title": "بڕێنت 2.7% دابەزی بۆ 91.35 دۆلار",
-    "body": "نرخی نەوتی بڕێنت 2.7% دابەزی بۆ 91.35 دۆلار بۆ هەر بەرمیلێک، نەوتی ئەمریکی WTI یش گەیشتە 82.04 دۆلار. دابەزینەکە دوای ئەوە هات کە ترەمپ گوتی پلانی دەستبەجێی بۆ ئێران نییە. داتای API ش زیادبوونی 2.48 ملیۆن بەرمیلی لە کۆگاکانی ئەمریکا نیشان دا.",
-    "title_ar": "برنت يتراجع 2.7% إلى 91.35 دولار",
-    "body_ar": "تراجع خام برنت 2.7% إلى 91.35 دولار للبرميل، فيما سجل خام غرب تكساس 82.04 دولار. ويأتي التراجع بعد تصريح ترامب بأنه لا توجد خطة فورية بشأن إيران. كما أظهرت بيانات API زيادة مخزونات الخام الأمريكية 2.48 مليون برميل.",
-    "title_en": "Brent falls 2.7% to $91.35",
-    "body_en": "Brent crude fell 2.7% to $91.35 a barrel, while US WTI was at $82.04. The drop came after Trump said he has no immediate plan on Iran. API data also showed US crude stocks rose by 2.48 million barrels."
-  },
-  {
-    "cat": "economy",
-    "country": "جیهان",
-    "at": "2026-12-23T10:39:00Z",
-    "title": "زێڕ لە نزیک 3600 دۆلار جێگیرە، چاوەڕێی داتای PCE",
-    "body": "زێڕ لە نزیک 3600 دۆلار بۆ هەر ئۆنسەیەک جێگیرە، پێش بڵاوبوونەوەی داتای هەڵاوسانی PCE ی ئەمریکا لە کاتژمێر 16:30 بە کاتی هەرێم. بەپێی CME FedWatch، نزیکەی 83% ئەگەری بەرزکردنەوەی سوود لە کانوونی دووەم هەیە. ئیندێکسی دۆلار لە نزیک 106.25 دایە.",
-    "title_ar": "الذهب يستقر قرب 3600 دولار بانتظار بيانات PCE",
-    "body_ar": "يستقر الذهب قرب 3600 دولار للأونصة قبيل صدور بيانات التضخم الأمريكية PCE عند الساعة 16:30 بتوقيت الإقليم. وتشير أداة CME FedWatch إلى احتمال يقارب 83% لرفع الفائدة في كانون الثاني. ويتداول مؤشر الدولار قرب 106.25.",
-    "title_en": "Gold holds near $3600 ahead of PCE data",
-    "body_en": "Gold is steady near $3600 an ounce ahead of US PCE inflation data at 16:30 Kurdistan time (13:30 GMT). CME FedWatch shows about an 83% chance of a rate hike in January. The dollar index is near 106.25."
-  },
-  {
-    "cat": "security",
-    "country": "ئۆکرانیا",
-    "at": "2026-12-23T09:28:00Z",
-    "title": "هێرشی ڕووسیا پێش ئاگربەستی کریسمس 9 کەسی کوشت",
-    "body": "پێش دەستپێکردنی ئاگربەستی کریسمس، هێرشی مووشەک و درۆنی ڕووسیا لە زاپۆریژیا 7 کەس و لە کیێڤ 2 کەسی کوشت. لە کیێڤ 20 کەس برینداربوون، لەوانە منداڵێکی 8 ساڵ. ئاگربەستەکە بە نێوەندگیری ئەمریکا ڕێکخراوە.",
-    "title_ar": "هجمات روسية تقتل 9 في أوكرانيا قبيل هدنة الميلاد",
-    "body_ar": "قتلت هجمات روسية بالصواريخ والمسيّرات 7 أشخاص في زابوريجيا وشخصين في كييف، قبيل بدء هدنة عيد الميلاد. وأصيب 20 شخصاً في كييف، بينهم طفل في الثامنة. وتأتي الهدنة بوساطة أمريكية.",
-    "title_en": "Russian strikes kill 9 before Christmas truce",
-    "body_en": "Russian missile and drone strikes killed 7 people in Zaporizhzhia and 2 in Kyiv shortly before the Christmas ceasefire. In Kyiv 20 people were hurt, including an 8-year-old child. The truce was mediated by the US."
-  },
-  {
-    "cat": "security",
-    "country": "لوبنان",
-    "at": "2026-12-23T08:57:00Z",
-    "title": "لایەنگرانی حیزبوڵڵا ڕێگاکانی بەیرووتیان داخست",
-    "body": "لایەنگرانی حیزبوڵڵا ئەمڕۆ ڕێگا سەرەکییەکانی بەیرووت، لەوانە ڕێگای فڕۆکەخانە، بە تایەی سووتاو و بەربەست داخست. ناڕەزایەتییەکان دژی هەوڵی حکومەتن بۆ چەکداماڵینی حیزبوڵڵا. ڕۆژی یەکشەممە ناڕازییەک بە تەقە کوژرا.",
-    "title_ar": "أنصار حزب الله يقطعون طرق بيروت",
-    "body_ar": "قطع أنصار حزب الله اليوم طرقاً رئيسية في بيروت، بينها طريق المطار، بالإطارات المشتعلة والحواجز. وتأتي الاحتجاجات رفضاً لمساعي الحكومة نزع سلاح الحزب. وكان محتج قد قُتل بالرصاص يوم الأحد.",
-    "title_en": "Hezbollah supporters block roads in Beirut",
-    "body_en": "Hezbollah supporters blocked main roads in Beirut today, including the airport road, with burning tires and barriers. The protests oppose the government's push to disarm the group. A protester was shot dead on Sunday."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-23T08:14:00Z",
-    "title": "عێراق دوو لیژنە بۆ هێرشی سەر نەوتهەڵگرەکان پێکدەهێنێت",
-    "body": "سەرۆک وەزیران عەلی زەیدی دوو لیژنەی پێکهێنا بۆ لێکۆڵینەوە لە هێرشی درۆن بۆ سەر نەوتهەڵگرەکان لە نزیک بەسرە. لیژنەیەک بە سەرۆکایەتی هادی عامری سەردانی ئێران دەکات، لیژنەکەی تر دەبێت لە ماوەی 24 کاتژمێردا ئەنجام ڕابگەیەنێت. لانیکەم 7 نەوتهەڵگر لە هەفتەی ڕابردووەوە کراونەتە ئامانج.",
-    "title_ar": "العراق يشكّل لجنتين للتحقيق في استهداف ناقلات النفط",
-    "body_ar": "شكّل رئيس الوزراء علي الزيدي لجنتين للتحقيق في هجمات المسيّرات على ناقلات النفط قرب البصرة. وتزور لجنة برئاسة هادي العامري إيران، فيما يتعيّن على الثانية تقديم نتائجها خلال 24 ساعة. وتعرّضت 7 ناقلات على الأقل للهجوم منذ الأسبوع الماضي.",
-    "title_en": "Iraq forms 2 committees over tanker attacks",
-    "body_en": "PM Ali al-Zaidi set up two committees to investigate drone attacks on oil tankers near Basra. One, led by Hadi al-Amiri, will visit Iran, and the other must report within 24 hours. At least 7 tankers have been hit since last week."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-23T06:55:00Z",
-    "title": "شاندی هەرێم ئەمڕۆ لە بەغدا لەسەر بودجەی 2027 کۆدەبێتەوە",
-    "body": "شاندێکی تەکنیکی حکومەتی هەرێم ئەمڕۆ لەگەڵ ئەنجومەنی ئابووری عێراق لەسەر پشکی هەرێم لە بودجەی 2027 کۆدەبێتەوە. پێشنیازی هەرێم گەرەنتی مووچە، چارەسەری کێشەی نەوت و ژوورێکی هاوبەشی ئۆپەراسیۆن لەگەڵ پێشمەرگە لەخۆدەگرێت. ئامانج ئەوەیە دۆسیەکە تا شەممە یەکلا بکرێتەوە.",
-    "title_ar": "وفد فني من الإقليم يبحث في بغداد حصته من موازنة 2027",
-    "body_ar": "يلتقي وفد فني من حكومة إقليم كوردستان اليوم المجلس الاقتصادي العراقي لبحث حصة الإقليم من موازنة 2027. ويتضمن مقترح الإقليم آلية تضمن الرواتب، وحلّ الخلافات النفطية، وغرفة عمليات مشتركة مع البيشمركة. ويُنتظر حسم الملف بحلول السبت.",
-    "title_en": "KRG delegation meets Baghdad council on 2027 budget",
-    "body_en": "A KRG technical delegation meets Iraq's Economic Council today on the Region's share of the 2027 budget. The KRG proposal covers a salary guarantee, a fix for oil disputes and a joint operations room with the Peshmerga. The aim is to settle the file by Saturday."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-23T04:05:00Z",
-    "title": "برێنت 0.6% دابەزی بۆ 93.3 دۆلار",
-    "body": "نرخی برێنت 0.6% دابەزی بۆ 93.3 دۆلار و WTI بۆ 84.1 دۆلار، دوای ئەوەی ترەمپ گوتی پلانی دەستبەجێی بۆ ئێران نییە. ڕۆژی سێشەممە هەردووکیان زیاتر لە 3% بەرزبوونەوە. ڕاپرسییەکی ڕۆیتەرز پێشبینی کەمبوونەوەی نزیکەی 800 هەزار بەرمیل لە کۆگاکانی نەوتی ئەمریکا دەکات.",
-    "title_ar": "برنت يتراجع 0.6% إلى 93.3 دولار",
-    "body_ar": "تراجع خام برنت 0.6% إلى 93.3 دولار للبرميل، ونزل خام غرب تكساس إلى 84.1 دولار، بعد قول ترامب إنه لا خطة فورية لديه بشأن إيران. وكان الخامان قد ارتفعا أكثر من 3% يوم الثلاثاء. ويتوقع استطلاع لرويترز تراجع مخزونات النفط الأمريكية بنحو 800 ألف برميل.",
-    "title_en": "Brent eases 0.6% to $93.3",
-    "body_en": "Brent fell 0.6% to $93.3 a barrel and WTI to $84.1 after Trump said he has no immediate plan on Iran. Both rose more than 3% on Tuesday. A Reuters poll expects US crude stocks to have fallen by about 800,000 barrels."
   }
 ]
