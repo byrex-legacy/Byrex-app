@@ -1,6 +1,61 @@
 [
   {
     "cat": "economy",
+    "country": "یابان",
+    "at": "2026-12-25T04:34:00Z",
+    "title": "پشکەکانی ژاپۆن و چین لە ڕۆژی کریسمس دابەزین",
+    "body": "نیکەی 225 لە تۆکیۆ 0.6% دابەزی بۆ 60247.34 خاڵ. پێوەری شانگهای 0.4% دابەزی بۆ 3568.51. دۆلار کەمێک دابەزی بۆ 161.90 یەن.",
+    "title_ar": "تراجع الأسهم في اليابان والصين يوم عيد الميلاد",
+    "body_ar": "انخفض مؤشر نيكي 225 في طوكيو بنسبة 0.6% إلى 60247.34 نقطة. وتراجع مؤشر شنغهاي المركب 0.4% إلى 3568.51 نقطة. وهبط الدولار قليلا إلى 161.90 ين.",
+    "title_en": "Japan and China shares fall on Christmas Day",
+    "body_en": "Tokyo's Nikkei 225 fell 0.6% to 60247.34. The Shanghai Composite dropped 0.4% to 3568.51. The dollar slipped to 161.90 yen."
+  },
+  {
+    "cat": "politics",
+    "country": "ئەمریکا",
+    "at": "2026-12-24T23:00:00Z",
+    "title": "ترەمپ: ئەگەر ئێران ڕەفتار نەکات، زۆر نامێنێتەوە",
+    "body": "ترەمپ لە مار ئەلاگۆ گوتی ئەگەر ئێران باش ڕەفتار نەکات زۆر نامێنێتەوە. هەروەها گوتی ئەمریکا کۆنترۆڵی گەرووی هورمز دەکات. بەڵام گوتی هیچ پلانێکی دەستبەجێی بۆ هێرشی نوێ نییە.",
+    "title_ar": "ترامب: إيران لن تبقى طويلا إن لم تحسن التصرف",
+    "body_ar": "قال ترامب في مار إيه لاغو إن إيران لن تبقى طويلا إذا لم تحسن التصرف. وأضاف أن الولايات المتحدة تسيطر على مضيق هرمز. لكنه أكد أنه لا توجد خطة فورية لعمل عسكري جديد.",
+    "title_en": "Trump: Iran won't be around long if it doesn't behave",
+    "body_en": "Speaking at Mar-a-Lago, Trump said Iran \"won't be around very long\" if it does not behave. He also said the US controls the Strait of Hormuz. He added there is no immediate plan for new military action."
+  },
+  {
+    "cat": "energy",
+    "country": "جیهان",
+    "at": "2026-12-24T19:00:00Z",
+    "title": "نەوتی برێنت بە 90.80 دۆلار داخرا، هەینی بازاڕ داخراوە",
+    "body": "برێنت 0.2% بەرزبووەوە و بە 90.80 دۆلار داخرا. نەوتی ئەمریکی WTI 0.4% دابەزی بۆ 80.93 دۆلار. ڕۆژی هەینی بازاڕی نەوت بەهۆی کریسمسەوە داخراوە و دووشەممە 28 ی مانگ دەکرێتەوە.",
+    "title_ar": "برنت يغلق عند 90.80 دولارا والأسواق مغلقة الجمعة",
+    "body_ar": "ارتفع خام برنت 0.2% ليغلق عند 90.80 دولارا للبرميل. وتراجع الخام الأمريكي غرب تكساس 0.4% إلى 80.93 دولارا. وتتوقف تداولات النفط يوم الجمعة بسبب عيد الميلاد، على أن تستأنف يوم الاثنين 28 ديسمبر.",
+    "title_en": "Brent settles at $90.80, oil markets shut Friday",
+    "body_en": "Brent rose 0.2% to settle at $90.80 a barrel. US crude WTI fell 0.4% to $80.93. Oil futures do not trade on Friday for Christmas and resume on Monday, December 28."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-24T18:00:00Z",
+    "title": "5 کوژراو لە تەقینەوەی ئۆتۆمبێلی کەتائیب حزبوڵڵا لە بابل",
+    "body": "دوو ئۆتۆمبێلی کەتائیب حزبوڵڵا لە جورف ئەلسەخەر تەقینەوە و لانیکەم 5 کەس کوژران. دوو سەرچاوەی ئەمنی بە ڕۆیتەرزیان گوت ئامانج کراون. بەڵام دەسەڵاتدارانی عێراق دەڵێن هیچ بەڵگەیەک بۆ هێرشی ئاسمانی نییە.",
+    "title_ar": "مقتل 5 بانفجار عربتين لكتائب حزب الله في بابل",
+    "body_ar": "انفجرت عربتان تابعتان لكتائب حزب الله في جرف الصخر شمالي بابل، ما أسفر عن مقتل 5 أشخاص على الأقل. وقال مصدران أمنيان لرويترز إن العربتين استهدفتا. في المقابل، قالت السلطات العراقية إنه لا يوجد دليل على ضربة جوية.",
+    "title_en": "5 killed as Kataib Hezbollah vehicles explode in Babil",
+    "body_en": "Two Kataib Hezbollah vehicles exploded in Jurf al-Sakhar in northern Babil, killing at least 5 people. Two security sources told Reuters the vehicles were targeted. Iraqi authorities said there was no evidence of an air strike."
+  },
+  {
+    "cat": "security",
+    "country": "کوێت",
+    "at": "2026-12-24T17:27:00Z",
+    "title": "بەرگری ئاسمانی کوێت ڕووبەڕووی درۆنی دوژمنکار بووەوە",
+    "body": "سوپای کوێت گوتی بەرگری ئاسمانی خەریکی ڕووبەڕووبوونەوەی درۆنی دوژمنکارە. گوتی هەر دەنگێکی تەقینەوە لە ڕاگرتنی درۆنەکانەوەیە. تا ئێستا زیان و قوربانی ڕانەگەیەندراوە.",
+    "title_ar": "الدفاعات الجوية الكويتية تتصدى لطائرات مسيرة معادية",
+    "body_ar": "أعلن الجيش الكويتي أن دفاعاته الجوية تتعامل مع طائرات مسيرة معادية. وأوضح أن أي أصوات انفجارات ناتجة عن عمليات الاعتراض. ولم يعلن عن أضرار أو إصابات حتى الآن.",
+    "title_en": "Kuwait air defenses engage hostile drones",
+    "body_en": "Kuwait's army said its air defenses were engaging hostile drones. It said any blasts heard came from interceptions. No damage or casualties have been reported so far."
+  },
+  {
+    "cat": "economy",
     "country": "ئەمریکا",
     "at": "2026-12-24T16:50:00Z",
     "title": "بازاڕەکانی ئەمریکا لە ڕۆژی پێش کریسمس بەرز بوونەوە",
@@ -9,6 +64,28 @@
     "body_ar": "ارتفع مؤشر داو جونز بحلول منتصف النهار 0.70% إلى 50456 نقطة في جلسة مختصرة عشية عيد الميلاد. وصعد مؤشر S&P 500 بنسبة 0.65% وناسداك بنسبة 0.74%. وتغلق الأسواق عند الساعة 1 ظهرا بتوقيت نيويورك.",
     "title_en": "US stocks rise in short Christmas Eve session",
     "body_en": "By midday the Dow was up 0.70% at 50456 in a shortened Christmas Eve session. The S&P 500 rose 0.65% and the Nasdaq 0.74%. Markets close at 1 pm New York time."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-24T14:41:00Z",
+    "title": "مەسرور بارزانی: ناردنی سوپا پەیوەندی بە بودجەوە نییە",
+    "body": "مەسرور بارزانی بەستنەوەی بەشی هەرێم لە بودجەی 2027 بە ناردنی سوپای عێراق ڕەتکردەوە. گوتی پێشنیاری بەغدا تەنها 6 بۆ 7 مانگ موچە دەگرێتەوە. هەرێم داوای 14.14% دەکات، ڕەشنووسەکە 12.7% دەدات.",
+    "title_ar": "مسرور بارزاني: نشر الجيش لا علاقة له بالموازنة",
+    "body_ar": "رفض رئيس حكومة إقليم كوردستان مسرور بارزاني ربط حصة الإقليم في موازنة 2027 بنشر الجيش العراقي فيه. وقال إن عرض بغداد الأخير لا يغطي سوى 6 إلى 7 أشهر من الرواتب. ويطالب الإقليم بنسبة 14.14%، فيما تمنحه المسودة 12.7%.",
+    "title_en": "Masrour Barzani: army deployment has nothing to do with budget",
+    "body_en": "KRG PM Masrour Barzani rejected linking the Region's 2027 budget share to deploying the Iraqi army there. He said Baghdad's latest offer covers only 6 to 7 months of salaries. The Region wants 14.14%, while the draft gives 12.7%."
+  },
+  {
+    "cat": "security",
+    "country": "عومان",
+    "at": "2026-12-24T13:14:00Z",
+    "title": "دوو تانکەر لە کەناری عومان کرانە ئامانج",
+    "body": "UKMTO گوتی تانکەرێک لە 22 میلی دەریایی باکووری سوحار پێکرا و چەند قوربانییەک هەیە. لە نزیک شیناس، بەلەمێکی ڕاکێشەری تانکەرێک پێکرا و هەموو کارمەندان سەلامەتن. هیچ لایەنێک بەرپرسیارێتی نەگرتە ئەستۆ.",
+    "title_ar": "استهداف ناقلتين قبالة سواحل عُمان",
+    "body_ar": "قالت هيئة UKMTO إن مقذوفا أصاب ناقلة راسية على بعد 22 ميلا بحريا شمال صحار، مع أنباء عن عدة إصابات. وقرب شناص أصيب زورق قطر مرافق لناقلة، وجميع أفراد الطاقم بخير. ولم تعلن أي جهة مسؤوليتها.",
+    "title_en": "Two tankers targeted off Oman",
+    "body_en": "UKMTO said a projectile hit a tanker anchored 22 nautical miles north of Sohar, with multiple casualties reported. Near Shinas, a tug attached to a tanker was hit and all crew are safe. No one has claimed responsibility."
   },
   {
     "cat": "security",
@@ -361,82 +438,5 @@
     "body_ar": "تراجع خام برنت 0.6% إلى 93.3 دولار للبرميل، ونزل خام غرب تكساس إلى 84.1 دولار، بعد قول ترامب إنه لا خطة فورية لديه بشأن إيران. وكان الخامان قد ارتفعا أكثر من 3% يوم الثلاثاء. ويتوقع استطلاع لرويترز تراجع مخزونات النفط الأمريكية بنحو 800 ألف برميل.",
     "title_en": "Brent eases 0.6% to $93.3",
     "body_en": "Brent fell 0.6% to $93.3 a barrel and WTI to $84.1 after Trump said he has no immediate plan on Iran. Both rose more than 3% on Tuesday. A Reuters poll expects US crude stocks to have fallen by about 800,000 barrels."
-  },
-  {
-    "cat": "tech",
-    "country": "ئەمریکا",
-    "at": "2026-12-23T02:10:00Z",
-    "title": "ترەمپ هێشتا یاسای سنووردارکردنی چیپ واژۆ ناکات",
-    "body": "ترەمپ دەربارەی یاسای ڕێگری لە فرۆشتنی چیپی پێشکەوتووی AI بە چین گوتی: «دەبینین. ئێستا سەیری دەکەم.» ئەو بە وۆڵ ستریت جۆرناڵی گوت لەوانەیە یاساکە زیان بە پیشەسازی چیپی ئەمریکا بگەیەنێت. S&P Global پلەی قەرزی Nvidia ی یەک پلە دابەزاند بۆ AA-.",
-    "title_ar": "ترامب يتريث في توقيع قانون قيود الرقائق",
-    "body_ar": "قال ترامب عن قانون حظر بيع رقائق الذكاء الاصطناعي المتقدمة إلى الصين: «سنرى. أنا أدرسه الآن». وأبلغ صحيفة وول ستريت جورنال أن القانون قد يضر بصناعة الرقائق الأمريكية. وخفضت S&P Global التصنيف الائتماني لشركة Nvidia درجة واحدة إلى AA-.",
-    "title_en": "Trump holds off on signing chip export bill",
-    "body_en": "Asked about the bill banning advanced AI chip sales to China, Trump said: \"We'll see. I'm looking at it now.\" He told the Wall Street Journal the bill could hurt the US chip industry. S&P Global cut Nvidia's credit rating by one notch to AA-."
-  },
-  {
-    "cat": "economy",
-    "country": "جیهان",
-    "at": "2026-12-23T02:00:00Z",
-    "title": "بازاڕەکانی ئاسیا بە تێکەڵی دەستیان پێکرد",
-    "body": "هانگ سێنگ لە سەرەتای مامەڵەدا 1.8% بەرزبووەوە و کۆسپی زیاتر لە 1% بەرزبووەوە، بەڵام نیکەی 0.4% دابەزی. پێوەری دۆلار لە 106.16 بوو، نزیک بەرزترین ئاستی 21 مانگ. ئەمڕۆ ئەمریکا داتای PCE ی نۆڤەمبەر بڵاودەکاتەوە و چاوەڕوانی 3.7% دەکرێت.",
-    "title_ar": "أداء متباين للأسواق الآسيوية",
-    "body_ar": "ارتفع مؤشر هانغ سنغ 1.8% في مستهل التداول وصعد مؤشر كوسبي بأكثر من 1%، فيما تراجع نيكاي 0.4%. واستقر مؤشر الدولار عند 106.16 قرب أعلى مستوى له في 21 شهرا. وتصدر الولايات المتحدة اليوم بيانات مؤشر PCE لشهر نوفمبر وسط توقعات ببلوغه 3.7%.",
-    "title_en": "Asian markets open mixed",
-    "body_en": "Hong Kong's Hang Seng rose 1.8% in early trade and South Korea's KOSPI gained over 1%, while Japan's Nikkei fell 0.4%. The dollar index stood at 106.16, near a 21-month high. The US releases November PCE inflation today, expected at 3.7%."
-  },
-  {
-    "cat": "politics",
-    "country": "ئەمریکا",
-    "at": "2026-12-22T23:00:00Z",
-    "title": "ترەمپ دوای دیداری ئایزنکۆت: پلانی دەستبەجێمان بۆ ئێران نییە",
-    "body": "ترەمپ لە مار-ئا-لاگۆ لەگەڵ گادی ئایزنکۆت، سەرۆک وەزیرانی ئیسرائیل کۆبووەوە و گوتی «هیچ پلانێکی دەستبەجێ» بۆ ئێران نییە. ئەمە یەکەم دیداریان بوو لەوەتەی ئایزنکۆت لە 10ی دیسەمبەر دەستی بەکار کرد. ترەمپ گوتی پشتگیری ئیسرائیل دەکات ئەگەر حەماس چەک دانەنێت.",
-    "title_ar": "ترامب بعد لقاء آيزنكوت: لا خطة فورية تجاه إيران",
-    "body_ar": "التقى ترامب رئيس الوزراء الإسرائيلي غادي آيزنكوت في منتجع مارالاغو، وقال إنه «لا توجد خطة فورية» بشأن إيران. وهذا أول لقاء بينهما منذ تولي آيزنكوت منصبه في 10 ديسمبر. وأكد ترامب أنه سيدعم إسرائيل إذا لم تنزع حماس سلاحها.",
-    "title_en": "Trump after Eisenkot meeting: no immediate Iran plan",
-    "body_en": "Trump met Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago and said there is \"no immediate plan\" on Iran. It was their first meeting since Eisenkot took office on December 10. Trump said he would back Israel if Hamas does not disarm."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-22T20:00:00Z",
-    "title": "ئێران: هێرشی ذی قار بێ وەڵام نامێنێتەوە",
-    "body": "محەمەد موخبیر، ڕاوێژکاری ڕێبەری ئێران، گوتی هێرشەکەی سەر هاووڵاتیانی ئێران لە عێراق بێ وەڵام نامێنێتەوە. کونسوڵخانەی ئێران لە بەسرە گوتی 3 ئێرانی لە هێرشی درۆن بۆ سەر ئۆتۆمبێلێک لە ذی قار کوژران. ئێران ئەمریکا تۆمەتبار دەکات و پێنتاگۆن لێدوانی نەدا.",
-    "title_ar": "إيران: هجوم ذي قار لن يمر دون رد",
-    "body_ar": "قال محمد مخبر، مستشار المرشد الإيراني، إن الهجوم على مواطنين إيرانيين في العراق لن يمر دون رد. وأفادت القنصلية الإيرانية في البصرة بمقتل 3 إيرانيين في غارة بطائرة مسيرة استهدفت سيارة في ذي قار. وتحمّل طهران واشنطن المسؤولية، فيما امتنع البنتاغون عن التعليق.",
-    "title_en": "Iran says Dhi Qar attack will not go unanswered",
-    "body_en": "Mohammad Mokhber, an adviser to Iran's supreme leader, said the attack on Iranians in Iraq will not go unanswered. Iran's consulate in Basra said 3 Iranians were killed in a drone strike on a car in Dhi Qar. Iran blames the US, and the Pentagon declined to comment."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-22T19:30:00Z",
-    "title": "برێنت 3.6% بەرزبووەوە بۆ 93.90 دۆلار",
-    "body": "نەوتی برێنت 3.29 دۆلار بەرزبووەوە و لە 93.90 دۆلار داخرا، WTI یش گەیشتە 84.34 دۆلار. هۆکار هێرش بوو بۆ سەر تانکەرەکان، لەوانە تانکەرێکی پەنەمایی لە بەندەری بەسرە. حووسییەکان گوتیان دامەزراوەی وزەی سعودیەیان پێکاوە، سعودیە هێشتا وەڵامی نەداوەتەوە.",
-    "title_ar": "برنت يقفز 3.6% إلى 93.90 دولارا",
-    "body_ar": "ارتفع خام برنت 3.29 دولار ليغلق عند 93.90 دولارا للبرميل، فيما بلغ خام غرب تكساس 84.34 دولارا. وجاء الصعود إثر هجمات على ناقلات نفط، بينها ناقلة ترفع علم بنما في ميناء البصرة. وأعلن الحوثيون استهداف منشآت طاقة سعودية، ولم تعلق الرياض بعد.",
-    "title_en": "Brent jumps 3.6% to $93.90",
-    "body_en": "Brent crude rose $3.29 to settle at $93.90 a barrel, and WTI reached $84.34. Attacks on tankers drove the move, including a Panama-flagged tanker hit at Iraq's Basra port. The Houthis said they struck Saudi energy sites. Saudi Arabia has not yet responded."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-22T19:00:00Z",
-    "title": "زێڕ بۆ ڕۆژی سێیەم دابەزی و گەیشتە 3599 دۆلار",
-    "body": "زێڕ بۆ سێیەم ڕۆژ لەسەر یەک دابەزی و نرخی ئێستا گەیشتە 3599.71 دۆلار. داهاتی بۆندی 10 ساڵەی ئەمریکا لە 5.02% مایەوە. بەرزبوونی نەوت ترسی هەڵاوسانی زیاد کرد.",
-    "title_ar": "الذهب يتراجع لليوم الثالث إلى 3599 دولارا",
-    "body_ar": "تراجع الذهب لليوم الثالث على التوالي ليبلغ في السوق الفورية 3599.71 دولارا للأونصة. واستقر عائد السندات الأمريكية لأجل 10 سنوات عند 5.02%. وأدى صعود النفط إلى تجدد المخاوف من التضخم.",
-    "title_en": "Gold falls for a 3rd day to $3599",
-    "body_en": "Gold fell for a third straight day, with spot at $3599.71 an ounce. The US 10-year yield held at 5.02%. Higher oil prices revived inflation worries."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-22T16:54:00Z",
-    "title": "پەرلەمانتارێکی کورد: پشکی هەرێم دەبێت 14.14% بێت",
-    "body": "مازن غەریب، پەرلەمانتاری کورد، گوتی پشکی هەرێم لە پڕۆژەی بودجەی 2027 مووچە داپۆشێت و دەبێت بکرێتە 14.14%. وەزیرانی کورد ئەمڕۆ پێشنیارەکانیان دەدەنە بەغدا. ئەنجومەنی وەزیرانی عێراق دەنگدان لەسەر بودجە بۆ 26ی دیسەمبەر دواخستووە.",
-    "title_ar": "نائب كوردي: حصة الإقليم يجب أن تبلغ 14.14%",
-    "body_ar": "قال النائب الكوردي مازن غريب إن حصة إقليم كوردستان في مشروع موازنة 2027 لا تغطي الرواتب، ويجب رفعها إلى 14.14%. ويسلم الوزراء الكورد مقترحاتهم إلى بغداد اليوم. وكان مجلس الوزراء العراقي قد أرجأ التصويت على الموازنة إلى 26 ديسمبر.",
-    "title_en": "Kurdish MP: Region's share must be 14.14%",
-    "body_en": "Kurdish MP Mazen Gharib said the Region's share in the draft 2027 budget does not cover salaries and must rise to 14.14%. Kurdish ministers deliver their proposals to Baghdad today. Iraq's cabinet has delayed its budget vote to December 26."
   }
 ]
