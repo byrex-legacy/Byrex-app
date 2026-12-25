@@ -1,5 +1,49 @@
 [
   {
+    "cat": "politics",
+    "country": "ئێران",
+    "at": "2026-12-25T16:47:00Z",
+    "title": "ئێران هێزی دەریایی ئوسترالیای بە تیرۆریست ناساند",
+    "body": "وەزارەتی دەرەوەی ئێران هێزی دەریایی پاشایەتی ئوسترالیای خستە لیستی ڕێکخراوە تیرۆریستییەکان. ئەم هەنگاوە وەڵامی ئەوەیە کە ئوسترالیا سوپای پاسدارانی خستبووە لیستی ڕەشەوە.",
+    "title_ar": "إيران تصنّف البحرية الأسترالية منظمة إرهابية",
+    "body_ar": "أدرجت وزارة الخارجية الإيرانية البحرية الملكية الأسترالية على قائمة المنظمات الإرهابية. وتأتي الخطوة ردا على إدراج أستراليا الحرس الثوري الإيراني على قائمتها السوداء.",
+    "title_en": "Iran lists Australian navy as terrorist group",
+    "body_en": "Iran's Foreign Ministry designated the Royal Australian Navy a terrorist organisation. The move responds to Australia's blacklisting of Iran's Revolutionary Guards."
+  },
+  {
+    "cat": "security",
+    "country": "کوێت",
+    "at": "2026-12-25T16:37:00Z",
+    "title": "کوێت گرووپە چەکدارەکانی عێراق بە هێرشی درۆن تۆمەتبار دەکات",
+    "body": "وەزارەتی دەرەوەی کوێت هێرشە درۆنییەکانی شەوی پێنجشەممەی سەرکۆنە کرد و گوتی لە خاکی عێراقەوە هاوێژراون. داوای لە حکوومەتی عێراق کرد ڕێگەیان لێ بگرێت. هیچ گرووپێک بەرپرسیارێتی نەگرتووەتە ئەستۆ.",
+    "title_ar": "الكويت تتهم فصائل مسلحة في العراق بهجمات المسيّرات",
+    "body_ar": "دانت وزارة الخارجية الكويتية هجمات بطائرات مسيّرة مساء الخميس، قالت إنها انطلقت من الأراضي العراقية. ودعت الحكومة العراقية إلى وقفها ومنع تكرارها. ولم تعلن أي جهة مسؤوليتها.",
+    "title_en": "Kuwait blames armed groups in Iraq for drone attacks",
+    "body_en": "Kuwait's Foreign Ministry condemned Thursday night's drone attacks, saying they were launched from Iraqi territory. It urged Baghdad to stop them. No group has claimed responsibility."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-25T15:26:00Z",
+    "title": "وەزیرێکی حکوومەتی هەرێم ناردنی سوپای عێراق ڕەت دەکاتەوە",
+    "body": "پشتیوان سادق، وەزیری ئەوقاف، گوتی ناکۆکییەکان لەگەڵ بەغدا دەبێت بە دیالۆگ و بەپێی دەستوور چارەسەر بکرێن. گوتی شاندی هەرێم بێ ئەنجامی پێویست لە بەغدا گەڕاوەتەوە و کێشەی بودجە هێشتا چارەسەر نەبووە.",
+    "title_ar": "وزير في حكومة الإقليم يرفض نشر قوات عراقية في كوردستان",
+    "body_ar": "قال وزير الأوقاف في حكومة إقليم كوردستان، بشتيوان صادق، إن الخلافات مع بغداد يجب أن تُحل بالحوار ووفق الدستور. وأضاف أن وفد الإقليم عاد من بغداد دون النتيجة المطلوبة، وأن ملف الموازنة لم يُحسم بعد.",
+    "title_en": "KRG minister rejects Iraqi troop deployment to the Region",
+    "body_en": "KRG Endowments Minister Pshtiwan Sadiq said disputes with Baghdad must be solved through dialogue under the constitution. He said the Region's delegation returned from Baghdad without the needed result and the budget issue is still open."
+  },
+  {
+    "cat": "security",
+    "country": "ئێران",
+    "at": "2026-12-25T14:43:00Z",
+    "title": "پاسداران هەڕەشە لە ناوەندەکانی AI و کەشتییە جەنگییەکانی ئەمریکا دەکات",
+    "body": "وتەبێژی سوپای پاسداران گوتی ئەگەر جەنگ دەست پێبکاتەوە، ناوەندەکانی AI ی ئەمریکا لە ناوچەکە دەکرێنە ئامانج. گوتی هێرش 25 ملیۆن بەرمیل نەوتی ڕۆژانەی ناوچەکە دەوەستێنێت. ئەم ژمارانە پشتڕاست نەکراونەتەوە.",
+    "title_ar": "الحرس الثوري يهدد مراكز الذكاء الاصطناعي وحاملات الطائرات الأمريكية",
+    "body_ar": "قال المتحدث باسم الحرس الثوري إن مراكز الذكاء الاصطناعي الأمريكية في المنطقة ستكون أهدافا إذا استؤنفت الحرب. وأضاف أن أي هجوم سيوقف 25 مليون برميل يوميا من نفط المنطقة. ولم يتأكد هذا الرقم بعد.",
+    "title_en": "IRGC threatens US AI centers and carriers",
+    "body_en": "An IRGC spokesman said US AI centers in the region would be targets if the war resumes. He said an attack would halt 25 million barrels a day of regional oil. The figures are not confirmed."
+  },
+  {
     "cat": "security",
     "country": "فەلەستین",
     "at": "2026-12-25T11:08:00Z",
@@ -9,6 +53,39 @@
     "body_ar": "شنت إسرائيل الليلة الماضية غارات على 3 مواقع في قطاع غزة دون الإبلاغ عن إصابات. وقال الجيش الإسرائيلي إنه استهدف منشآت لتصنيع وتخزين أسلحة تابعة لحماس. وبحسب وزارة الصحة في غزة، قُتل ما لا يقل عن 70 فلسطينياً منذ 10 كانون الأول.",
     "title_en": "Israel strikes 3 sites in Gaza",
     "body_en": "Israel carried out overnight air strikes on 3 sites in Gaza, with no casualties reported. The Israeli military said it hit Hamas weapons production and storage sites. Gaza's health ministry says at least 70 Palestinians have been killed since December 10."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-25T10:39:00Z",
+    "title": "زەیدی: هەندێک بیر لە تیرۆرکردنم دەکەنەوە",
+    "body": "سەرۆک وەزیرانی عێراق علی زەیدی گوتی هەڕەشەی بۆ هاتووە و هەندێک پلانی تیرۆرکردنی دادەنێن، بەڵام ناوی کەسی نەهێنا. گوتی ئەمە کار لە بەرنامەی حکوومەت ناکات.",
+    "title_ar": "الزيدي: هناك من يفكر في اغتيالي",
+    "body_ar": "قال رئيس الوزراء العراقي علي الزيدي إنه تلقى تهديدات، وإن بعضهم يخطط لاغتياله، من دون أن يسمّي أحدا. وأكد أن ذلك لن يوقف برنامج حكومته.",
+    "title_en": "Zaidi says some plan to assassinate him",
+    "body_en": "Iraqi PM Ali al-Zaidi said he has received threats and some people are plotting to kill him, without naming anyone. He said this will not stop his government's agenda."
+  },
+  {
+    "cat": "security",
+    "country": "سعودیە",
+    "at": "2026-12-25T10:14:00Z",
+    "title": "سعودیە درۆنێکی حووسییەکانی بەرەو ڕیاز تێکشکاند",
+    "body": "بەرگری ئاسمانی سعودیە درۆنێکی حووسییەکانی تێکشکاند کە ناوچەی ڕیازی کردبووە ئامانج. هیچ قوربانییەک ڕاپۆرت نەکراوە.",
+    "title_ar": "السعودية تدمر مسيّرة حوثية باتجاه الرياض",
+    "body_ar": "دمرت الدفاعات الجوية السعودية طائرة مسيّرة حوثية كانت تستهدف منطقة الرياض. ولم يُبلّغ عن إصابات.",
+    "title_en": "Saudi Arabia destroys Houthi drone headed for Riyadh",
+    "body_en": "Saudi air defenses destroyed a Houthi drone aimed at the Riyadh region. No casualties were reported."
+  },
+  {
+    "cat": "security",
+    "country": "ئۆکرانیا",
+    "at": "2026-12-25T10:10:00Z",
+    "title": "2 کوژراو لە دۆنێتسک سەرەڕای ئاگربەستی کریسمس",
+    "body": "پۆلیسی ئۆکرانیا گوتی هێرشی ڕووسیا لە دۆنێتسک 2 کەسی کوشت و 6 کەسی بریندار کرد. ڕووسیا گوتی ئۆکرانیا 3210 جار ئاگربەستی شکاندووە، ئەمە پشتڕاست نەکراوەتەوە. ئاگربەستەکە شەوی هەینی کۆتایی دێت.",
+    "title_ar": "مقتل 2 في دونيتسك رغم هدنة عيد الميلاد",
+    "body_ar": "قالت الشرطة الأوكرانية إن هجمات روسية في دونيتسك أسفرت عن مقتل 2 وإصابة 6. وقالت روسيا إن أوكرانيا خرقت الهدنة 3210 مرات، وهو ما لم يتأكد بعد. وتنتهي الهدنة ليل الجمعة.",
+    "title_en": "2 killed in Donetsk despite Christmas truce",
+    "body_en": "Ukrainian police said Russian attacks in Donetsk killed 2 people and wounded 6. Russia said Ukraine broke the truce 3210 times, which is not confirmed. The truce ends Friday night."
   },
   {
     "cat": "kurdistan",
@@ -361,82 +438,5 @@
     "body_ar": "قال المتحدث باسم وزارة النفط إن صادرات النفط مستمرة رغم هجمات المسيّرات على ناقلات قرب البصرة، محذرا من أن أي هجمات جديدة ستضر بالشحنات المقبلة. وكان مسؤول أمني قد قال إن العراق لم يتمكن من تصدير النفط يوم الأربعاء. ولم تُحدَّد الجهة المنفذة بعد.",
     "title_en": "Iraq oil ministry says exports continue despite attacks",
     "body_en": "The oil ministry spokesman said exports are continuing despite drone attacks on tankers near Basra, but warned more attacks would hurt future shipments. Earlier, a security official said Iraq could not export oil on Wednesday. The attacker has not been identified."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-23T20:00:00Z",
-    "title": "وەزیری دارایی عێراق بەڵێنی مووچەی مانگی 12ی هەرێمی دا",
-    "body": "وەزیری دارایی عێراق فالح ساری بە شاندی حکوومەتی هەرێمی گوت مووچەی مانگی 12 دەدرێت. داوای هەرێم بۆ بەرزکردنەوەی پشکی بودجە لە 12.67% بۆ 14.14% پەسەند نەکرا، چونکە وەزیر دەڵێت ئەو دەسەڵاتەی نییە. ئەنجومەنی وەزیران بڕیارە ڕۆژی شەممە پڕۆژەی بودجەی 2027 پەسەند بکات.",
-    "title_ar": "وزير المالية العراقي يتعهد بصرف رواتب ديسمبر لإقليم كوردستان",
-    "body_ar": "تعهد وزير المالية العراقي فالح ساري لوفد حكومة إقليم كوردستان بصرف رواتب شهر ديسمبر. ولم تتم الموافقة على طلب الإقليم رفع حصته في الموازنة من 12.67% إلى 14.14%، إذ قال الوزير إنه لا يملك هذه الصلاحية. ومن المقرر أن يقر مجلس الوزراء مشروع موازنة 2027 يوم السبت.",
-    "title_en": "Iraq finance minister pledges December salaries for Region",
-    "body_en": "Iraqi Finance Minister Falih Sari told the KRG delegation that December salaries will be paid. The Region's request to raise its budget share from 12.67% to 14.14% was not approved, as the minister said he lacks the authority. The cabinet is due to approve the 2027 draft budget on Saturday."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-23T19:30:00Z",
-    "title": "لیژنەی بەسرە: هێرشی سەر نەوتکێشەکان لە ناو عێراقەوە نەبووە",
-    "body": "لیژنەیەکی لێکۆڵینەوەی ئەنجومەنی پارێزگای بەسرە دەڵێت هێرشەکانی سەر نەوتکێشەکان لە خاکی عێراقەوە ئەنجام نەدراون. لیژنەکە نەیگوت هێرشەکان لە کوێوە بوون. هیچ لایەنێک بەرپرسیارێتی هەڵنەگرتووە.",
-    "title_ar": "لجنة في البصرة: الهجمات على الناقلات لم تنطلق من داخل العراق",
-    "body_ar": "أكدت لجنة تحقيقية تابعة لمجلس محافظة البصرة أن الهجمات على ناقلات النفط لم تنطلق من الأراضي العراقية. ولم تحدد اللجنة مصدر الهجمات. ولم تتبنَّ أي جهة المسؤولية حتى الآن.",
-    "title_en": "Basra panel says tanker attacks not launched from Iraq",
-    "body_en": "An investigative committee of the Basra provincial council said the attacks on oil tankers were not launched from Iraqi territory. It did not say where they came from. No group has claimed responsibility."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-23T17:50:00Z",
-    "title": "3 نەوتهەڵگر لە نزیک بەندەری بەسرە بە درۆن کرانە ئامانج",
-    "body": "سێ نەوتهەڵگر لە ئاوەکانی عێراق لە نزیک بەندەری بەسرە بە درۆن کرانە ئامانج. دەزگای ڕاگەیاندنی ئەمنی عێراق ڕایگەیاند دوو نەوتهەڵگر پێکران و کەس گیانی لەدەست نەداوە، سەرچاوەکانی بەندەرەکەش دەڵێن ئاگر لە سێیەمیان بەربوو. سەرچاوەیەکی ئەمنی بە ئەلجەزیرەی گوت هەناردەی نەوت ئەمڕۆ بە تەواوی ڕاگیراوە، بەڵام هێشتا بە فەرمی پشتڕاست نەکراوەتەوە.",
-    "title_ar": "استهداف 3 ناقلات نفط بطائرات مسيّرة قرب ميناء البصرة",
-    "body_ar": "تعرضت 3 ناقلات نفط لهجمات بطائرات مسيّرة في المياه الإقليمية العراقية قرب ميناء البصرة. وأعلنت خلية الإعلام الأمني إصابة ناقلتين دون وقوع ضحايا، فيما أفادت مصادر في الميناء باندلاع حريق على متن الثالثة. وقال مصدر أمني للجزيرة إن صادرات النفط توقفت بالكامل اليوم، ولم يتأكد ذلك رسمياً بعد.",
-    "title_en": "3 oil tankers targeted by drones near Basra port",
-    "body_en": "Three oil tankers were targeted by drones in Iraqi waters near Basra port. Iraq's Security Media Cell said 2 tankers were hit with no casualties, and port sources said a fire broke out on the third. A security source told Al Jazeera oil exports were fully halted for the day, which is not yet officially confirmed."
-  },
-  {
-    "cat": "security",
-    "country": "ئۆکرانیا",
-    "at": "2026-12-23T16:20:00Z",
-    "title": "ئاگربەستی کریسمس لە ئۆکرانیا ئەمشەو دەست پێدەکات",
-    "body": "ئاگربەستی 48 کاتژمێری کریسمس لە نێوان ئۆکرانیا و ڕووسیا لە کاتژمێر 00:01 ی شەو بە کاتی هەرێم دەست پێدەکات، بە ناوبژیوانی ئەمریکا. بەپێی بەرپرسانی ناوخۆیی، هێرشەکانی ڕووسیا لە ماوەی ڕۆژێکدا لانیکەم 15 کەسیان کوشت و 66 کەسیان بریندار کرد. کیێڤ و زاپۆریژیا ئامانجی سەرەکی بوون.",
-    "title_ar": "هدنة عيد الميلاد في أوكرانيا تبدأ الليلة",
-    "body_ar": "تبدأ هدنة عيد الميلاد بين أوكرانيا وروسيا لمدة 48 ساعة عند الساعة 00:01 بتوقيت الإقليم، بوساطة أمريكية. وأسفرت الهجمات الروسية خلال اليوم الأخير عن مقتل 15 شخصاً على الأقل وإصابة 66 بحسب السلطات المحلية. وكانت كييف وزابوريجيا الهدفين الرئيسيين.",
-    "title_en": "Ukraine Christmas truce starts tonight",
-    "body_en": "A US-brokered 48-hour Christmas truce between Ukraine and Russia starts at 00:01 Kurdistan time (21:01 GMT). Local officials say Russian attacks over the past day killed at least 15 people and injured 66. Kyiv and Zaporizhzhia were the main targets."
-  },
-  {
-    "cat": "energy",
-    "country": "ئەمریکا",
-    "at": "2026-12-23T15:30:00Z",
-    "title": "کۆگای نەوتی خاوی ئەمریکا بە پێچەوانەی چاوەڕوانی زیادی کرد",
-    "body": "بەپێی EIA، کۆگای نەوتی خاوی ئەمریکا لە هەفتەی کۆتایی 18 ی کانوونی یەکەمدا 828 هەزار بەرمیل زیادی کرد بۆ 423.3 ملیۆن بەرمیل. شیکەرەوان چاوەڕێی کەمبوونەوەی 764 هەزار بەرمیلیان دەکرد. کۆگای بەنزین 877 هەزار و کۆگای دیزڵ و سووتەمەنی گەرمکردنەوە 1.7 ملیۆن بەرمیل زیادیان کرد.",
-    "title_ar": "مخزونات الخام الأمريكية ترتفع خلافاً للتوقعات",
-    "body_ar": "أفادت إدارة معلومات الطاقة الأمريكية بأن مخزونات الخام ارتفعت 828 ألف برميل إلى 423.3 مليون برميل في الأسبوع المنتهي في 18 كانون الأول. وكان المحللون يتوقعون انخفاضاً بمقدار 764 ألف برميل. كما ارتفعت مخزونات البنزين 877 ألف برميل والمقطرات 1.7 مليون برميل.",
-    "title_en": "US crude stocks rise against forecasts",
-    "body_en": "The EIA said US crude stocks rose 828,000 barrels to 423.3 million in the week to December 18. Analysts had expected a draw of 764,000 barrels. Gasoline stocks rose 877,000 barrels and distillates 1.7 million."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-23T14:43:00Z",
-    "title": "وۆڵ ستریت بە ئارامی و تێکەڵی بازرگانی دەکات",
-    "body": "ئیندێکسی S&P 500 بە ڕێژەی 0.1% و نازداک 0.2% دابەزین، داو جۆنزیش 75 خاڵ بەرزبووەوە. پشکی نڤیدیا و کۆمپانیاکانی چیپ دیسان دابەزین، بەڵام کەمتر لە سێشەممە. بازاڕەکانی ئەمریکا لە 24 ی کانوونی یەکەم زووتر دادەخرێن و لە 25 ی مانگ داخراون.",
-    "title_ar": "وول ستريت تتداول بهدوء وبأداء متباين",
-    "body_ar": "تراجع مؤشر S&P 500 بنسبة 0.1% وناسداك 0.2%، بينما ارتفع داو جونز 75 نقطة. وانخفضت أسهم إنفيديا وشركات الرقائق مجدداً لكن بوتيرة أقل من يوم الثلاثاء. وتغلق الأسواق الأمريكية مبكراً في 24 كانون الأول وتبقى مغلقة في 25 منه.",
-    "title_en": "Wall Street mixed in quiet trading",
-    "body_en": "The S&P 500 fell 0.1% and the Nasdaq 0.2%, while the Dow rose 75 points. Nvidia and other chip stocks fell again, but less than on Tuesday. US markets close early on December 24 and are shut on December 25."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-23T13:31:00Z",
-    "title": "هەڵاوسانی بنەڕەتی PCE بەرزبووەوە بۆ 3.4%",
-    "body": "هەڵاوسانی بنەڕەتی PCE ی ئەمریکا لە تشرینی دووەمدا بەرزبووەوە بۆ 3.4% ی ساڵانە، لە 3.3% ەوە. لە ماوەی مانگێکدا 0.2% زیادی کرد، وەک چاوەڕوانکراو. PCE ی گشتی 3.8% ی ساڵانە بوو و زێڕ لە نزیک 3599 دۆلار مایەوە.",
-    "title_ar": "تضخم PCE الأساسي يرتفع إلى 3.4%",
-    "body_ar": "ارتفع مؤشر PCE الأساسي للتضخم في الولايات المتحدة إلى 3.4% على أساس سنوي في تشرين الثاني، مقارنة بـ3.3% في الشهر السابق. وعلى أساس شهري ارتفع 0.2% بما يتوافق مع التوقعات. وبلغ المؤشر العام 3.8% سنوياً، فيما استقر الذهب قرب 3599 دولاراً.",
-    "title_en": "US core PCE inflation rises to 3.4%",
-    "body_en": "US core PCE inflation rose to 3.4% year on year in November, up from 3.3%. It rose 0.2% on the month, in line with forecasts. Headline PCE was 3.8% year on year, and gold held near $3599."
   }
 ]
