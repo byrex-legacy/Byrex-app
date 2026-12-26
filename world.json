@@ -1,5 +1,49 @@
 [
   {
+    "cat": "security",
+    "country": "ئۆکرانیا",
+    "at": "2026-12-26T10:11:00Z",
+    "title": "1 کوژراو و 13 بریندار لە هێرشی ڕووسیا بۆ سەر کیێڤ",
+    "body": "لە هێرشی ڕووسیا دوای کۆتایی ئاگربەستی کریسمس، 1 کەس لە کیێڤ کوژرا و 13 کەس بریندار بوون. ڕووسیا مووشەکی باڵیستی و 73 درۆنی بەکارهێنا و ئۆکرانیا دەڵێت 56 درۆنی خستووە.",
+    "title_ar": "قتيل و13 جريحا في هجوم روسي على كييف",
+    "body_ar": "قُتل شخص وأصيب 13 آخرون في كييف جراء الهجوم الروسي الذي أعقب انتهاء هدنة عيد الميلاد. واستخدمت روسيا صواريخ باليستية و73 مسيّرة، وتقول أوكرانيا إنها أسقطت 56 منها.",
+    "title_en": "1 killed, 13 injured in Russian attack on Kyiv",
+    "body_en": "One person was killed and 13 injured in Kyiv in the Russian attack after the Christmas truce ended. Russia used ballistic missiles and 73 drones, and Ukraine says it shot down 56 of them."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-26T10:05:00Z",
+    "title": "دەنگدان لەسەر بودجەی 2027 جارێکی تر دواخرا",
+    "body": "سەرچاوەیەکی باڵا بە ئاژانسی هەواڵی عێراقی گوت دانیشتنی ئەمڕۆی ئەنجومەنی وەزیران بۆ دەنگدان لەسەر بودجەی 2027 دواخرا. هۆکارەکە بۆ ئەوەیە گفتوگۆی بەغدا و شاندی هەرێم لەسەر داهاتی نەوت و دەروازە سنوورییەکان بەردەوام بێت. هێشتا کاتی نوێ دیاری نەکراوە.",
+    "title_ar": "تأجيل التصويت على موازنة 2027 مجددا",
+    "body_ar": "أفاد مصدر رفيع لوكالة الأنباء العراقية بتأجيل جلسة مجلس الوزراء التي كانت مقررة اليوم للتصويت على موازنة 2027. ويهدف التأجيل إلى إتاحة المجال لمواصلة الحوار بين بغداد ووفد إقليم كوردستان حول الإيرادات النفطية وغير النفطية والمنافذ الحدودية. ولم يُحدد موعد جديد حتى الآن.",
+    "title_en": "Iraq's 2027 budget vote postponed again",
+    "body_en": "A senior source told the Iraqi News Agency that today's cabinet session to vote on the 2027 budget was postponed. The delay is meant to allow more talks between Baghdad and the Kurdistan Region delegation on oil and non-oil revenue and border crossings. No new date has been set."
+  },
+  {
+    "cat": "energy",
+    "country": "ئێران",
+    "at": "2026-12-26T09:30:00Z",
+    "title": "ئێران: نەوتهەڵگرێکی سێیەم بە مین ئاگری گرت",
+    "body": "هێزی دەریایی ئێران گوتی سێیەم نەوتهەڵگر لە شەوی هەینییەوە، بەیانی شەممە دوای بەرکەوتنی مین لە ڕۆژهەڵاتی گەرووی هورمز ئاگری گرت. سوپای پاسداران گوتی گەرووەکە لە ژێر کۆنتڕۆڵیدایە و تا ئەمریکا مەرجەکانی ئێران جێبەجێ نەکات ناکرێتەوە.",
+    "title_ar": "إيران: ناقلة ثالثة تشتعل بعد اصطدامها بلغم قرب هرمز",
+    "body_ar": "أعلنت البحرية الإيرانية أن ناقلة نفط ثالثة منذ ليل الجمعة اشتعلت فيها النيران صباح السبت بعد اصطدامها بلغم بحري شرق مضيق هرمز. وقال الحرس الثوري إن المضيق تحت سيطرته ولن يُعاد فتحه قبل أن تلبي واشنطن شروط طهران.",
+    "title_en": "Iran: third tanker on fire after mine strike near Hormuz",
+    "body_en": "Iran's navy said a third oil tanker since Friday night caught fire early Saturday after hitting a mine east of the Strait of Hormuz. The Revolutionary Guards said the strait is under their control and will not reopen until the US meets Iran's conditions."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-26T09:00:00Z",
+    "title": "شاندێکی باڵای عێراقی گەیشتە تاران",
+    "body": "شاندێکی سیاسی و ئەمنی عێراق بە سەرۆکایەتی هادی عامری گەیشتە تاران. بەپێی سەرچاوەیەکی ئەمنی، باسی هێرشەکانی سەر نەوتهەڵگرەکان و خستنە ژێر دەستی دەوڵەتی چەکی گرووپەکان دەکەن. بەغدا دەڵێت زیاتر لە 10 نەوتهەڵگر لە کەناری باشووری عێراق کراونەتە ئامانج.",
+    "title_ar": "وفد عراقي رفيع يصل إلى طهران",
+    "body_ar": "وصل إلى طهران وفد سياسي وأمني عراقي يترأسه هادي العامري. وبحسب مصدر أمني، يبحث الوفد الهجمات على ناقلات النفط وحصر سلاح الفصائل بيد الدولة. وتقول بغداد إن أكثر من 10 ناقلات استُهدفت قبالة السواحل الجنوبية للعراق.",
+    "title_en": "High-level Iraqi delegation arrives in Tehran",
+    "body_en": "An Iraqi political and security delegation led by Hadi al-Ameri has arrived in Tehran. A security source said it will discuss attacks on oil tankers and bringing armed factions' weapons under state control. Baghdad says more than 10 tankers were attacked off Iraq's southern coast."
+  },
+  {
     "cat": "kurdistan",
     "country": "عێراق",
     "at": "2026-12-26T05:00:00Z",
@@ -31,6 +75,17 @@
     "body_ar": "تعرضت كييف لهجوم بصواريخ باليستية بعد نحو ساعة من انتهاء هدنة عيد الميلاد التي استمرت 48 ساعة. وقال رئيس البلدية إن منشأة للبنية التحتية أصيبت، مع انقطاع الكهرباء والمياه في أجزاء من المدينة. ولا معلومات بعد عن ضحايا.",
     "title_en": "Missiles hit Kyiv after Christmas truce ends",
     "body_en": "Kyiv came under ballistic missile attack about an hour after the 48-hour Christmas truce ended. The mayor said an infrastructure facility was hit, and parts of the city lost power and water. There is no word yet on casualties."
+  },
+  {
+    "cat": "security",
+    "country": "یەمەن",
+    "at": "2026-12-25T19:30:00Z",
+    "title": "کەشتییەکی سووتەمەنی لە بەندەری ڕەئس عیسا پێکرا",
+    "body": "هێرشێکی ئاسمانی کەشتییەکی پێکا کە سووتەمەنی لە بەندەری ڕەئس عیسا لە یەمەن دادەگرت. تەلەفزیۆنی مەسیرەی حووسییەکان گوتی 2 کەس کوژران و 10 بریندار بوون و هاوپەیمانی سعودیەی تۆمەتبار کرد. هاوپەیمانی ڕاستەوخۆ لێدوانی نەدا.",
+    "title_ar": "استهداف سفينة وقود في ميناء رأس عيسى",
+    "body_ar": "أصابت ضربة جوية سفينة كانت تفرغ شحنة وقود في ميناء رأس عيسى باليمن. وذكرت قناة المسيرة التابعة للحوثيين أن الهجوم أسفر عن مقتل 2 وإصابة 10، متهمة التحالف بقيادة السعودية. ولم يعلق التحالف بشكل مباشر.",
+    "title_en": "Fuel ship hit at Yemen's Ras Isa port",
+    "body_en": "An air strike hit a ship unloading fuel at Yemen's Ras Isa port. Houthi-run Al Masirah TV said 2 people were killed and 10 wounded, and blamed the Saudi-led coalition. The coalition did not comment directly."
   },
   {
     "cat": "security",
@@ -383,60 +438,5 @@
     "body_ar": "ارتفعت الأسهم الآسيوية بعد تمديد الهدنة التجارية بين الولايات المتحدة والصين. وصعد مؤشر نيكاي 0.7% إلى 60615، فيما ارتفع مؤشر تايوان 2.1%. وبلغ الدولار 161.92 ين.",
     "title_en": "Asian shares rise, Nikkei up 0.7%",
     "body_en": "Asian shares rose after the US-China trade truce was extended. The Nikkei gained 0.7% to 60615 and Taiwan's index rose 2.1%. The dollar traded at 161.92 yen."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-24T07:00:00Z",
-    "title": "کۆبوونەوەی شاندی هەرێم و زەیدی بێ ڕێککەوتن کۆتایی هات",
-    "body": "کۆبوونەوەی شاندی حکومەتی هەرێم لەگەڵ سەرۆک وەزیرانی عێراق علی زەیدی شەوی چوارشەممە بێ ڕێککەوتن تەواو بوو. هەرێم دەیەوێت پشکی بودجەی لە 12.67% بۆ 14.14% بەرز بکرێتەوە. ئەنجومەنی وەزیران شەممە دەنگ لەسەر پڕۆژەی بودجەی 2027 دەدات.",
-    "title_ar": "اجتماع وفد الإقليم مع الزيدي ينتهي دون اتفاق",
-    "body_ar": "انتهى اجتماع وفد حكومة إقليم كوردستان مع رئيس الوزراء العراقي علي الزيدي مساء الأربعاء دون التوصل إلى اتفاق. ويطالب الإقليم برفع حصته في الموازنة من 12.67% إلى 14.14%. ومن المقرر أن يصوت مجلس الوزراء السبت على مشروع موازنة 2027.",
-    "title_en": "KRG talks with PM Zaidi end without deal",
-    "body_en": "A KRG delegation's meeting with Iraqi PM Ali al-Zaidi late Wednesday ended without agreement. The Region wants its budget share raised from 12.67% to 14.14%. The cabinet is due to vote on the 2027 draft budget on Saturday."
-  },
-  {
-    "cat": "security",
-    "country": "سعودیە",
-    "at": "2026-12-24T04:36:00Z",
-    "title": "سعودیە مووشەکێکی حووسییەکانی خستە خوارەوە",
-    "body": "هاوپەیمانی بە سەرکردایەتی سعودیە ڕایگەیاند مووشەکێکی بالیستی حووسییەکانی بەرەو ڕۆژهەڵاتی وڵات خستووەتە خوارەوە و کەس بریندار نەبووە. حووسییەکان دەڵێن پاڵاوگەی یەنبوع و وێستگەیەکی کارەبا و پاڵاوگەیەک لە ڕیازیان کردووەتە ئامانج. ئەم بانگەشەیە هێشتا پشتڕاست نەکراوەتەوە.",
-    "title_ar": "السعودية تعترض صاروخا أطلقه الحوثيون",
-    "body_ar": "أعلن التحالف بقيادة السعودية اعتراض صاروخ باليستي أطلقه الحوثيون باتجاه شرق المملكة دون وقوع إصابات. ويقول الحوثيون إنهم استهدفوا مصفاة ينبع ومحطة كهرباء ومصفاة في الرياض. ولم يتأكد بعد من هذه الادعاءات.",
-    "title_en": "Saudi Arabia intercepts Houthi missile",
-    "body_en": "The Saudi-led coalition said it intercepted a Houthi ballistic missile fired toward the east of the kingdom, with no injuries. The Houthis say they targeted the Yanbu refinery and a power station and refinery in Riyadh. The claims are not yet confirmed."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-24T04:17:00Z",
-    "title": "برێنت لە بازاڕی ئاسیا بۆ 90.05 دۆلار دابەزی",
-    "body": "نرخی بەرمیلێک نەوتی برێنت بەیانی پێنجشەممە 0.66% دابەزی بۆ 90.05 دۆلار، و نەوتی ئەمریکی WTI بە ڕێژەی 0.38% دابەزی بۆ 80.98 دۆلار. ڕۆژی چوارشەممە برێنت 3.5% دابەزیبوو، دوای ئەوەی ترەمپ گوتی پلانی دەستبەجێی بۆ هێرشی سەربازی لەسەر ئێران نییە.",
-    "title_ar": "برنت يتراجع إلى 90.05 دولار في التعاملات الآسيوية",
-    "body_ar": "تراجع سعر خام برنت صباح الخميس بنسبة 0.66% إلى 90.05 دولار للبرميل، فيما انخفض الخام الأمريكي WTI بنسبة 0.38% إلى 80.98 دولار. وكان برنت قد هبط 3.5% يوم الأربعاء بعد أن قال ترامب إنه لا توجد خطة فورية لعمل عسكري ضد إيران.",
-    "title_en": "Brent slips to $90.05 in Asian trade",
-    "body_en": "Brent crude fell 0.66% to $90.05 a barrel on Thursday morning, while US WTI fell 0.38% to $80.98. Brent dropped 3.5% on Wednesday after Trump said there was no immediate plan for military action against Iran."
-  },
-  {
-    "cat": "security",
-    "country": "سعودیە",
-    "at": "2026-12-24T04:00:00Z",
-    "title": "هاوپەیمانی سعودی 4 درۆنی حووسی بەرەو ڕیاز خستە خوارەوە",
-    "body": "ئەو هاوپەیمانییەی سعودیە سەرکردایەتی دەکات ڕایگەیاند 4 درۆنی حووسییەکانی تێکشکاندووە کە بەرەو ناوچەی ڕیاز هاوێژرابوون. پارچەی درۆنەکان لە سعودیە کەوتنە خوارەوە و کەس بریندار نەبووە. بەحرەینیش یەکەم ئاگاداریی خۆی لە مانگی 11ەوە ڕاگەیاند.",
-    "title_ar": "التحالف بقيادة السعودية يعترض 4 مسيّرات حوثية باتجاه الرياض",
-    "body_ar": "أعلن التحالف بقيادة السعودية اعتراض وتدمير 4 طائرات مسيّرة أطلقها الحوثيون باتجاه منطقة الرياض. وسقطت شظايا في السعودية دون تسجيل إصابات. كما أطلقت البحرين أول إنذار لها منذ نوفمبر.",
-    "title_en": "Saudi-led coalition downs 4 Houthi drones aimed at Riyadh",
-    "body_en": "The Saudi-led coalition says it intercepted and destroyed 4 Houthi drones launched toward the Riyadh region. Debris fell in Saudi Arabia with no injuries reported. Bahrain also issued its first alert since November."
-  },
-  {
-    "cat": "energy",
-    "country": "ئەمریکا",
-    "at": "2026-12-24T03:00:00Z",
-    "title": "ترەمپ: نەوتی زیاتر لە پێش جەنگ بە هورمزدا تێدەپەڕێت",
-    "body": "دۆناڵد ترەمپ وتی ئێستا نەوتی زیاتر لە پێش دەستپێکردنی جەنگ لە فێبرایەر بە گەرووی هورمزدا تێدەپەڕێت. هەروەها ستایشی گەمارۆی دەریایی ئەمریکای سەر ئێرانی کرد. ئێران دەڵێت گەرووەکە بۆ ئەو کەشتیانەی یاسای پێڕەو ناکەن داخراوە.",
-    "title_ar": "ترامب: النفط العابر لهرمز يفوق مستويات ما قبل الحرب",
-    "body_ar": "قال دونالد ترامب إن كميات النفط التي تعبر مضيق هرمز تفوق حاليا ما كانت عليه قبل اندلاع الحرب في فبراير. وأشاد بالحصار البحري الأمريكي المفروض على إيران. في المقابل تقول إيران إن المضيق مغلق أمام السفن المخالفة.",
-    "title_en": "Trump says more oil flows via Hormuz than before war",
-    "body_en": "Donald Trump said more oil now passes through the Strait of Hormuz than before the war began in February. He also praised the US naval blockade of Iran. Iran says the strait is closed to ships that break its rules."
   }
 ]
