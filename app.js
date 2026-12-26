@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261226b';
+const APPV='20261226c';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -2077,6 +2077,55 @@ html.lt .qch{background:#fff!important}
 .rm-e{padding:28px 18px;border-radius:24px;background:var(--card);border:1px solid var(--bd)}
 .rm-e>svg{color:var(--am)}
 html:not(.lt) .chd,html.lt .chd{background:none!important;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+/* accent colours: each one has a job */
+:root,html{--gr:#34D399;--rd:#F2716A;--bl:#5AA9FF;--vi:#A78BFA;--or:#F7931A}
+html.lt{--gr:#0E9F6E;--rd:#D9483F;--bl:#2F7FE0;--vi:#7C5CE0;--or:#E07B0A}
+/* home: market tiles glow in the market's own colour, and the chart line follows it */
+.hz-tl button.on{border-color:color-mix(in srgb,var(--tc) 75%,transparent)!important;color:var(--tc)!important;box-shadow:0 0 0 1px color-mix(in srgb,var(--tc) 22%,transparent),0 10px 26px -14px var(--tc),inset 0 0 18px color-mix(in srgb,var(--tc) 9%,transparent)!important}
+.hrx[data-k=XAGUSD] .hr-s[data-hs=XAGUSD] .hz-ch path{stroke:#C9D1DB!important}.hrx .hr-s[data-hs=XAGUSD] .hz-ch stop{stop-color:#C9D1DB!important}
+.hrx .hr-s[data-hs=IQD] .hz-ch path{stroke:#34D399!important}.hrx .hr-s[data-hs=IQD] .hz-ch stop{stop-color:#34D399!important}
+.hrx .hr-s[data-hs=BTCUSD] .hz-ch path{stroke:#F7931A!important}.hrx .hr-s[data-hs=BTCUSD] .hz-ch stop{stop-color:#F7931A!important}
+.hrx .hr-s[data-hs=NAS100] .hz-ch path{stroke:#5AA9FF!important}.hrx .hr-s[data-hs=NAS100] .hz-ch stop{stop-color:#5AA9FF!important}
+.hrx .hr-s[data-hs=XAGUSD] .hz-ch path{stroke:#C9D1DB!important}
+/* home "now" card: green = an active analysis, blue = a notice from us, red = big news */
+.hm-now:not(.an):not(.nw){border-color:rgba(52,211,153,.28)!important;box-shadow:inset 0 1px 0 rgba(52,211,153,.12),0 16px 40px -28px rgba(52,211,153,.6)!important}
+.hm-now:not(.an):not(.nw) .hm-k{color:var(--gr)!important}
+.hm-now.an{border-color:rgba(90,169,255,.32)!important;box-shadow:0 16px 40px -28px rgba(90,169,255,.6)!important}.hm-now.an .hm-k{color:var(--bl)!important}
+.hm-now.nw{border-color:rgba(242,113,106,.32)!important;box-shadow:0 16px 40px -28px rgba(242,113,106,.6)!important}.hm-now.nw .hm-k{color:var(--rd)!important}
+.hm-now.nw .gx-cd b{color:var(--rd)!important;-webkit-text-fill-color:var(--rd)!important}
+.hm-chat .hm-ri{color:var(--gr)!important;background:rgba(52,211,153,.1)!important;border-color:rgba(52,211,153,.25)!important}
+.hm-gs span:last-child b{color:var(--bl)!important}
+/* news: a very important release turns the countdown red */
+.nw-hero.big{border-color:rgba(242,113,106,.35)!important;box-shadow:0 18px 44px -30px rgba(242,113,106,.8)!important}
+.nw-hero.big .lt-ic{color:var(--rd)!important;background:rgba(242,113,106,.1)!important;border-color:rgba(242,113,106,.3)!important}
+.nw-hero.big .nw-hk small{color:var(--rd)!important}
+.nw-hero.big .gx-cd b{color:var(--rd)!important;-webkit-text-fill-color:var(--rd)!important}
+.nw-hero.big .gx-cd span{border-color:rgba(242,113,106,.22)!important}
+.nw-hero:not(.big) .lt-ic{color:var(--bl)!important}
+/* Pro is violet everywhere, so people spot what Pro unlocks */
+.lx-pp{border-color:rgba(167,139,250,.38)!important;box-shadow:0 16px 40px -28px rgba(167,139,250,.7)!important}
+.lx-pp>span,.zp.lk .zp-i{background:rgba(167,139,250,.14)!important;color:var(--vi)!important;border:1px solid rgba(167,139,250,.3)!important}
+.lx-pp small,.zp.lk b{color:var(--vi)!important}
+.prx-h,.pf-pro{background:rgba(167,139,250,.14)!important;color:var(--vi)!important;border-color:rgba(167,139,250,.38)!important}
+.phero .pr-i{color:var(--vi)!important;background:rgba(167,139,250,.12)!important;border-color:rgba(167,139,250,.32)!important}
+.phero .pct b{color:var(--vi)!important}
+.pf-st .vi .lt-ic{color:var(--vi)!important;background:rgba(167,139,250,.1)!important}.pf-st .vi b{color:var(--vi)!important}
+.pf-st .gr .lt-ic{color:var(--gr)!important;background:rgba(52,211,153,.1)!important}.pf-st .gr b{color:var(--gr)!important}
+/* results: hits green, misses red */
+.gx-st .ok b{color:var(--gr)!important;-webkit-text-fill-color:var(--gr)!important}
+.gx-st .no b{color:var(--rd)!important;-webkit-text-fill-color:var(--rd)!important}
+/* analysis notes: market notes gold, lessons blue, our notices violet */
+.az-ni.ls{background:rgba(90,169,255,.12)!important;color:var(--bl)!important;border-color:rgba(90,169,255,.28)!important}
+.az-ni.an{background:rgba(167,139,250,.16)!important;color:var(--vi)!important;border:1px solid rgba(167,139,250,.35)!important}
+.az-n.an{border-color:rgba(167,139,250,.35)!important;background:linear-gradient(135deg,rgba(167,139,250,.1),transparent 70%),var(--card)!important}
+.az-n.an .az-nm{color:var(--vi)!important}
+.az-c.partial{background:rgba(90,169,255,.15)!important;color:var(--bl)!important}
+/* courses: every course has its own colour */
+.lt-ic.c-intro{color:var(--bl)!important;background:rgba(90,169,255,.1)!important;border-color:rgba(90,169,255,.25)!important}
+.lt-ic.c-risk{color:var(--rd)!important;background:rgba(242,113,106,.1)!important;border-color:rgba(242,113,106,.25)!important}
+.lt-ic.c-psy{color:var(--vi)!important;background:rgba(167,139,250,.1)!important;border-color:rgba(167,139,250,.25)!important}
+.lt-ic.c-fund{color:var(--gr)!important;background:rgba(52,211,153,.1)!important;border-color:rgba(52,211,153,.25)!important}
+.lt-ic.c-ict{color:var(--am)!important;background:rgba(228,194,122,.1)!important;border-color:rgba(228,194,122,.25)!important}
 `;
 document.head.insertAdjacentHTML('beforeend','<style>'+CSS+'</style>');
 
@@ -2931,7 +2980,7 @@ function vHome(){const l=light(),st=trackStats(),nb=nextBig(),la=D.latestFull||D
   <div class="gx-lt hrl">${x[0]==='BTCUSD'?'<i class="g"></i>بازاڕ کراوەیە':x[0]==='IQD'?'<i class="g"></i>نرخی بازاڕی کوردستان':`<i class="${l[0]}"></i>${l[1]}`}</div><div class="hz-ch hrg"></div></a>`).join('')}
   </div><i class="hr-sw" aria-hidden="true"></i><div class="hr-dots" aria-hidden="true">${HXS.map((x,i)=>`<i${i?'':' class="on"'}></i>`).join('')}</div><span id="lsess" hidden>${ss}</span>
   <div class="nss gx-ss" id="lsegs">${sessSeg()}</div><div class="hr-bar" id="hrbar"></div></div>
-  <div class="hz-tl" role="group">${HXS.map((x,i)=>`<button type="button" data-hxt="${i}"${i===HXI?' class="on"':''}>${symIc(x[0])}<span>${({XAUUSD:'زێڕ',XAGUSD:'زیو',IQD:'دۆلار',BTCUSD:'بیتکۆین',NAS100:'ناسداک'})[x[0]]}</span></button>`).join('')}</div>
+  <div class="hz-tl" role="group">${HXS.map((x,i)=>`<button type="button" data-hxt="${i}" style="--tc:${({XAUUSD:'#E4C27A',XAGUSD:'#C9D1DB',IQD:'#34D399',BTCUSD:'#F7931A',NAS100:'#5AA9FF'})[x[0]]}"${i===HXI?' class="on"':''}>${symIc(x[0])}<span>${({XAUUSD:'زێڕ',XAGUSD:'زیو',IQD:'دۆلار',BTCUSD:'بیتکۆین',NAS100:'ناسداک'})[x[0]]}</span></button>`).join('')}</div>
   ${hmNow(nb)}
   <a class="hm-gc" href="#results">${gauge(TS.na?TS.ah/TS.na:0,`<b class="ltr">${TS.na?TS.ah+'/'+TS.na:'—'}</b><small>گەیشتە ئامانج</small>`,'h')}<div class="hm-gi"><b>ئەنجامەکانمان</b><small>هەموو شیکارییە تەواوبووەکان، بە ئاشکرا</small><div class="hm-gs"><span><b class="ltr">${TS.pips?(TS.pips>0?'+':'−')+N(Math.abs(TS.pips)):'—'}</b><small>کۆی پیپ</small></span><span><b class="ltr">${TS.nn?TS.nh+'/'+TS.nn:'—'}</b><small>پێشبینیی هەواڵ</small></span></div></div></a>
   <a class="hm-chat" href="#room"><span class="hm-ri">${ic('chat',18,2)}</span><b>چاتی گشتی</b><span class="nlive"><i></i>زیندوو</span>${chev}</a>
@@ -2954,7 +3003,7 @@ function homeAna(a){const b=BIAS[a.bias]||BIAS.range,o=a.outcome,pm=a.pips!=null
  const cls=o==='hit'?'hit':o==='miss'?'miss':o?'part':'open';
  return `<a class="ha ${cls} an" href="#analysis" data-ac="${CATOF(a.sym)}">${coinH(a.sym)}<div class="ha-b"><b>${NAME[a.sym]||esc(a.sym)}${a.tf?` <span class="tfc ltr">${esc(TFL(a.tf))}</span>`:''}</b><small><span class="pill ${b[1]}">${ic(b[2],12,2.4)}${b[0]}</span> ${esc(fDate(a.created_at))}</small></div>
  ${o?`<div class="ha-r">${o==='hit'&&pm?`<b class="ltr">+${N0(pm)}</b><small>پیپ</small>`:`<b>${OUT[o][0]}</b>`}</div>`:`<div class="ha-r op"><b>چالاکە</b><small>${PRO()?'ئاستەکان ببینە':'پڕۆ'}</small></div>`}</a>`}
-const I3D=(n,g)=>`<img class="i3d-im" src="img/${g?n:'ic-'+n}.webp" alt="">`,CIC=c=>`<span class="lt-ic">${ic(({intro:'globe',risk:'shield',psy:'brain',fund:'bank',ict:'candle'})[c.id]||'cap',22,1.7)}</span>`;
+const I3D=(n,g)=>`<img class="i3d-im" src="img/${g?n:'ic-'+n}.webp" alt="">`,CIC=c=>`<span class="lt-ic c-${c.id}">${ic(({intro:'globe',risk:'shield',psy:'brain',fund:'bank',ict:'candle'})[c.id]||'cap',22,1.7)}</span>`;
 const N0=v=>Number(v).toLocaleString('en-US');
 // market ticker (scrolls on its own)
 function tickHTML(){const z=QD&&QD.iqd,F=(v,dg)=>Number(v).toLocaleString('en-US',{minimumFractionDigits:dg,maximumFractionDigits:dg}),it=[];
@@ -2971,7 +3020,7 @@ function vProfile(){const acc=ACC(),st=trackStats(),n=proLeft(),la=D.teaser||D.l
  const nm=acc?(acc.name||''):pro?'ئەندامی پڕۆ':'BYREX';
  return `${nTop('پڕۆفایل')}
  <div class="pf-c"><button type="button" class="lx-av" ${acc?'data-avpick':'data-login'} aria-label="وێنەی پڕۆفایل"><i>${esc((nm.trim()[0]||'B').toUpperCase())}</i><span class="av-pv" id="avpv">${acc?avImg(acc.av):''}</span>${acc?`<em class="av-ed">${ic('plus',14,2.6)}</em>`:''}</button><div class="pf-n"><b>${esc(nm)}</b><small>${acc?'بەخێربێیتەوە':'بەخێربێیت'}${acc&&acc.phone?` · <span class="ltr">${esc(acc.phone)}</span>`:''}</small></div>${pro?`<span class="pf-pro">${ic('star',13,2.2)}پڕۆ</span>`:''}</div>
- <div class="pf-st"><div><span class="lt-ic">${ic('star',18,1.8)}</span><b class="ltr">${pro?(n==null?'∞':days):'—'}</b><small>${pro?'ڕۆژی ماوەی پڕۆ':'پڕۆت نییە'}</small></div><div><span class="lt-ic">${ic('res',18,1.8)}</span><b class="ltr">${st.pct==null?'—':st.pct+'%'}</b><small>ڕاستیی پێشبینی</small></div></div>
+ <div class="pf-st"><div class="vi"><span class="lt-ic">${ic('star',18,1.8)}</span><b class="ltr">${pro?(n==null?'∞':days):'—'}</b><small>${pro?'ڕۆژی ماوەی پڕۆ':'پڕۆت نییە'}</small></div><div class="gr"><span class="lt-ic">${ic('res',18,1.8)}</span><b class="ltr">${st.pct==null?'—':st.pct+'%'}</b><small>ڕاستیی پێشبینی</small></div></div>
  ${acc?'':`<div class="gx-bt"><button type="button" class="m" data-login>${ic('tg',18,1.9)}چوونەژوورەوە بە تێلێگرام</button></div>`}${acc&&!pro?`<div class="gx-bt"><a class="m" href="#pro">پڕۆ بکەرەوە</a></div>`:''}
  ${acc?`<p class="av-m" id="avmsg" hidden></p><div class="av-rl">${acc.av?`<button type="button" data-avdel>${trS('لابردنی وێنە')}</button> · `:''}<span>${trS('وێنەی ڕووت، سێکسی، ڕیکلام و سیگناڵ ڕێگەپێدراو نیە.')}</span></div>${acc.owner?`<div class="gx-bt"><button type="button" class="m gh" data-avadmin>${ic('shield',16,2)}${trS('وێنەکانی پڕۆفایل')}</button></div><div class="gx-bt"><button type="button" class="m gh" data-wmfind>${ic('shield',16,2)}${trS('کۆدی سکرین شۆت: ئەمە هی کێیە؟')}</button></div>`:''}`:''}
  ${acc?trialCard():''}
@@ -3066,7 +3115,7 @@ function vNews(){const now=Date.now(),tk=dayKey(new Date().toISOString()),all=D.
  const card=g=>`<section class="nw-d${g.k<tk?' past':''}" id="nd-${g.k}"><div class="nw-dh"><b>${g.k===tk?'ئەمڕۆ':esc(fDate(g.at))}</b><small><span class="ltr">${g.l.length}</span> هەواڵ</small></div><div class="nw-l">${g.l.map(newsRow).join('')}</div></section>`;
  const fut=G.filter(g=>g.k>=tk),old=G.filter(g=>g.k<tk).reverse();
  const out=(fut.length?`<div class="ntl"><b>داهاتوو</b></div>${fut.map(card).join('')}`:'')+(old.length?`<div class="ntl"><b>دەرچووەکان</b></div>${old.map(card).join('')}`:'');
- return `${nTop('هەواڵ')}<div class="nsw"><a href="#news" aria-current="page">ئابووری</a><a href="#world">جیهان</a></div>${(nb=>nb?`<div class="nw-hero"><div class="nw-hk"><span class="lt-ic">${ic('clock',22,1.8)}</span><div><small>${(nb.imp||0)>=3?'هەواڵی گەورەی داهاتوو':'هەواڵی داهاتوو'}</small><b>${nmK(nb.name)}</b><span class="ltr">${esc(fDate(nb.at))} · ${esc(fTime(nb.at))}</span></div></div><div class="gx-cd" id="hnc" data-at="${esc(nb.at)}">${cdHTML(nb.at)}</div></div>`:`<div class="nw-hero"><div class="nw-hk"><span class="lt-ic">${ic('news',22,1.8)}</span><div><small>ڕۆژژمێری ئابووری</small><b>هەواڵە گرنگەکانی ئەم هەفتەیە</b></div></div></div>`)(nextBig()||all.find(n=>Date.parse(n.at)>now))}${dy}${promo}${out||'<div class="panel empty" style="margin-top:12px">خشتەی ئەم هەفتەیە بەم زووانە دادەنرێت</div>'}<p class="fine">کاتەکان بە کاتی عێراقن</p>`}
+ return `${nTop('هەواڵ')}<div class="nsw"><a href="#news" aria-current="page">ئابووری</a><a href="#world">جیهان</a></div>${(nb=>nb?`<div class="nw-hero${(nb.imp||0)>=3?' big':''}"><div class="nw-hk"><span class="lt-ic">${ic('clock',22,1.8)}</span><div><small>${(nb.imp||0)>=3?'هەواڵی گەورەی داهاتوو':'هەواڵی داهاتوو'}</small><b>${nmK(nb.name)}</b><span class="ltr">${esc(fDate(nb.at))} · ${esc(fTime(nb.at))}</span></div></div><div class="gx-cd" id="hnc" data-at="${esc(nb.at)}">${cdHTML(nb.at)}</div></div>`:`<div class="nw-hero"><div class="nw-hk"><span class="lt-ic">${ic('news',22,1.8)}</span><div><small>ڕۆژژمێری ئابووری</small><b>هەواڵە گرنگەکانی ئەم هەفتەیە</b></div></div></div>`)(nextBig()||all.find(n=>Date.parse(n.at)>now))}${dy}${promo}${out||'<div class="panel empty" style="margin-top:12px">خشتەی ئەم هەفتەیە بەم زووانە دادەنرێت</div>'}<p class="fine">کاتەکان بە کاتی عێراقن</p>`}
 function ring(p,c,lab,sub){const r=42,C=2*Math.PI*r,v=p==null?0:p;
  return `<div class="rg"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="${r}" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="9"/><circle class="rga" cx="50" cy="50" r="${r}" fill="none" stroke="${c}" stroke-width="9" stroke-linecap="round" stroke-dasharray="${C*v/100} ${C}" transform="rotate(-90 50 50)" style="--c:${C}"/></svg>
  <div class="rgv"><b class="ltr">${p==null?'—':p+'%'}</b></div><div class="rgl"><b>${lab}</b><small>${sub}</small></div></div>`}
@@ -3088,7 +3137,7 @@ function vResults(){const na=DONE().sort((x,y)=>Date.parse(y.created_at)-Date.pa
  const item=x=>{if(x.a){const a=x.a,r=OUT[a.outcome],b=BIAS[a.bias]||BIAS.range,pm=PIPS(a);return `<a class="gx-r" href="#pa" data-pid="${esc(a.id)}">${coinH(a.sym)}<div class="n"><b>${NAME[a.sym]||esc(a.sym)} · ${b[0]}</b><small>${esc(fDate(a.created_at))}</small></div><div class="p ${r[1]}">${pm?`<b class="ltr">${a.outcome==='miss'?'−':'+'}${Math.abs(pm).toLocaleString('en-US')}</b>`:`<span>${r[0]}</span>`}</div></a>`}
   const n=x.n,r=OUT[n.result];return `<div class="gx-r"><span class="gx-rg">${ic('news',17,1.8)}</span><div class="n"><b>${nmK(n.name)}</b><small>${esc(fDate(n.at))}</small></div><div class="p ${r[1]}">${n.result==='hit'?ic('check',20,2.6):ic('x',20,2.6)}</div></div>`};
  return `${nTop('ئەنجامەکان',1)}<div class="gx-rh rg2">${gauge(pct==null?0:pct/100,`<b class="ltr"${pct==null?'':` data-cnt="${pct}" data-suf="%"`}>${pct==null?'—':pct+'%'}</b><small>ڕاستیی پێشبینییەکان</small>`,'r')}<p>هەموو ئەنجامەکانمان بە ئاشکرا، سەرکەوتوو و سەرنەکەوتوو.</p></div>
- <div class="gx-st"><div><b class="ltr">${ah+nh}</b><small>سەرکەوتوو</small></div><div><b class="ltr">${M}</b><small>سەرنەکەوتوو</small></div><div><b class="ltr gx-gt">${pips?(pips>0?'+':'−')+Math.abs(pips).toLocaleString('en-US'):'—'}</b><small>کۆی پیپ</small></div></div>
+ <div class="gx-st"><div class="ok"><b class="ltr">${ah+nh}</b><small>سەرکەوتوو</small></div><div class="no"><b class="ltr">${M}</b><small>سەرنەکەوتوو</small></div><div><b class="ltr gx-gt">${pips?(pips>0?'+':'−')+Math.abs(pips).toLocaleString('en-US'):'—'}</b><small>کۆی پیپ</small></div></div>
  <div class="ntl"><b>تۆمار</b><a><span class="ltr">${T}</span> <span>ئەنجام</span></a></div>${tl.length?tl.map(item).join(''):'<div class="panel empty">دوای دەرچوونی هەواڵەکان و تەواوبوونی شیکارییەکان، ئەنجامەکان لێرە دەردەکەون</div>'}
  <div style="margin-top:22px">${stmtCard()}</div>
  <p class="fine">ئەم ئەپە بۆ خوێندنەوە و فێربوونە. ئامۆژگاری کڕین و فرۆشتن نیە.</p>${legalLinks()}`}
