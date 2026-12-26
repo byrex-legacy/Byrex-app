@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261225b';
+const APPV='20261226a';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -2120,7 +2120,7 @@ async function pendPoll(){clearTimeout(PENDT);if(ls.get('byx_sess'))return;let p
  if(!p||!p.t||Date.now()-p.at>88e4){if(p)localStorage.removeItem('byx_pend');return}
  if(document.querySelector('.agr .acs')||document.visibilityState!=='visible'){PENDT=setTimeout(pendPoll,2500);return}
  const r=await api('acct/poll',{token:p.t,dev:devId()},8000);
- if(r.ok&&r.sess){localStorage.removeItem('byx_pend');ls.set('byx_sess',r.sess);ls.set('byx_user',JSON.stringify(r.user||{}));toast('هەژمارەکەت ئامادەیە');GATE=false;$('app').innerHTML='';render();setTimeout(welcomeFlow,1200);ownerPro();invJoin();return}
+ if(r.ok&&r.sess){localStorage.removeItem('byx_pend');ls.set('byx_sess',r.sess);ls.set('byx_user',JSON.stringify(r.user||{}));toast('هەژمارەکەت ئامادەیە');GATE=false;setTimeout(proRestore,1200);$('app').innerHTML='';render();setTimeout(welcomeFlow,1200);ownerPro();invJoin();return}
  if(!r.ok&&r.err!=='net'){localStorage.removeItem('byx_pend');return}
  PENDT=setTimeout(pendPoll,2500)}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')pendPoll()});
@@ -2134,15 +2134,16 @@ async function accLogin(){const j=await api('acct/start',{dev:devId(),lang:LANG}
  document.body.appendChild(o);o.querySelector('[data-tgo]').onclick=openTg;let live=true;const end=()=>{live=false;o.remove();document.removeEventListener('visibilitychange',vis)};
  o.onclick=e=>{if(e.target===o||e.target.closest('[data-x]'))end()};
  const t0=Date.now();let busy=0,PT=0;const poll=async()=>{if(!live)return;if(busy&&Date.now()-busy<9000)return;clearTimeout(PT);const me=busy=Date.now();const r=await api('acct/poll',{token:j.token,dev:devId()},8000);if(busy!==me)return;busy=0;if(!live)return;
-  if(r.ok&&r.sess){ls.del?ls.del('byx_pend'):localStorage.removeItem('byx_pend');ls.set('byx_sess',r.sess);ls.set('byx_user',JSON.stringify(r.user||{}));end();toast('هەژمارەکەت ئامادەیە');GATE=false;$('app').innerHTML='';render();setTimeout(welcomeFlow,1200);ownerPro();invJoin();return}
+  if(r.ok&&r.sess){ls.del?ls.del('byx_pend'):localStorage.removeItem('byx_pend');ls.set('byx_sess',r.sess);ls.set('byx_user',JSON.stringify(r.user||{}));end();toast('هەژمارەکەت ئامادەیە');GATE=false;setTimeout(proRestore,1200);$('app').innerHTML='';render();setTimeout(welcomeFlow,1200);ownerPro();invJoin();return}
   if(!r.ok&&r.err==='expired'&&ls.get('byx_sess')){end();return}
   if(!r.ok&&r.err!=='net'){const e=$('acsE');e.hidden=false;e.textContent=ACCERR[r.err]||ACCERR.server;o.querySelector('.acs-w').hidden=true;live=false;return}
   if(Date.now()-t0>9e5){const e=$('acsE');e.hidden=false;e.textContent=ACCERR.expired;o.querySelector('.acs-w').hidden=true;live=false;return}
   PT=setTimeout(poll,2500)};
  const vis=()=>{if(document.visibilityState==='visible'){busy=0;poll()}};document.addEventListener('visibilitychange',vis);window.addEventListener('pageshow',vis);window.addEventListener('focus',vis);PT=setTimeout(poll,2500)}
 async function ownerPro(){const u=ACC();if(!u||!u.owner||PRO())return;const j=await api('owner',{sess:ls.get('byx_sess'),dev:devId()});if(j.ok){ls.del('byx_ended');ls.set('byx_tok',j.token);ls.set('byx_exp',String(j.exp));ls.del('byx_until');D.pro=true;await reloadData();render()}}
-async function accCheck(){const s=ls.get('byx_sess');if(!s)return;const last=+ls.get('byx_acc_ck')||0,me=ACC()||{};if(Date.now()-last<36e5&&(me.owner||me.beta||!LOCKED_APP)){ownerPro();return}
- const j=await api('acct/me',{sess:s,dev:devId()});if(j.ok){const w=ACC()||{};ls.set('byx_user',JSON.stringify(j.user));ls.set('byx_acc_ck',String(Date.now()));if(j.user.owner!==w.owner||j.user.beta!==w.beta)render();ownerPro();invJoin()}else if(j.err==='sess'||j.err==='banned'){ls.set('byx_sess','');ls.set('byx_user','');if(j.err==='banned')toast(ACCERR.banned);GATE=null;gateCheck()}}
+async function proRestore(){if(PRO()||ls.get('byx_tok')||!ls.get('byx_sess')||(ACC()||{}).owner)return;const j=await api('restore',{sess:ls.get('byx_sess'),dev:devId()}).catch(()=>({}));if(j&&j.ok){ls.del('byx_ended');ls.set('byx_tok',j.token);ls.set('byx_exp',String(j.exp));if(j.until)ls.set('byx_until',String(j.until));else ls.del('byx_until');D.pro=true;render();toast('پڕۆکەت گەڕایەوە')}}
+async function accCheck(){const s=ls.get('byx_sess');if(!s)return;const last=+ls.get('byx_acc_ck')||0,me=ACC()||{};if(Date.now()-last<36e5&&(me.owner||me.beta||!LOCKED_APP)){ownerPro();proRestore();return}
+ const j=await api('acct/me',{sess:s,dev:devId()});if(j.ok){const w=ACC()||{};ls.set('byx_user',JSON.stringify(j.user));ls.set('byx_acc_ck',String(Date.now()));if(j.user.owner!==w.owner||j.user.beta!==w.beta)render();ownerPro();proRestore();invJoin()}else if(j.err==='sess'||j.err==='banned'){ls.set('byx_sess','');ls.set('byx_user','');if(j.err==='banned')toast(ACCERR.banned);GATE=null;gateCheck()}}
 async function trialStart(o){o=o||{};if(!ls.get('byx_sess')){accLogin();return}
  const run=async()=>{const j=await api('trial',{sess:ls.get('byx_sess'),dev:devId(),agree:ls.get('byx_agree')||''});
   if(j.ok){ls.set('byx_trial','1');ls.del('byx_ended');ls.set('byx_tok',j.token);ls.set('byx_exp',String(j.exp));ls.set('byx_until',String(j.until));D.pro=true;toast('3 ڕۆژ پڕۆت بۆ کرایەوە');await reloadData();if(o.after){render();o.after()}else{location.hash='#analysis';render()}return}

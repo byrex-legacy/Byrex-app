@@ -155,6 +155,10 @@ async function activate(env, req) {
     if (!u) return json({ ok: false, err: 'login' });
     if (rec.acct && rec.acct !== u.id) return json({ ok: false, err: 'acct' });
     if (!rec.acct) { rec.acct = u.id; rec.acctName = u.name; rec.acctPhone = u.phone; await putRec(env, code, rec); }
+    if (!rec.owner) await env.KV.put('ua:' + u.id, code);
+    // the code belongs to this account only, so a new phone of the same account takes the place of the oldest one
+    rec.devs = rec.devs || [];
+    if (!rec.devs.includes(dev)) while (rec.devs.length >= MAX_DEVICES) rec.devs.shift();
   }
   rec.devs = rec.devs || [];
   if (!rec.devs.includes(dev)) {
@@ -214,9 +218,46 @@ async function trialApi(env, req) {
   const rec = { t: 'days', m: null, days: TRIAL_DAYS, until: now + TRIAL_DAYS * 864e5, note: 'تاقیکردنەوە ' + u.name, trial: true, devs: [dev], agree: { [dev]: ag.id }, first: now, off: false, created: now, acct: u.id, acctName: u.name, acctPhone: u.phone };
   await putRec(env, code, rec);
   u.trial = code;
-  await Promise.all([env.KV.put('u:' + u.id, JSON.stringify(u)), env.KV.put('tr:' + u.phone, code), env.KV.put('trd:' + dev, code), env.KV.put('pd:' + dev, code)]);
+  await Promise.all([env.KV.put('u:' + u.id, JSON.stringify(u)), env.KV.put('tr:' + u.phone, code), env.KV.put('trd:' + dev, code), env.KV.put('pd:' + dev, code), env.KV.put('ua:' + u.id, code)]);
   const exp = expiryFor(rec);
   return json({ ok: true, token: await makeToken(env, { c: code, d: dev, e: exp }), exp, type: rec.t, until: rec.until });
+}
+
+// ---------- Pro follows the account: signing in on a new phone, or after the app was deleted, brings the account's code back ----------
+// ua:<account id> = the account's latest Pro code ('-' once we looked and found none)
+async function restorePro(env, req) {
+  const { sess, dev } = await req.json().catch(() => ({}));
+  if (!env.TG_BOT_TOKEN || !validDev(dev)) return json({ ok: false, err: 'login' });
+  const u = await acctOf(env, sess, dev, readToken);
+  if (!u) return json({ ok: false, err: 'login' });
+  let code = await env.KV.get('ua:' + u.id);
+  if (!code) { // codes from before this index: look through them once for this account
+    let cur, best = null;
+    do {
+      const l = await env.KV.list({ prefix: 'c:', cursor: cur });
+      for (const k of l.keys) { const r = await getRec(env, k.name.slice(2)); if (r && r.acct === u.id && !r.owner && (!best || (r.first || r.created || 0) > (best.r.first || best.r.created || 0))) best = { c: k.name.slice(2), r }; }
+      cur = l.list_complete ? null : l.cursor;
+    } while (cur);
+    code = best ? best.c : '-';
+    await env.KV.put('ua:' + u.id, code);
+  }
+  if (code === '-') return json({ ok: false, err: 'none' });
+  const rec = await getRec(env, code);
+  if (!rec || rec.acct !== u.id) return json({ ok: false, err: 'none' });
+  const bad = codeProblem(rec);
+  if (bad) return json({ ok: false, err: bad });
+  rec.devs = rec.devs || [];
+  if (!rec.devs.includes(dev)) {
+    rec.devs.push(dev);
+    while (rec.devs.length > MAX_DEVICES) rec.devs.shift();
+    // the account already agreed to the terms when the code was first used: keep that proof for the new phone too
+    const ag0 = Object.values(rec.agree || {})[0];
+    if (ag0) rec.agree = Object.assign(rec.agree || {}, { [dev]: ag0 });
+    await env.KV.put('pd:' + dev, code);
+    await putRec(env, code, rec);
+  }
+  const exp = expiryFor(rec);
+  return json({ ok: true, token: await makeToken(env, { c: code, d: dev, e: exp }), exp, type: rec.t, month: rec.m || null, until: rec.until || null });
 }
 
 async function check(env, req) {
@@ -638,6 +679,7 @@ export default {
         if (p === '/api/check' && req.method === 'POST') return await check(env, req);
         if (p === '/api/trial' && req.method === 'POST') return await trialApi(env, req);
         if (p === '/api/owner' && req.method === 'POST') return await ownerPro(env, req);
+        if (p === '/api/restore' && req.method === 'POST') return await restorePro(env, req);
         if (p.startsWith('/api/payreq/') && req.method === 'POST') return await payReq(env, req, p.slice(12));
         if (p.startsWith('/api/chat/') && req.method === 'POST') return await chatApi(env, req, p.slice(10), readToken);
         if (p.startsWith('/api/room/') && req.method === 'POST') return await roomApi(env, req, p.slice(10), readToken);
