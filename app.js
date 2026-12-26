@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261226e';
+const APPV='20261226f';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -2150,6 +2150,18 @@ html.lt .rxp{background:#fff!important}
 .rxp-g{display:block;width:40px;height:5px;border-radius:3px;background:rgba(var(--inkc),.2);margin:10px auto 2px;flex:none}
 .rxp-h{min-height:52px!important;padding-top:4px!important}
 .rxp.sl .rxp-h{padding-left:70px!important}.rxp.sr .rxp-h{padding-right:70px!important}
+/* Rexo in the new look: a clean gold ring, no rainbow glow; flat card bubbles */
+.rxfab{animation:none!important;background:#121214!important;box-shadow:0 0 0 1.5px rgba(228,194,122,.75),0 12px 26px -10px rgba(0,0,0,.85)!important}
+.rxfab::before{display:none!important}
+.rxfab::after{inset:-5px!important;border:1px solid rgba(228,194,122,.4)!important;box-shadow:none!important;animation:rxpl 3.2s ease-out infinite!important}
+.rxfab i{background:var(--rd,#F2716A)!important;border-color:#0A0A0B!important}
+html.lt .rxfab{background:#fff!important;box-shadow:0 0 0 1.5px rgba(154,116,40,.6),0 10px 22px -10px rgba(60,40,10,.4)!important}
+.rxb{background:var(--card,#131315)!important;border:1px solid rgba(228,194,122,.35)!important;border-radius:16px!important;box-shadow:0 14px 30px -12px rgba(0,0,0,.8)!important;color:inherit!important}
+html.lt .rxb{background:#fff!important;border-color:rgba(154,116,40,.3)!important}
+.cm.r>img{width:30px!important;height:30px!important;border-radius:10px!important;border:1px solid rgba(228,194,122,.4);background:#121214;object-fit:cover}
+.cm.r small{color:var(--am)!important;font-weight:700;opacity:1!important}
+.cm.r p{border-radius:20px 20px 20px 6px!important}
+.cm.r.typ p i{background:var(--am)!important}
 `;
 document.head.insertAdjacentHTML('beforeend','<style>'+CSS+'</style>');
 
