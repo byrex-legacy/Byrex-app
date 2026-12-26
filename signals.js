@@ -209,7 +209,7 @@ const RUNNING = ['open', 'tp1', 'tp2'];
 
 export async function tick(env, now = Date.now(), opts = {}) {
   const health = { last: now, err: null };
-  if (!tdKey(env)) { health.err = 'no_key'; await kput(env, 'sig:health', health); return; }
+  if (!tdKey(env)) { health.err = 'no_key'; const h0 = await kget(env, 'sig:health', null); if (!h0 || h0.err !== 'no_key' || now - (h0.last || 0) > 30 * 6e4) await kput(env, 'sig:health', health); return; }
   const list = await kget(env, 'sig:list', []);
   const open = list.filter(x => RUNNING.includes(x.status));
   const active = Object.keys(WINDOWS).filter(w => WINDOWS[w].inWin(now - 300e3) || WINDOWS[w].inWin(now));
@@ -229,6 +229,7 @@ export async function tick(env, now = Date.now(), opts = {}) {
       const W = WINDOWS[w], key = W.key(now - 300e3);
       let day = await kget(env, 'sig:day' + w, null);
       if (!day || day.day !== key) day = { day: key, w };
+      const day0 = JSON.stringify(day);
       if (day.done) continue;
       m5 = m5 || await td(env, '5min', 80);
       if (!day.plan) {
@@ -247,13 +248,14 @@ export async function tick(env, now = Date.now(), opts = {}) {
           day.done = 'trade'; changed = true;
         } else if (f.skip) day.done = f.skip;
       }
-      await kput(env, 'sig:day' + w, day);
+      if (JSON.stringify(day) !== day0) await kput(env, 'sig:day' + w, day);
     }
     if (changed) await kput(env, 'sig:list', list);
   } catch (e) {
     health.err = String(e.message || e).slice(0, 200);
   }
-  await kput(env, 'sig:health', health);
+  const h0 = await kget(env, 'sig:health', null);
+  if (!h0 || h0.err !== health.err || now - (h0.last || 0) > 30 * 6e4) await kput(env, 'sig:health', health);
 }
 
 export async function adminSignals(env) {

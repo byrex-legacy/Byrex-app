@@ -334,7 +334,10 @@ async function tradeTick(env, now = Date.now()) {
   const bars = {};
   for (const a of open) {
     const t = a.trade, rs = TRRESET[a.id] || '', k = 'tr:' + a.id + rs, buy = t.dir === 'buy', P = TRPIP(a.sym), tps = t.tps || [80, 150, 300], nm = trn(a.sym);
-    const st = JSON.parse(await env.KV.get(k) || 'null') || { live: !t.pend, best: 0, done: 0, ts: Date.parse(t.at) };
+    const raw = await env.KV.get(k);
+    const st = JSON.parse(raw || 'null') || { live: !t.pend, best: 0, done: 0, ts: Date.parse(t.at) };
+    // save only when the trade's state changed (or every 6 hours to keep our place): saves hundreds of storage writes a day
+    const sig = o => JSON.stringify({ ...o, ts: 0 }), sig0 = sig(st), ts0 = st.ts;
     if (st.done) continue;
     try { bars[a.sym] = bars[a.sym] || await bars5(a.sym); } catch (e) { continue; }
     const say = (ev, ku, ar, en) => addMessage(env, { id: `tr-${a.id}${rs}-${ev}`, kind: 'trade', title: ku[0], body: ku[1], url: '#analysis', i18n: { ar: { title: ar[0], body: ar[1] }, en: { title: en[0], body: en[1] } } });
@@ -375,7 +378,7 @@ async function tradeTick(env, now = Date.now()) {
       }
       if (st.best === 3) { st.done = 1; st.res = { o: 'hit', p: tps[2], n: 3, at: new Date(b.t).toISOString() }; break; }
     }
-    await env.KV.put(k, JSON.stringify(st), { expirationTtl: 14 * 864e5 });
+    if (!raw || sig(st) !== sig0 || st.ts - ts0 > 6 * 36e5) await env.KV.put(k, JSON.stringify(st), { expirationTtl: 14 * 864e5 });
     // the one result the app shows: the same check that sent the notifications (5-minute candles)
     if (st.res && !(await env.KV.get('trres:' + a.id))) {
       await env.KV.put('trres:' + a.id, JSON.stringify(st.res));
