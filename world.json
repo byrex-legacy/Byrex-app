@@ -1,5 +1,49 @@
 [
   {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-26T05:00:00Z",
+    "title": "ئەمڕۆ ئەنجومەنی وەزیرانی عێراق دەنگ لەسەر بودجەی 2027 دەدات",
+    "body": "ئەنجومەنی وەزیرانی عێراق بڕیارە ئەمڕۆ شەممە دەنگ لەسەر پڕۆژەی بودجەی 2027 بدات، دوای دوو جار دواخستن. حکومەتی هەرێم داوای 14.14% دەکات بەپێی ڕێژەی دانیشتووان، بەڵام بەغدا 12.68% پێشنیار کردووە. دوای دەنگدان پڕۆژەکە دەنێردرێت بۆ پەرلەمان.",
+    "title_ar": "مجلس الوزراء العراقي يصوت اليوم على موازنة 2027",
+    "body_ar": "من المقرر أن يصوت مجلس الوزراء العراقي اليوم السبت على مشروع موازنة 2027، بعد تأجيله مرتين. وتطالب حكومة إقليم كوردستان بحصة 14.14% وفق نسبة السكان، فيما اقترحت بغداد 12.68%. وسيُحال المشروع إلى البرلمان بعد التصويت.",
+    "title_en": "Iraqi cabinet set to vote on 2027 budget today",
+    "body_en": "Iraq's cabinet is due to vote on the draft 2027 budget on Saturday, after delaying it twice. The KRG wants a 14.14% share based on population, while Baghdad has proposed 12.68%. After the vote, the draft goes to parliament."
+  },
+  {
+    "cat": "politics",
+    "country": "ئێران",
+    "at": "2026-12-26T01:00:00Z",
+    "title": "عێراقچی: هیچ گفتوگۆیەکی جددی بۆ ئاگربەست لەگەڵ ئەمریکا نییە",
+    "body": "عەباس عێراقچی، وەزیری دەرەوەی ئێران، بە تاس-ی گوت ئێستا هیچ گفتوگۆیەکی جددی لەسەر ئاگربەست لەگەڵ ئەمریکا نییە. گوتی دوای هەڵبژاردنی ناوەڕاستی خولی ئەمریکا، هیچ هەنگاوێکی جددی لە واشنتۆنەوە نەبینراوە.",
+    "title_ar": "عراقجي: لا مفاوضات جدية مع واشنطن بشأن وقف إطلاق النار",
+    "body_ar": "قال وزير الخارجية الإيراني عباس عراقجي لوكالة تاس إنه لا توجد حاليا مفاوضات جدية مع الولايات المتحدة بشأن وقف إطلاق النار. وأضاف أن طهران لم ترَ أي تحرك جدي من واشنطن منذ الانتخابات النصفية الأمريكية.",
+    "title_en": "Araghchi: no serious ceasefire talks with the US",
+    "body_en": "Iranian Foreign Minister Abbas Araghchi told TASS there are currently no serious negotiations with the US on a ceasefire. He said Tehran has seen no serious moves from Washington since the US midterm elections."
+  },
+  {
+    "cat": "security",
+    "country": "ئۆکرانیا",
+    "at": "2026-12-25T22:11:00Z",
+    "title": "کیێڤ دوای کۆتایی ئاگربەستی کریسمس بە مووشەک کرایە ئامانج",
+    "body": "نزیکەی یەک کاتژمێر دوای کۆتایی ئاگربەستی 48 کاتژمێری کریسمس، کیێڤ کەوتە بەر هێرشی مووشەکی باڵیستی. سەرۆکی شارەوانی گوتی دامەزراوەیەکی ژێرخان پێکرا و کارەبا و ئاو لە هەندێک ناوچە بڕا. هێشتا زانیاری لەسەر قوربانی نییە.",
+    "title_ar": "صواريخ روسية تضرب كييف بعد انتهاء هدنة عيد الميلاد",
+    "body_ar": "تعرضت كييف لهجوم بصواريخ باليستية بعد نحو ساعة من انتهاء هدنة عيد الميلاد التي استمرت 48 ساعة. وقال رئيس البلدية إن منشأة للبنية التحتية أصيبت، مع انقطاع الكهرباء والمياه في أجزاء من المدينة. ولا معلومات بعد عن ضحايا.",
+    "title_en": "Missiles hit Kyiv after Christmas truce ends",
+    "body_en": "Kyiv came under ballistic missile attack about an hour after the 48-hour Christmas truce ended. The mayor said an infrastructure facility was hit, and parts of the city lost power and water. There is no word yet on casualties."
+  },
+  {
+    "cat": "security",
+    "country": "کوێت",
+    "at": "2026-12-25T18:00:00Z",
+    "title": "کەتائیب حزبوڵڵا بەرپرسیارێتی هێرشی درۆن بۆ سەر کوێت وەرگرت",
+    "body": "گرووپی چەکداری عێراقی کەتائیب حزبوڵڵا گوتی هێرشی درۆنی پێنجشەممە بنکەیەکی ئەمریکی لە کوێتی کردە ئامانج. کوێت گوتی درۆنەکان خراونەتە خوارەوە و زیانی ڕانەگەیاند. ئەم بانگەشەیە هێشتا پشتڕاست نەکراوەتەوە.",
+    "title_ar": "كتائب حزب الله تتبنى هجوم المسيّرات على الكويت",
+    "body_ar": "أعلنت جماعة كتائب حزب الله العراقية أن هجوم المسيّرات يوم الخميس استهدف قاعدة أمريكية في الكويت. وقال الجيش الكويتي إن دفاعاته الجوية اعترضت المسيّرات، ولم يُعلن عن أضرار. ولم يتأكد هذا الادعاء بعد.",
+    "title_en": "Kataib Hezbollah claims drone attack on Kuwait",
+    "body_en": "The Iraqi armed group Kataib Hezbollah said Thursday's drone attack targeted a US base in Kuwait. Kuwait's army said its air defenses intercepted the drones, and no damage was reported. The claim is not yet confirmed."
+  },
+  {
     "cat": "politics",
     "country": "ئێران",
     "at": "2026-12-25T16:47:00Z",
@@ -42,6 +86,17 @@
     "body_ar": "قال المتحدث باسم الحرس الثوري إن مراكز الذكاء الاصطناعي الأمريكية في المنطقة ستكون أهدافا إذا استؤنفت الحرب. وأضاف أن أي هجوم سيوقف 25 مليون برميل يوميا من نفط المنطقة. ولم يتأكد هذا الرقم بعد.",
     "title_en": "IRGC threatens US AI centers and carriers",
     "body_en": "An IRGC spokesman said US AI centers in the region would be targets if the war resumes. He said an attack would halt 25 million barrels a day of regional oil. The figures are not confirmed."
+  },
+  {
+    "cat": "energy",
+    "country": "ئێران",
+    "at": "2026-12-25T12:00:00Z",
+    "title": "سوپای پاسداران: 2 تانکەری نەوت لە نزیک هورمز ئاگریان گرت",
+    "body": "هێزی دەریایی سوپای پاسداران گوتی 2 تانکەری نەوت لە ڕۆژهەڵاتی گەرووی هورمز بەر مین کەوتن و ئاگریان گرت. ئێران دەڵێت تانکەرەکان نەوتیان بە قاچاغ دەگواستەوە. ئەم بانگەشەیە بە سەربەخۆیی پشتڕاست نەکراوەتەوە.",
+    "title_ar": "الحرس الثوري: احتراق ناقلتي نفط قرب مضيق هرمز",
+    "body_ar": "قالت القوة البحرية للحرس الثوري إن ناقلتي نفط اشتعلت فيهما النيران بعد اصطدامهما بألغام بحرية شرق مضيق هرمز. وتقول إيران إن الناقلتين كانتا تهرّبان النفط. ولم يتأكد هذا الادعاء من مصدر مستقل.",
+    "title_en": "IRGC: 2 oil tankers on fire near Hormuz",
+    "body_en": "The IRGC navy said 2 oil tankers caught fire after hitting naval mines east of the Strait of Hormuz. Iran says the tankers were smuggling oil. The claim has not been independently confirmed."
   },
   {
     "cat": "security",
@@ -383,60 +438,5 @@
     "body_ar": "قال دونالد ترامب إن كميات النفط التي تعبر مضيق هرمز تفوق حاليا ما كانت عليه قبل اندلاع الحرب في فبراير. وأشاد بالحصار البحري الأمريكي المفروض على إيران. في المقابل تقول إيران إن المضيق مغلق أمام السفن المخالفة.",
     "title_en": "Trump says more oil flows via Hormuz than before war",
     "body_en": "Donald Trump said more oil now passes through the Strait of Hormuz than before the war began in February. He also praised the US naval blockade of Iran. Iran says the strait is closed to ships that break its rules."
-  },
-  {
-    "cat": "security",
-    "country": "ئێران",
-    "at": "2026-12-24T02:30:00Z",
-    "title": "ئێران: 4 تانکەر لە گەرووی هورمز بەر مین کەوتن",
-    "body": "ئێران دەڵێت لانیکەم 4 تانکەری نەوت ڕۆژی چوارشەممە لە کاتی تێپەڕینیان بە گەرووی هورمز بەر مینی دەریایی کەوتن و ئاگریان گرت. ئەم هەواڵە هێشتا پشتڕاست نەکراوەتەوە. ناوی تانکەرەکان و ژمارەی قوربانی بڵاو نەکراوەتەوە.",
-    "title_ar": "إيران: 4 ناقلات اصطدمت بألغام في مضيق هرمز",
-    "body_ar": "قالت إيران إن 4 ناقلات نفط على الأقل اصطدمت بألغام بحرية واشتعلت فيها النيران أثناء عبورها مضيق هرمز يوم الأربعاء. ولم يتأكد الخبر بعد من مصدر مستقل. ولم تُكشف أسماء الناقلات ولا أي حصيلة للضحايا.",
-    "title_en": "Iran says 4 tankers hit mines in Hormuz",
-    "body_en": "Iran says at least 4 oil tankers hit sea mines and caught fire while crossing the Strait of Hormuz on Wednesday. The claim is not yet independently confirmed. No tanker names or casualty figures were given."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-23T22:02:00Z",
-    "title": "ئەمریکا و چین ئاگربەستی بازرگانی 6 مانگ درێژ دەکەنەوە",
-    "body": "ترەمپ ڕایگەیاند ئاگربەستی بازرگانی لەگەڵ چین 6 مانگی تر درێژ دەکرێتەوە، تا مانگی 7ی 2027. ئاگربەستەکە باجی گومرگی بە نزمی دەهێڵێتەوە و سنووری هەناردەی کانزا دەگمەنەکان سووک دەکات. چین هێشتا درێژکردنەوەکەی پشتڕاست نەکردووەتەوە.",
-    "title_ar": "واشنطن تعلن تمديد الهدنة التجارية مع الصين 6 أشهر",
-    "body_ar": "أعلن الرئيس الأمريكي دونالد ترامب تمديد الهدنة التجارية مع الصين 6 أشهر إضافية حتى يوليو 2027. وتُبقي الهدنة على رسوم جمركية أقل وتخفف القيود على صادرات المعادن النادرة. ولم تؤكد بكين التمديد حتى الآن.",
-    "title_en": "US says China trade truce extended 6 months",
-    "body_en": "President Trump said the trade truce with China is extended by 6 months, to July 2027. The truce keeps tariffs lower and eases limits on rare earth exports. Beijing has not yet confirmed the extension."
-  },
-  {
-    "cat": "economy",
-    "country": "جیهان",
-    "at": "2026-12-23T22:00:00Z",
-    "title": "زێڕ دوای داتای لاوازی ئەمریکا بەرز بووەوە بۆ 3620 دۆلار",
-    "body": "نرخی ئۆنسەیەک زێڕ ڕۆژی چوارشەممە نزیکەی 0.6% بەرز بووەوە و لە دەوروبەری 3620 دۆلار داخرا. لە ئەمریکا داواکاریی کاڵا بەردەوامەکان 1.6% و فرۆشی خانووی نوێ 11% دابەزین. بازاڕەکانی ئەمریکا ئەمڕۆ بەهۆی ئێوارەی کریسمس زووتر دادەخرێن.",
-    "title_ar": "الذهب يرتفع إلى نحو 3620 دولارا بعد بيانات أمريكية ضعيفة",
-    "body_ar": "ارتفع سعر أونصة الذهب نحو 0.6% يوم الأربعاء ليغلق قرب 3620 دولارا. وتراجعت طلبيات السلع المعمرة في الولايات المتحدة 1.6% ومبيعات المنازل الجديدة 11%. وتغلق الأسواق الأمريكية اليوم مبكرا عشية عيد الميلاد.",
-    "title_en": "Gold rises to about $3620 after weak US data",
-    "body_en": "Gold rose about 0.6% on Wednesday to close near $3620 an ounce. US durable goods orders fell 1.6% and new home sales dropped 11%. US markets close early today for Christmas Eve."
-  },
-  {
-    "cat": "security",
-    "country": "ئۆکرانیا",
-    "at": "2026-12-23T21:01:00Z",
-    "title": "ئاگربەستی کریسمس دوای کوشتنی 20 کەس دەستی پێکرد",
-    "body": "ئاگربەستی 48 کاتژمێری نێوان ڕووسیا و ئۆکرانیا شەوی چوارشەممە دەستی پێکرد. پێش ئاگربەستەکە هێرشەکانی ڕووسیا لانیکەم 20 کەسیان کوشت. ئەمە یەکەمی 3 ئاگربەستی جەژنە کە ئەمریکا ڕێکی خستووە.",
-    "title_ar": "هدنة الميلاد تبدأ بعد مقتل 20 شخصا",
-    "body_ar": "بدأت هدنة مدتها 48 ساعة بين روسيا وأوكرانيا مساء الأربعاء. وقبل سريانها أسفرت الهجمات الروسية عن مقتل 20 شخصا على الأقل. وهذه أولى 3 هدنات للأعياد بوساطة أمريكية.",
-    "title_en": "Christmas truce begins after strikes kill 20",
-    "body_en": "A 48-hour truce between Russia and Ukraine began on Wednesday night. Russian strikes before it killed at least 20 people. It is the first of 3 US-brokered holiday truces."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-23T21:00:00Z",
-    "title": "وەزارەتی نەوتی عێراق: هەناردەی نەوت بەردەوامە",
-    "body": "گوتەبێژی وەزارەتی نەوت گوتی هەناردەی نەوت سەرەڕای هێرشی درۆن بۆ سەر تانکەرەکان لە نزیک بەسرە بەردەوامە، بەڵام هێرشی زیاتر زیان بە بارکردنی داهاتوو دەگەیەنێت. پێشتر بەرپرسێکی ئەمنی گوتبووی عێراق ڕۆژی چوارشەممە نەیتوانی نەوت هەناردە بکات. هێشتا لایەنی هێرشکەر دیاری نەکراوە.",
-    "title_ar": "وزارة النفط العراقية: الصادرات مستمرة رغم الهجمات",
-    "body_ar": "قال المتحدث باسم وزارة النفط إن صادرات النفط مستمرة رغم هجمات المسيّرات على ناقلات قرب البصرة، محذرا من أن أي هجمات جديدة ستضر بالشحنات المقبلة. وكان مسؤول أمني قد قال إن العراق لم يتمكن من تصدير النفط يوم الأربعاء. ولم تُحدَّد الجهة المنفذة بعد.",
-    "title_en": "Iraq oil ministry says exports continue despite attacks",
-    "body_en": "The oil ministry spokesman said exports are continuing despite drone attacks on tankers near Basra, but warned more attacks would hurt future shipments. Earlier, a security official said Iraq could not export oil on Wednesday. The attacker has not been identified."
   }
 ]
