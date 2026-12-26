@@ -1,0 +1,14 @@
+{
+ "domain": "byrex.com",
+ "checked": "2026-12-26T05:48Z",
+ "registered": true,
+ "codes": [
+  "client delete prohibited",
+  "client renew prohibited",
+  "client transfer prohibited",
+  "client update prohibited"
+ ],
+ "expires": "2027-12-01T05:00:00Z",
+ "updated": "2026-12-02T12:50:55Z",
+ "state": "registered"
+}
