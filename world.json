@@ -1,6 +1,72 @@
 [
   {
     "cat": "security",
+    "country": "عێراق",
+    "at": "2026-12-26T16:29:00Z",
+    "title": "عێراق هێزە ئەمنییەکانی خستە باری ئامادەباشی تەواو",
+    "body": "عێراق دوای هەڕەشەکانی کەتائیب حزبوڵڵا هێزە ئەمنی و سەربازییەکانی خستە بەرزترین ئاستی ئامادەباشی. یاسر مالیکی وەزیری ناوخۆ فەرمانی بە بڵاوکردنەوەی هێز لە سەرتاسەری بەغدا دا. دەزگای دژە تیرۆر ڕایگەیاند بە \"مستێکی ئاسنین\" وەڵامی هەر هەڕەشەیەک دەداتەوە.",
+    "title_ar": "العراق يضع قواته الأمنية في أعلى درجات التأهب",
+    "body_ar": "وضع العراق قواته الأمنية والعسكرية في أعلى درجات التأهب بعد تهديدات كتائب حزب الله. وأمر وزير الداخلية ياسر المالكي بنشر القوات في أنحاء بغداد. وأكد جهاز مكافحة الإرهاب أنه سيرد \"بيد من حديد\" على أي تهديد.",
+    "title_en": "Iraq puts security forces on highest alert",
+    "body_en": "Iraq put its security and military forces on the highest alert after threats from Kataib Hezbollah. Interior Minister Yasser al-Maliki ordered forces deployed across Baghdad. The Counter-Terrorism Service said it would respond \"with an iron fist\" to any threat."
+  },
+  {
+    "cat": "security",
+    "country": "فەلەستین",
+    "at": "2026-12-26T16:16:00Z",
+    "title": "هێرشەکانی ئیسرائیل لە غەززە 8 کەسیان کوشت",
+    "body": "بەرگری شارستانی فەلەستین ڕایگەیاند هێرشەکانی ئیسرائیل ئەمڕۆ 8 فەلەستینییان کوشتووە، یەکێکیان منداڵە. بەگوێرەی بەرگری شارستانی، لە بەیانییەوە زیاتر لە 5 هێرش کراوە.",
+    "title_ar": "غارات إسرائيلية تقتل 8 أشخاص في غزة",
+    "body_ar": "قال الدفاع المدني الفلسطيني إن غارات إسرائيلية قتلت اليوم 8 فلسطينيين بينهم طفل. وأوضح أن أكثر من 5 عمليات استهداف نُفذت منذ ساعات الصباح الأولى.",
+    "title_en": "Israeli strikes kill 8 in Gaza",
+    "body_en": "Israeli strikes killed 8 Palestinians, including a child, on Saturday, Palestinian Civil Defence said. It said there were possibly more than 5 strikes since the early hours."
+  },
+  {
+    "cat": "security",
+    "country": "ئۆکرانیا",
+    "at": "2026-12-26T13:40:00Z",
+    "title": "زێلێنسکی: ڕووسیا ئامادەی هێرشێکی گەورەیە پێش کۆتایی ساڵ",
+    "body": "زێلێنسکی گوتی ڕووسیا لە 25ی مانگەوە تا بەیانی 26 بە 11 مووشەکی بالیستی و دەیان درۆن هێرشی کردووە. لە کیێڤ لانیکەم 3000 باڵەخانەی نیشتەجێبوون بێ گەرمکەرەوەن. گوتیشی ڕووسیا مووشەک کۆ دەکاتەوە بۆ هێرشێکی گەورە لە ڕۆژانی کۆتایی ساڵدا.",
+    "title_ar": "زيلينسكي: روسيا تحضّر لضربة كبيرة قبل نهاية العام",
+    "body_ar": "قال زيلينسكي إن روسيا شنت هجمات بـ11 صاروخا باليستيا وعشرات المسيّرات بين 25 الشهر وصباح 26. وبقيت 3000 بناية سكنية على الأقل في كييف بلا تدفئة. وأضاف أن موسكو تجمع الصواريخ لضربة واسعة في الأيام الأخيرة من العام.",
+    "title_en": "Zelensky: Russia preparing big strike before year end",
+    "body_en": "Zelensky said Russia used 11 ballistic missiles and dozens of drones from December 25 to the morning of December 26. At least 3000 apartment buildings in Kyiv have no heating. He said Russia is stockpiling missiles for a massive strike in the last days of the year."
+  },
+  {
+    "cat": "politics",
+    "country": "لوبنان",
+    "at": "2026-12-26T12:46:00Z",
+    "title": "لایەنگرانی حزبوڵڵا ڕێگای فڕۆکەخانەی بەیرووتیان گرت",
+    "body": "لایەنگرانی حزبوڵڵا دوای پشووی کریسمس ناڕەزایەتییەکانیان دژی حکومەت دەستپێکردەوە و ڕێگاکانی فڕۆکەخانەی بەیرووتیان گرت. ناڕەزایەتییەکان دوای ئەوە دەستیان پێکرد کە حکومەت دۆسیەی تەقەمەنییە دەستبەسەرداگیراوەکانی حزبوڵڵای نارد بۆ دادگا.",
+    "title_ar": "أنصار حزب الله يقطعون طريق مطار بيروت",
+    "body_ar": "استأنف أنصار حزب الله احتجاجاتهم ضد الحكومة بعد توقف خلال عيد الميلاد، وقطعوا الطرق المؤدية إلى مطار بيروت. وبدأت الاحتجاجات بعد إحالة الحكومة ملف متفجرات مضبوطة تعود للحزب إلى القضاء.",
+    "title_en": "Hezbollah supporters block Beirut airport roads",
+    "body_en": "Hezbollah supporters resumed anti-government protests after a Christmas pause and blocked roads to Beirut airport. The protests began after the government sent a case over seized Hezbollah explosives to court."
+  },
+  {
+    "cat": "security",
+    "country": "عێراق",
+    "at": "2026-12-26T12:40:00Z",
+    "title": "کەتائیب حزبوڵڵا داوای کرد خەڵک لە باڵیۆزخانەی ئەمریکا دوور بکەونەوە",
+    "body": "کەتائیب حزبوڵڵا داوای لە دانیشتووانی نزیک باڵیۆزخانەی ئەمریکا لە بەغدا کرد لە کاتژمێر 6ی ئێوارەوە لانیکەم 250 مەتر دوور بکەونەوە. ئەم داوایە دوای ئەوە هات کە هێزە عێراقییەکان چەند فەرماندە و چەکدارێکی گرووپەکەیان دەستگیر کرد. سەرچاوەیەکی ئەمنی گوتی ئۆپەراسیۆنەکە بەردەوامە.",
+    "title_ar": "كتائب حزب الله تطالب السكان بالابتعاد عن السفارة الأمريكية",
+    "body_ar": "دعت كتائب حزب الله سكان المناطق القريبة من السفارة الأمريكية في بغداد إلى الابتعاد 250 مترا على الأقل اعتبارا من السادسة مساء. وجاءت الدعوة بعد اعتقال القوات العراقية عددا من قادة الفصيل ومقاتليه. وقال مصدر أمني إن العملية مستمرة.",
+    "title_en": "Kataib Hezbollah tells residents to move away from US embassy",
+    "body_en": "Kataib Hezbollah told residents near the US embassy in Baghdad to stay at least 250 meters away from 6 p.m. The warning came after Iraqi forces arrested several of the group's commanders and fighters. A security official said the operation is continuing."
+  },
+  {
+    "cat": "energy",
+    "country": "ئێران",
+    "at": "2026-12-26T11:30:00Z",
+    "title": "ئێران: 4 تانکەر لە نزیک هورمز تووشی مین بوون و ئاگریان گرت",
+    "body": "سوپای ئێران ڕایگەیاند ئەمڕۆ 4 تانکەر لە نزیک گەرووی هورمز بەر مین کەوتوون و ئاگریان گرتووە. بەگوتەی ئێران تانکەرەکان بە ڕێگای بێ مۆڵەتدا تێدەپەڕین. ڕۆیتەرز نەیتوانی هەواڵەکە پشتڕاست بکاتەوە.",
+    "title_ar": "إيران: 4 ناقلات تشتعل بعد اصطدامها بألغام قرب هرمز",
+    "body_ar": "أعلن الجيش الإيراني أن 4 ناقلات اشتعلت فيها النيران اليوم بعد اصطدامها بألغام قرب مضيق هرمز. وقالت طهران إن الناقلات كانت تعبر من ممرات غير مرخصة. ولم تتمكن رويترز من التحقق من ذلك.",
+    "title_en": "Iran: 4 tankers on fire after hitting mines near Hormuz",
+    "body_en": "Iran's military said 4 tankers caught fire on Saturday after hitting mines near the Strait of Hormuz. Iran said the ships were using routes it had not approved. Reuters could not verify the report."
+  },
+  {
+    "cat": "security",
     "country": "ئۆکرانیا",
     "at": "2026-12-26T10:11:00Z",
     "title": "1 کوژراو و 13 بریندار لە هێرشی ڕووسیا بۆ سەر کیێڤ",
@@ -75,6 +141,17 @@
     "body_ar": "تعرضت كييف لهجوم بصواريخ باليستية بعد نحو ساعة من انتهاء هدنة عيد الميلاد التي استمرت 48 ساعة. وقال رئيس البلدية إن منشأة للبنية التحتية أصيبت، مع انقطاع الكهرباء والمياه في أجزاء من المدينة. ولا معلومات بعد عن ضحايا.",
     "title_en": "Missiles hit Kyiv after Christmas truce ends",
     "body_en": "Kyiv came under ballistic missile attack about an hour after the 48-hour Christmas truce ended. The mayor said an infrastructure facility was hit, and parts of the city lost power and water. There is no word yet on casualties."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-25T20:43:00Z",
+    "title": "هەورامی: کورد کەمتر لە 2%ی سوپای عێراقە",
+    "body": "پێشەوا هەورامی وتەبێژی حکومەتی هەرێم گوتی ڕێژەی کورد لە سوپای فیدراڵدا ناگاتە 2%. داوای کرد مووچەی پێشمەرگە لەگەڵ مووچەی سوپای عێراق بدرێت و پێشمەرگە چەک و پێداویستی وەک هێزەکانی تر وەربگرێت.",
+    "title_ar": "هورامي: نسبة الكورد في الجيش العراقي أقل من 2%",
+    "body_ar": "قال المتحدث باسم حكومة إقليم كوردستان بيشوا هورامي إن نسبة الكورد في الجيش الاتحادي لا تبلغ 2%. وطالب بصرف رواتب البيشمركة مع رواتب الجيش العراقي، وتزويدها بالسلاح والتجهيزات أسوة ببقية القوات.",
+    "title_en": "Hawramani: Kurds under 2% of Iraqi army",
+    "body_en": "KRG spokesman Peshawa Hawramani said Kurds make up less than 2% of the federal army. He asked that Peshmerga salaries be paid at the same time as Iraqi army salaries and that Peshmerga get weapons and supplies like other forces."
   },
   {
     "cat": "security",
@@ -361,82 +438,5 @@
     "body_ar": "أزالت شرطة كركوك يوم الخميس علم كوردستان من حي الشورجة بأمر من قيادة عمليات كركوك. وكان العلم قد رُفع بمناسبة يوم علم كوردستان في 17 كانون الأول. ووصف النائب عن الحزب الديمقراطي الكوردستاني شاخوان عبد الله الخطوة بأنها تمييز.",
     "title_en": "Federal police remove Kurdistan flags in Kirkuk",
     "body_en": "Kirkuk police on Thursday took down a Kurdistan flag in the Shorja district on orders from the Kirkuk Operations Command. The flag had been raised for Kurdistan Flag Day on December 17. KDP MP Shakhawan Abdullah called the move discrimination."
-  },
-  {
-    "cat": "security",
-    "country": "ئۆکرانیا",
-    "at": "2026-12-24T12:30:00Z",
-    "title": "ڕووسیا و ئۆکرانیا یەکتر بە شکاندنی ئاگربەستی کریسمس تۆمەتبار دەکەن",
-    "body": "وەزارەتی بەرگریی ڕووسیا دەڵێت هێزەکانی ئۆکرانیا هێرشیان بەردەوام بووە. زێلێنسکی دەڵێت ڕووسیا درۆن و تۆپخانەی بەکارهێناوە و خەڵک کوژراون. ئاگربەستەکە شەوی کریسمس کۆتایی دێت و هیچ لایەنێک پشتڕاست نەکراوەتەوە.",
-    "title_ar": "روسيا وأوكرانيا تتبادلان الاتهامات بخرق هدنة عيد الميلاد",
-    "body_ar": "قالت وزارة الدفاع الروسية إن القوات الأوكرانية واصلت هجماتها. واتهم زيلينسكي روسيا باستخدام المسيّرات والمدفعية مما أوقع قتلى وجرحى. وتنتهي الهدنة ليلة عيد الميلاد، ولم يتأكد بعد أي من الاتهامين.",
-    "title_en": "Russia and Ukraine accuse each other of breaking Christmas truce",
-    "body_en": "Russia's defense ministry said Ukrainian forces kept attacking its positions. Zelensky said Russia used drones and artillery and people were killed. The truce ends on Christmas night, and neither claim is confirmed yet."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-24T12:00:00Z",
-    "title": "زەیدی: بەنزینی 450 دینار بۆ هەرێم بە ڕاگرتنی قاچاخ بەستراوە",
-    "body": "سەرۆک وەزیرانی عێراق علی زەیدی دەڵێت دابەزاندنی نرخی بەنزین لە هەرێمی کوردستان بۆ 450 دینار بەستراوە بە ڕاگرتنی قاچاخ و پاراستنی سنوور. گوتیشی پاراستنی سنوور تەنها کاری حکوومەتی فیدراڵە. ئەنجومەنی وەزیران شەممە دەنگ لەسەر بودجەی 2027 دەدات.",
-    "title_ar": "الزيدي يربط خفض سعر البنزين في إقليم كوردستان إلى 450 دينارا بوقف التهريب",
-    "body_ar": "قال رئيس الوزراء العراقي علي الزيدي إن خفض سعر البنزين في إقليم كوردستان إلى 450 دينارا للتر مرهون بمنع التهريب وضبط الحدود. وأكد أن حماية الحدود من اختصاص الحكومة الاتحادية حصرا. ويصوت مجلس الوزراء يوم السبت على موازنة 2027.",
-    "title_en": "Zaidi ties 450-dinar gasoline in Region to ending smuggling",
-    "body_en": "Iraqi PM Ali al-Zaidi said cutting the gasoline price in the Kurdistan Region to 450 dinars a liter depends on stopping smuggling and securing the borders. He said border protection is solely a federal job. The cabinet votes on the 2027 budget on Saturday."
-  },
-  {
-    "cat": "economy",
-    "country": "جیهان",
-    "at": "2026-12-24T11:00:00Z",
-    "title": "زێڕ 0.84% بەرز بووەوە بۆ 3647 دۆلار",
-    "body": "نرخی زێڕ بەیانی پێنجشەممە 0.84% بەرز بووەوە بۆ 3647.41 دۆلار بۆ هەر ئۆنسەیەک. نرخی داخستنی پێشوو 3616.99 دۆلار بوو. بازرگانی بەهۆی کریسمسەوە کەمە.",
-    "title_ar": "الذهب يرتفع 0.84% إلى 3647 دولارا",
-    "body_ar": "ارتفع سعر الذهب صباح الخميس 0.84% إلى 3647.41 دولارا للأوقية. وكان سعر الإغلاق السابق 3616.99 دولارا. وتبقى التداولات ضعيفة بسبب عطلة عيد الميلاد.",
-    "title_en": "Gold rises 0.84% to $3647",
-    "body_en": "Gold rose 0.84% on Thursday morning to $3647.41 an ounce. The previous close was $3616.99. Trading is thin because of the Christmas holiday."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-24T10:30:00Z",
-    "title": "بانکی ناوەندیی عێراق: ئەمریکا سنووری کارتی مانگانە 10000 دۆلار پشتگیری دەکات",
-    "body": "بانکی ناوەندیی عێراق دەڵێت وەزارەتی داراییی ئەمریکا پشتگیری بەرزکردنەوەی سنووری کارتی بانکی بۆ 10000 دۆلار لە مانگێکدا دەکات. سنووری ئێستا 5 ملیۆن دینارە. هەروەها سنووردارکردنی دراوی جگە لە دۆلار لەسەر 3 بانک لابرا.",
-    "title_ar": "المركزي العراقي: واشنطن تدعم رفع سقف البطاقات إلى 10000 دولار شهريا",
-    "body_ar": "قال البنك المركزي العراقي إن وزارة الخزانة الأمريكية تدعم رفع السقف الشهري للبطاقات المصرفية إلى 10000 دولار. ويبلغ السقف الحالي 5 ملايين دينار. كما رُفعت القيود عن تعامل 3 مصارف بالعملات غير الدولار.",
-    "title_en": "Iraq central bank: US backs $10000 monthly card limit",
-    "body_en": "Iraq's central bank said the US Treasury supports raising the monthly limit on bank cards to $10000. The current limit is 5 million dinars. Curbs on non-dollar dealings were also lifted for 3 banks."
-  },
-  {
-    "cat": "security",
-    "country": "لوبنان",
-    "at": "2026-12-24T09:56:00Z",
-    "title": "حیزبوڵڵا خۆپیشاندانەکان بۆ 2 ڕۆژ ڕادەگرێت",
-    "body": "حیزبوڵڵا ڕایگەیاند بۆ جەژنی کریسمس خۆپیشاندان و داخستنی ڕێگاکان بۆ 2 ڕۆژ ڕادەگرێت. لایەنگرانی ئەو حیزبە زیاتر لە 3 هەفتەیە ڕێگاکان دادەخەن.",
-    "title_ar": "حزب الله يعلق الاحتجاجات يومين بمناسبة الميلاد",
-    "body_ar": "أعلن حزب الله تعليق الاحتجاجات وقطع الطرق لمدة يومين بمناسبة عيد الميلاد. ويواصل أنصار الحزب الاحتجاج وإغلاق الطرق منذ أكثر من 3 أسابيع.",
-    "title_en": "Hezbollah pauses protests for 2 days over Christmas",
-    "body_en": "Hezbollah announced a 2-day pause in protests and roadblocks for Christmas. Its supporters have been blocking roads for more than 3 weeks."
-  },
-  {
-    "cat": "energy",
-    "country": "ئێران",
-    "at": "2026-12-24T09:45:00Z",
-    "title": "سوپای پاسداران: 3 تانکەری تر بە مین لە هورمز تەقینەوە",
-    "body": "سوپای پاسداران ڕایگەیاند ئەمڕۆ 3 تانکەری نەوت لە گەرووی هورمز بەر مین کەوتن و ئاگریان گرت. سوپای ئێران دەڵێت لە 2 ڕۆژدا 11 کەشتی بەر مین کەوتوون. ئەم ژمارانە هێشتا بە سەربەخۆیی پشتڕاست نەکراونەتەوە.",
-    "title_ar": "الحرس الثوري: انفجار 3 ناقلات أخرى بألغام في هرمز",
-    "body_ar": "أعلن الحرس الثوري الإيراني اليوم أن 3 ناقلات نفط اصطدمت بألغام بحرية في مضيق هرمز واشتعلت فيها النيران. ويقول الجيش الإيراني إن 11 سفينة أصيبت خلال يومين. ولم يتأكد بعد من هذه الأرقام بشكل مستقل.",
-    "title_en": "IRGC says 3 more tankers hit mines in Hormuz",
-    "body_en": "Iran's Revolutionary Guard said 3 oil tankers hit sea mines in the Strait of Hormuz today and caught fire. Iran's army says 11 ships have been hit in 2 days. The figures are not yet independently confirmed."
-  },
-  {
-    "cat": "economy",
-    "country": "جیهان",
-    "at": "2026-12-24T07:16:00Z",
-    "title": "بازاڕەکانی ئاسیا بەرزبوونەوە، نیکەی 0.7% زیادی کرد",
-    "body": "پشکەکانی ئاسیا دوای درێژکردنەوەی ئاگربەستی بازرگانی ئەمریکا و چین بەرزبوونەوە. نیکەی 0.7% زیادی کرد بۆ 60615 و تایوان 2.1% بەرزبووەوە. دۆلار بەرامبەر یەن گەیشتە 161.92.",
-    "title_ar": "الأسهم الآسيوية ترتفع ونيكاي يصعد 0.7%",
-    "body_ar": "ارتفعت الأسهم الآسيوية بعد تمديد الهدنة التجارية بين الولايات المتحدة والصين. وصعد مؤشر نيكاي 0.7% إلى 60615، فيما ارتفع مؤشر تايوان 2.1%. وبلغ الدولار 161.92 ين.",
-    "title_en": "Asian shares rise, Nikkei up 0.7%",
-    "body_en": "Asian shares rose after the US-China trade truce was extended. The Nikkei gained 0.7% to 60615 and Taiwan's index rose 2.1%. The dollar traded at 161.92 yen."
   }
 ]
