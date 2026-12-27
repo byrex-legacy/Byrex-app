@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261227b';
+const APPV='20261227c';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -32,9 +32,9 @@ function renewBar(){const n=proLeft();
  return ''}
 
 /* styles live in app.css; if an older cached index.html did not link it, add it here */
-if(!document.querySelector('link[href^="app.css"]'))document.head.insertAdjacentHTML('beforeend','<link rel="stylesheet" href="app.css?v=20261227b">');
+if(!document.querySelector('link[href^="app.css"]'))document.head.insertAdjacentHTML('beforeend','<link rel="stylesheet" href="app.css?v=20261227c">');
 /* errors on users' phones are sent to our server (each one once, at most 5 per visit) so we can fix them */
-(()=>{if(window.BYREX_PREVIEW||!/^https:/.test(location.protocol))return;const seen=new Set();const send=(m,s,st)=>{try{m=String(m||'').slice(0,300);if(!m||m==='Script error.'||seen.size>=5||seen.has(m))return;if(s&&!String(s).includes(location.host))return;seen.add(m);const b=JSON.stringify({m,s:String(s||''),st:String(st||'').slice(0,300),p:location.hash,v:'20261227b'});if(navigator.sendBeacon)navigator.sendBeacon('/api/err',new Blob([b],{type:'application/json'}));else fetch('/api/err',{method:'POST',body:b,keepalive:true})}catch(e){}};
+(()=>{if(window.BYREX_PREVIEW||!/^https:/.test(location.protocol))return;const seen=new Set();const send=(m,s,st)=>{try{m=String(m||'').slice(0,300);if(!m||m==='Script error.'||seen.size>=5||seen.has(m))return;if(s&&!String(s).includes(location.host))return;seen.add(m);const b=JSON.stringify({m,s:String(s||''),st:String(st||'').slice(0,300),p:location.hash,v:'20261227c'});if(navigator.sendBeacon)navigator.sendBeacon('/api/err',new Blob([b],{type:'application/json'}));else fetch('/api/err',{method:'POST',body:b,keepalive:true})}catch(e){}};
 window.addEventListener('error',e=>{if(e&&e.message)send(e.message,(e.filename||'')+':'+(e.lineno||0)+':'+(e.colno||0),e.error&&e.error.stack)});
 window.addEventListener('unhandledrejection',e=>{const r=e&&e.reason;if(r&&(r.name==='AbortError'||/Failed to fetch|NetworkError|Load failed|network/i.test(String(r.message||r))))return;send('promise: '+(r&&r.message||r),location.host,r&&r.stack)})})();
 /* weak phones (2 GB memory or less): drop the glass blur on bars that sit over scrolling content */
@@ -1240,7 +1240,7 @@ function gate(){const a=ACC()||{},ok=CFG.OPEN||a.owner||a.beta;let o=document.ge
  o.addEventListener('click',e=>{if(mine(e))tap()});
  if(location.hash==='#login'&&!ls.get('byx_sess')){history.replaceState(null,'','#home');setTimeout(open5,400)}}
 /* until the first data arrives, these pages show soft placeholders instead of "nothing yet" */
-let DL=false;const UXNEW=false;/* placeholders and page fade: turned on after approval */
+let DL=false;const UXNEW=true;/* placeholders while data loads, and page fade */
 const SKV={analysis:['شیکاری',0,[112,46,156,156]],results:['ئەنجامەکان',1,[250,92,120,120]],news:['هەواڵ',0,[54,170,78,78,78]],past:['پێشووەکان',1,[76,76,76,76,76]],pa:['',1,[300,120,120]],oa:['',1,[300,120,120]]};
 function skelView(h){const v=SKV[h];return `${nTop(v[0],v[1])}<div class="skw" aria-busy="true" aria-label="بارکردن">${v[2].map(x=>`<div class="skb" style="height:${x}px"></div>`).join('')}</div>`}
 function render(){gate();try{wmApply()}catch(e){}let h=location.hash.slice(1);if(h==='tour'){history.replaceState(null,'','#home');h='home';setTimeout(tour,300)}if(h==='rexo'){history.replaceState(null,'','#home');h='home';setTimeout(rxOpen,350)}if(!VIEWS[h])h='home';rxFab(h);
