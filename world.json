@@ -1,5 +1,38 @@
 [
   {
+    "cat": "security",
+    "country": "ئیسرائیل",
+    "at": "2026-12-27T10:30:00Z",
+    "title": "ئیسرائیل چەند هێرشێکی کردە سەر دۆڵی بیقاعی لوبنان",
+    "body": "ئیسرائیل ڕۆژی یەکشەممە چەند هێرشێکی ئاسمانی کردە سەر ناوچەی بیقاع لە ڕۆژهەڵاتی لوبنان. بۆ یەکەمجار لە سەرەتای سێپتەمبەرەوە ئاگاداری چۆڵکردنی دا. 2 کارمەندی بەرگری شارستانی بریندار بوون.",
+    "title_ar": "إسرائيل تشن غارات على البقاع شرقي لبنان",
+    "body_ar": "شنت إسرائيل يوم الأحد سلسلة غارات جوية على منطقة البقاع شرقي لبنان. وأصدرت أول إنذار بالإخلاء في لبنان منذ مطلع سبتمبر. وأصيب 2 من عناصر الدفاع المدني.",
+    "title_en": "Israel strikes Lebanon's eastern Bekaa region",
+    "body_en": "Israel carried out a series of airstrikes in Lebanon's eastern Bekaa region on Sunday. It issued its first evacuation warning in Lebanon since early September. Two civil defense workers were wounded."
+  },
+  {
+    "cat": "security",
+    "country": "ئۆکرانیا",
+    "at": "2026-12-27T09:42:00Z",
+    "title": "هێرشەکانی ڕووسیا لە ئۆکرانیا 10 کەسیان کوشت",
+    "body": "هێرشەکانی ڕووسیا لە ماوەی ڕۆژێکدا لانیکەم 10 کەسیان کوشت و 36 کەسیان بریندار کرد. ڕووسیا 229 درۆنی بەکارهێنا و ئۆکرانیا دەڵێت 192ـیانی خستە خوارەوە. کارەبا لە کییڤ و 5 هەرێمی تر بڕا.",
+    "title_ar": "هجمات روسية تقتل 10 أشخاص في أوكرانيا",
+    "body_ar": "قتلت الهجمات الروسية خلال يوم واحد ما لا يقل عن 10 أشخاص وأصابت 36 آخرين في أنحاء أوكرانيا. وأطلقت روسيا 229 مسيرة، تقول أوكرانيا إنها أسقطت أو عطلت 192 منها. وانقطعت الكهرباء عن كييف و5 مقاطعات أخرى.",
+    "title_en": "Russian attacks kill 10 across Ukraine",
+    "body_en": "Russian attacks killed at least 10 people and injured 36 across Ukraine over the past day. Russia launched 229 drones, and Ukraine says it shot down or suppressed 192. Kyiv and 5 regions lost power."
+  },
+  {
+    "cat": "politics",
+    "country": "ئێران",
+    "at": "2026-12-27T06:41:00Z",
+    "title": "پزیشکیان: بەرهەمهێنانی مووشەک و درۆن شەو و ڕۆژ بەردەوام دەبێت",
+    "body": "سەرۆکی ئێران مەسعود پزیشکیان بودجەی ساڵی داهاتووی پێشکەشی پەرلەمان کرد. بەشی بەرگری 12.9%ـی بودجەی گشتییە. مووچە و خانەنشینی هێزە چەکدارەکان 60% زیاد دەکرێت.",
+    "title_ar": "بزشكيان: إنتاج الصواريخ والمسيرات سيستمر على مدار الساعة",
+    "body_ar": "قدم الرئيس الإيراني مسعود بزشكيان مشروع موازنة العام المقبل إلى البرلمان، مؤكداً أن إنتاج الصواريخ والمسيرات سيستمر على مدار الساعة. وتبلغ حصة الدفاع 12.9% من الموازنة العامة. كما سترتفع رواتب ومعاشات أفراد القوات المسلحة بنسبة 60%.",
+    "title_en": "Pezeshkian: missile and drone output to run around the clock",
+    "body_en": "Iranian President Masoud Pezeshkian presented next year's budget to parliament and said missile and drone production will run around the clock. Defense makes up 12.9% of the public budget. Armed forces salaries and pensions will rise 60%."
+  },
+  {
     "cat": "politics",
     "country": "لوبنان",
     "at": "2026-12-27T05:16:00Z",
@@ -44,6 +77,17 @@
     "body_en": "Israeli police said they arrested about 100 people and reopened the Ayalon Highway after it was blocked for hours. Right-wing protesters lit fires and burned a police van. Dozens were injured."
   },
   {
+    "cat": "energy",
+    "country": "سعودیە",
+    "at": "2026-12-26T22:45:00Z",
+    "title": "تانکەرێک لە نزیک جوبەیلی سعودیە پێکرا",
+    "body": "UKMTO ڕایگەیاند تانکەرێک لە 69 میلی دەریایی باکووری ڕۆژهەڵاتی جوبەیل بە تەنێکی نەناسراو پێکرا. ژووری بزوێنەرەکەی پێکرا و ئاگر لە سەرەوەی کەشتییەکە کەوتەوە. کارمەندەکان سەلامەتن.",
+    "title_ar": "استهداف ناقلة نفط قبالة الجبيل في السعودية",
+    "body_ar": "أفادت هيئة UKMTO بأن ناقلة أصيبت بمقذوف مجهول على بعد 69 ميلاً بحرياً شمال شرقي الجبيل. وأصاب المقذوف غرفة المحركات واندلع حريق على السطح العلوي. وأكدت أن جميع أفراد الطاقم بخير.",
+    "title_en": "Tanker hit by projectile off Jubail, Saudi Arabia",
+    "body_en": "UKMTO said a tanker was hit by an unknown projectile 69 nautical miles northeast of Jubail. The engine room was struck and a fire broke out on the upper deck. The crew are safe."
+  },
+  {
     "cat": "kurdistan",
     "country": "ئێران",
     "at": "2026-12-26T20:36:00Z",
@@ -75,6 +119,17 @@
     "body_ar": "قال الدفاع المدني الفلسطيني إن غارات إسرائيلية قتلت اليوم 8 فلسطينيين بينهم طفل. وأوضح أن أكثر من 5 عمليات استهداف نُفذت منذ ساعات الصباح الأولى.",
     "title_en": "Israeli strikes kill 8 in Gaza",
     "body_en": "Israeli strikes killed 8 Palestinians, including a child, on Saturday, Palestinian Civil Defence said. It said there were possibly more than 5 strikes since the early hours."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-26T14:40:00Z",
+    "title": "دەنگدان لەسەر بودجەی 2027 دواخرا بۆ سێشەممە",
+    "body": "ئەنجومەنی وەزیرانی عێراق دەنگدان لەسەر بودجەی 2027 دواخست بۆ سێشەممە 29ی دیسەمبەر. مەبەست زیاتر گفتوگۆیە نێوان هەولێر و بەغدا بە ناوبژیوانی قەتەر. هەرێم داوای 14.14% دەکات و ڕەشنووسەکە نزیکەی 12.7% دەدات.",
+    "title_ar": "تأجيل التصويت على موازنة 2027 إلى الثلاثاء",
+    "body_ar": "أرجأ مجلس الوزراء العراقي التصويت على موازنة 2027 إلى الثلاثاء 29 ديسمبر، لإتاحة المزيد من المفاوضات بين بغداد وأربيل في ظل وساطة قطرية. ويطالب إقليم كوردستان بحصة 14.14%، بينما تمنحه المسودة نحو 12.7%.",
+    "title_en": "Iraq's 2027 budget vote moved to Tuesday",
+    "body_en": "Iraq's cabinet postponed its vote on the 2027 budget to Tuesday, December 29, to allow more Baghdad-Erbil talks under Qatari mediation. The Kurdistan Region wants a 14.14% share, while the draft gives about 12.7%."
   },
   {
     "cat": "kurdistan",
@@ -383,60 +438,5 @@
     "body_ar": "أعلنت إيران أنها أسقطت أو عطّلت 3 طائرات مسيّرة أمريكية، بينها طائرة MQ-9 جنوب جاسك. ولم تؤكد الولايات المتحدة هذه الخسائر.",
     "title_en": "Iran says it downed 3 US drones",
     "body_en": "Iran said it shot down or disabled 3 US drones, including an MQ-9 south of Jask. The US has not confirmed the losses."
-  },
-  {
-    "cat": "politics",
-    "country": "ئەمریکا",
-    "at": "2026-12-24T23:00:00Z",
-    "title": "ترەمپ: ئەگەر ئێران ڕەفتار نەکات، زۆر نامێنێتەوە",
-    "body": "ترەمپ لە مار ئەلاگۆ گوتی ئەگەر ئێران باش ڕەفتار نەکات زۆر نامێنێتەوە. هەروەها گوتی ئەمریکا کۆنترۆڵی گەرووی هورمز دەکات. بەڵام گوتی هیچ پلانێکی دەستبەجێی بۆ هێرشی نوێ نییە.",
-    "title_ar": "ترامب: إيران لن تبقى طويلا إن لم تحسن التصرف",
-    "body_ar": "قال ترامب في مار إيه لاغو إن إيران لن تبقى طويلا إذا لم تحسن التصرف. وأضاف أن الولايات المتحدة تسيطر على مضيق هرمز. لكنه أكد أنه لا توجد خطة فورية لعمل عسكري جديد.",
-    "title_en": "Trump: Iran won't be around long if it doesn't behave",
-    "body_en": "Speaking at Mar-a-Lago, Trump said Iran \"won't be around very long\" if it does not behave. He also said the US controls the Strait of Hormuz. He added there is no immediate plan for new military action."
-  },
-  {
-    "cat": "energy",
-    "country": "ئێران",
-    "at": "2026-12-24T19:30:00Z",
-    "title": "ئێران: 12 پاپۆڕ لە 2 ڕۆژدا بەر مین کەوتوون",
-    "body": "هێزی دەریایی ئێران ڕایگەیاند پاپۆڕێکی نەوتهەڵگری تر لە گەرووی هورمز بەر مین کەوت و ئاگری گرت. بەگوێرەی ئێران ژمارەکە لە 2 ڕۆژدا گەیشتووەتە 12 پاپۆڕ. ئەم ژمارانە هێشتا پشتڕاست نەکراونەتەوە.",
-    "title_ar": "إيران: 12 سفينة اصطدمت بألغام خلال يومين",
-    "body_ar": "قالت البحرية الإيرانية إن ناقلة نفط أخرى اصطدمت بلغم بحري في مضيق هرمز واشتعلت فيها النيران. وبحسب طهران ارتفع العدد إلى 12 سفينة خلال يومين. ولم يتسنَّ التحقق من هذه الأرقام بشكل مستقل.",
-    "title_en": "Iran says 12 ships hit mines in 2 days",
-    "body_en": "Iran's navy said another tanker hit a sea mine in the Strait of Hormuz and caught fire. Iran says this brings the total to 12 ships in 2 days. The figures are not independently confirmed."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-24T19:00:00Z",
-    "title": "نەوتی برێنت بە 90.80 دۆلار داخرا، هەینی بازاڕ داخراوە",
-    "body": "برێنت 0.2% بەرزبووەوە و بە 90.80 دۆلار داخرا. نەوتی ئەمریکی WTI 0.4% دابەزی بۆ 80.93 دۆلار. ڕۆژی هەینی بازاڕی نەوت بەهۆی کریسمسەوە داخراوە و دووشەممە 28 ی مانگ دەکرێتەوە.",
-    "title_ar": "برنت يغلق عند 90.80 دولارا والأسواق مغلقة الجمعة",
-    "body_ar": "ارتفع خام برنت 0.2% ليغلق عند 90.80 دولارا للبرميل. وتراجع الخام الأمريكي غرب تكساس 0.4% إلى 80.93 دولارا. وتتوقف تداولات النفط يوم الجمعة بسبب عيد الميلاد، على أن تستأنف يوم الاثنين 28 ديسمبر.",
-    "title_en": "Brent settles at $90.80, oil markets shut Friday",
-    "body_en": "Brent rose 0.2% to settle at $90.80 a barrel. US crude WTI fell 0.4% to $80.93. Oil futures do not trade on Friday for Christmas and resume on Monday, December 28."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-24T18:00:00Z",
-    "title": "5 کوژراو لە تەقینەوەی ئۆتۆمبێلی کەتائیب حزبوڵڵا لە بابل",
-    "body": "دوو ئۆتۆمبێلی کەتائیب حزبوڵڵا لە جورف ئەلسەخەر تەقینەوە و لانیکەم 5 کەس کوژران. دوو سەرچاوەی ئەمنی بە ڕۆیتەرزیان گوت ئامانج کراون. بەڵام دەسەڵاتدارانی عێراق دەڵێن هیچ بەڵگەیەک بۆ هێرشی ئاسمانی نییە.",
-    "title_ar": "مقتل 5 بانفجار عربتين لكتائب حزب الله في بابل",
-    "body_ar": "انفجرت عربتان تابعتان لكتائب حزب الله في جرف الصخر شمالي بابل، ما أسفر عن مقتل 5 أشخاص على الأقل. وقال مصدران أمنيان لرويترز إن العربتين استهدفتا. في المقابل، قالت السلطات العراقية إنه لا يوجد دليل على ضربة جوية.",
-    "title_en": "5 killed as Kataib Hezbollah vehicles explode in Babil",
-    "body_en": "Two Kataib Hezbollah vehicles exploded in Jurf al-Sakhar in northern Babil, killing at least 5 people. Two security sources told Reuters the vehicles were targeted. Iraqi authorities said there was no evidence of an air strike."
-  },
-  {
-    "cat": "security",
-    "country": "کوێت",
-    "at": "2026-12-24T17:27:00Z",
-    "title": "بەرگری ئاسمانی کوێت ڕووبەڕووی درۆنی دوژمنکار بووەوە",
-    "body": "سوپای کوێت گوتی بەرگری ئاسمانی خەریکی ڕووبەڕووبوونەوەی درۆنی دوژمنکارە. گوتی هەر دەنگێکی تەقینەوە لە ڕاگرتنی درۆنەکانەوەیە. تا ئێستا زیان و قوربانی ڕانەگەیەندراوە.",
-    "title_ar": "الدفاعات الجوية الكويتية تتصدى لطائرات مسيرة معادية",
-    "body_ar": "أعلن الجيش الكويتي أن دفاعاته الجوية تتعامل مع طائرات مسيرة معادية. وأوضح أن أي أصوات انفجارات ناتجة عن عمليات الاعتراض. ولم يعلن عن أضرار أو إصابات حتى الآن.",
-    "title_en": "Kuwait air defenses engage hostile drones",
-    "body_en": "Kuwait's army said its air defenses were engaging hostile drones. It said any blasts heard came from interceptions. No damage or casualties have been reported so far."
   }
 ]
