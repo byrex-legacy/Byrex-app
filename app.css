@@ -2150,3 +2150,7 @@ html.lt.lowfx .az-seg{background:#fff!important}
 ::view-transition-new(root){animation:vtIn .26s ease both}
 @keyframes vtOut{to{opacity:0}}
 @keyframes vtIn{from{opacity:0}}
+/* page change: the whole page appears at once, fast (no part-by-part rise) */
+.view.enter>*,.view.enter>*:nth-child(n){animation:none!important}
+.view.enter{animation:vq .15s ease-out both}
+@keyframes vq{from{opacity:.35}}
