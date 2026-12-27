@@ -1,5 +1,60 @@
 [
   {
+    "cat": "politics",
+    "country": "لوبنان",
+    "at": "2026-12-27T05:16:00Z",
+    "title": "حزبوڵڵا دانیشتنی ڕێگای فڕۆکەخانەی بەیرووت ڕادەگرێت",
+    "body": "حزبوڵڵا ڕایگەیاند لە بەیانی یەکشەممەوە دانیشتنی ڕێگای فڕۆکەخانەی بەیرووت ڕادەگرێت بۆ ئەوەی خەڵک بەشداری پرسەی فەرماندەکەی بکەن. پێشتر دەسەڵاتداران هەموو گەشتەکانیان 6 کاتژمێر ڕاگرت. کۆمپانیای میدڵ ئیست 36 گەشتی هەڵوەشاندەوە.",
+    "title_ar": "حزب الله يعلّق اعتصامه على طريق مطار بيروت",
+    "body_ar": "أعلن حزب الله تعليق اعتصامه على طريق مطار بيروت اعتباراً من صباح الأحد لإتاحة المشاركة في تشييع قائده. وكانت السلطات قد أوقفت جميع الرحلات لمدة 6 ساعات. وألغت طيران الشرق الأوسط 36 رحلة.",
+    "title_en": "Hezbollah pauses Beirut airport road sit-in",
+    "body_en": "Hezbollah said it would pause its sit-in on the Beirut airport road from Sunday morning so supporters can attend its commander's funeral. Authorities had earlier suspended all flights for 6 hours. Middle East Airlines cancelled 36 flights."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-27T05:00:00Z",
+    "title": "کەتائیب حزبوڵڵا داوای ڕاگرتنی کردەوەکانی کرد",
+    "body": "کەتائیب حزبوڵڵا بە چەکدارەکانی ڕاگەیاند تا ئاگاداری دووەم هیچ کردەوەیەک ئەنجام نەدەن. کوردستان24 بڵاویکردەوە کە دوای ناوبژیوانی ئێران زۆربەی دەستگیرکراوانی گرووپەکە ئازاد کراون. هێزە ئەمنییەکان لە هەندێک شوێنی بەغدا کەم کراونەتەوە.",
+    "title_ar": "كتائب حزب الله توقف عملياتها حتى إشعار آخر",
+    "body_ar": "دعت كتائب حزب الله مقاتليها إلى وقف أي عمليات حتى إشعار آخر. وأفادت كوردستان24 بأن معظم المعتقلين من عناصر الكتائب أُفرج عنهم بعد وساطة إيرانية. كما جرى تقليص انتشار القوات الأمنية في بعض مناطق بغداد.",
+    "title_en": "Kataib Hezbollah tells fighters to hold off operations",
+    "body_en": "Kataib Hezbollah told its fighters to hold off on any operations until further notice. Kurdistan24 reported that most of the group's detained members were freed after Iranian mediation. Security deployments in parts of Baghdad have been scaled back."
+  },
+  {
+    "cat": "security",
+    "country": "لوبنان",
+    "at": "2026-12-27T02:32:00Z",
+    "title": "حزبوڵڵا کوژرانی فەرماندە سەربازییەکەی پشتڕاستکردەوە",
+    "body": "حزبوڵڵا ڕایگەیاند فەرماندە سەربازییەکەی، محەمەد عەلی شەرەف ناسراو بە ئەبو عیسا، لە هێرشێکی ئیسرائیلدا لە نزیک بەیرووت کوژرا. ئەمە نزیکترین هێرشی ئیسرائیلە لە بەیرووت لە دوای ئاگربەستی مانگی 6.",
+    "title_ar": "حزب الله يؤكد مقتل قائده العسكري بغارة إسرائيلية",
+    "body_ar": "أكد حزب الله مقتل قائده العسكري محمد علي شرف المعروف بأبي عيسى في غارة إسرائيلية قرب بيروت. وتُعد هذه الغارة الأقرب إلى بيروت منذ وقف إطلاق النار في يونيو.",
+    "title_en": "Hezbollah confirms military chief killed in Israeli strike",
+    "body_en": "Hezbollah said its military commander, Mohammad Ali Sharaf, known as Abu Issa, was killed in an Israeli strike near Beirut. It was Israel's closest strike to Beirut since the ceasefire in June."
+  },
+  {
+    "cat": "politics",
+    "country": "ئیسرائیل",
+    "at": "2026-12-27T01:56:00Z",
+    "title": "نزیکەی 100 کەس لە ئاژاوەی تەلئەبیب دەستگیر کران",
+    "body": "پۆلیسی ئیسرائیل ڕایگەیاند نزیکەی 100 کەسی دەستگیر کرد و ڕێگای خێرای ئەیالۆنی کردەوە کە بۆ چەند کاتژمێرێک داخرابوو. خۆپیشاندەرە ڕاستڕەوەکان ئاگریان کردەوە و ئۆتۆمبێلێکی پۆلیسیان سووتاند. دەیان کەس بریندار بوون.",
+    "title_ar": "اعتقال نحو 100 شخص في أعمال شغب بتل أبيب",
+    "body_ar": "قالت الشرطة الإسرائيلية إنها اعتقلت نحو 100 شخص وأعادت فتح طريق أيالون السريع بعد إغلاقه لساعات. وأشعل محتجون من اليمين النيران وأحرقوا سيارة للشرطة. وأُصيب العشرات.",
+    "title_en": "About 100 arrested in Tel Aviv riots",
+    "body_en": "Israeli police said they arrested about 100 people and reopened the Ayalon Highway after it was blocked for hours. Right-wing protesters lit fires and burned a police van. Dozens were injured."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "ئێران",
+    "at": "2026-12-26T20:36:00Z",
+    "title": "ئێران فەرماندەیەکی پێشووی سوپای قودسی کردە باڵیۆز لە عێراق",
+    "body": "ئێران عەبدولڕەزا مەسگەریانی، فەرماندەی پێشووی سوپای قودس، وەک باڵیۆزی نوێی لە بەغدا ناساند. ئەو جێگەی محەمەد کازم ئالی سادق دەگرێتەوە. پێشتر کاروباری ئەمنی نێوان تاران و بەغدا و هەولێری ڕێکدەخست.",
+    "title_ar": "إيران تعيّن قائداً سابقاً في فيلق القدس سفيراً لدى العراق",
+    "body_ar": "قدّمت إيران عبد الرضا مسكريان، القائد السابق في فيلق القدس، سفيراً جديداً لها في بغداد خلفاً لمحمد كاظم آل صادق. وكان مسكريان يتولى سابقاً تنسيق الملفات الأمنية بين طهران وبغداد وأربيل.",
+    "title_en": "Iran names ex-Quds Force commander as envoy to Iraq",
+    "body_en": "Iran introduced Abdolreza Mesgarian, a former Quds Force commander, as its new ambassador in Baghdad. He replaces Mohammad Kazem Al-e Sadegh. He previously coordinated security matters between Tehran, Baghdad and Erbil."
+  },
+  {
     "cat": "security",
     "country": "عێراق",
     "at": "2026-12-26T16:29:00Z",
@@ -20,6 +75,17 @@
     "body_ar": "قال الدفاع المدني الفلسطيني إن غارات إسرائيلية قتلت اليوم 8 فلسطينيين بينهم طفل. وأوضح أن أكثر من 5 عمليات استهداف نُفذت منذ ساعات الصباح الأولى.",
     "title_en": "Israeli strikes kill 8 in Gaza",
     "body_en": "Israeli strikes killed 8 Palestinians, including a child, on Saturday, Palestinian Civil Defence said. It said there were possibly more than 5 strikes since the early hours."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-26T13:43:00Z",
+    "title": "هەولێر و بەغدا ڕێککەوتن پێشنیارەکان تاوتوێ بکەن",
+    "body": "لە کۆبوونەوەیەکی باڵا لە ئەنجومەنی باڵای دادوەری، مەسرور بارزانی بە ڤیدیۆ و بافڵ تاڵەبانی بەشدار بوون. ئەنجومەنەکە ڕایگەیاند هەردوولا پێشنیارەکانی یەکتر تاوتوێ دەکەن تا دەگەنە فۆرمولەیەکی هاوبەش. هیچ ڕێککەوتنێکی کۆتایی ڕانەگەیەندرا.",
+    "title_ar": "أربيل وبغداد تتفقان على دراسة المقترحات المتبادلة",
+    "body_ar": "شارك رئيس حكومة إقليم كوردستان مسرور بارزاني عبر الفيديو، ورئيس الاتحاد الوطني الكردستاني بافل طالباني، في اجتماع رفيع بمجلس القضاء الأعلى. وأفاد المجلس بأن الطرفين اتفقا على دراسة المقترحات المتبادلة حتى التوصل إلى صيغة مشتركة. ولم يُعلن عن اتفاق نهائي.",
+    "title_en": "Erbil and Baghdad agree to study each other's proposals",
+    "body_en": "KRG Prime Minister Masrour Barzani by video and PUK leader Bafel Talabani joined a high-level meeting at Iraq's Supreme Judicial Council. The council said both sides will study the exchanged proposals until they reach a joint formula. No final deal was announced."
   },
   {
     "cat": "security",
@@ -372,71 +438,5 @@
     "body_ar": "أعلن الجيش الكويتي أن دفاعاته الجوية تتعامل مع طائرات مسيرة معادية. وأوضح أن أي أصوات انفجارات ناتجة عن عمليات الاعتراض. ولم يعلن عن أضرار أو إصابات حتى الآن.",
     "title_en": "Kuwait air defenses engage hostile drones",
     "body_en": "Kuwait's army said its air defenses were engaging hostile drones. It said any blasts heard came from interceptions. No damage or casualties have been reported so far."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-24T16:50:00Z",
-    "title": "بازاڕەکانی ئەمریکا لە ڕۆژی پێش کریسمس بەرز بوونەوە",
-    "body": "لە دانیشتنێکی کورتی ڕۆژی پێش کریسمسدا، تا نیوەڕۆ داو جۆنز 0.70% بەرز بووەوە بۆ 50456 خاڵ. S&P 500 بە 0.65% و نەسداک بە 0.74% بەرز بوونەوە. بازاڕەکان کاتژمێر 1ی پاشنیوەڕۆی نیویۆرک دادەخرێن.",
-    "title_ar": "الأسهم الأمريكية ترتفع في جلسة مختصرة عشية عيد الميلاد",
-    "body_ar": "ارتفع مؤشر داو جونز بحلول منتصف النهار 0.70% إلى 50456 نقطة في جلسة مختصرة عشية عيد الميلاد. وصعد مؤشر S&P 500 بنسبة 0.65% وناسداك بنسبة 0.74%. وتغلق الأسواق عند الساعة 1 ظهرا بتوقيت نيويورك.",
-    "title_en": "US stocks rise in short Christmas Eve session",
-    "body_en": "By midday the Dow was up 0.70% at 50456 in a shortened Christmas Eve session. The S&P 500 rose 0.65% and the Nasdaq 0.74%. Markets close at 1 pm New York time."
-  },
-  {
-    "cat": "security",
-    "country": "عومان",
-    "at": "2026-12-24T16:34:00Z",
-    "title": "هێرش بۆ سەر پاپۆڕێک لە نزیک خەسەب، کارمەندەکان سەلامەتن",
-    "body": "UKMTO ڕایگەیاند پاپۆڕێکی نەوتهەڵگر لە 19 میلی دەریایی باکووری ڕۆژهەڵاتی خەسەب لە عومان هێرشی کرایە سەر کاتێک لە گەرووی هورمز دەردەچوو. هەموو کارمەندەکان سەلامەتن. هەر ئەم هەفتەیە پاپۆڕێکی گازی سرووشتی قەتەریش پێکرابوو.",
-    "title_ar": "هجوم على ناقلة قرب خصب وسلامة الطاقم",
-    "body_ar": "أفادت هيئة UKMTO بتعرض ناقلة لهجوم على بعد 19 ميلاً بحرياً شمال شرق خصب في عُمان أثناء خروجها من مضيق هرمز. وأكدت أن جميع أفراد الطاقم بخير. وكانت ناقلة غاز قطرية قد استُهدفت في وقت سابق هذا الأسبوع.",
-    "title_en": "Tanker attacked near Khasab, crew safe",
-    "body_en": "UKMTO said a tanker was attacked 19 nautical miles northeast of Khasab, Oman, while leaving the Strait of Hormuz. All crew are safe. A Qatari LNG tanker was also hit earlier this week."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-24T14:41:00Z",
-    "title": "مەسرور بارزانی: ناردنی سوپا پەیوەندی بە بودجەوە نییە",
-    "body": "مەسرور بارزانی بەستنەوەی بەشی هەرێم لە بودجەی 2027 بە ناردنی سوپای عێراق ڕەتکردەوە. گوتی پێشنیاری بەغدا تەنها 6 بۆ 7 مانگ موچە دەگرێتەوە. هەرێم داوای 14.14% دەکات، ڕەشنووسەکە 12.7% دەدات.",
-    "title_ar": "مسرور بارزاني: نشر الجيش لا علاقة له بالموازنة",
-    "body_ar": "رفض رئيس حكومة إقليم كوردستان مسرور بارزاني ربط حصة الإقليم في موازنة 2027 بنشر الجيش العراقي فيه. وقال إن عرض بغداد الأخير لا يغطي سوى 6 إلى 7 أشهر من الرواتب. ويطالب الإقليم بنسبة 14.14%، فيما تمنحه المسودة 12.7%.",
-    "title_en": "Masrour Barzani: army deployment has nothing to do with budget",
-    "body_en": "KRG PM Masrour Barzani rejected linking the Region's 2027 budget share to deploying the Iraqi army there. He said Baghdad's latest offer covers only 6 to 7 months of salaries. The Region wants 14.14%, while the draft gives 12.7%."
-  },
-  {
-    "cat": "security",
-    "country": "عومان",
-    "at": "2026-12-24T13:14:00Z",
-    "title": "دوو تانکەر لە کەناری عومان کرانە ئامانج",
-    "body": "UKMTO گوتی تانکەرێک لە 22 میلی دەریایی باکووری سوحار پێکرا و چەند قوربانییەک هەیە. لە نزیک شیناس، بەلەمێکی ڕاکێشەری تانکەرێک پێکرا و هەموو کارمەندان سەلامەتن. هیچ لایەنێک بەرپرسیارێتی نەگرتە ئەستۆ.",
-    "title_ar": "استهداف ناقلتين قبالة سواحل عُمان",
-    "body_ar": "قالت هيئة UKMTO إن مقذوفا أصاب ناقلة راسية على بعد 22 ميلا بحريا شمال صحار، مع أنباء عن عدة إصابات. وقرب شناص أصيب زورق قطر مرافق لناقلة، وجميع أفراد الطاقم بخير. ولم تعلن أي جهة مسؤوليتها.",
-    "title_en": "Two tankers targeted off Oman",
-    "body_en": "UKMTO said a projectile hit a tanker anchored 22 nautical miles north of Sohar, with multiple casualties reported. Near Shinas, a tug attached to a tanker was hit and all crew are safe. No one has claimed responsibility."
-  },
-  {
-    "cat": "security",
-    "country": "عومان",
-    "at": "2026-12-24T12:39:00Z",
-    "title": "2 دەریاوانی هیندی ون بوون لە هێرشێک لە کەنارەکانی عومان",
-    "body": "پاپۆڕی نەوتهەڵگری MT Al Tarf لە نزیک شیناس لە کەنداوی عومان بە تەنێکی هاوێژراو پێکرا. وەزیری بەندەرەکانی هیندستان ڕایگەیاند 2 دەریاوانی هیندی ون بوون و 3 بریندار بوون. پاسەوانی کەناراوی عومان بەدوایاندا دەگەڕێت.",
-    "title_ar": "فقدان بحارين هنديين في هجوم على ناقلة قبالة عُمان",
-    "body_ar": "أصيبت ناقلة النفط \"إم تي الطرف\" بمقذوف قرب شناص في خليج عُمان. وقال وزير الموانئ الهندي إن بحارين هنديين مفقودان وأصيب 3 آخرون. ويواصل خفر السواحل العُماني عمليات البحث عنهما.",
-    "title_en": "2 Indian sailors missing after tanker hit off Oman",
-    "body_en": "The tanker MT Al Tarf was hit by a projectile near Shinas in the Gulf of Oman. India's ports minister said 2 Indian sailors are missing and 3 are injured. Oman's coast guard is searching for them."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-24T12:37:00Z",
-    "title": "پۆلیسی فیدراڵ ئاڵای کوردستان لە کەرکووک دادەگرێت",
-    "body": "پۆلیسی کەرکووک ڕۆژی پێنجشەممە ئاڵای کوردستانی لە گەڕەکی شۆڕجە داگرت، بە فەرمانی فەرماندەیی ئۆپەراسیۆنەکانی کەرکووک. ئاڵاکە بۆ ڕۆژی ئاڵای کوردستان لە 17ی کانوونی یەکەم هەڵکرابوو. شاخەوان عەبدوڵڵا، پەرلەمانتاری پارتی، ئەم کارەی بە جیاکاری ناوبرد.",
-    "title_ar": "الشرطة الاتحادية تزيل أعلام كوردستان في كركوك",
-    "body_ar": "أزالت شرطة كركوك يوم الخميس علم كوردستان من حي الشورجة بأمر من قيادة عمليات كركوك. وكان العلم قد رُفع بمناسبة يوم علم كوردستان في 17 كانون الأول. ووصف النائب عن الحزب الديمقراطي الكوردستاني شاخوان عبد الله الخطوة بأنها تمييز.",
-    "title_en": "Federal police remove Kurdistan flags in Kirkuk",
-    "body_en": "Kirkuk police on Thursday took down a Kurdistan flag in the Shorja district on orders from the Kirkuk Operations Command. The flag had been raised for Kurdistan Flag Day on December 17. KDP MP Shakhawan Abdullah called the move discrimination."
   }
 ]
