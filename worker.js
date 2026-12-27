@@ -671,6 +671,15 @@ export default {
     if (p === '/api/quotes') {
       try { return await liveQuotes(req, ctx); } catch (e) { return json({ ok: false, err: 'server' }, 500); }
     }
+    // errors from users' phones: written to Workers Logs only (no KV writes)
+    if (p === '/api/err' && req.method === 'POST') {
+      try {
+        const t = (await req.text()).slice(0, 1500); const j = JSON.parse(t);
+        const c = x => String(x == null ? '' : x).slice(0, 300);
+        console.log(JSON.stringify({ t: 'cerr', m: c(j.m), s: c(j.s), st: c(j.st), p: c(j.p), v: c(j.v), ua: c(req.headers.get('user-agent')).slice(0, 160), cc: req.cf && req.cf.country }));
+      } catch (e) {}
+      return new Response(null, { status: 204 });
+    }
     if (p === '/api/k') {
       try { return await candlesApi(url, ctx); } catch (e) { return json({ ok: false, err: 'server' }, 500); }
     }
@@ -696,6 +705,7 @@ export default {
         if (p.startsWith('/api/admin/')) return await admin(env, req, p.slice(11));
         return json({ ok: false, err: 'unknown' }, 404);
       } catch (e) {
+        console.log(JSON.stringify({ t: 'serr', p, e: String(e && e.stack || e).slice(0, 600) }));
         return json({ ok: false, err: 'server' }, 500);
       }
     }
