@@ -414,10 +414,16 @@ html.lt .az-cat button[aria-pressed=true]{background:#17140E;color:#fff;border-c
 .az-nb{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
 .az-nh{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
 .az-nh b{font-size:15px;line-height:1.5}
-.az-nt{font-size:13px;color:var(--ink2);line-height:1.7;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.az-n.op .az-nt{-webkit-line-clamp:unset;display:block}
-.az-nm{font:700 12px/1 var(--f);color:var(--vi2);margin-top:4px}
-.az-n.op .az-nm{display:none}
+/* closed: only the title and a clear "read more" button; open: the whole text */
+.az-nt{display:none;font-size:14px;color:var(--ink2);line-height:1.9;margin-top:6px;white-space:pre-line}
+.az-n.op .az-nt{display:block;animation:anin .3s ease both}
+.az-nm{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;height:34px;margin-top:10px;padding:0 14px;border-radius:999px;background:rgba(228,194,122,.14);border:1px solid rgba(228,194,122,.4);color:var(--vi3);font:700 13px/1 var(--f)}
+html.lt .az-nm{color:var(--vi);background:rgba(201,160,78,.12)}
+.az-nm em{font-style:normal}
+.az-nm .m2{display:none}
+.az-nm svg{transition:transform .25s}
+.az-n.op .az-nm .m1{display:none}.az-n.op .az-nm .m2{display:inline}
+.az-n.op .az-nm svg{transform:rotate(180deg)}
 
 /* one analysis */
 .gx-a{position:relative;padding:18px;border-radius:28px;background:var(--card);border:1px solid var(--bd);overflow:hidden}

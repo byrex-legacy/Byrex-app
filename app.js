@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261228b';
+const APPV='20261228c';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -32,9 +32,9 @@ function renewBar(){const n=proLeft();
  return ''}
 
 /* styles live in app.css; if an older cached index.html did not link it, add it here */
-if(!document.querySelector('link[href^="app.css"]'))document.head.insertAdjacentHTML('beforeend','<link rel="stylesheet" href="app.css?v=20261228b">');
+if(!document.querySelector('link[href^="app.css"]'))document.head.insertAdjacentHTML('beforeend','<link rel="stylesheet" href="app.css?v=20261228c">');
 /* errors on users' phones are sent to our server (each one once, at most 5 per visit) so we can fix them */
-(()=>{if(window.BYREX_PREVIEW||!/^https:/.test(location.protocol))return;const seen=new Set();const send=(m,s,st)=>{try{m=String(m||'').slice(0,300);if(!m||m==='Script error.'||seen.size>=5||seen.has(m))return;if(s&&!String(s).includes(location.host))return;seen.add(m);const b=JSON.stringify({m,s:String(s||''),st:String(st||'').slice(0,300),p:location.hash,v:'20261228b'});if(navigator.sendBeacon)navigator.sendBeacon('/api/err',new Blob([b],{type:'application/json'}));else fetch('/api/err',{method:'POST',body:b,keepalive:true})}catch(e){}};
+(()=>{if(window.BYREX_PREVIEW||!/^https:/.test(location.protocol))return;const seen=new Set();const send=(m,s,st)=>{try{m=String(m||'').slice(0,300);if(!m||m==='Script error.'||seen.size>=5||seen.has(m))return;if(s&&!String(s).includes(location.host))return;seen.add(m);const b=JSON.stringify({m,s:String(s||''),st:String(st||'').slice(0,300),p:location.hash,v:'20261228c'});if(navigator.sendBeacon)navigator.sendBeacon('/api/err',new Blob([b],{type:'application/json'}));else fetch('/api/err',{method:'POST',body:b,keepalive:true})}catch(e){}};
 window.addEventListener('error',e=>{if(e&&e.message)send(e.message,(e.filename||'')+':'+(e.lineno||0)+':'+(e.colno||0),e.error&&e.error.stack)});
 window.addEventListener('unhandledrejection',e=>{const r=e&&e.reason;if(r&&(r.name==='AbortError'||/Failed to fetch|NetworkError|Load failed|network/i.test(String(r.message||r))))return;send('promise: '+(r&&r.message||r),location.host,r&&r.stack)})})();
 /* weak phones (2 GB memory or less): drop the glass blur on bars that sit over scrolling content */
@@ -986,7 +986,7 @@ const wkOf=at=>{const d=new Date(Date.parse(at)+108e5),dw=(d.getUTCDay()+6)%7,m=
 function azDone(L){const now=wkOf(new Date().toISOString()),G=[];L.forEach(a=>{const k=wkOf(a.outcome_at||a.created_at);let g=G.find(x=>x.k===k);if(!g)G.push(g={k,l:[]});g.l.push(a)});
  return G.map(g=>{const d=new Date(g.k),lab=g.k===now?'ئەم هەفتەیە':g.k===now-6048e5?'هەفتەی پێشوو':`هەفتەی ${d.getUTCDate()}/${d.getUTCMonth()+1}`,ps=g.l.filter(a=>PIPS(a)).reduce((t,a)=>t+SPIPS(a),0);
   return `<div class="ntl az-wk"><b>${lab}</b>${ps?`<a class="az-wp ${ps<0?'d':'u'}"><span class="ltr">${ps>0?'+':'−'}${Math.abs(ps).toLocaleString('en-US')}</span> پیپ</a>`:''}</div><div class="ng">${g.l.map(doneRow).join('')}</div>`}).join('')}
-function azNote(n){const ls=n.kind==='tip',an=/^byrex-/.test(n.id||'');return `<button type="button" class="az-n${an?' an':''}" data-azn><span class="az-ni ${an?'an':ls?'ls':'mk'}">${ic(an?'bell':ls?'info':'chart',17,2.1)}</span><span class="az-nb"><span class="az-nh"><b>${esc(nTxt(n,'title'))}</b><small class="ltr">${(o=>`${+o.day}/${+o.month}`)(iq(n.at))}</small></span><span class="az-nt">${esc(nTxt(n,'text'))}</span><span class="az-nm">زیاتر بخوێنەرەوە</span></span></button>`}
+function azNote(n){const ls=n.kind==='tip',an=/^byrex-/.test(n.id||'');return `<button type="button" class="az-n${an?' an':''}" data-azn><span class="az-ni ${an?'an':ls?'ls':'mk'}">${ic(an?'bell':ls?'info':'chart',17,2.1)}</span><span class="az-nb"><span class="az-nh"><b>${esc(nTxt(n,'title'))}</b><small class="ltr">${(o=>`${+o.day}/${+o.month}`)(iq(n.at))}</small></span><span class="az-nt">${esc(nTxt(n,'text'))}</span><span class="az-nm"><em class="m1">زیاتر بخوێنەوە</em><em class="m2">کەمتر</em>${ic('cdown',16,2)}</span></span></button>`}
 function vAnalysis(){const all=allAna(),D0=DONE(),open=all.filter(a=>!a.outcome).sort((x,y)=>Date.parse(y.created_at)-Date.parse(x.created_at));
  const oc=c=>open.filter(a=>CATOF(a.sym)===c).length,dc=c=>D0.filter(a=>CATOF(a.sym)===c).length;
  const hits=D0.filter(a=>a.outcome==='hit').length,pips=D0.reduce((t,a)=>t+SPIPS(a),0);
