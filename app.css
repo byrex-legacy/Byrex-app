@@ -518,6 +518,11 @@ html.lt .gx-a{box-shadow:0 14px 34px -20px rgba(90,62,12,.3)}
 .unlock{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:14px;height:48px;border-radius:999px;background:var(--vig);color:var(--onv);font-weight:700;box-shadow:var(--vglow)}
 .pill.up,.pill.g{background:rgba(53,208,127,.14);color:var(--up)}.pill.dn,.pill.r{background:rgba(255,92,97,.14);color:var(--dn)}.pill.mut,.pill.n{background:rgba(255,255,255,.08);color:var(--ink2)}
 .badge.hit{background:rgba(53,208,127,.14);color:var(--up)}.badge.miss{background:rgba(255,92,97,.14);color:var(--dn)}
+/* real icons on notes: market icon or our logo, no extra circle behind */
+.az-ni.rl{background:none;border:0;overflow:visible}
+.az-ni.rl .pic{width:40px;height:40px}
+.az-ni .az-lg{width:40px;height:40px;object-fit:contain;padding:5px;border-radius:50%;background:#14110A;border:1px solid rgba(228,194,122,.35)}
+.hm-k .hm-lg{width:18px;height:18px;object-fit:contain}
 /* ---------- news ---------- */
 .nsw{display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--bd)}
 html.lt .nsw{background:#fff}
@@ -630,6 +635,13 @@ html.lt .stm-b{color:var(--vi)}
 .stm-f{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
 .stm-f span{display:inline-flex;align-items:center;gap:5px;height:28px;padding:0 10px;border-radius:999px;background:rgba(255,255,255,.06);font-size:11px;font-weight:600;color:var(--ink2)}
 .stm-f svg{color:var(--up)}
+/* real flags on news */
+.nw-fl{display:inline-block;width:14px;height:14px;border-radius:50%;background-size:cover;background-position:center;vertical-align:-2px;margin-inline-end:4px}
+.hm-k .nw-fl{width:18px;height:18px;margin:0}
+.nw-t small{display:flex;align-items:center;gap:3px}
+.lt-ic.rl,.gx-rg.rl{background:none!important;box-shadow:none!important;border:0}
+.lt-ic.rl .pic{width:46px;height:46px}
+.gx-rg.rl .pic{width:40px;height:40px}
 /* ---------- finished analysis ---------- */
 .dc{position:relative;overflow:hidden;padding:20px;border-radius:28px;border:1px solid rgba(255,255,255,.09);
  background:radial-gradient(110% 100% at 100% 0%,rgba(53,208,127,.2),transparent 60%),linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02))}
@@ -1217,3 +1229,26 @@ html.lt .hc-stk button.on{background:var(--vig);color:var(--onv)}
 html.lt .qa a.on span{background:var(--vig);color:var(--onv)}
 html.lt .tab a.c span{box-shadow:0 0 0 6px var(--bg),0 14px 30px -6px rgba(201,160,78,.6)}
 html.lt .az-cat,.az-cat{background:none!important;border:0!important;box-shadow:none!important}
+/* ---------- light theme: soft shadows so every section stands off the cream background ---------- */
+html.lt{--bg:#E9E1D0;--bd:rgba(70,48,12,.14);--lsh:0 1px 3px rgba(70,48,12,.10),0 12px 28px -10px rgba(70,48,12,.38)}
+html.lt .panel,html.lt .card,html.lt .gc,html.lt .hc,html.lt .az-s,html.lt .nbx,html.lt .ng,html.lt .nw-d,html.lt .nw-hero,html.lt .gx-a,html.lt .gx-rh,
+html.lt .gx-st>div,html.lt .gx-r,html.lt .stm,html.lt .dc,html.lt .pf-c,html.lt .pf-st>div,html.lt .az-n,html.lt .az-e,html.lt .csl,html.lt .csn,html.lt .prc,
+html.lt .ztl-c,html.lt .wn,html.lt .sup,html.lt .stg,html.lt .pcd,html.lt .prh,html.lt .why,html.lt .ibx,html.lt .hm-now,html.lt .hm-chat,html.lt .hm-gc,
+html.lt .rm-e,html.lt .rmr,html.lt .lvc,html.lt .calc,html.lt .ngp,html.lt .trc,html.lt .lx-pp,html.lt .cls,html.lt .gt-st,html.lt .gt-in,html.lt .skb{
+ background:#fff;border-color:var(--bd);box-shadow:var(--lsh)}
+html.lt .hc,html.lt .az-s,html.lt .nbx,html.lt .nw-hero,html.lt .gx-rh,html.lt .pf-c,html.lt .dc,html.lt .csn,html.lt .prh{box-shadow:0 1px 3px rgba(70,48,12,.10),0 18px 40px -12px rgba(70,48,12,.45)}
+html.lt .hm-now{background:linear-gradient(150deg,rgba(201,160,78,.16),#fff 70%)}
+/* buttons, chips and bars */
+html.lt .ib,html.lt .nh-acc,html.lt .seg,html.lt .seg2,html.lt .nseg:not(.az-cat),html.lt .az-seg,html.lt .nsw,html.lt .lx-dy button,html.lt .chips button,html.lt .symchips button,
+html.lt .tfchips button,html.lt .mkf button,html.lt .az-cat button,html.lt .cqs button,html.lt .btn.gh,html.lt .cin,html.lt .mnu-i,html.lt .supl a,html.lt .acs-st>div{
+ border-color:var(--bd);box-shadow:0 1px 3px rgba(70,48,12,.10),0 6px 16px -8px rgba(70,48,12,.32)}
+html.lt .tab{box-shadow:0 -1px 0 rgba(70,48,12,.06),0 -12px 30px -14px rgba(70,48,12,.3)}
+/* small boxes inside cards: a soft cream fill so they show on white */
+html.lt .hm-gs span,html.lt .gx-tri>div,html.lt .nb-k>div,html.lt .nw-v span,html.lt .gx-cd span,html.lt .ztr,html.lt .ztr-g>div,html.lt .ztr-t>div,html.lt .zmo,
+html.lt .zl,html.lt .axtiles>div,html.lt .lv2>div,html.lt .inv-s>div,html.lt .nw-t,html.lt .cfc,html.lt .stm-f span,html.lt .bet-k b,html.lt .bet-r{
+ background:#F5EFE2;border-color:rgba(70,48,12,.12)}
+html.lt .nw-v .act{background:rgba(201,160,78,.14);border-color:rgba(201,160,78,.4)}
+html.lt .ric,html.lt .stg-i,html.lt .mnu-i>span,html.lt .pcd-i,html.lt .az-ni.mk,html.lt .qa a span{background:#F4EEE1}
+html.lt .gx-tri>div.g{background:rgba(53,208,127,.12)}
+html.lt .ztr-t>div.ok{background:rgba(53,208,127,.12)}
+html.lt .ib,html.lt .nh-acc,html.lt .lx-dy button,html.lt .chips button,html.lt .symchips button,html.lt .tfchips button,html.lt .mkf button,html.lt .az-cat button,html.lt .cqs button,html.lt .seg,html.lt .seg2,html.lt .nseg:not(.az-cat),html.lt .az-seg,html.lt .nsw{background:#fff}
