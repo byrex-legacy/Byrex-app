@@ -1,5 +1,60 @@
 [
   {
+    "cat": "economy",
+    "country": "جیهان",
+    "at": "2026-12-28T17:11:00Z",
+    "title": "زێڕ 1.1% دابەزی بۆ 3605 دۆلار",
+    "body": "نرخی زێڕ تا نیوەڕۆی دووشەممە لە نیویۆرک 1.1% دابەزی بۆ 3605 دۆلار. پێوەری دۆلار 0.3% بەرزبووەوە بۆ 106.45. قازانجی بۆندی 10 ساڵەی ئەمریکا لە 5.03% مایەوە.",
+    "title_ar": "الذهب يتراجع 1.1% إلى 3605 دولارات",
+    "body_ar": "انخفض سعر الذهب 1.1% إلى 3605 دولارات حتى منتصف تعاملات الإثنين في نيويورك. وارتفع مؤشر الدولار 0.3% إلى 106.45. واستقر عائد سندات الخزانة الأمريكية لأجل 10 سنوات عند 5.03%.",
+    "title_en": "Gold falls 1.1% to $3,605",
+    "body_en": "Gold fell 1.1% to $3,605 by midday Monday in New York. The dollar index rose 0.3% to 106.45. The US 10-year Treasury yield held at 5.03%."
+  },
+  {
+    "cat": "energy",
+    "country": "ئەمریکا",
+    "at": "2026-12-28T17:10:00Z",
+    "title": "وۆڵ ستریت دابەزی و نەوتی WTI گەیشتە 79.50 دۆلار",
+    "body": "تا نیوەڕۆی دووشەممە S&P 500 بە ڕێژەی 0.4% دابەزی بۆ 7403 خاڵ و نازداک 0.7% دابەزی. نەوتی WTI بە ڕێژەی 1.8% دابەزی بۆ 79.50 دۆلار، دوای ئەوەی شەو لە 82 دۆلار تێپەڕی بوو.",
+    "title_ar": "تراجع وول ستريت وخام WTI عند 79.50 دولار",
+    "body_ar": "حتى منتصف جلسة الإثنين، تراجع مؤشر S&P 500 بنسبة 0.4% إلى 7403 نقاط، وهبط ناسداك 0.7%. وانخفض خام WTI بنسبة 1.8% إلى 79.50 دولار، بعدما تجاوز 82 دولارا خلال الليل.",
+    "title_en": "Wall Street lower, WTI drops to $79.50",
+    "body_en": "By midday Monday the S&P 500 was down 0.4% at 7,403 and the Nasdaq was down 0.7%. WTI crude fell 1.8% to $79.50 after topping $82 overnight."
+  },
+  {
+    "cat": "politics",
+    "country": "ئەمریکا",
+    "at": "2026-12-28T15:25:00Z",
+    "title": "کووبا پەیوەندی دیپلۆماسی لەگەڵ ئەمریکا دەپچڕێنێت",
+    "body": "وەزیری دەرەوەی کووبا بڕونۆ ڕۆدریگێز ڕایگەیاند کووبا پەیوەندی دیپلۆماسی لەگەڵ ئەمریکا دەپچڕێنێت و دیپلۆماتە ئەمریکییەکان دەردەکات. هەروەها فڕۆکەکانی گەڕاندنەوەی کووبییەکان لە ئەمریکا وەردەگیرێن. ئەمە دوای لێدانی ئەمریکا لە بەندەری هاڤانا دێت.",
+    "title_ar": "كوبا تقطع علاقاتها الدبلوماسية مع الولايات المتحدة",
+    "body_ar": "أعلن وزير الخارجية الكوبي برونو رودريغيز قطع العلاقات الدبلوماسية مع الولايات المتحدة وطرد الدبلوماسيين الأمريكيين. كما أعلن وقف استقبال رحلات ترحيل الكوبيين من الولايات المتحدة. وجاء القرار بعد الضربة الأمريكية على ميناء هافانا.",
+    "title_en": "Cuba cuts diplomatic ties with the US",
+    "body_en": "Cuban Foreign Minister Bruno Rodriguez said Cuba is cutting diplomatic ties with the US and expelling American diplomats. Cuba will also stop accepting deportation flights from the US. The move follows the US strike on Havana port."
+  },
+  {
+    "cat": "politics",
+    "country": "ئێران",
+    "at": "2026-12-28T15:06:00Z",
+    "title": "ترەمپ: ئەمریکا کۆنترۆڵی تەواوی هورمزی هەیە",
+    "body": "دۆناڵد ترەمپ گوتی ئێران ئێستا تەنها قاڵبێکە و دەیەوێت گفتوگۆ بکات. گوتیشی ئەمریکا کۆنترۆڵی تەواوی گەرووی هورمزی هەیە و ماوەی چەند مانگە لەگەڵ ئێران شەڕ ناکات. هیچ بەڵگەیەکی بۆ قسەکانی نەخستەڕوو.",
+    "title_ar": "ترامب: لدينا سيطرة كاملة على مضيق هرمز",
+    "body_ar": "قال الرئيس الأمريكي دونالد ترامب إن إيران أصبحت \"هيكلا فارغا\" وإنها تريد التفاوض. وأضاف أن الولايات المتحدة تسيطر سيطرة كاملة على مضيق هرمز وأنها لم تقاتل إيران منذ أشهر. ولم يقدم تفاصيل تدعم تصريحاته.",
+    "title_en": "Trump: US has total control of Hormuz",
+    "body_en": "Donald Trump said Iran is \"a shell of itself\" and wants to talk. He said the US has total control of the Strait of Hormuz and has not fought Iran for months. He gave no details to back the claims."
+  },
+  {
+    "cat": "security",
+    "country": "یەمەن",
+    "at": "2026-12-28T14:40:00Z",
+    "title": "حکومەتی یەمەن: لە تەعز و لەحج پێشڕەوییمان کردووە",
+    "body": "هێزەکانی حکومەتی یەمەن دەڵێن چەند پێگەیەکیان لە تەعز و لەحج گرتووە و ئامێرەکانی حووسییەکانیان تێکشکاندووە. ئەم بانگەشانە هێشتا پشتڕاست نەکراونەتەوە. سعودیەش دەڵێت دووشەممە 3 درۆنی حووسییەکانی خستووەتە خوارەوە.",
+    "title_ar": "الحكومة اليمنية تعلن تقدما في تعز ولحج",
+    "body_ar": "أعلنت القوات الحكومية اليمنية سيطرتها على مواقع في تعز ولحج وتدمير آليات تابعة للحوثيين، ولم يتأكد ذلك بعد من مصادر مستقلة. وقالت السعودية إنها اعترضت 3 مسيرات أطلقها الحوثيون يوم الإثنين.",
+    "title_en": "Yemen government says it advanced in Taiz and Lahij",
+    "body_en": "Yemeni government forces said they took positions in Taiz and Lahij and destroyed Houthi vehicles. The claims are not yet confirmed. Saudi forces said they intercepted 3 Houthi drones on Monday."
+  },
+  {
     "cat": "kurdistan",
     "country": "هەرێمی کوردستان",
     "at": "2026-12-28T10:26:00Z",
@@ -9,6 +64,17 @@
     "body_ar": "قال سامي جلال، رئيس وفد إقليم كوردستان في لجنة المنافذ الحدودية، إنه لم يُقدَّم أي طلب لإدارة اتحادية لمطاري أربيل والسليمانية. وأوضح أن التقرير النهائي للجنة لم يكتمل بعد. وقررت الحكومة العراقية تحويل 7 منافذ غير رسمية إلى منافذ رسمية.",
     "title_en": "KRG official denies Baghdad asked to run Kurdistan airports",
     "body_en": "Sami Jalal, head of the Kurdistan Region's delegation on the border crossings committee, said no request has been made for federal control of Erbil and Sulaymaniyah airports. The committee's final report is not finished yet. The Iraqi government has decided to make 7 unofficial crossings official."
+  },
+  {
+    "cat": "politics",
+    "country": "ڕووسیا",
+    "at": "2026-12-28T09:56:00Z",
+    "title": "ڕووسیا لێدانی ئەمریکا لە کووبا ڕەت دەکاتەوە",
+    "body": "یوری ئوشاکۆف ڕاوێژکاری کرێملین لێدانی ئەمریکای لە کووبا بە دەستدرێژی بێ هۆ ناو برد. گوتی ئەمە لەوانەیە کار لە پەیوەندی ڕووسیا و ئەمریکا بکات. وەزارەتی دەرەوەی ڕووسیاش لێدانەکەی بە نایاسایی ناو برد.",
+    "title_ar": "روسيا تدين الضربة الأمريكية على كوبا",
+    "body_ar": "وصف يوري أوشاكوف، مساعد الكرملين، الضربة الأمريكية على كوبا بأنها عدوان غير مبرر. وقال إنها قد تؤثر في العلاقات الروسية الأمريكية. كما وصفت الخارجية الروسية الضربة بأنها استخدام غير قانوني للقوة.",
+    "title_en": "Russia condemns US strike on Cuba",
+    "body_en": "Kremlin aide Yuri Ushakov called the US strike on Cuba an act of unprovoked aggression. He said it could affect Russia-US ties. Russia's foreign ministry called it an illegal use of force."
   },
   {
     "cat": "kurdistan",
@@ -31,6 +97,17 @@
     "body_ar": "قال ترامب إن القوات الأمريكية ضربت منشأة عسكرية وحوض سفن في ميناء هافانا، مؤكداً أنها كانت تضم برنامج مسيّرات هجومية. وأكد هيغسيث مشاركة مقاتلات F-35، محذراً من رد بقوة ساحقة على أي انتقام كوبي. وترفض كوبا وصفها بالتهديد، ولم يتأكد بعد ما أصابته الضربة.",
     "title_en": "US strikes military site at Havana port",
     "body_en": "Trump said US forces hit a military facility and shipyard at Havana port that he said housed an attack drone program. Hegseth said F-35 jets took part and warned any Cuban retaliation would meet overwhelming force. Cuba rejects being called a threat, and the targets are not yet confirmed."
+  },
+  {
+    "cat": "energy",
+    "country": "جیهان",
+    "at": "2026-12-28T08:28:00Z",
+    "title": "ڕۆژانە 35 کەشتی بە هورمزدا تێدەپەڕن",
+    "body": "هێزەکانی ئەمریکا لە 24 تا 26ی دیسەمبەر یارمەتی 105 کەشتییان دا بە هورمزدا تێپەڕن، واتە ڕۆژانە 35 کەشتی. پێش شەڕ ڕۆژانە نزیکەی 138 کەشتی تێدەپەڕین. لە 27ی دیسەمبەر نزیکەی 310 کەشتی ڕاوەستابوون.",
+    "title_ar": "35 سفينة يوميا تعبر مضيق هرمز",
+    "body_ar": "ساعدت القوات الأمريكية 105 سفن على عبور مضيق هرمز بين 24 و26 ديسمبر، بمعدل 35 سفينة يوميا. وكان المعدل قبل الحرب نحو 138 سفينة يوميا. وفي 27 ديسمبر كانت نحو 310 سفن متوقفة في مناطق الرسو.",
+    "title_en": "35 ships a day crossing Hormuz",
+    "body_en": "US forces helped 105 vessels cross the Strait of Hormuz from December 24 to 26, about 35 a day. Before the war about 138 ships crossed daily. Around 310 vessels were waiting at anchor on December 27."
   },
   {
     "cat": "security",
@@ -361,82 +438,5 @@
     "body_ar": "أرجأ مجلس الوزراء العراقي التصويت على موازنة 2027 إلى الثلاثاء 29 ديسمبر، لإتاحة المزيد من المفاوضات بين بغداد وأربيل في ظل وساطة قطرية. ويطالب إقليم كوردستان بحصة 14.14%، بينما تمنحه المسودة نحو 12.7%.",
     "title_en": "Iraq's 2027 budget vote moved to Tuesday",
     "body_en": "Iraq's cabinet postponed its vote on the 2027 budget to Tuesday, December 29, to allow more Baghdad-Erbil talks under Qatari mediation. The Kurdistan Region wants a 14.14% share, while the draft gives about 12.7%."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-26T13:43:00Z",
-    "title": "هەولێر و بەغدا ڕێککەوتن پێشنیارەکان تاوتوێ بکەن",
-    "body": "لە کۆبوونەوەیەکی باڵا لە ئەنجومەنی باڵای دادوەری، مەسرور بارزانی بە ڤیدیۆ و بافڵ تاڵەبانی بەشدار بوون. ئەنجومەنەکە ڕایگەیاند هەردوولا پێشنیارەکانی یەکتر تاوتوێ دەکەن تا دەگەنە فۆرمولەیەکی هاوبەش. هیچ ڕێککەوتنێکی کۆتایی ڕانەگەیەندرا.",
-    "title_ar": "أربيل وبغداد تتفقان على دراسة المقترحات المتبادلة",
-    "body_ar": "شارك رئيس حكومة إقليم كوردستان مسرور بارزاني عبر الفيديو، ورئيس الاتحاد الوطني الكردستاني بافل طالباني، في اجتماع رفيع بمجلس القضاء الأعلى. وأفاد المجلس بأن الطرفين اتفقا على دراسة المقترحات المتبادلة حتى التوصل إلى صيغة مشتركة. ولم يُعلن عن اتفاق نهائي.",
-    "title_en": "Erbil and Baghdad agree to study each other's proposals",
-    "body_en": "KRG Prime Minister Masrour Barzani by video and PUK leader Bafel Talabani joined a high-level meeting at Iraq's Supreme Judicial Council. The council said both sides will study the exchanged proposals until they reach a joint formula. No final deal was announced."
-  },
-  {
-    "cat": "security",
-    "country": "ئۆکرانیا",
-    "at": "2026-12-26T13:40:00Z",
-    "title": "زێلێنسکی: ڕووسیا ئامادەی هێرشێکی گەورەیە پێش کۆتایی ساڵ",
-    "body": "زێلێنسکی گوتی ڕووسیا لە 25ی مانگەوە تا بەیانی 26 بە 11 مووشەکی بالیستی و دەیان درۆن هێرشی کردووە. لە کیێڤ لانیکەم 3000 باڵەخانەی نیشتەجێبوون بێ گەرمکەرەوەن. گوتیشی ڕووسیا مووشەک کۆ دەکاتەوە بۆ هێرشێکی گەورە لە ڕۆژانی کۆتایی ساڵدا.",
-    "title_ar": "زيلينسكي: روسيا تحضّر لضربة كبيرة قبل نهاية العام",
-    "body_ar": "قال زيلينسكي إن روسيا شنت هجمات بـ11 صاروخا باليستيا وعشرات المسيّرات بين 25 الشهر وصباح 26. وبقيت 3000 بناية سكنية على الأقل في كييف بلا تدفئة. وأضاف أن موسكو تجمع الصواريخ لضربة واسعة في الأيام الأخيرة من العام.",
-    "title_en": "Zelensky: Russia preparing big strike before year end",
-    "body_en": "Zelensky said Russia used 11 ballistic missiles and dozens of drones from December 25 to the morning of December 26. At least 3000 apartment buildings in Kyiv have no heating. He said Russia is stockpiling missiles for a massive strike in the last days of the year."
-  },
-  {
-    "cat": "politics",
-    "country": "لوبنان",
-    "at": "2026-12-26T12:46:00Z",
-    "title": "لایەنگرانی حزبوڵڵا ڕێگای فڕۆکەخانەی بەیرووتیان گرت",
-    "body": "لایەنگرانی حزبوڵڵا دوای پشووی کریسمس ناڕەزایەتییەکانیان دژی حکومەت دەستپێکردەوە و ڕێگاکانی فڕۆکەخانەی بەیرووتیان گرت. ناڕەزایەتییەکان دوای ئەوە دەستیان پێکرد کە حکومەت دۆسیەی تەقەمەنییە دەستبەسەرداگیراوەکانی حزبوڵڵای نارد بۆ دادگا.",
-    "title_ar": "أنصار حزب الله يقطعون طريق مطار بيروت",
-    "body_ar": "استأنف أنصار حزب الله احتجاجاتهم ضد الحكومة بعد توقف خلال عيد الميلاد، وقطعوا الطرق المؤدية إلى مطار بيروت. وبدأت الاحتجاجات بعد إحالة الحكومة ملف متفجرات مضبوطة تعود للحزب إلى القضاء.",
-    "title_en": "Hezbollah supporters block Beirut airport roads",
-    "body_en": "Hezbollah supporters resumed anti-government protests after a Christmas pause and blocked roads to Beirut airport. The protests began after the government sent a case over seized Hezbollah explosives to court."
-  },
-  {
-    "cat": "security",
-    "country": "عێراق",
-    "at": "2026-12-26T12:40:00Z",
-    "title": "کەتائیب حزبوڵڵا داوای کرد خەڵک لە باڵیۆزخانەی ئەمریکا دوور بکەونەوە",
-    "body": "کەتائیب حزبوڵڵا داوای لە دانیشتووانی نزیک باڵیۆزخانەی ئەمریکا لە بەغدا کرد لە کاتژمێر 6ی ئێوارەوە لانیکەم 250 مەتر دوور بکەونەوە. ئەم داوایە دوای ئەوە هات کە هێزە عێراقییەکان چەند فەرماندە و چەکدارێکی گرووپەکەیان دەستگیر کرد. سەرچاوەیەکی ئەمنی گوتی ئۆپەراسیۆنەکە بەردەوامە.",
-    "title_ar": "كتائب حزب الله تطالب السكان بالابتعاد عن السفارة الأمريكية",
-    "body_ar": "دعت كتائب حزب الله سكان المناطق القريبة من السفارة الأمريكية في بغداد إلى الابتعاد 250 مترا على الأقل اعتبارا من السادسة مساء. وجاءت الدعوة بعد اعتقال القوات العراقية عددا من قادة الفصيل ومقاتليه. وقال مصدر أمني إن العملية مستمرة.",
-    "title_en": "Kataib Hezbollah tells residents to move away from US embassy",
-    "body_en": "Kataib Hezbollah told residents near the US embassy in Baghdad to stay at least 250 meters away from 6 p.m. The warning came after Iraqi forces arrested several of the group's commanders and fighters. A security official said the operation is continuing."
-  },
-  {
-    "cat": "energy",
-    "country": "ئێران",
-    "at": "2026-12-26T11:30:00Z",
-    "title": "ئێران: 4 تانکەر لە نزیک هورمز تووشی مین بوون و ئاگریان گرت",
-    "body": "سوپای ئێران ڕایگەیاند ئەمڕۆ 4 تانکەر لە نزیک گەرووی هورمز بەر مین کەوتوون و ئاگریان گرتووە. بەگوتەی ئێران تانکەرەکان بە ڕێگای بێ مۆڵەتدا تێدەپەڕین. ڕۆیتەرز نەیتوانی هەواڵەکە پشتڕاست بکاتەوە.",
-    "title_ar": "إيران: 4 ناقلات تشتعل بعد اصطدامها بألغام قرب هرمز",
-    "body_ar": "أعلن الجيش الإيراني أن 4 ناقلات اشتعلت فيها النيران اليوم بعد اصطدامها بألغام قرب مضيق هرمز. وقالت طهران إن الناقلات كانت تعبر من ممرات غير مرخصة. ولم تتمكن رويترز من التحقق من ذلك.",
-    "title_en": "Iran: 4 tankers on fire after hitting mines near Hormuz",
-    "body_en": "Iran's military said 4 tankers caught fire on Saturday after hitting mines near the Strait of Hormuz. Iran said the ships were using routes it had not approved. Reuters could not verify the report."
-  },
-  {
-    "cat": "security",
-    "country": "ئۆکرانیا",
-    "at": "2026-12-26T10:11:00Z",
-    "title": "1 کوژراو و 13 بریندار لە هێرشی ڕووسیا بۆ سەر کیێڤ",
-    "body": "لە هێرشی ڕووسیا دوای کۆتایی ئاگربەستی کریسمس، 1 کەس لە کیێڤ کوژرا و 13 کەس بریندار بوون. ڕووسیا مووشەکی باڵیستی و 73 درۆنی بەکارهێنا و ئۆکرانیا دەڵێت 56 درۆنی خستووە.",
-    "title_ar": "قتيل و13 جريحا في هجوم روسي على كييف",
-    "body_ar": "قُتل شخص وأصيب 13 آخرون في كييف جراء الهجوم الروسي الذي أعقب انتهاء هدنة عيد الميلاد. واستخدمت روسيا صواريخ باليستية و73 مسيّرة، وتقول أوكرانيا إنها أسقطت 56 منها.",
-    "title_en": "1 killed, 13 injured in Russian attack on Kyiv",
-    "body_en": "One person was killed and 13 injured in Kyiv in the Russian attack after the Christmas truce ended. Russia used ballistic missiles and 73 drones, and Ukraine says it shot down 56 of them."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-26T10:05:00Z",
-    "title": "دەنگدان لەسەر بودجەی 2027 جارێکی تر دواخرا",
-    "body": "سەرچاوەیەکی باڵا بە ئاژانسی هەواڵی عێراقی گوت دانیشتنی ئەمڕۆی ئەنجومەنی وەزیران بۆ دەنگدان لەسەر بودجەی 2027 دواخرا. هۆکارەکە بۆ ئەوەیە گفتوگۆی بەغدا و شاندی هەرێم لەسەر داهاتی نەوت و دەروازە سنوورییەکان بەردەوام بێت. هێشتا کاتی نوێ دیاری نەکراوە.",
-    "title_ar": "تأجيل التصويت على موازنة 2027 مجددا",
-    "body_ar": "أفاد مصدر رفيع لوكالة الأنباء العراقية بتأجيل جلسة مجلس الوزراء التي كانت مقررة اليوم للتصويت على موازنة 2027. ويهدف التأجيل إلى إتاحة المجال لمواصلة الحوار بين بغداد ووفد إقليم كوردستان حول الإيرادات النفطية وغير النفطية والمنافذ الحدودية. ولم يُحدد موعد جديد حتى الآن.",
-    "title_en": "Iraq's 2027 budget vote postponed again",
-    "body_en": "A senior source told the Iraqi News Agency that today's cabinet session to vote on the 2027 budget was postponed. The delay is meant to allow more talks between Baghdad and the Kurdistan Region delegation on oil and non-oil revenue and border crossings. No new date has been set."
   }
 ]
