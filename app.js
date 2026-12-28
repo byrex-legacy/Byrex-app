@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261228a';
+const APPV='20261228b';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -32,9 +32,9 @@ function renewBar(){const n=proLeft();
  return ''}
 
 /* styles live in app.css; if an older cached index.html did not link it, add it here */
-if(!document.querySelector('link[href^="app.css"]'))document.head.insertAdjacentHTML('beforeend','<link rel="stylesheet" href="app.css?v=20261228a">');
+if(!document.querySelector('link[href^="app.css"]'))document.head.insertAdjacentHTML('beforeend','<link rel="stylesheet" href="app.css?v=20261228b">');
 /* errors on users' phones are sent to our server (each one once, at most 5 per visit) so we can fix them */
-(()=>{if(window.BYREX_PREVIEW||!/^https:/.test(location.protocol))return;const seen=new Set();const send=(m,s,st)=>{try{m=String(m||'').slice(0,300);if(!m||m==='Script error.'||seen.size>=5||seen.has(m))return;if(s&&!String(s).includes(location.host))return;seen.add(m);const b=JSON.stringify({m,s:String(s||''),st:String(st||'').slice(0,300),p:location.hash,v:'20261228a'});if(navigator.sendBeacon)navigator.sendBeacon('/api/err',new Blob([b],{type:'application/json'}));else fetch('/api/err',{method:'POST',body:b,keepalive:true})}catch(e){}};
+(()=>{if(window.BYREX_PREVIEW||!/^https:/.test(location.protocol))return;const seen=new Set();const send=(m,s,st)=>{try{m=String(m||'').slice(0,300);if(!m||m==='Script error.'||seen.size>=5||seen.has(m))return;if(s&&!String(s).includes(location.host))return;seen.add(m);const b=JSON.stringify({m,s:String(s||''),st:String(st||'').slice(0,300),p:location.hash,v:'20261228b'});if(navigator.sendBeacon)navigator.sendBeacon('/api/err',new Blob([b],{type:'application/json'}));else fetch('/api/err',{method:'POST',body:b,keepalive:true})}catch(e){}};
 window.addEventListener('error',e=>{if(e&&e.message)send(e.message,(e.filename||'')+':'+(e.lineno||0)+':'+(e.colno||0),e.error&&e.error.stack)});
 window.addEventListener('unhandledrejection',e=>{const r=e&&e.reason;if(r&&(r.name==='AbortError'||/Failed to fetch|NetworkError|Load failed|network/i.test(String(r.message||r))))return;send('promise: '+(r&&r.message||r),location.host,r&&r.stack)})})();
 /* weak phones (2 GB memory or less): drop the glass blur on bars that sit over scrolling content */
@@ -922,16 +922,10 @@ function vHome(){const l=light(),st=trackStats(),nb=nextBig(),la=D.latestFull||D
   <div class="hc-stk" role="group" aria-label="بازاڕەکان">${HXS.map((x,i)=>x[0]==='NAS100'?'':`<button type="button" data-hxt="${i}" style="--tc:${tc[x[0]]}"${i===HXI?' class="on"':''}>${symIc(x[0])}<span>${({XAUUSD:'زێڕ',XAGUSD:'زیو',IQD:'دۆلار',BTCUSD:'بیتکۆین',NAS100:'ناسداک'})[x[0]]}</span></button>`).join('')}</div>
   <i class="hr-sw" aria-hidden="true"></i><div class="hr-dots" aria-hidden="true">${HXS.map((x,i)=>`<i${i?'':' class="on"'}></i>`).join('')}</div>
   <div class="nss gx-ss" id="lsegs" hidden>${sessSeg()}</div><div class="hr-bar" id="hrbar"></div></div>
-  <div class="qa">
-   <a href="#analysis" class="on"><span>${ic('ana',24,1.6)}</span><b>شیکاری</b></a>
-   <a href="#news"><span>${ic('news',24,1.6)}</span><b>هەواڵ</b></a>
-   <a href="#results"><span>${ic('res',24,1.6)}</span><b>ئەنجام</b></a>
-   <a href="#room"><span>${ic('chat',24,1.6)}</span><b>چات</b></a>
-  </div>
+  <a class="hm-chat gc hm-chat-top" href="#room"><span class="ric v">${ic('chat',20,1.6)}</span><span class="hm-ct"><b>چاتی گشتی</b><small>لەگەڵ تریدەرەکانی تر قسە بکە</small></span><span class="nlive"><i></i>زیندوو</span>${chev}</a>
   ${hmNow(nb)}
   <a class="hm-gc gc" href="#results">${gauge(TS.na?TS.ah/TS.na:0,`<b class="ltr">${TS.na?TS.ah+'/'+TS.na:'—'}</b><small>گەیشتە ئامانج</small>`,'h')}<div class="hm-gi"><b>ئەنجامەکانمان</b><small>هەموو شیکارییە تەواوبووەکان، بە ئاشکرا</small><div class="hm-gs"><span><b class="ltr">${TS.pips?(TS.pips>0?'+':'−')+N(Math.abs(TS.pips)):'—'}</b><small>کۆی پیپ</small></span><span><b class="ltr">${TS.nn?TS.nh+'/'+TS.nn:'—'}</b><small>پێشبینیی هەواڵ</small></span></div></div></a>
-  <div class="ntl"><b><em>هەموو</em> نرخەکان!</b><a href="#chart">هەمووی${chev}</a></div><div class="ng" id="hsp">${nRows()}</div>
-  <a class="hm-chat gc" href="#room"><span class="ric v">${ic('chat',20,1.6)}</span><span class="hm-ct"><b>چاتی گشتی</b><small>لەگەڵ تریدەرەکانی تر قسە بکە</small></span><span class="nlive"><i></i>زیندوو</span>${chev}</a>`}
+  <div class="ntl"><b><em>هەموو</em> نرخەکان!</b><a href="#chart">هەمووی${chev}</a></div><div class="ng" id="hsp">${nRows()}</div>`}
 function gauge(v,inner,id){v=Math.max(0,Math.min(1,v||0));const r=80,C=2*Math.PI*r,A=.78,L=C*A*v,st=135,a=(st+360*A*v)*Math.PI/180,x=100+r*Math.cos(a),y=100+r*Math.sin(a);
  return `<div class="gg"><svg viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="gg${id}" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#B8862F"/><stop offset="1" stop-color="#F3D58E"/></linearGradient></defs><circle cx="100" cy="100" r="${r}" fill="none" stroke="rgba(var(--inkc),.08)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${(C*A).toFixed(1)} ${C}" transform="rotate(${st} 100 100)"/>${v>0?`<circle class="gg-a" cx="100" cy="100" r="${r}" fill="none" stroke="url(#gg${id})" stroke-width="12" stroke-linecap="round" stroke-dasharray="${L.toFixed(1)} ${C}" transform="rotate(${st} 100 100)"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="9" fill="#F3D58E" stroke="#0A0907" stroke-width="3"/>`:''}<circle cx="100" cy="100" r="56" fill="rgba(var(--inkc),.035)" stroke="rgba(var(--inkc),.06)"/></svg><div class="gg-c">${inner}</div></div>`}
 function hmNow(nb){const op=allAna().filter(a=>!a.outcome).sort((x,y)=>Date.parse(y.created_at)-Date.parse(x.created_at)),a=op.find(x=>CATOF(x.sym)==='mt')||op[0];
