@@ -1,5 +1,60 @@
 [
   {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-28T10:26:00Z",
+    "title": "هەرێم: بەغدا داوای بەڕێوەبردنی فڕۆکەخانەکانی نەکردووە",
+    "body": "سامی جەلال، سەرۆکی شاندی هەرێم لە لیژنەی دەروازە سنوورییەکان، وتی هیچ داوایەک بۆ بەڕێوەبردنی فیدراڵی فڕۆکەخانەکانی هەولێر و سلێمانی نەکراوە. ڕاپۆرتی کۆتایی لیژنەکە هێشتا تەواو نەبووە. حکومەتی عێراق بڕیاری داوە 7 دەروازەی نافەرمی بکاتە فەرمی.",
+    "title_ar": "الإقليم ينفي طلب بغداد إدارة مطارات إقليم كوردستان",
+    "body_ar": "قال سامي جلال، رئيس وفد إقليم كوردستان في لجنة المنافذ الحدودية، إنه لم يُقدَّم أي طلب لإدارة اتحادية لمطاري أربيل والسليمانية. وأوضح أن التقرير النهائي للجنة لم يكتمل بعد. وقررت الحكومة العراقية تحويل 7 منافذ غير رسمية إلى منافذ رسمية.",
+    "title_en": "KRG official denies Baghdad asked to run Kurdistan airports",
+    "body_en": "Sami Jalal, head of the Kurdistan Region's delegation on the border crossings committee, said no request has been made for federal control of Erbil and Sulaymaniyah airports. The committee's final report is not finished yet. The Iraqi government has decided to make 7 unofficial crossings official."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-28T09:53:00Z",
+    "title": "هێزە ئەمنییەکان ئاڵای کوردستان لە کەرکووک لادەبەن",
+    "body": "بەپێی کوردستان24، هێزە ئەمنییەکانی عێراق بە فەرمانی فەرماندەیی ئۆپەراسیۆنەکانی کەرکووک ئاڵای کوردستان لە گەڕەکە کوردنشینەکان لادەبەن. دوو گەنج و خاوەنی مۆڵێک دەستگیر کراون. پارتی ئەم کارەی بە پێچەوانەی دەستوور ناوبرد.",
+    "title_ar": "قوات الأمن تزيل أعلام كوردستان في كركوك",
+    "body_ar": "أفادت كوردستان24 بأن قوات الأمن العراقية تزيل أعلام كوردستان من الأحياء الكوردية بأمر من قيادة عمليات كركوك. واعتُقل شابان وصاحب مركز تجاري. ووصف الحزب الديمقراطي الكوردستاني الإجراء بأنه مخالف للدستور.",
+    "title_en": "Security forces remove Kurdistan flags in Kirkuk",
+    "body_en": "Iraqi security forces are taking down Kurdistan flags in Kurdish neighborhoods on orders from the Kirkuk Operations Command, Kurdistan24 reported. Two young men and a mall owner were detained. The KDP called the move unconstitutional."
+  },
+  {
+    "cat": "security",
+    "country": "ئەمریکا",
+    "at": "2026-12-28T09:15:00Z",
+    "title": "ئەمریکا بنکەیەکی سەربازی لە بەندەری هاڤانا لێدا",
+    "body": "ترامپ وتی هێزەکانی ئەمریکا بنکەیەکی سەربازی و کارگەیەکی کەشتی لە بەندەری هاڤانا لێدا کە بە وتەی ئەو بۆ درۆنی هێرشبەر بوو. هێگسێس وتی فڕۆکەی F-35 بەشدار بوون و هۆشداری دا کە هەر وەڵامێکی کووبا بە هێزێکی زۆر بەرپەرچ دەدرێتەوە. کووبا ئەوە ڕەت دەکاتەوە کە هەڕەشە بێت، ئامانجەکانیش هێشتا پشتڕاست نەکراونەتەوە.",
+    "title_ar": "الولايات المتحدة تضرب منشأة عسكرية في ميناء هافانا",
+    "body_ar": "قال ترامب إن القوات الأمريكية ضربت منشأة عسكرية وحوض سفن في ميناء هافانا، مؤكداً أنها كانت تضم برنامج مسيّرات هجومية. وأكد هيغسيث مشاركة مقاتلات F-35، محذراً من رد بقوة ساحقة على أي انتقام كوبي. وترفض كوبا وصفها بالتهديد، ولم يتأكد بعد ما أصابته الضربة.",
+    "title_en": "US strikes military site at Havana port",
+    "body_en": "Trump said US forces hit a military facility and shipyard at Havana port that he said housed an attack drone program. Hegseth said F-35 jets took part and warned any Cuban retaliation would meet overwhelming force. Cuba rejects being called a threat, and the targets are not yet confirmed."
+  },
+  {
+    "cat": "security",
+    "country": "لوبنان",
+    "at": "2026-12-28T05:28:00Z",
+    "title": "حیزبوڵڵا: تەقینەوەکانی بەیروت هێرش نەبوون",
+    "body": "سێ تەقینەوە نزیکەی کاتژمێر 1:20ی بەیانی لە باشووری بەیروت ڕوویاندا. پەرلەمانتارێکی حیزبوڵڵا وتی هۆکارەکەی ئاگرێک بوو لە کارگەیەکی پێڵاو و کەس بریندار نەبووە. سوپای ئیسرائیلیش وتی ئەو شەوە لە بەیروت هێرشی نەکردووە.",
+    "title_ar": "حزب الله: انفجارات بيروت ليست غارات",
+    "body_ar": "وقعت ثلاثة انفجارات في الضاحية الجنوبية لبيروت نحو الساعة 1:20 فجراً. وقال نائب عن حزب الله إن السبب حريق في مصنع أحذية، مؤكداً عدم وقوع إصابات. كما نفى الجيش الإسرائيلي تنفيذ أي غارة على بيروت تلك الليلة.",
+    "title_en": "Hezbollah: Beirut blasts were not strikes",
+    "body_en": "Three blasts hit Beirut's southern suburbs at around 1:20 am. A Hezbollah lawmaker said a fire in a shoe factory caused them and no one was hurt. The Israeli military also said it did not strike Beirut overnight."
+  },
+  {
+    "cat": "energy",
+    "country": "جیهان",
+    "at": "2026-12-28T05:10:00Z",
+    "title": "برێنت دابەزی بۆ 90.67 دۆلار",
+    "body": "نرخی نەوتی برێنت 13 سەنت دابەزی بۆ 90.67 دۆلار بۆ هەر بەرمیلێک. هۆکارەکەی هیوای گفتوگۆی ڕاستەوخۆی ئەمریکا و ئێرانە. نەوتی ئەمریکی WTI بە 42 سەنت بەرز بووەوە بۆ 81.35 دۆلار.",
+    "title_ar": "برنت يتراجع إلى 90.67 دولار",
+    "body_ar": "تراجع خام برنت 13 سنتاً إلى 90.67 دولار للبرميل، وسط آمال بمحادثات مباشرة بين واشنطن وطهران. في المقابل، ارتفع خام غرب تكساس الأمريكي 42 سنتاً إلى 81.35 دولار.",
+    "title_en": "Brent slips to $90.67",
+    "body_en": "Brent crude fell 13 cents to $90.67 a barrel on hopes of direct US-Iran talks. US WTI crude rose 42 cents to $81.35."
+  },
+  {
     "cat": "economy",
     "country": "جیهان",
     "at": "2026-12-28T05:00:00Z",
@@ -33,6 +88,17 @@
     "body_en": "Brent crude rose 0.3% to $91.1 a barrel, while US crude reached $81.2. Attacks on tankers near Oman and rising Saudi-Houthi tension supported prices. A rise in US crude inventories limited the gains."
   },
   {
+    "cat": "tech",
+    "country": "یابان",
+    "at": "2026-12-28T01:48:00Z",
+    "title": "نیکەی بە هۆی نیگەرانی چیپەوە دابەزی",
+    "body": "پێوەری نیکەیی ژاپۆن 0.53% دابەزی بۆ 59,926 خاڵ. هۆکارەکەی یاسای ئەمریکایە بۆ سنووردارکردنی چیپی AI بۆ چین. پشکی کیۆکسیا 2.23% و ئەدڤانتێست 1.18% دابەزین.",
+    "title_ar": "نيكي يتراجع بفعل مخاوف قطاع الرقائق",
+    "body_ar": "تراجع مؤشر نيكي الياباني 0.53% إلى 59,926 نقطة، متأثراً بقانون أمريكي يقيّد وصول الصين إلى رقائق الذكاء الاصطناعي. وهبط سهم كيوكسيا 2.23% وأدفانتست 1.18%.",
+    "title_en": "Nikkei falls on chip worries",
+    "body_en": "Japan's Nikkei fell 0.53% to 59,926 points after a US law to curb China's access to AI chips. Kioxia dropped 2.23% and Advantest 1.18%."
+  },
+  {
     "cat": "economy",
     "country": "ئێران",
     "at": "2026-12-28T01:00:00Z",
@@ -64,6 +130,17 @@
     "body_ar": "أعلن الحوثيون مسؤوليتهم عن هجوم استهدف محطة لنقل الكهرباء في جدة. وكان التحالف بقيادة السعودية قد أفاد بأن الهجوم طال محولا كهربائيا. ولم تتضح حجم الأضرار بعد.",
     "title_en": "Houthis claim attack on Jeddah power station",
     "body_en": "The Houthis claimed an attack on a power transmission station in Jeddah. The Saudi-led coalition had earlier said the attack targeted a power transformer. The extent of the damage is not yet clear."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-27T18:45:00Z",
+    "title": "درۆنێک لە نزیک کەمپی خەبات لە هەولێر کەوت",
+    "body": "درۆنێک بێ تەقینەوە نزیکەی 200 مەتر دوور لە کەمپێکی ڕێکخراوی خەباتی کوردستانی ئێران لە نزیک هەولێر کەوت. بەختیار عەزیزی وتی وا دیارە بە هۆی کێشەی تەکنیکییەوە کەوتووە. هیچ قوربانییەک ڕانەگەیەنراوە.",
+    "title_ar": "سقوط مسيّرة قرب مخيم لمنظمة خبات في أربيل",
+    "body_ar": "سقطت مسيّرة دون أن تنفجر على بعد نحو 200 متر من مخيم لمنظمة خبات الكوردستانية الإيرانية قرب أربيل. وقال بختيار عزيزي إنها سقطت على ما يبدو بسبب عطل فني. ولم تُسجَّل إصابات.",
+    "title_en": "Drone crashes near Khabat camp in Erbil",
+    "body_en": "A drone crashed without exploding about 200 meters from a camp of the Iranian Kurdish group Khabat near Erbil. Khabat official Bakhtiyar Azizi said it seems to have failed due to a technical fault. No casualties were reported."
   },
   {
     "cat": "security",
@@ -361,82 +438,5 @@
     "body_ar": "أفاد مصدر رفيع لوكالة الأنباء العراقية بتأجيل جلسة مجلس الوزراء التي كانت مقررة اليوم للتصويت على موازنة 2027. ويهدف التأجيل إلى إتاحة المجال لمواصلة الحوار بين بغداد ووفد إقليم كوردستان حول الإيرادات النفطية وغير النفطية والمنافذ الحدودية. ولم يُحدد موعد جديد حتى الآن.",
     "title_en": "Iraq's 2027 budget vote postponed again",
     "body_en": "A senior source told the Iraqi News Agency that today's cabinet session to vote on the 2027 budget was postponed. The delay is meant to allow more talks between Baghdad and the Kurdistan Region delegation on oil and non-oil revenue and border crossings. No new date has been set."
-  },
-  {
-    "cat": "energy",
-    "country": "ئێران",
-    "at": "2026-12-26T09:30:00Z",
-    "title": "ئێران: نەوتهەڵگرێکی سێیەم بە مین ئاگری گرت",
-    "body": "هێزی دەریایی ئێران گوتی سێیەم نەوتهەڵگر لە شەوی هەینییەوە، بەیانی شەممە دوای بەرکەوتنی مین لە ڕۆژهەڵاتی گەرووی هورمز ئاگری گرت. سوپای پاسداران گوتی گەرووەکە لە ژێر کۆنتڕۆڵیدایە و تا ئەمریکا مەرجەکانی ئێران جێبەجێ نەکات ناکرێتەوە.",
-    "title_ar": "إيران: ناقلة ثالثة تشتعل بعد اصطدامها بلغم قرب هرمز",
-    "body_ar": "أعلنت البحرية الإيرانية أن ناقلة نفط ثالثة منذ ليل الجمعة اشتعلت فيها النيران صباح السبت بعد اصطدامها بلغم بحري شرق مضيق هرمز. وقال الحرس الثوري إن المضيق تحت سيطرته ولن يُعاد فتحه قبل أن تلبي واشنطن شروط طهران.",
-    "title_en": "Iran: third tanker on fire after mine strike near Hormuz",
-    "body_en": "Iran's navy said a third oil tanker since Friday night caught fire early Saturday after hitting a mine east of the Strait of Hormuz. The Revolutionary Guards said the strait is under their control and will not reopen until the US meets Iran's conditions."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-26T09:00:00Z",
-    "title": "شاندێکی باڵای عێراقی گەیشتە تاران",
-    "body": "شاندێکی سیاسی و ئەمنی عێراق بە سەرۆکایەتی هادی عامری گەیشتە تاران. بەپێی سەرچاوەیەکی ئەمنی، باسی هێرشەکانی سەر نەوتهەڵگرەکان و خستنە ژێر دەستی دەوڵەتی چەکی گرووپەکان دەکەن. بەغدا دەڵێت زیاتر لە 10 نەوتهەڵگر لە کەناری باشووری عێراق کراونەتە ئامانج.",
-    "title_ar": "وفد عراقي رفيع يصل إلى طهران",
-    "body_ar": "وصل إلى طهران وفد سياسي وأمني عراقي يترأسه هادي العامري. وبحسب مصدر أمني، يبحث الوفد الهجمات على ناقلات النفط وحصر سلاح الفصائل بيد الدولة. وتقول بغداد إن أكثر من 10 ناقلات استُهدفت قبالة السواحل الجنوبية للعراق.",
-    "title_en": "High-level Iraqi delegation arrives in Tehran",
-    "body_en": "An Iraqi political and security delegation led by Hadi al-Ameri has arrived in Tehran. A security source said it will discuss attacks on oil tankers and bringing armed factions' weapons under state control. Baghdad says more than 10 tankers were attacked off Iraq's southern coast."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-26T05:00:00Z",
-    "title": "ئەمڕۆ ئەنجومەنی وەزیرانی عێراق دەنگ لەسەر بودجەی 2027 دەدات",
-    "body": "ئەنجومەنی وەزیرانی عێراق بڕیارە ئەمڕۆ شەممە دەنگ لەسەر پڕۆژەی بودجەی 2027 بدات، دوای دوو جار دواخستن. حکومەتی هەرێم داوای 14.14% دەکات بەپێی ڕێژەی دانیشتووان، بەڵام بەغدا 12.68% پێشنیار کردووە. دوای دەنگدان پڕۆژەکە دەنێردرێت بۆ پەرلەمان.",
-    "title_ar": "مجلس الوزراء العراقي يصوت اليوم على موازنة 2027",
-    "body_ar": "من المقرر أن يصوت مجلس الوزراء العراقي اليوم السبت على مشروع موازنة 2027، بعد تأجيله مرتين. وتطالب حكومة إقليم كوردستان بحصة 14.14% وفق نسبة السكان، فيما اقترحت بغداد 12.68%. وسيُحال المشروع إلى البرلمان بعد التصويت.",
-    "title_en": "Iraqi cabinet set to vote on 2027 budget today",
-    "body_en": "Iraq's cabinet is due to vote on the draft 2027 budget on Saturday, after delaying it twice. The KRG wants a 14.14% share based on population, while Baghdad has proposed 12.68%. After the vote, the draft goes to parliament."
-  },
-  {
-    "cat": "politics",
-    "country": "ئێران",
-    "at": "2026-12-26T01:00:00Z",
-    "title": "عێراقچی: هیچ گفتوگۆیەکی جددی بۆ ئاگربەست لەگەڵ ئەمریکا نییە",
-    "body": "عەباس عێراقچی، وەزیری دەرەوەی ئێران، بە تاس-ی گوت ئێستا هیچ گفتوگۆیەکی جددی لەسەر ئاگربەست لەگەڵ ئەمریکا نییە. گوتی دوای هەڵبژاردنی ناوەڕاستی خولی ئەمریکا، هیچ هەنگاوێکی جددی لە واشنتۆنەوە نەبینراوە.",
-    "title_ar": "عراقجي: لا مفاوضات جدية مع واشنطن بشأن وقف إطلاق النار",
-    "body_ar": "قال وزير الخارجية الإيراني عباس عراقجي لوكالة تاس إنه لا توجد حاليا مفاوضات جدية مع الولايات المتحدة بشأن وقف إطلاق النار. وأضاف أن طهران لم ترَ أي تحرك جدي من واشنطن منذ الانتخابات النصفية الأمريكية.",
-    "title_en": "Araghchi: no serious ceasefire talks with the US",
-    "body_en": "Iranian Foreign Minister Abbas Araghchi told TASS there are currently no serious negotiations with the US on a ceasefire. He said Tehran has seen no serious moves from Washington since the US midterm elections."
-  },
-  {
-    "cat": "security",
-    "country": "ئۆکرانیا",
-    "at": "2026-12-25T22:11:00Z",
-    "title": "کیێڤ دوای کۆتایی ئاگربەستی کریسمس بە مووشەک کرایە ئامانج",
-    "body": "نزیکەی یەک کاتژمێر دوای کۆتایی ئاگربەستی 48 کاتژمێری کریسمس، کیێڤ کەوتە بەر هێرشی مووشەکی باڵیستی. سەرۆکی شارەوانی گوتی دامەزراوەیەکی ژێرخان پێکرا و کارەبا و ئاو لە هەندێک ناوچە بڕا. هێشتا زانیاری لەسەر قوربانی نییە.",
-    "title_ar": "صواريخ روسية تضرب كييف بعد انتهاء هدنة عيد الميلاد",
-    "body_ar": "تعرضت كييف لهجوم بصواريخ باليستية بعد نحو ساعة من انتهاء هدنة عيد الميلاد التي استمرت 48 ساعة. وقال رئيس البلدية إن منشأة للبنية التحتية أصيبت، مع انقطاع الكهرباء والمياه في أجزاء من المدينة. ولا معلومات بعد عن ضحايا.",
-    "title_en": "Missiles hit Kyiv after Christmas truce ends",
-    "body_en": "Kyiv came under ballistic missile attack about an hour after the 48-hour Christmas truce ended. The mayor said an infrastructure facility was hit, and parts of the city lost power and water. There is no word yet on casualties."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-25T20:43:00Z",
-    "title": "هەورامی: کورد کەمتر لە 2%ی سوپای عێراقە",
-    "body": "پێشەوا هەورامی وتەبێژی حکومەتی هەرێم گوتی ڕێژەی کورد لە سوپای فیدراڵدا ناگاتە 2%. داوای کرد مووچەی پێشمەرگە لەگەڵ مووچەی سوپای عێراق بدرێت و پێشمەرگە چەک و پێداویستی وەک هێزەکانی تر وەربگرێت.",
-    "title_ar": "هورامي: نسبة الكورد في الجيش العراقي أقل من 2%",
-    "body_ar": "قال المتحدث باسم حكومة إقليم كوردستان بيشوا هورامي إن نسبة الكورد في الجيش الاتحادي لا تبلغ 2%. وطالب بصرف رواتب البيشمركة مع رواتب الجيش العراقي، وتزويدها بالسلاح والتجهيزات أسوة ببقية القوات.",
-    "title_en": "Hawramani: Kurds under 2% of Iraqi army",
-    "body_en": "KRG spokesman Peshawa Hawramani said Kurds make up less than 2% of the federal army. He asked that Peshmerga salaries be paid at the same time as Iraqi army salaries and that Peshmerga get weapons and supplies like other forces."
-  },
-  {
-    "cat": "security",
-    "country": "یەمەن",
-    "at": "2026-12-25T19:30:00Z",
-    "title": "کەشتییەکی سووتەمەنی لە بەندەری ڕەئس عیسا پێکرا",
-    "body": "هێرشێکی ئاسمانی کەشتییەکی پێکا کە سووتەمەنی لە بەندەری ڕەئس عیسا لە یەمەن دادەگرت. تەلەفزیۆنی مەسیرەی حووسییەکان گوتی 2 کەس کوژران و 10 بریندار بوون و هاوپەیمانی سعودیەی تۆمەتبار کرد. هاوپەیمانی ڕاستەوخۆ لێدوانی نەدا.",
-    "title_ar": "استهداف سفينة وقود في ميناء رأس عيسى",
-    "body_ar": "أصابت ضربة جوية سفينة كانت تفرغ شحنة وقود في ميناء رأس عيسى باليمن. وذكرت قناة المسيرة التابعة للحوثيين أن الهجوم أسفر عن مقتل 2 وإصابة 10، متهمة التحالف بقيادة السعودية. ولم يعلق التحالف بشكل مباشر.",
-    "title_en": "Fuel ship hit at Yemen's Ras Isa port",
-    "body_en": "An air strike hit a ship unloading fuel at Yemen's Ras Isa port. Houthi-run Al Masirah TV said 2 people were killed and 10 wounded, and blamed the Saudi-led coalition. The coalition did not comment directly."
   }
 ]
