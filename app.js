@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261228d';
+const APPV='20261228e';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -32,9 +32,9 @@ function renewBar(){const n=proLeft();
  return ''}
 
 /* styles live in app.css; if an older cached index.html did not link it, add it here */
-if(!document.querySelector('link[href^="app.css"]'))document.head.insertAdjacentHTML('beforeend','<link rel="stylesheet" href="app.css?v=20261228d">');
+if(!document.querySelector('link[href^="app.css"]'))document.head.insertAdjacentHTML('beforeend','<link rel="stylesheet" href="app.css?v=20261228e">');
 /* errors on users' phones are sent to our server (each one once, at most 5 per visit) so we can fix them */
-(()=>{if(window.BYREX_PREVIEW||!/^https:/.test(location.protocol))return;const seen=new Set();const send=(m,s,st)=>{try{m=String(m||'').slice(0,300);if(!m||m==='Script error.'||seen.size>=5||seen.has(m))return;if(s&&!String(s).includes(location.host))return;seen.add(m);const b=JSON.stringify({m,s:String(s||''),st:String(st||'').slice(0,300),p:location.hash,v:'20261228d'});if(navigator.sendBeacon)navigator.sendBeacon('/api/err',new Blob([b],{type:'application/json'}));else fetch('/api/err',{method:'POST',body:b,keepalive:true})}catch(e){}};
+(()=>{if(window.BYREX_PREVIEW||!/^https:/.test(location.protocol))return;const seen=new Set();const send=(m,s,st)=>{try{m=String(m||'').slice(0,300);if(!m||m==='Script error.'||seen.size>=5||seen.has(m))return;if(s&&!String(s).includes(location.host))return;seen.add(m);const b=JSON.stringify({m,s:String(s||''),st:String(st||'').slice(0,300),p:location.hash,v:'20261228e'});if(navigator.sendBeacon)navigator.sendBeacon('/api/err',new Blob([b],{type:'application/json'}));else fetch('/api/err',{method:'POST',body:b,keepalive:true})}catch(e){}};
 window.addEventListener('error',e=>{if(e&&e.message)send(e.message,(e.filename||'')+':'+(e.lineno||0)+':'+(e.colno||0),e.error&&e.error.stack)});
 window.addEventListener('unhandledrejection',e=>{const r=e&&e.reason;if(r&&(r.name==='AbortError'||/Failed to fetch|NetworkError|Load failed|network/i.test(String(r.message||r))))return;send('promise: '+(r&&r.message||r),location.host,r&&r.stack)})})();
 /* weak phones (2 GB memory or less): drop the glass blur on bars that sit over scrolling content */

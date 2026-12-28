@@ -342,7 +342,7 @@ html.lt .symchips button[aria-pressed=true],html.lt .tfchips button[aria-pressed
 .chwrap{position:relative;border-radius:20px;overflow:hidden}
 .tv{color-scheme:light;border-radius:20px;overflow:hidden;border:1px solid var(--bd);background:#fff}
 .tvc{height:calc(100svh - 260px);min-height:420px}
-.tvfb{display:grid;place-items:center;height:100%;min-height:120px;padding:20px;text-align:center;font-size:13px;color:#6F6A5E}
+.tvfb{display:grid;place-items:center;height:100%;min-height:120px;padding:20px 58px;text-align:center;font-size:13px;color:#6F6A5E}
 .fsb{position:absolute;top:10px;left:10px;z-index:3;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:rgba(20,17,10,.8);color:#fff;border:1px solid rgba(255,255,255,.14)}
 .fsx{display:none}
 .chwrap.fs{position:fixed;inset:0;z-index:60;background:var(--bg);border-radius:0;padding:calc(var(--sat) + 8px) 8px calc(var(--sab) + 8px)}
@@ -1126,7 +1126,11 @@ html.lt .prh{background:radial-gradient(90% 80% at 50% 0%,rgba(201,160,78,.15),t
 .wago{display:inline-flex;align-items:center;gap:4px}
 .inb b{display:block;font-size:14px;line-height:1.6;margin-top:2px}
 .inb p{font-size:13px;line-height:1.7;color:var(--ink2);margin-top:2px}
-.inb-x{position:absolute;top:12px;left:0;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:rgba(255,92,97,.14);color:var(--dn)}
+.inb-x{position:absolute;top:14px;left:0;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:rgba(255,92,97,.14);color:var(--dn)}
+/* keep the time clear of the delete button */
+.inb:has(.inb-x) .nth{padding-left:38px}
+.nth{flex-wrap:wrap;row-gap:2px}
+.nth .wago{white-space:nowrap}
 
 /* ---------- gift, Rexo cards ---------- */
 .gf{text-align:center}
