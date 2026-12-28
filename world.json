@@ -1,5 +1,82 @@
 [
   {
+    "cat": "economy",
+    "country": "جیهان",
+    "at": "2026-12-28T05:00:00Z",
+    "title": "زێڕ بۆ هەفتەی چوارەم دادەبەزێت",
+    "body": "نرخی زێڕ لە بازاڕەکانی ئاسیا بە ڕێژەی 1.5% دابەزی بۆ نزیکەی 3,585 دۆلار بۆ هەر ئۆنسەیەک. هۆکارەکەی بەهێزبوونی دۆلار و چاوەڕوانی بەرزکردنەوەی سوود لەلایەن فیدراڵ ڕیزێرڤە. بازاڕەکان چاوەڕێی بڵاوکردنەوەی کۆنووسی کۆبوونەوەی فیدراڵ ڕیزێرڤن ڕۆژی چوارشەممە.",
+    "title_ar": "الذهب يواصل التراجع مع صعود الدولار",
+    "body_ar": "تراجع سعر الذهب في التعاملات الآسيوية بنسبة تصل إلى 1.5% ليقترب من 3,585 دولارا للأونصة. ويأتي الهبوط وسط قوة الدولار وتوقعات برفع جديد لأسعار الفائدة من قبل الاحتياطي الفيدرالي. وتترقب الأسواق محضر اجتماع الفيدرالي يوم الأربعاء.",
+    "title_en": "Gold extends losses as dollar firms",
+    "body_en": "Gold fell as much as 1.5% in Asian trade to near $3,585 an ounce. The drop comes amid a strong dollar and expectations of more Federal Reserve rate hikes. Markets are waiting for the Fed meeting minutes on Wednesday."
+  },
+  {
+    "cat": "tech",
+    "country": "ئەمریکا",
+    "at": "2026-12-28T04:30:00Z",
+    "title": "ترەمپ: یاسای سنووردارکردنی هەناردەی چیپ واژۆ ناکەم بەڵام ڕێگری ناکەم",
+    "body": "ترەمپ ڕایگەیاند یاسای نوێی کۆنترۆڵی هەناردە بەبێ واژۆی ئەو دەبێتە یاسا. یاساکە هەناردەی چیپی پێشکەوتوو بۆ چین و نەیارانی تری ئەمریکا سنووردار دەکات. پشکەکانی ئاسیا ڕۆژی دووشەممە دابەزین.",
+    "title_ar": "ترامب يترك قانون قيود تصدير الرقائق يمر دون توقيعه",
+    "body_ar": "أعلن ترامب أنه سيسمح بأن يصبح قانون تحديث ضوابط التصدير نافذا دون أن يوقعه. ويقيّد القانون تصدير الرقائق المتقدمة إلى الصين وخصوم آخرين للولايات المتحدة. وتراجعت الأسهم الآسيوية في تعاملات الاثنين.",
+    "title_en": "Trump to let chip export bill become law unsigned",
+    "body_en": "Trump said he will let the Export Controls Modernisation Act become law without his signature. The law restricts exports of advanced chips to China and other US adversaries. Asian stocks fell on Monday."
+  },
+  {
+    "cat": "energy",
+    "country": "جیهان",
+    "at": "2026-12-28T03:51:00Z",
+    "title": "نەوتی برێنت بەرزبووەوە بۆ 91.1 دۆلار",
+    "body": "نرخی نەوتی برێنت بە ڕێژەی 0.3% بەرزبووەوە بۆ 91.1 دۆلار بۆ هەر بەرمیلێک، و نەوتی ئەمریکی گەیشتە 81.2 دۆلار. هێرشەکان بۆ سەر کەشتییە نەوتهەڵگرەکان نزیک عومان و گرژی نێوان سعودیە و حووسییەکان کاریگەرییان هەبوو. لە بەرامبەردا، زیادبوونی یەدەگی نەوتی ئەمریکا بەرزبوونەوەکەی سنووردار کرد.",
+    "title_ar": "خام برنت يرتفع إلى 91.1 دولارا",
+    "body_ar": "ارتفع خام برنت بنسبة 0.3% إلى 91.1 دولارا للبرميل، فيما بلغ الخام الأمريكي 81.2 دولارا. وجاء الصعود بفعل الهجمات على ناقلات قرب سواحل عُمان وتصاعد التوتر بين السعودية والحوثيين. في المقابل، حدّت زيادة المخزونات الأمريكية من المكاسب.",
+    "title_en": "Brent rises to $91.1 a barrel",
+    "body_en": "Brent crude rose 0.3% to $91.1 a barrel, while US crude reached $81.2. Attacks on tankers near Oman and rising Saudi-Houthi tension supported prices. A rise in US crude inventories limited the gains."
+  },
+  {
+    "cat": "economy",
+    "country": "ئێران",
+    "at": "2026-12-28T01:00:00Z",
+    "title": "بودجەی ئێران 38 ملیار دۆلارە و 13%ی بۆ بەرگرییە",
+    "body": "ئێران بودجەیەکی بە بڕی 110,162 تریلیۆن ڕیاڵ ئاشکرا کرد، کە نزیکەی 38 ملیار دۆلارە. نزیکەی 13%ی بودجەکە بۆ بەهێزکردنی توانای بەرگری تەرخان کراوە.",
+    "title_ar": "إيران تخصص 13% من موازنتها للدفاع",
+    "body_ar": "كشفت إيران عن موازنة بقيمة 110,162 تريليون ريال، أي نحو 38 مليار دولار. وتذهب قرابة 13% منها إلى تعزيز القدرات الدفاعية.",
+    "title_en": "Iran budget puts 13% toward defense",
+    "body_en": "Iran unveiled a budget of 110,162 trillion rials, about $38 billion. Around 13% of it is set aside for strengthening defense capabilities."
+  },
+  {
+    "cat": "politics",
+    "country": "ئێران",
+    "at": "2026-12-27T20:25:00Z",
+    "title": "بەرپرسێکی ئێرانی: ئەمریکا داوای گفتوگۆی ڕاستەوخۆی کردووە",
+    "body": "بەرپرسێکی باڵای ئێران بە ڕۆیتەرزی وت ڤانس، جێگری سەرۆکی ئەمریکا، لەم مانگەدا پێشنیازی گفتوگۆی ڕاستەوخۆی کردووە. بەپێی ئەکسیۆس، نامەکە واژۆی بێسێنت، وەزیری دارایی، شی لەسەر بووە. تاران هێشتا وەڵامی نەداوەتەوە.",
+    "title_ar": "مسؤول إيراني: واشنطن عرضت محادثات مباشرة",
+    "body_ar": "قال مسؤول إيراني رفيع لرويترز إن نائب الرئيس الأمريكي جي دي فانس اقترح هذا الشهر إجراء محادثات مباشرة مع طهران. وأفاد موقع أكسيوس بأن وزير الخزانة سكوت بيسنت شارك في توقيع الرسالة. ولم ترد طهران على العرض حتى الآن.",
+    "title_en": "Iranian official: US asked for direct talks",
+    "body_en": "A senior Iranian official told Reuters that US Vice President JD Vance proposed direct talks with Iran this month. Axios reported the message was also signed by Treasury Secretary Scott Bessent. Tehran has not yet responded."
+  },
+  {
+    "cat": "security",
+    "country": "سعودیە",
+    "at": "2026-12-27T19:22:00Z",
+    "title": "حووسییەکان بەرپرسیارێتی هێرشی سەر وێستگەی کارەبای جیددە دەگرنە ئەستۆ",
+    "body": "حووسییەکان ڕایانگەیاند هێرشیان کردۆتە سەر وێستگەیەکی گواستنەوەی کارەبا لە جیددە. پێشتر هاوپەیمانی سعودی وتبووی هێرشەکە ترانسفۆرمەرێکی کارەبای کردۆتە ئامانج. زیانەکان هێشتا ڕوون نین.",
+    "title_ar": "الحوثيون يتبنون هجوما على محطة كهرباء في جدة",
+    "body_ar": "أعلن الحوثيون مسؤوليتهم عن هجوم استهدف محطة لنقل الكهرباء في جدة. وكان التحالف بقيادة السعودية قد أفاد بأن الهجوم طال محولا كهربائيا. ولم تتضح حجم الأضرار بعد.",
+    "title_en": "Houthis claim attack on Jeddah power station",
+    "body_en": "The Houthis claimed an attack on a power transmission station in Jeddah. The Saudi-led coalition had earlier said the attack targeted a power transformer. The extent of the damage is not yet clear."
+  },
+  {
+    "cat": "security",
+    "country": "یەمەن",
+    "at": "2026-12-27T18:38:00Z",
+    "title": "قوربانییانی بازاڕی تەعز گەیشتە 18 کەس",
+    "body": "حووسییەکان دەڵێن ژمارەی کوژراوانی هێرشی سەر بازاڕێک لە تەعز گەیشتۆتە 18 کەس و سعودیە تۆمەتبار دەکەن. حکومەتی یەمەن ئەم تۆمەتە ڕەت دەکاتەوە و دەڵێت مووشەکێکی حووسییەکان هۆکار بووە. هیچ لایەنێکی سەربەخۆ ئەمەی پشتڕاست نەکردۆتەوە.",
+    "title_ar": "ارتفاع حصيلة قتلى سوق تعز إلى 18",
+    "body_ar": "قال الحوثيون إن حصيلة قتلى الهجوم على سوق في تعز ارتفعت إلى 18، متهمين السعودية بتنفيذه. ونفت الحكومة اليمنية ذلك، مؤكدة أن صاروخا حوثيا هو السبب. ولم تتأكد أي جهة مستقلة من الروايتين.",
+    "title_en": "Taiz market death toll rises to 18",
+    "body_en": "The Houthis said the death toll from an attack on a market in Taiz rose to 18 and blamed Saudi Arabia. Yemen's government denied this and blamed a Houthi missile. Neither account has been independently confirmed."
+  },
+  {
     "cat": "security",
     "country": "یەمەن",
     "at": "2026-12-27T15:21:00Z",
@@ -9,6 +86,17 @@
     "body_ar": "قالت قناة المسيرة التابعة للحوثيين إن غارة سعودية استهدفت سوقا في محافظة تعز، ما أسفر عن مقتل 11 شخصا وإصابة 21 آخرين. ولم تعلق السعودية على الفور.",
     "title_en": "11 killed in Saudi strike on market in Yemen's Taiz",
     "body_en": "Houthi-run Al Masirah TV said a Saudi strike hit a market in Taiz province, killing 11 people and wounding 21. Saudi Arabia did not immediately comment."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-27T12:53:00Z",
+    "title": "زیاتر لە 15 کەس لە کۆمپانیای نەوتی باکوور لە کەرکووک دەستگیرکران",
+    "body": "دەستەی دەستپاکی فیدراڵ بنکەی کۆمپانیای نەوتی باکووری لە کەرکووک پشکنی و زیاتر لە 15 فەرمانبەر و بەرپرسی دەستگیر کرد. دەستگیرکراوەکان بە گومانی گەندەڵی لە گرێبەستەکانی نەوت و قاچاخی نەوت ڕەوانەی مووسڵ کران. بەڕێوەبەری گشتیی پێشووی کۆمپانیاکەش لە نێوانیاندایە.",
+    "title_ar": "اعتقال أكثر من 15 شخصا في شركة نفط الشمال بكركوك",
+    "body_ar": "داهمت هيئة النزاهة الاتحادية مقر شركة نفط الشمال في كركوك واعتقلت أكثر من 15 موظفا ومسؤولا. ونُقل الموقوفون إلى الموصل للتحقيق في شبهات فساد بعقود نفطية وتهريب نفط. ومن بين المعتقلين مدير عام سابق للشركة.",
+    "title_en": "Over 15 arrested at North Oil Company in Kirkuk",
+    "body_en": "Iraq's Federal Commission of Integrity raided the North Oil Company headquarters in Kirkuk and arrested more than 15 staff and officials. They were sent to Mosul for investigation over suspected corruption in oil contracts and oil smuggling. A former director general of the company is among them."
   },
   {
     "cat": "security",
@@ -350,93 +438,5 @@
     "body_ar": "أصابت ضربة جوية سفينة كانت تفرغ شحنة وقود في ميناء رأس عيسى باليمن. وذكرت قناة المسيرة التابعة للحوثيين أن الهجوم أسفر عن مقتل 2 وإصابة 10، متهمة التحالف بقيادة السعودية. ولم يعلق التحالف بشكل مباشر.",
     "title_en": "Fuel ship hit at Yemen's Ras Isa port",
     "body_en": "An air strike hit a ship unloading fuel at Yemen's Ras Isa port. Houthi-run Al Masirah TV said 2 people were killed and 10 wounded, and blamed the Saudi-led coalition. The coalition did not comment directly."
-  },
-  {
-    "cat": "security",
-    "country": "کوێت",
-    "at": "2026-12-25T18:00:00Z",
-    "title": "کەتائیب حزبوڵڵا بەرپرسیارێتی هێرشی درۆن بۆ سەر کوێت وەرگرت",
-    "body": "گرووپی چەکداری عێراقی کەتائیب حزبوڵڵا گوتی هێرشی درۆنی پێنجشەممە بنکەیەکی ئەمریکی لە کوێتی کردە ئامانج. کوێت گوتی درۆنەکان خراونەتە خوارەوە و زیانی ڕانەگەیاند. ئەم بانگەشەیە هێشتا پشتڕاست نەکراوەتەوە.",
-    "title_ar": "كتائب حزب الله تتبنى هجوم المسيّرات على الكويت",
-    "body_ar": "أعلنت جماعة كتائب حزب الله العراقية أن هجوم المسيّرات يوم الخميس استهدف قاعدة أمريكية في الكويت. وقال الجيش الكويتي إن دفاعاته الجوية اعترضت المسيّرات، ولم يُعلن عن أضرار. ولم يتأكد هذا الادعاء بعد.",
-    "title_en": "Kataib Hezbollah claims drone attack on Kuwait",
-    "body_en": "The Iraqi armed group Kataib Hezbollah said Thursday's drone attack targeted a US base in Kuwait. Kuwait's army said its air defenses intercepted the drones, and no damage was reported. The claim is not yet confirmed."
-  },
-  {
-    "cat": "politics",
-    "country": "ئێران",
-    "at": "2026-12-25T16:47:00Z",
-    "title": "ئێران هێزی دەریایی ئوسترالیای بە تیرۆریست ناساند",
-    "body": "وەزارەتی دەرەوەی ئێران هێزی دەریایی پاشایەتی ئوسترالیای خستە لیستی ڕێکخراوە تیرۆریستییەکان. ئەم هەنگاوە وەڵامی ئەوەیە کە ئوسترالیا سوپای پاسدارانی خستبووە لیستی ڕەشەوە.",
-    "title_ar": "إيران تصنّف البحرية الأسترالية منظمة إرهابية",
-    "body_ar": "أدرجت وزارة الخارجية الإيرانية البحرية الملكية الأسترالية على قائمة المنظمات الإرهابية. وتأتي الخطوة ردا على إدراج أستراليا الحرس الثوري الإيراني على قائمتها السوداء.",
-    "title_en": "Iran lists Australian navy as terrorist group",
-    "body_en": "Iran's Foreign Ministry designated the Royal Australian Navy a terrorist organisation. The move responds to Australia's blacklisting of Iran's Revolutionary Guards."
-  },
-  {
-    "cat": "security",
-    "country": "کوێت",
-    "at": "2026-12-25T16:37:00Z",
-    "title": "کوێت گرووپە چەکدارەکانی عێراق بە هێرشی درۆن تۆمەتبار دەکات",
-    "body": "وەزارەتی دەرەوەی کوێت هێرشە درۆنییەکانی شەوی پێنجشەممەی سەرکۆنە کرد و گوتی لە خاکی عێراقەوە هاوێژراون. داوای لە حکوومەتی عێراق کرد ڕێگەیان لێ بگرێت. هیچ گرووپێک بەرپرسیارێتی نەگرتووەتە ئەستۆ.",
-    "title_ar": "الكويت تتهم فصائل مسلحة في العراق بهجمات المسيّرات",
-    "body_ar": "دانت وزارة الخارجية الكويتية هجمات بطائرات مسيّرة مساء الخميس، قالت إنها انطلقت من الأراضي العراقية. ودعت الحكومة العراقية إلى وقفها ومنع تكرارها. ولم تعلن أي جهة مسؤوليتها.",
-    "title_en": "Kuwait blames armed groups in Iraq for drone attacks",
-    "body_en": "Kuwait's Foreign Ministry condemned Thursday night's drone attacks, saying they were launched from Iraqi territory. It urged Baghdad to stop them. No group has claimed responsibility."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-25T15:26:00Z",
-    "title": "وەزیرێکی حکوومەتی هەرێم ناردنی سوپای عێراق ڕەت دەکاتەوە",
-    "body": "پشتیوان سادق، وەزیری ئەوقاف، گوتی ناکۆکییەکان لەگەڵ بەغدا دەبێت بە دیالۆگ و بەپێی دەستوور چارەسەر بکرێن. گوتی شاندی هەرێم بێ ئەنجامی پێویست لە بەغدا گەڕاوەتەوە و کێشەی بودجە هێشتا چارەسەر نەبووە.",
-    "title_ar": "وزير في حكومة الإقليم يرفض نشر قوات عراقية في كوردستان",
-    "body_ar": "قال وزير الأوقاف في حكومة إقليم كوردستان، بشتيوان صادق، إن الخلافات مع بغداد يجب أن تُحل بالحوار ووفق الدستور. وأضاف أن وفد الإقليم عاد من بغداد دون النتيجة المطلوبة، وأن ملف الموازنة لم يُحسم بعد.",
-    "title_en": "KRG minister rejects Iraqi troop deployment to the Region",
-    "body_en": "KRG Endowments Minister Pshtiwan Sadiq said disputes with Baghdad must be solved through dialogue under the constitution. He said the Region's delegation returned from Baghdad without the needed result and the budget issue is still open."
-  },
-  {
-    "cat": "security",
-    "country": "ئێران",
-    "at": "2026-12-25T14:43:00Z",
-    "title": "پاسداران هەڕەشە لە ناوەندەکانی AI و کەشتییە جەنگییەکانی ئەمریکا دەکات",
-    "body": "وتەبێژی سوپای پاسداران گوتی ئەگەر جەنگ دەست پێبکاتەوە، ناوەندەکانی AI ی ئەمریکا لە ناوچەکە دەکرێنە ئامانج. گوتی هێرش 25 ملیۆن بەرمیل نەوتی ڕۆژانەی ناوچەکە دەوەستێنێت. ئەم ژمارانە پشتڕاست نەکراونەتەوە.",
-    "title_ar": "الحرس الثوري يهدد مراكز الذكاء الاصطناعي وحاملات الطائرات الأمريكية",
-    "body_ar": "قال المتحدث باسم الحرس الثوري إن مراكز الذكاء الاصطناعي الأمريكية في المنطقة ستكون أهدافا إذا استؤنفت الحرب. وأضاف أن أي هجوم سيوقف 25 مليون برميل يوميا من نفط المنطقة. ولم يتأكد هذا الرقم بعد.",
-    "title_en": "IRGC threatens US AI centers and carriers",
-    "body_en": "An IRGC spokesman said US AI centers in the region would be targets if the war resumes. He said an attack would halt 25 million barrels a day of regional oil. The figures are not confirmed."
-  },
-  {
-    "cat": "energy",
-    "country": "ئێران",
-    "at": "2026-12-25T12:00:00Z",
-    "title": "سوپای پاسداران: 2 تانکەری نەوت لە نزیک هورمز ئاگریان گرت",
-    "body": "هێزی دەریایی سوپای پاسداران گوتی 2 تانکەری نەوت لە ڕۆژهەڵاتی گەرووی هورمز بەر مین کەوتن و ئاگریان گرت. ئێران دەڵێت تانکەرەکان نەوتیان بە قاچاغ دەگواستەوە. ئەم بانگەشەیە بە سەربەخۆیی پشتڕاست نەکراوەتەوە.",
-    "title_ar": "الحرس الثوري: احتراق ناقلتي نفط قرب مضيق هرمز",
-    "body_ar": "قالت القوة البحرية للحرس الثوري إن ناقلتي نفط اشتعلت فيهما النيران بعد اصطدامهما بألغام بحرية شرق مضيق هرمز. وتقول إيران إن الناقلتين كانتا تهرّبان النفط. ولم يتأكد هذا الادعاء من مصدر مستقل.",
-    "title_en": "IRGC: 2 oil tankers on fire near Hormuz",
-    "body_en": "The IRGC navy said 2 oil tankers caught fire after hitting naval mines east of the Strait of Hormuz. Iran says the tankers were smuggling oil. The claim has not been independently confirmed."
-  },
-  {
-    "cat": "security",
-    "country": "فەلەستین",
-    "at": "2026-12-25T11:08:00Z",
-    "title": "ئیسرائیل لە 3 شوێنی غەززە هێرشی ئاسمانی کرد",
-    "body": "ئیسرائیل شەوی ڕابردوو لە 3 شوێنی غەززە هێرشی ئاسمانی کرد و هیچ قوربانییەک ڕاپۆرت نەکرا. سوپای ئیسرائیل دەڵێت شوێنی دروستکردن و هەڵگرتنی چەکی حەماسی کردووەتە ئامانج. بەگوێرەی وەزارەتی تەندروستی غەززە، لە 10ی کانوونی یەکەمەوە لانیکەم 70 فەلەستینی کوژراون.",
-    "title_ar": "غارات إسرائيلية على 3 مواقع في غزة",
-    "body_ar": "شنت إسرائيل الليلة الماضية غارات على 3 مواقع في قطاع غزة دون الإبلاغ عن إصابات. وقال الجيش الإسرائيلي إنه استهدف منشآت لتصنيع وتخزين أسلحة تابعة لحماس. وبحسب وزارة الصحة في غزة، قُتل ما لا يقل عن 70 فلسطينياً منذ 10 كانون الأول.",
-    "title_en": "Israel strikes 3 sites in Gaza",
-    "body_en": "Israel carried out overnight air strikes on 3 sites in Gaza, with no casualties reported. The Israeli military said it hit Hamas weapons production and storage sites. Gaza's health ministry says at least 70 Palestinians have been killed since December 10."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-25T10:39:00Z",
-    "title": "زەیدی: هەندێک بیر لە تیرۆرکردنم دەکەنەوە",
-    "body": "سەرۆک وەزیرانی عێراق علی زەیدی گوتی هەڕەشەی بۆ هاتووە و هەندێک پلانی تیرۆرکردنی دادەنێن، بەڵام ناوی کەسی نەهێنا. گوتی ئەمە کار لە بەرنامەی حکوومەت ناکات.",
-    "title_ar": "الزيدي: هناك من يفكر في اغتيالي",
-    "body_ar": "قال رئيس الوزراء العراقي علي الزيدي إنه تلقى تهديدات، وإن بعضهم يخطط لاغتياله، من دون أن يسمّي أحدا. وأكد أن ذلك لن يوقف برنامج حكومته.",
-    "title_en": "Zaidi says some plan to assassinate him",
-    "body_en": "Iraqi PM Ali al-Zaidi said he has received threats and some people are plotting to kill him, without naming anyone. He said this will not stop his government's agenda."
   }
 ]
