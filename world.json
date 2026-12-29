@@ -2,6 +2,72 @@
   {
     "cat": "economy",
     "country": "جیهان",
+    "at": "2026-12-29T04:30:00Z",
+    "title": "زێڕ 0.5% بەرزبووەوە بۆ نزیکەی 3,610 دۆلار",
+    "body": "نرخی زێڕ لە بازاڕەکانی ئاسیا ڕۆژی سێشەممە 0.5% بەرزبووەوە بۆ نزیکەی 3,610 دۆلار بۆ هەر ئۆنسەیەک. نیکەیی ژاپۆن نزیکەی 0.8% بەرزبووەوە بۆ نزیک 60,400 خاڵ و کۆسپی کۆریای باشوور 1.1% بەرزبووەوە. بازاڕەکان کاریگەرییەکی ئەوتۆیان لە هێرشەکانی ئەمریکا بۆ سەر کووبا وەرنەگرت.",
+    "title_ar": "الذهب يرتفع 0.5% إلى نحو 3,610 دولارات",
+    "body_ar": "ارتفع الذهب في المعاملات الفورية 0.5% إلى نحو 3,610 دولارات للأوقية خلال التداولات الآسيوية يوم الثلاثاء. وصعد مؤشر نيكي الياباني نحو 0.8% إلى قرابة 60,400 نقطة، وارتفع مؤشر كوسبي الكوري الجنوبي 1.1%. ولم تتأثر الأسواق كثيرا بالضربات الأمريكية على كوبا.",
+    "title_en": "Gold up 0.5% to about $3,610, Asian stocks rise",
+    "body_en": "Spot gold rose 0.5% to about $3,610 an ounce in Asian trade on Tuesday. Japan's Nikkei gained about 0.8% to near 60,400 and South Korea's KOSPI rose 1.1%. Markets largely shrugged off the US strikes on Cuba."
+  },
+  {
+    "cat": "energy",
+    "country": "جیهان",
+    "at": "2026-12-29T03:54:00Z",
+    "title": "بڕێنت 1% بەرزبووەوە بۆ 91.1 دۆلار",
+    "body": "نرخی نەوتی بڕێنت ڕۆژی سێشەممە 1% بەرزبووەوە بۆ 91.1 دۆلار بۆ هەر بەرمیلێک، دوای ئەوەی دووشەممە لەسەر 90.15 دۆلار داخرا. نەوتی ئەمریکی WTI 1.1% بەرزبووەوە بۆ 80.8 دۆلار. هێرشە نوێیەکان بۆ سەر کەشتییەکان لە نزیک هورمز و ڕاوەستانی گفتوگۆی ئەمریکا و ئێران نیگەرانی لەسەر دابینکردنی نەوت زیاد کرد.",
+    "title_ar": "برنت يرتفع 1% إلى 91.1 دولار",
+    "body_ar": "ارتفع خام برنت 1% يوم الثلاثاء إلى 91.1 دولار للبرميل، بعدما أغلق الاثنين عند 90.15 دولار. وصعد خام غرب تكساس الأمريكي 1.1% إلى 80.8 دولار. وزادت الهجمات الجديدة على السفن قرب هرمز وتعثر المحادثات الأمريكية الإيرانية المخاوف بشأن الإمدادات.",
+    "title_en": "Brent rises 1% to $91.1",
+    "body_en": "Brent crude rose 1% to $91.1 a barrel on Tuesday after settling at $90.15 on Monday. US WTI crude rose 1.1% to $80.8. New attacks on ships near Hormuz and stalled US-Iran talks raised supply worries."
+  },
+  {
+    "cat": "security",
+    "country": "ئێران",
+    "at": "2026-12-29T03:50:00Z",
+    "title": "ئەمریکا بەلەمێکی بێ سەرنشینی ئێرانی لە هورمز تێکدا",
+    "body": "فەرماندەیی ناوەندی ئەمریکا ڕایگەیاند فڕۆکەیەکی ئەمریکی لە 28ی دیسەمبەر بەلەمێکی بێ سەرنشینی ئێرانی تێکداوە کە گومانی لێدەکرا مین لە گەرووی هورمز دابنێت. UKMTO ڕایگەیاند تانکەرێک لە کاتی دەرچوون لە گەرووەکە بە تەنێکی نەناسراو پێکرا، بەڵام هەموو کارمەندەکانی سەلامەتن و کەشتییەکە گەشتەکەی بەردەوام کرد.",
+    "title_ar": "واشنطن تدمر زورقا مسيرا إيرانيا يشتبه بزرعه ألغاما في هرمز",
+    "body_ar": "أعلنت القيادة المركزية الأمريكية أن طائرة أمريكية دمرت في 28 ديسمبر زورقا مسيرا إيرانيا يشتبه في محاولته زرع ألغام في مضيق هرمز. وقالت هيئة UKMTO إن ناقلة أصيبت بمقذوف مجهول أثناء خروجها من المضيق، لكن طاقمها بخير وواصلت رحلتها.",
+    "title_en": "US destroys Iranian sea drone suspected of laying mines in Hormuz",
+    "body_en": "US Central Command said a US aircraft destroyed an Iranian sea drone suspected of trying to lay mines in the Strait of Hormuz on December 28. UKMTO said a tanker leaving the strait was hit by an unknown projectile, but all crew are safe and the ship continued its voyage."
+  },
+  {
+    "cat": "politics",
+    "country": "جیهان",
+    "at": "2026-12-28T21:51:00Z",
+    "title": "ئەنجومەنی ئاسایش لەسەر هێرشی ئەمریکا بۆ سەر کووبا کۆدەبێتەوە",
+    "body": "ئەنجومەنی ئاسایشی نەتەوە یەکگرتووەکان ڕۆژی سێشەممە کاتژمێر 15:00ی گرینیچ کۆبوونەوەیەکی نائاسایی لەسەر هێرشەکانی ئەمریکا بۆ سەر کووبا دەکات. باڵیۆزی کووبا لە نەتەوە یەکگرتووەکان، ئێرنێستۆ سۆبێرۆن گوزمان، هێرشەکانی ئیدانە کرد و داوای لە ئەندامانی ئەنجومەن کرد هەڵوێست وەربگرن.",
+    "title_ar": "مجلس الأمن يعقد جلسة طارئة بشأن الضربات الأمريكية على كوبا",
+    "body_ar": "يعقد مجلس الأمن الدولي جلسة طارئة يوم الثلاثاء عند الساعة 15:00 بتوقيت غرينتش لبحث الضربات الأمريكية على كوبا. وأدان سفير كوبا لدى الأمم المتحدة إرنستو سوبيرون غوزمان الضربات، ودعا أعضاء المجلس إلى التحرك.",
+    "title_en": "UN Security Council to meet on US strikes on Cuba",
+    "body_en": "The UN Security Council will hold an emergency meeting on Tuesday at 15:00 GMT over the US strikes on Cuba. Cuba's UN ambassador Ernesto Soberon Guzman condemned the strikes and urged Council members to act."
+  },
+  {
+    "cat": "economy",
+    "country": "ئەمریکا",
+    "at": "2026-12-28T21:00:00Z",
+    "title": "وۆڵ ستریت بە کەمێک دابەزین داخرا",
+    "body": "پێوەری S&P 500 ڕۆژی دووشەممە 0.2% دابەزی بۆ 7,418.97 خاڵ. داو جۆنز 0.1% دابەزی بۆ 50,481.92 خاڵ و نازداک 0.4% دابەزی بۆ 25,090.63 خاڵ.",
+    "title_ar": "وول ستريت تغلق على تراجع طفيف",
+    "body_ar": "تراجع مؤشر S&P 500 بنسبة 0.2% يوم الاثنين إلى 7,418.97 نقطة. وانخفض داو جونز 0.1% إلى 50,481.92 نقطة، فيما هبط ناسداك 0.4% إلى 25,090.63 نقطة.",
+    "title_en": "Wall Street ends slightly lower",
+    "body_en": "The S&P 500 fell 0.2% to 7,418.97 on Monday. The Dow lost 0.1% to 50,481.92 and the Nasdaq dropped 0.4% to 25,090.63."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-28T19:21:00Z",
+    "title": "لیژنەی فیدراڵی: فڕۆکەخانەکانی هەولێر و سلێمانی بدرێنە بەغدا",
+    "body": "نوێنەرانی فیدراڵی لە لیژنەی هاوبەشی هەولێر و بەغدا پێشنیاریان کردووە فڕۆکەخانەکانی هەولێر و سلێمانی و 4 دەروازەی سنووری ئیبراهیم خەلیل، باشماخ، پەروێزخان و حاجی ئۆمەران بدرێنە دەست حکومەتی فیدراڵ. ئەندامانی کورد ڕاپۆرتەکەیان واژۆ نەکرد و پێشنیاری خۆیان دایە مەسرور بارزانی، سەرۆکی حکومەتی هەرێم.",
+    "title_ar": "لجنة اتحادية توصي بتسليم مطاري أربيل والسليمانية إلى بغداد",
+    "body_ar": "أوصى الممثلون الاتحاديون في اللجنة المشتركة بين أربيل وبغداد بتسليم مطاري أربيل والسليمانية الدوليين و4 منافذ حدودية، هي إبراهيم الخليل وباشماخ وبرويزخان وحاج عمران، إلى الحكومة الاتحادية. ورفض الأعضاء الكورد التوقيع على التقرير، وقدموا مقترحاتهم إلى رئيس حكومة إقليم كوردستان مسرور بارزاني.",
+    "title_en": "Federal panel urges Baghdad takeover of Erbil, Sulaymaniyah airports",
+    "body_en": "Federal members of a joint Erbil-Baghdad committee recommended handing Erbil and Sulaymaniyah international airports and 4 border crossings, Ibrahim Khalil, Bashmakh, Parvez Khan and Haji Omaran, to the federal government. Kurdish members refused to sign the report and sent their own proposals to KRG Prime Minister Masrour Barzani."
+  },
+  {
+    "cat": "economy",
+    "country": "جیهان",
     "at": "2026-12-28T17:11:00Z",
     "title": "زێڕ 1.1% دابەزی بۆ 3605 دۆلار",
     "body": "نرخی زێڕ تا نیوەڕۆی دووشەممە لە نیویۆرک 1.1% دابەزی بۆ 3605 دۆلار. پێوەری دۆلار 0.3% بەرزبووەوە بۆ 106.45. قازانجی بۆندی 10 ساڵەی ئەمریکا لە 5.03% مایەوە.",
@@ -372,71 +438,5 @@
     "body_ar": "أكد حزب الله مقتل قائده العسكري محمد علي شرف المعروف بأبي عيسى في غارة إسرائيلية قرب بيروت. وتُعد هذه الغارة الأقرب إلى بيروت منذ وقف إطلاق النار في يونيو.",
     "title_en": "Hezbollah confirms military chief killed in Israeli strike",
     "body_en": "Hezbollah said its military commander, Mohammad Ali Sharaf, known as Abu Issa, was killed in an Israeli strike near Beirut. It was Israel's closest strike to Beirut since the ceasefire in June."
-  },
-  {
-    "cat": "politics",
-    "country": "ئیسرائیل",
-    "at": "2026-12-27T01:56:00Z",
-    "title": "نزیکەی 100 کەس لە ئاژاوەی تەلئەبیب دەستگیر کران",
-    "body": "پۆلیسی ئیسرائیل ڕایگەیاند نزیکەی 100 کەسی دەستگیر کرد و ڕێگای خێرای ئەیالۆنی کردەوە کە بۆ چەند کاتژمێرێک داخرابوو. خۆپیشاندەرە ڕاستڕەوەکان ئاگریان کردەوە و ئۆتۆمبێلێکی پۆلیسیان سووتاند. دەیان کەس بریندار بوون.",
-    "title_ar": "اعتقال نحو 100 شخص في أعمال شغب بتل أبيب",
-    "body_ar": "قالت الشرطة الإسرائيلية إنها اعتقلت نحو 100 شخص وأعادت فتح طريق أيالون السريع بعد إغلاقه لساعات. وأشعل محتجون من اليمين النيران وأحرقوا سيارة للشرطة. وأُصيب العشرات.",
-    "title_en": "About 100 arrested in Tel Aviv riots",
-    "body_en": "Israeli police said they arrested about 100 people and reopened the Ayalon Highway after it was blocked for hours. Right-wing protesters lit fires and burned a police van. Dozens were injured."
-  },
-  {
-    "cat": "energy",
-    "country": "سعودیە",
-    "at": "2026-12-26T22:45:00Z",
-    "title": "تانکەرێک لە نزیک جوبەیلی سعودیە پێکرا",
-    "body": "UKMTO ڕایگەیاند تانکەرێک لە 69 میلی دەریایی باکووری ڕۆژهەڵاتی جوبەیل بە تەنێکی نەناسراو پێکرا. ژووری بزوێنەرەکەی پێکرا و ئاگر لە سەرەوەی کەشتییەکە کەوتەوە. کارمەندەکان سەلامەتن.",
-    "title_ar": "استهداف ناقلة نفط قبالة الجبيل في السعودية",
-    "body_ar": "أفادت هيئة UKMTO بأن ناقلة أصيبت بمقذوف مجهول على بعد 69 ميلاً بحرياً شمال شرقي الجبيل. وأصاب المقذوف غرفة المحركات واندلع حريق على السطح العلوي. وأكدت أن جميع أفراد الطاقم بخير.",
-    "title_en": "Tanker hit by projectile off Jubail, Saudi Arabia",
-    "body_en": "UKMTO said a tanker was hit by an unknown projectile 69 nautical miles northeast of Jubail. The engine room was struck and a fire broke out on the upper deck. The crew are safe."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "ئێران",
-    "at": "2026-12-26T20:36:00Z",
-    "title": "ئێران فەرماندەیەکی پێشووی سوپای قودسی کردە باڵیۆز لە عێراق",
-    "body": "ئێران عەبدولڕەزا مەسگەریانی، فەرماندەی پێشووی سوپای قودس، وەک باڵیۆزی نوێی لە بەغدا ناساند. ئەو جێگەی محەمەد کازم ئالی سادق دەگرێتەوە. پێشتر کاروباری ئەمنی نێوان تاران و بەغدا و هەولێری ڕێکدەخست.",
-    "title_ar": "إيران تعيّن قائداً سابقاً في فيلق القدس سفيراً لدى العراق",
-    "body_ar": "قدّمت إيران عبد الرضا مسكريان، القائد السابق في فيلق القدس، سفيراً جديداً لها في بغداد خلفاً لمحمد كاظم آل صادق. وكان مسكريان يتولى سابقاً تنسيق الملفات الأمنية بين طهران وبغداد وأربيل.",
-    "title_en": "Iran names ex-Quds Force commander as envoy to Iraq",
-    "body_en": "Iran introduced Abdolreza Mesgarian, a former Quds Force commander, as its new ambassador in Baghdad. He replaces Mohammad Kazem Al-e Sadegh. He previously coordinated security matters between Tehran, Baghdad and Erbil."
-  },
-  {
-    "cat": "security",
-    "country": "عێراق",
-    "at": "2026-12-26T16:29:00Z",
-    "title": "عێراق هێزە ئەمنییەکانی خستە باری ئامادەباشی تەواو",
-    "body": "عێراق دوای هەڕەشەکانی کەتائیب حزبوڵڵا هێزە ئەمنی و سەربازییەکانی خستە بەرزترین ئاستی ئامادەباشی. یاسر مالیکی وەزیری ناوخۆ فەرمانی بە بڵاوکردنەوەی هێز لە سەرتاسەری بەغدا دا. دەزگای دژە تیرۆر ڕایگەیاند بە \"مستێکی ئاسنین\" وەڵامی هەر هەڕەشەیەک دەداتەوە.",
-    "title_ar": "العراق يضع قواته الأمنية في أعلى درجات التأهب",
-    "body_ar": "وضع العراق قواته الأمنية والعسكرية في أعلى درجات التأهب بعد تهديدات كتائب حزب الله. وأمر وزير الداخلية ياسر المالكي بنشر القوات في أنحاء بغداد. وأكد جهاز مكافحة الإرهاب أنه سيرد \"بيد من حديد\" على أي تهديد.",
-    "title_en": "Iraq puts security forces on highest alert",
-    "body_en": "Iraq put its security and military forces on the highest alert after threats from Kataib Hezbollah. Interior Minister Yasser al-Maliki ordered forces deployed across Baghdad. The Counter-Terrorism Service said it would respond \"with an iron fist\" to any threat."
-  },
-  {
-    "cat": "security",
-    "country": "فەلەستین",
-    "at": "2026-12-26T16:16:00Z",
-    "title": "هێرشەکانی ئیسرائیل لە غەززە 8 کەسیان کوشت",
-    "body": "بەرگری شارستانی فەلەستین ڕایگەیاند هێرشەکانی ئیسرائیل ئەمڕۆ 8 فەلەستینییان کوشتووە، یەکێکیان منداڵە. بەگوێرەی بەرگری شارستانی، لە بەیانییەوە زیاتر لە 5 هێرش کراوە.",
-    "title_ar": "غارات إسرائيلية تقتل 8 أشخاص في غزة",
-    "body_ar": "قال الدفاع المدني الفلسطيني إن غارات إسرائيلية قتلت اليوم 8 فلسطينيين بينهم طفل. وأوضح أن أكثر من 5 عمليات استهداف نُفذت منذ ساعات الصباح الأولى.",
-    "title_en": "Israeli strikes kill 8 in Gaza",
-    "body_en": "Israeli strikes killed 8 Palestinians, including a child, on Saturday, Palestinian Civil Defence said. It said there were possibly more than 5 strikes since the early hours."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-26T14:40:00Z",
-    "title": "دەنگدان لەسەر بودجەی 2027 دواخرا بۆ سێشەممە",
-    "body": "ئەنجومەنی وەزیرانی عێراق دەنگدان لەسەر بودجەی 2027 دواخست بۆ سێشەممە 29ی دیسەمبەر. مەبەست زیاتر گفتوگۆیە نێوان هەولێر و بەغدا بە ناوبژیوانی قەتەر. هەرێم داوای 14.14% دەکات و ڕەشنووسەکە نزیکەی 12.7% دەدات.",
-    "title_ar": "تأجيل التصويت على موازنة 2027 إلى الثلاثاء",
-    "body_ar": "أرجأ مجلس الوزراء العراقي التصويت على موازنة 2027 إلى الثلاثاء 29 ديسمبر، لإتاحة المزيد من المفاوضات بين بغداد وأربيل في ظل وساطة قطرية. ويطالب إقليم كوردستان بحصة 14.14%، بينما تمنحه المسودة نحو 12.7%.",
-    "title_en": "Iraq's 2027 budget vote moved to Tuesday",
-    "body_en": "Iraq's cabinet postponed its vote on the 2027 budget to Tuesday, December 29, to allow more Baghdad-Erbil talks under Qatari mediation. The Kurdistan Region wants a 14.14% share, while the draft gives about 12.7%."
   }
 ]
