@@ -1,6 +1,72 @@
 [
   {
     "cat": "economy",
+    "country": "ئەمریکا",
+    "at": "2026-12-29T10:03:00Z",
+    "title": "قازانجی بۆندی 10 ساڵەی ئەمریکا بەرزبووەوە بۆ 5.10%",
+    "body": "نرخی بۆندەکانی خەزێنەی ئەمریکا ڕۆژی سێشەممە دابەزی و قازانجی بۆندی 10 ساڵە گەیشتە 5.10%. داهاتووی S&P 500 بە 0.1% و داهاتووی نازداک 100 بە 0.3% دابەزین. زێڕ 0.5% بەرزبووەوە بۆ 3,609 دۆلار و برێنت گەیشتە 90.90 دۆلار.",
+    "title_ar": "عائد السندات الأمريكية لأجل 10 سنوات يصعد إلى 5.10%",
+    "body_ar": "تراجعت سندات الخزانة الأمريكية يوم الثلاثاء، وارتفع العائد على السندات لأجل 10 سنوات إلى 5.10%. وانخفضت العقود الآجلة لمؤشر S&P 500 بنسبة 0.1% ولمؤشر ناسداك 100 بنسبة 0.3%. وصعد الذهب 0.5% إلى 3,609 دولارات، فيما بلغ خام برنت 90.90 دولارا.",
+    "title_en": "US 10-year Treasury yield climbs to 5.10%",
+    "body_en": "US Treasuries fell on Tuesday, pushing the 10-year yield to 5.10%. S&P 500 futures slipped 0.1% and Nasdaq 100 futures fell 0.3%. Gold rose 0.5% to $3,609 and Brent stood at $90.90."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-29T09:40:00Z",
+    "title": "وەزیرێکی عێراقی: پەسەندکردنی بودجە دواخرا بۆ هەفتەی داهاتوو",
+    "body": "محەممەد نووری، وەزیر لە حکوومەتی عێراق، بە کوردستان24ی گوت ئەنجومەنی وەزیران ئەمڕۆ پڕۆژەی بودجەی 2027 پەسەند ناکات، چونکە دانوستان لەگەڵ هەولێر بەردەوامە. گوتیشی هیچ کێشەیەک لەگەڵ هەرێمی کوردستان نییە. هەرێم داوای 14.14% دەکات، بەڵام پڕۆژەکە 12.67%ی بۆ داناوە.",
+    "title_ar": "وزير عراقي: تأجيل إقرار الموازنة إلى الأسبوع المقبل",
+    "body_ar": "قال الوزير في الحكومة العراقية محمد نوري لكوردستان24 إن مجلس الوزراء لن يقر مشروع موازنة 2027 اليوم، لأن المفاوضات مع أربيل ما زالت جارية. وأضاف أنه لا توجد أي مشكلة مع إقليم كوردستان. ويطالب الإقليم بحصة 14.14%، في حين حددها المشروع بنسبة 12.67%.",
+    "title_en": "Iraqi minister: budget approval pushed to next week",
+    "body_en": "Iraqi minister Mohammed Nouri told Kurdistan24 the cabinet will not pass the 2027 draft budget on Tuesday as talks with Erbil continue. He said there is no problem with the Kurdistan Region. The Region wants a 14.14% share, while the draft sets 12.67%."
+  },
+  {
+    "cat": "energy",
+    "country": "جیهان",
+    "at": "2026-12-29T09:09:00Z",
+    "title": "نەوتی WTI بە 1.5% بەرزبووەوە بۆ 81.08 دۆلار",
+    "body": "نەوتی WTI ی ئەمریکا ڕۆژی سێشەممە 1.49% بەرزبووەوە بۆ 81.08 دۆلار بۆ هەر بەرمیلێک. برێنت 0.97% بەرزبووەوە بۆ 91.02 دۆلار. هۆکاری سەرەکی هێرشەکانە بۆ سەر کەشتییەکان لە گەرووی هورمز.",
+    "title_ar": "خام غرب تكساس يرتفع 1.5% إلى 81.08 دولارا",
+    "body_ar": "صعد خام غرب تكساس الوسيط الأمريكي يوم الثلاثاء بنسبة 1.49% إلى 81.08 دولارا للبرميل. وارتفع خام برنت 0.97% إلى 91.02 دولارا. ويعود الصعود بشكل رئيسي إلى الهجمات على السفن في مضيق هرمز.",
+    "title_en": "WTI crude up 1.5% to $81.08",
+    "body_en": "US WTI crude rose 1.49% to $81.08 a barrel on Tuesday. Brent gained 0.97% to $91.02. The main driver is the attacks on ships in the Strait of Hormuz."
+  },
+  {
+    "cat": "security",
+    "country": "جیهان",
+    "at": "2026-12-29T07:41:00Z",
+    "title": "دەریاوانێک کوژرا لە هێرش بۆ سەر کەشتییەک لە هورمز",
+    "body": "کەشتی بارهەڵگری Ocean Freedom ڕۆژی دووشەممە نزیکەی 9 میل ڕۆژهەڵاتی کومزاری عومان پێکرا. کۆمپانیای بەڕێوەبەری کەشتییەکە کوژرانی دەریاوانێکی ڕاگەیاند. لە نێوان 26 و 28ی دیسەمبەر لانیکەم 4 کەشتی لە گەرووی هورمز بە تەنی نەناسراو پێکران.",
+    "title_ar": "مقتل بحار في هجوم على سفينة في مضيق هرمز",
+    "body_ar": "أصيبت سفينة الشحن Ocean Freedom يوم الاثنين على بعد نحو 9 أميال بحرية شرق كمزار في عُمان. وأكدت الشركة المشغلة للسفينة مقتل أحد البحارة. وتعرضت 4 سفن على الأقل لإصابات بمقذوفات مجهولة في مضيق هرمز بين 26 و28 ديسمبر.",
+    "title_en": "Seafarer killed in attack on ship in Hormuz",
+    "body_en": "The bulk carrier Ocean Freedom was hit on Monday about 9 nautical miles east of Kumzar, Oman. Its manager confirmed a seafarer was killed. At least 4 vessels were struck by unidentified projectiles in the Strait of Hormuz between December 26 and 28."
+  },
+  {
+    "cat": "politics",
+    "country": "ئێران",
+    "at": "2026-12-29T07:20:00Z",
+    "title": "عێراقچی: ئێران ئامادەیە یارمەتی چارەسەری کێشەکانی عێراق بدات",
+    "body": "عەباس عێراقچی، وەزیری دەرەوەی ئێران، گوت وڵاتەکەی ئامادەیە یارمەتی چارەسەرکردنی ناکۆکییەکانی عێراق بدات. هەروەها ئەمریکای بە \"یاخی\" ناوبرد بەهۆی هێرشەکەی بۆ سەر کووبا. وەزارەتەکانی دەرەوە و نەوتی ئێران ڕێککەوتن بۆ بەکارهێنانی پسپۆڕی نەوت لە باڵیۆزخانەکان بۆ زیادکردنی هەناردەی نەوت.",
+    "title_ar": "عراقجي: إيران مستعدة للمساعدة في حل خلافات العراق",
+    "body_ar": "قال وزير الخارجية الإيراني عباس عراقجي إن بلاده مستعدة للمساعدة في حل الخلافات في العراق. ووصف الولايات المتحدة بأنها \"مارقة\" بسبب ضربتها على كوبا. واتفقت وزارتا الخارجية والنفط في إيران على الاستعانة بخبراء نفط في السفارات لزيادة صادرات النفط.",
+    "title_en": "Araghchi: Iran ready to help resolve Iraq's disputes",
+    "body_en": "Iranian Foreign Minister Abbas Araghchi said Iran is ready to help resolve disputes in Iraq. He called the US \"rogue\" over its strike on Cuba. Iran's foreign and oil ministries agreed to use petroleum specialists in embassies to raise oil exports."
+  },
+  {
+    "cat": "politics",
+    "country": "ئێران",
+    "at": "2026-12-29T07:15:00Z",
+    "title": "ئێران: نامەکەی ئەمریکا شەڕی دەروونییە",
+    "body": "ئیسماعیل بەقایی، وتەبێژی وەزارەتی دەرەوەی ئێران، گوت تاران \"پەیامێک\" وەرگرتووە نەک نامە، و ئەمریکای بە شەڕی دەروونی تۆمەتبار کرد. گوتی پێشنیازە نووسراوەکەی ئێران هێشتا لە جێی خۆیەتی. سەرچاوەکان دەڵێن تا ئێستا هیچ وەڵامێک نەدراوەتەوە.",
+    "title_ar": "إيران: الرسالة الأمريكية حرب نفسية",
+    "body_ar": "قال المتحدث باسم الخارجية الإيرانية إسماعيل بقائي إن طهران تلقت \"رسالة شفهية\" وليس خطابا، متهما واشنطن بشن حرب نفسية. وأكد أن المقترح الإيراني المكتوب لا يزال قائما. وتفيد مصادر بأنه لم يُقدَّم أي رد حتى الآن.",
+    "title_en": "Iran calls US message psychological warfare",
+    "body_en": "Iranian Foreign Ministry spokesman Esmaeil Baghaei said Tehran received a \"message\", not a letter, and accused Washington of psychological warfare. He said Iran's written proposal still stands. Sources say no reply has been sent yet."
+  },
+  {
+    "cat": "economy",
     "country": "جیهان",
     "at": "2026-12-29T04:30:00Z",
     "title": "زێڕ 0.5% بەرزبووەوە بۆ نزیکەی 3,610 دۆلار",
@@ -372,71 +438,5 @@
     "body_ar": "قتلت الهجمات الروسية خلال يوم واحد ما لا يقل عن 10 أشخاص وأصابت 36 آخرين في أنحاء أوكرانيا. وأطلقت روسيا 229 مسيرة، تقول أوكرانيا إنها أسقطت أو عطلت 192 منها. وانقطعت الكهرباء عن كييف و5 مقاطعات أخرى.",
     "title_en": "Russian attacks kill 10 across Ukraine",
     "body_en": "Russian attacks killed at least 10 people and injured 36 across Ukraine over the past day. Russia launched 229 drones, and Ukraine says it shot down or suppressed 192. Kyiv and 5 regions lost power."
-  },
-  {
-    "cat": "energy",
-    "country": "ئێران",
-    "at": "2026-12-27T09:19:00Z",
-    "title": "ئێران: کاری ئەتۆمی بەهێزتر لە جاران بەردەوام دەبێت",
-    "body": "محەمەد ئیسلامی، سەرۆکی ڕێکخراوی وزەی ئەتۆمیی ئێران، دەڵێت هیچ کەمبوونەوەیەک لە کاری ئەتۆمیدا نییە. گوتی گواستنەوەی یورانیۆمی پیتێندراو بۆ دەرەوە لەسەر مێز نییە و لەگەڵ هیچ لایەنێک دانوستان ناکرێت.",
-    "title_ar": "إيران: النشاط النووي سيستمر أقوى من قبل",
-    "body_ar": "قال رئيس منظمة الطاقة الذرية الإيرانية محمد إسلامي إنه لا تراجع في وتيرة الأنشطة النووية ولا حجمها. وأكد أن نقل اليورانيوم المخصب إلى الخارج ليس مطروحا على الإطلاق، وأن طهران لا تتفاوض مع أي طرف بشأنه.",
-    "title_en": "Iran says nuclear work will continue stronger than before",
-    "body_en": "Iran's atomic energy chief Mohammad Eslami said there is no cut in the pace or scale of nuclear work. He said moving enriched uranium abroad is not on the table and Tehran is not negotiating with anyone on it."
-  },
-  {
-    "cat": "politics",
-    "country": "ئێران",
-    "at": "2026-12-27T06:41:00Z",
-    "title": "پزیشکیان: بەرهەمهێنانی مووشەک و درۆن شەو و ڕۆژ بەردەوام دەبێت",
-    "body": "سەرۆکی ئێران مەسعود پزیشکیان بودجەی ساڵی داهاتووی پێشکەشی پەرلەمان کرد. بەشی بەرگری 12.9%ـی بودجەی گشتییە. مووچە و خانەنشینی هێزە چەکدارەکان 60% زیاد دەکرێت.",
-    "title_ar": "بزشكيان: إنتاج الصواريخ والمسيرات سيستمر على مدار الساعة",
-    "body_ar": "قدم الرئيس الإيراني مسعود بزشكيان مشروع موازنة العام المقبل إلى البرلمان، مؤكداً أن إنتاج الصواريخ والمسيرات سيستمر على مدار الساعة. وتبلغ حصة الدفاع 12.9% من الموازنة العامة. كما سترتفع رواتب ومعاشات أفراد القوات المسلحة بنسبة 60%.",
-    "title_en": "Pezeshkian: missile and drone output to run around the clock",
-    "body_en": "Iranian President Masoud Pezeshkian presented next year's budget to parliament and said missile and drone production will run around the clock. Defense makes up 12.9% of the public budget. Armed forces salaries and pensions will rise 60%."
-  },
-  {
-    "cat": "politics",
-    "country": "لوبنان",
-    "at": "2026-12-27T05:16:00Z",
-    "title": "حزبوڵڵا دانیشتنی ڕێگای فڕۆکەخانەی بەیرووت ڕادەگرێت",
-    "body": "حزبوڵڵا ڕایگەیاند لە بەیانی یەکشەممەوە دانیشتنی ڕێگای فڕۆکەخانەی بەیرووت ڕادەگرێت بۆ ئەوەی خەڵک بەشداری پرسەی فەرماندەکەی بکەن. پێشتر دەسەڵاتداران هەموو گەشتەکانیان 6 کاتژمێر ڕاگرت. کۆمپانیای میدڵ ئیست 36 گەشتی هەڵوەشاندەوە.",
-    "title_ar": "حزب الله يعلّق اعتصامه على طريق مطار بيروت",
-    "body_ar": "أعلن حزب الله تعليق اعتصامه على طريق مطار بيروت اعتباراً من صباح الأحد لإتاحة المشاركة في تشييع قائده. وكانت السلطات قد أوقفت جميع الرحلات لمدة 6 ساعات. وألغت طيران الشرق الأوسط 36 رحلة.",
-    "title_en": "Hezbollah pauses Beirut airport road sit-in",
-    "body_en": "Hezbollah said it would pause its sit-in on the Beirut airport road from Sunday morning so supporters can attend its commander's funeral. Authorities had earlier suspended all flights for 6 hours. Middle East Airlines cancelled 36 flights."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-27T05:00:00Z",
-    "title": "کەتائیب حزبوڵڵا داوای ڕاگرتنی کردەوەکانی کرد",
-    "body": "کەتائیب حزبوڵڵا بە چەکدارەکانی ڕاگەیاند تا ئاگاداری دووەم هیچ کردەوەیەک ئەنجام نەدەن. کوردستان24 بڵاویکردەوە کە دوای ناوبژیوانی ئێران زۆربەی دەستگیرکراوانی گرووپەکە ئازاد کراون. هێزە ئەمنییەکان لە هەندێک شوێنی بەغدا کەم کراونەتەوە.",
-    "title_ar": "كتائب حزب الله توقف عملياتها حتى إشعار آخر",
-    "body_ar": "دعت كتائب حزب الله مقاتليها إلى وقف أي عمليات حتى إشعار آخر. وأفادت كوردستان24 بأن معظم المعتقلين من عناصر الكتائب أُفرج عنهم بعد وساطة إيرانية. كما جرى تقليص انتشار القوات الأمنية في بعض مناطق بغداد.",
-    "title_en": "Kataib Hezbollah tells fighters to hold off operations",
-    "body_en": "Kataib Hezbollah told its fighters to hold off on any operations until further notice. Kurdistan24 reported that most of the group's detained members were freed after Iranian mediation. Security deployments in parts of Baghdad have been scaled back."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-27T04:00:00Z",
-    "title": "پشووی یەک هەفتەیی سەری ساڵ لە هەرێمی کوردستان دەستیپێکرد",
-    "body": "حکومەتی هەرێم بە بۆنەی سەری ساڵی زایینییەوە لە 27ی کانوونی یەکەم پشووی فەرمیی ڕاگەیاندووە. دەوام لە 3ی کانوونی دووەمی 2027 دەست پێدەکاتەوە. فەرمانگە خزمەتگوزارییەکان بە نۆرە کراوە دەبن.",
-    "title_ar": "بدء عطلة رأس السنة لمدة أسبوع في إقليم كوردستان",
-    "body_ar": "أعلنت حكومة إقليم كوردستان عطلة رسمية بمناسبة رأس السنة الميلادية تبدأ في 27 كانون الأول، على أن يُستأنف الدوام في 3 كانون الثاني 2027. وستبقى الدوائر الخدمية مفتوحة بنظام المناوبة.",
-    "title_en": "Week-long New Year holiday begins in Kurdistan Region",
-    "body_en": "The KRG declared an official New Year holiday starting December 27. Work resumes on January 3, 2027. Public service offices will stay open on a rotating basis."
-  },
-  {
-    "cat": "security",
-    "country": "لوبنان",
-    "at": "2026-12-27T02:32:00Z",
-    "title": "حزبوڵڵا کوژرانی فەرماندە سەربازییەکەی پشتڕاستکردەوە",
-    "body": "حزبوڵڵا ڕایگەیاند فەرماندە سەربازییەکەی، محەمەد عەلی شەرەف ناسراو بە ئەبو عیسا، لە هێرشێکی ئیسرائیلدا لە نزیک بەیرووت کوژرا. ئەمە نزیکترین هێرشی ئیسرائیلە لە بەیرووت لە دوای ئاگربەستی مانگی 6.",
-    "title_ar": "حزب الله يؤكد مقتل قائده العسكري بغارة إسرائيلية",
-    "body_ar": "أكد حزب الله مقتل قائده العسكري محمد علي شرف المعروف بأبي عيسى في غارة إسرائيلية قرب بيروت. وتُعد هذه الغارة الأقرب إلى بيروت منذ وقف إطلاق النار في يونيو.",
-    "title_en": "Hezbollah confirms military chief killed in Israeli strike",
-    "body_en": "Hezbollah said its military commander, Mohammad Ali Sharaf, known as Abu Issa, was killed in an Israeli strike near Beirut. It was Israel's closest strike to Beirut since the ceasefire in June."
   }
 ]
