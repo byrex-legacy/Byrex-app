@@ -2,6 +2,83 @@
   {
     "cat": "economy",
     "country": "ئەمریکا",
+    "at": "2026-12-29T18:03:00Z",
+    "title": "قازانجی بۆندی 7 ساڵەی ئەمریکا گەیشتە 4.985%",
+    "body": "وەزارەتی دارایی ئەمریکا 44 ملیار دۆلار بۆندی 7 ساڵەی فرۆشت بە قازانجی 4.985%. لە فرۆشتنی پێشوودا قازانجەکە 4.708% بوو. بازاڕ چاوەڕێی کۆنووسی کۆبوونەوەی فیدراڵ ڕیزێرڤە کە سبەی بڵاو دەکرێتەوە.",
+    "title_ar": "عائد سندات الخزانة الأمريكية لأجل 7 سنوات يبلغ 4.985%",
+    "body_ar": "باعت وزارة الخزانة الأمريكية سندات لأجل 7 سنوات بقيمة 44 مليار دولار بعائد 4.985%. وكان العائد في المزاد السابق 4.708%. وتترقب الأسواق محضر اجتماع الاحتياطي الفيدرالي المقرر نشره غدا.",
+    "title_en": "US 7-year note auction yields 4.985%",
+    "body_en": "The US Treasury sold $44 billion of 7-year notes at a yield of 4.985%. The previous auction yielded 4.708%. Markets are waiting for the Fed meeting minutes due tomorrow."
+  },
+  {
+    "cat": "tech",
+    "country": "ئەمریکا",
+    "at": "2026-12-29T16:04:00Z",
+    "title": "پشکی کانزا دەگمەنەکان بەرزبوونەوە لە ترسی چین",
+    "body": "پشکی Critical Metals نزیکەی 22% و USA Rare Earth نزیکەی 6.5% بەرزبوونەوە. هۆکارەکە ترسە لەوەی چین هەناردەی کانزا دەگمەنەکان سنووردار بکات وەک وەڵامی یاسایەکی ئەمریکا بۆ سنووردارکردنی فرۆشتنی چیپی AI بە چین. چین هیچ هەنگاوێکی لەو جۆرەی ڕانەگەیاندووە.",
+    "title_ar": "أسهم المعادن النادرة ترتفع وسط مخاوف من خطوة صينية",
+    "body_ar": "ارتفع سهم Critical Metals بنحو 22% وسهم USA Rare Earth بنحو 6.5%. ويعود الصعود إلى مخاوف من أن تقيد الصين صادرات المعادن النادرة ردا على قانون أمريكي يحد من بيع رقائق الذكاء الاصطناعي إلى الصين. ولم تعلن بكين أي خطوة من هذا النوع.",
+    "title_en": "Rare earth stocks jump on China fears",
+    "body_en": "Critical Metals rose about 22% and USA Rare Earth about 6.5%. Investors fear China could limit rare earth exports in response to a US bill restricting AI chip sales to China. China has announced no such step."
+  },
+  {
+    "cat": "tech",
+    "country": "ئەمریکا",
+    "at": "2026-12-29T16:03:00Z",
+    "title": "پشکی ئەلفابێت دابەزی دوای ئاشکراکردنی هێرشێکی ئەلیکترۆنی",
+    "body": "پشکی ئەلفابێت 1.67% دابەزی دوای ئەوەی لە بەڵگەنامەیەکدا هێرشێکی ئەلیکترۆنی ئاشکرا کرد. گووگڵ دەڵێت هێرشبەرێک کۆدی 2 مۆدێلی AI لە ژینگەیەکی تاقیکردنەوەدا کۆپی کردووە. کۆمپانیاکە دەڵێت هیچ نیشانەیەک نییە داتای بەکارهێنەران گەیشتبێتێ.",
+    "title_ar": "تراجع سهم ألفابت بعد الكشف عن اختراق إلكتروني",
+    "body_ar": "تراجع سهم ألفابت 1.67% بعد أن كشفت الشركة في إفصاح رسمي عن اختراق إلكتروني. وقالت غوغل إن مهاجما نسخ شيفرة نموذجين للذكاء الاصطناعي في بيئة اختبار. وأكدت الشركة أنها لم ترصد أي مؤشر على الوصول إلى بيانات المستخدمين.",
+    "title_en": "Alphabet shares fall after cyber intrusion disclosure",
+    "body_en": "Alphabet shares fell 1.67% after a filing disclosed a cyber intrusion. Google says an attacker copied code from 2 AI models in a test environment. The company says it sees no sign that user data was reached."
+  },
+  {
+    "cat": "politics",
+    "country": "ئەمریکا",
+    "at": "2026-12-29T15:31:00Z",
+    "title": "گوتێرێس هێرشی ئەمریکا بۆ سەر کووبا بە پێشێلکاری ناوبرد",
+    "body": "ئەنتۆنیۆ گوتێرێس لە کۆبوونەوەی فریاکەوتنی ئەنجومەنی ئاسایش هێرشەکانی ئەمریکای بە پێشێلکاری یاسای نێودەوڵەتی ناوبرد. مایک واڵتز نوێنەری ئەمریکا بەرگری لە هێرشەکان کرد و توانای درۆنی کووبای بە مەترسی ناوبرد. ڕووسیا و چینیش هێرشەکانیان مەحکووم کرد.",
+    "title_ar": "غوتيريش: الضربات الأمريكية على كوبا انتهاك للقانون الدولي",
+    "body_ar": "وصف الأمين العام للأمم المتحدة أنطونيو غوتيريش الضربات الأمريكية على كوبا بأنها انتهاك للقانون الدولي، خلال جلسة طارئة لمجلس الأمن. ودافع المندوب الأمريكي مايك والتز عن الضربات، معتبرا قدرات كوبا في مجال المسيرات تهديدا. كما دانت روسيا والصين الضربات.",
+    "title_en": "Guterres calls US strikes on Cuba a breach of law",
+    "body_en": "UN chief Antonio Guterres called the US strikes on Cuba a violation of international law at an emergency Security Council meeting. US envoy Mike Waltz defended the strikes, citing Cuba's drone capabilities as a threat. Russia and China also condemned the strikes."
+  },
+  {
+    "cat": "security",
+    "country": "عێراق",
+    "at": "2026-12-29T14:13:00Z",
+    "title": "تەقینەوەی تەنێک لە نزیک تانکەرێک لە باشووری فاو",
+    "body": "UKMTO ڕایگەیاند تەنێکی نەناسراو لە نزیک لای ڕاستی تانکەرێک تەقیوەتەوە، 42 میلی دەریایی باشووری فاوی عێراق. ئێران دەڵێت دانوستان لەگەڵ ئەمریکا ناکات تا سزاکان لا نەبرێن و گەمارۆی دەریایی کۆتایی نەیەت.",
+    "title_ar": "انفجار مقذوف قرب ناقلة جنوب الفاو",
+    "body_ar": "أفادت هيئة UKMTO بأن مقذوفا مجهولا انفجر قرب الجانب الأيمن لناقلة على بعد 42 ميلا بحريا جنوب الفاو العراقية. وتقول إيران إنها لن تتفاوض مع واشنطن قبل رفع العقوبات وإنهاء الحصار البحري.",
+    "title_en": "Projectile explodes near tanker south of Al Faw",
+    "body_en": "UKMTO said an unidentified projectile exploded near a tanker's starboard side, 42 nautical miles south of Iraq's Al Faw. Iran says it will not negotiate with the US unless sanctions are lifted and the naval blockade ends."
+  },
+  {
+    "cat": "energy",
+    "country": "جیهان",
+    "at": "2026-12-29T13:20:00Z",
+    "title": "برێنت لە 89.92 دۆلار، یەدەگی نەوتی ئەمریکا نزمترینە",
+    "body": "نرخی برێنت 0.3% دابەزی بۆ 89.92 دۆلار و WTI بۆ 79.81 دۆلار، دوای ئەوەی پێشتر زیاتر لە 1% بەرزبووبوونەوە. یەدەگی ستراتیژی نەوتی ئەمریکا دابەزی بۆ 255.7 ملیۆن بەرمیل، نزمترین ئاست لە 1982ـەوە.",
+    "title_ar": "برنت عند 89.92 دولار والاحتياطي الأمريكي في أدنى مستوى",
+    "body_ar": "تراجع خام برنت 0.3% إلى 89.92 دولار للبرميل وخام WTI إلى 79.81 دولار، بعد أن صعدا أكثر من 1% في وقت سابق. وانخفض الاحتياطي النفطي الاستراتيجي الأمريكي إلى 255.7 مليون برميل، وهو أدنى مستوى منذ 1982.",
+    "title_en": "Brent at $89.92, US oil reserve at record low",
+    "body_en": "Brent fell 0.3% to $89.92 a barrel and WTI to $79.81, after both gained over 1% earlier. The US Strategic Petroleum Reserve fell to 255.7 million barrels, the lowest since records began in 1982."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-29T12:17:00Z",
+    "title": "زەیدی فەرمانی جیاکردنەوەی یەکەکانی حەشد لە نوجەبا دا",
+    "body": "سەرۆک وەزیرانی عێراق عەلی زەیدی فەرمانی دا فەرماندەیی ئۆپەراسیۆنەکانی پشتێنەی بەغدا و لیوای 12 لە بزووتنەوەی نوجەبا جیا بکرێنەوە و بخرێنە ژێر فەرماندەیی حەشد. ئەمە بەشێکە لە هەوڵی خستنە ژێر کۆنترۆڵی دەوڵەتی گرووپە چەکدارەکان.",
+    "title_ar": "الزيدي يأمر بفصل وحدات من الحشد عن حركة النجباء",
+    "body_ar": "أمر رئيس الوزراء العراقي علي الزيدي بفصل قيادة عمليات حزام بغداد واللواء 12 عن حركة النجباء وإلحاقهما بقيادة الحشد الشعبي. وتأتي الخطوة ضمن مساعيه لوضع الفصائل المسلحة تحت سيطرة الدولة.",
+    "title_en": "Iraqi PM orders PMF units split from Nujaba",
+    "body_en": "Iraqi Prime Minister Ali al-Zaidi ordered the Baghdad Belt Operations Command and the 12th Brigade to separate from Harakat al-Nujaba and come under PMF command. The move is part of his push to bring armed groups under state control."
+  },
+  {
+    "cat": "economy",
+    "country": "ئەمریکا",
     "at": "2026-12-29T10:03:00Z",
     "title": "قازانجی بۆندی 10 ساڵەی ئەمریکا بەرزبووەوە بۆ 5.10%",
     "body": "نرخی بۆندەکانی خەزێنەی ئەمریکا ڕۆژی سێشەممە دابەزی و قازانجی بۆندی 10 ساڵە گەیشتە 5.10%. داهاتووی S&P 500 بە 0.1% و داهاتووی نازداک 100 بە 0.3% دابەزین. زێڕ 0.5% بەرزبووەوە بۆ 3,609 دۆلار و برێنت گەیشتە 90.90 دۆلار.",
@@ -361,82 +438,5 @@
     "body_ar": "قال الحوثيون إن حصيلة قتلى الهجوم على سوق في تعز ارتفعت إلى 18، متهمين السعودية بتنفيذه. ونفت الحكومة اليمنية ذلك، مؤكدة أن صاروخا حوثيا هو السبب. ولم تتأكد أي جهة مستقلة من الروايتين.",
     "title_en": "Taiz market death toll rises to 18",
     "body_en": "The Houthis said the death toll from an attack on a market in Taiz rose to 18 and blamed Saudi Arabia. Yemen's government denied this and blamed a Houthi missile. Neither account has been independently confirmed."
-  },
-  {
-    "cat": "security",
-    "country": "یەمەن",
-    "at": "2026-12-27T15:21:00Z",
-    "title": "11 کەس لە هێرشێکی سعودیە بۆ بازاڕێک لە تەعز کوژران",
-    "body": "کەناڵی المسیرەی سەر بە حووسییەکان دەڵێت هێرشێکی ئاسمانیی سعودیە بازاڕێکی لە پارێزگای تەعز پێکاوە. 11 کەس کوژراون و 21 کەس بریندار بوون. سعودیە هێشتا وەڵامی نەداوەتەوە.",
-    "title_ar": "مقتل 11 شخصا في غارة سعودية على سوق في تعز",
-    "body_ar": "قالت قناة المسيرة التابعة للحوثيين إن غارة سعودية استهدفت سوقا في محافظة تعز، ما أسفر عن مقتل 11 شخصا وإصابة 21 آخرين. ولم تعلق السعودية على الفور.",
-    "title_en": "11 killed in Saudi strike on market in Yemen's Taiz",
-    "body_en": "Houthi-run Al Masirah TV said a Saudi strike hit a market in Taiz province, killing 11 people and wounding 21. Saudi Arabia did not immediately comment."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-27T12:53:00Z",
-    "title": "زیاتر لە 15 کەس لە کۆمپانیای نەوتی باکوور لە کەرکووک دەستگیرکران",
-    "body": "دەستەی دەستپاکی فیدراڵ بنکەی کۆمپانیای نەوتی باکووری لە کەرکووک پشکنی و زیاتر لە 15 فەرمانبەر و بەرپرسی دەستگیر کرد. دەستگیرکراوەکان بە گومانی گەندەڵی لە گرێبەستەکانی نەوت و قاچاخی نەوت ڕەوانەی مووسڵ کران. بەڕێوەبەری گشتیی پێشووی کۆمپانیاکەش لە نێوانیاندایە.",
-    "title_ar": "اعتقال أكثر من 15 شخصا في شركة نفط الشمال بكركوك",
-    "body_ar": "داهمت هيئة النزاهة الاتحادية مقر شركة نفط الشمال في كركوك واعتقلت أكثر من 15 موظفا ومسؤولا. ونُقل الموقوفون إلى الموصل للتحقيق في شبهات فساد بعقود نفطية وتهريب نفط. ومن بين المعتقلين مدير عام سابق للشركة.",
-    "title_en": "Over 15 arrested at North Oil Company in Kirkuk",
-    "body_en": "Iraq's Federal Commission of Integrity raided the North Oil Company headquarters in Kirkuk and arrested more than 15 staff and officials. They were sent to Mosul for investigation over suspected corruption in oil contracts and oil smuggling. A former director general of the company is among them."
-  },
-  {
-    "cat": "security",
-    "country": "ئۆکرانیا",
-    "at": "2026-12-27T12:43:00Z",
-    "title": "زێلێنسکی: ڕووسیا لە هەفتەیەکدا 87 مووشەکی هاوێشتووە",
-    "body": "زێلێنسکی دەڵێت ڕووسیا لە هەفتەی ڕابردوودا زیاتر لە 1,750 درۆن، نزیکەی 1,000 بۆمبی ئاڕاستەکراو و 87 مووشەکی بەکارهێناوە. هێرشەکانی شەوی ڕابردوو 4 کەسیان کوشتووە و وێستگەی وزەیان لە چەند هەرێمێک پێکاوە. داوای بەرگریی ئاسمانیی زیاتری کرد.",
-    "title_ar": "زيلينسكي: روسيا أطلقت 87 صاروخا خلال أسبوع",
-    "body_ar": "قال زيلينسكي إن روسيا استخدمت خلال الأسبوع الماضي أكثر من 1,750 مسيرة ونحو 1,000 قنبلة موجهة و87 صاروخا. وأدت ضربات الليلة الماضية إلى مقتل 4 أشخاص وأصابت منشآت للطاقة في عدة مناطق. ودعا إلى تعزيز الدفاعات الجوية.",
-    "title_en": "Zelensky: Russia fired 87 missiles in one week",
-    "body_en": "Zelensky said Russia used more than 1,750 drones, nearly 1,000 guided bombs and 87 missiles over the past week. Overnight strikes killed 4 people and hit energy sites in several regions. He called for more air defense."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-27T12:24:00Z",
-    "title": "عێراق فەرماندەی نوێی هێزی دەریایی و بەرگریی ئاسمانی دانا",
-    "body": "سەرچاوەیەکی ئەمنی بە شەفەق نیوزی ڕاگەیاند، فەریق سەعد عورەیبی بۆ هێزی دەریایی و لیوا محەمەد ڕەشید بۆ بەرگریی ئاسمانی دانراون. ئەمە لە کاتێکدایە هێزە ئەمنییەکان لە ئاستی بەرزترین ئامادەباشیدان. ڕاگەیەندراوی فەرمی چاوەڕوان دەکرێت.",
-    "title_ar": "العراق يعين قائدين جديدين للقوة البحرية والدفاع الجوي",
-    "body_ar": "أفاد مصدر أمني لشفق نيوز بتعيين الفريق سعد عريبي قائدا للقوة البحرية واللواء محمد رشيد قائدا لقيادة الدفاع الجوي. ويأتي ذلك في ظل رفع القوات الأمنية إلى أعلى درجات التأهب، فيما يُنتظر صدور بيان رسمي.",
-    "title_en": "Iraq names new navy and air defense commanders",
-    "body_en": "A security source told Shafaq News that Lt. Gen. Saad Oraibi will lead the navy and Maj. Gen. Mohammed Rashid the air defense forces. It comes as security forces are on highest alert. An official statement is expected."
-  },
-  {
-    "cat": "politics",
-    "country": "ئێران",
-    "at": "2026-12-27T11:02:00Z",
-    "title": "پەرلەمانتارانی ئێران ئاگاداری عەلی زەیدی دەکەنەوە",
-    "body": "چەند ئەندام پەرلەمانێکی ئێران داوایان لە عەلی زەیدی، سەرۆک وەزیرانی عێراق، کرد خۆی لە واشنتن دوور بخاتەوە، بەهۆی دەستگیرکردنی فەرماندەکانی گرووپە چەکدارەکان. یەکێکیان مەترسیی شەڕی ناوخۆی لە عێراق خستەڕوو.",
-    "title_ar": "نواب إيرانيون يحذرون رئيس الوزراء العراقي الزيدي",
-    "body_ar": "دعا عدد من النواب الإيرانيين رئيس الوزراء العراقي علي الزيدي إلى النأي بنفسه عن واشنطن، على خلفية اعتقال قادة في الفصائل المسلحة. وحذر أحدهم من خطر اندلاع حرب أهلية في العراق.",
-    "title_en": "Iranian MPs warn Iraqi PM Zaidi",
-    "body_en": "Several Iranian lawmakers urged Iraqi Prime Minister Ali al-Zaidi to distance himself from Washington over the arrest of militia commanders. One warned of the risk of civil war in Iraq."
-  },
-  {
-    "cat": "security",
-    "country": "ئیسرائیل",
-    "at": "2026-12-27T10:30:00Z",
-    "title": "ئیسرائیل چەند هێرشێکی کردە سەر دۆڵی بیقاعی لوبنان",
-    "body": "ئیسرائیل ڕۆژی یەکشەممە چەند هێرشێکی ئاسمانی کردە سەر ناوچەی بیقاع لە ڕۆژهەڵاتی لوبنان. بۆ یەکەمجار لە سەرەتای سێپتەمبەرەوە ئاگاداری چۆڵکردنی دا. 2 کارمەندی بەرگری شارستانی بریندار بوون.",
-    "title_ar": "إسرائيل تشن غارات على البقاع شرقي لبنان",
-    "body_ar": "شنت إسرائيل يوم الأحد سلسلة غارات جوية على منطقة البقاع شرقي لبنان. وأصدرت أول إنذار بالإخلاء في لبنان منذ مطلع سبتمبر. وأصيب 2 من عناصر الدفاع المدني.",
-    "title_en": "Israel strikes Lebanon's eastern Bekaa region",
-    "body_en": "Israel carried out a series of airstrikes in Lebanon's eastern Bekaa region on Sunday. It issued its first evacuation warning in Lebanon since early September. Two civil defense workers were wounded."
-  },
-  {
-    "cat": "security",
-    "country": "ئۆکرانیا",
-    "at": "2026-12-27T09:42:00Z",
-    "title": "هێرشەکانی ڕووسیا لە ئۆکرانیا 10 کەسیان کوشت",
-    "body": "هێرشەکانی ڕووسیا لە ماوەی ڕۆژێکدا لانیکەم 10 کەسیان کوشت و 36 کەسیان بریندار کرد. ڕووسیا 229 درۆنی بەکارهێنا و ئۆکرانیا دەڵێت 192ـیانی خستە خوارەوە. کارەبا لە کییڤ و 5 هەرێمی تر بڕا.",
-    "title_ar": "هجمات روسية تقتل 10 أشخاص في أوكرانيا",
-    "body_ar": "قتلت الهجمات الروسية خلال يوم واحد ما لا يقل عن 10 أشخاص وأصابت 36 آخرين في أنحاء أوكرانيا. وأطلقت روسيا 229 مسيرة، تقول أوكرانيا إنها أسقطت أو عطلت 192 منها. وانقطعت الكهرباء عن كييف و5 مقاطعات أخرى.",
-    "title_en": "Russian attacks kill 10 across Ukraine",
-    "body_en": "Russian attacks killed at least 10 people and injured 36 across Ukraine over the past day. Russia launched 229 drones, and Ukraine says it shot down or suppressed 192. Kyiv and 5 regions lost power."
   }
 ]
