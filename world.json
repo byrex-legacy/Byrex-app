@@ -2,6 +2,72 @@
   {
     "cat": "economy",
     "country": "جیهان",
+    "at": "2026-12-30T17:33:00Z",
+    "title": "زێڕ 0.45% دابەزی بۆ 3,525 دۆلار",
+    "body": "زێڕ 0.45% دابەزی بۆ 3,525 دۆلار بۆ هەر ئۆنسەیەک، و پێوەری دۆلار سەرووی 107 کەوت. بازاڕەکان 82% ئەگەری بەرزکردنەوەی سوود بە 25 خاڵ لە 27ی کانوونی دووەم دەدەن. کۆنووسی فیدراڵ کاتژمێر 19:00 بە کاتی گرینچ بڵاو دەکرێتەوە.",
+    "title_ar": "الذهب يتراجع 0.45% إلى 3,525 دولارا",
+    "body_ar": "تراجع الذهب 0.45% إلى 3,525 دولارا للأوقية، فيما صعد مؤشر الدولار فوق 107. وتسعّر الأسواق احتمالا بنسبة 82% لرفع الفائدة 25 نقطة أساس في اجتماع 27 يناير. وتصدر محاضر الاحتياطي الفيدرالي عند الساعة 19:00 بتوقيت غرينتش.",
+    "title_en": "Gold down 0.45% to $3,525",
+    "body_en": "Gold fell 0.45% to $3,525 an ounce as the dollar index rose above 107. Markets price an 82% chance of a 25 basis point rate hike at the January 27 meeting. Fed minutes are due at 19:00 GMT."
+  },
+  {
+    "cat": "energy",
+    "country": "جیهان",
+    "at": "2026-12-30T16:29:00Z",
+    "title": "برێنت 2.58% دابەزی بۆ 87.06 دۆلار",
+    "body": "نەوتی برێنت 2.31 دۆلار (2.58%) دابەزی بۆ 87.06 دۆلار، و WTI 2.69% دابەزی بۆ 76.81 دۆلار. یەدەگی نەوتی خاوی ئەمریکا 5 ملیۆن بەرمیل زیادی کرد بۆ 428.3 ملیۆن، لە کاتێکدا چاوەڕێی کەمبوونەوەی 2.1 ملیۆن دەکرا.",
+    "title_ar": "برنت يهبط 2.58% إلى 87.06 دولارا",
+    "body_ar": "هبط خام برنت 2.31 دولار أو 2.58% إلى 87.06 دولارا للبرميل، وتراجع خام غرب تكساس 2.69% إلى 76.81 دولارا. وارتفعت مخزونات الخام الأمريكية 5 ملايين برميل إلى 428.3 مليون برميل، بينما كان المحللون يتوقعون سحبا بمقدار 2.1 مليون برميل.",
+    "title_en": "Brent falls 2.58% to $87.06",
+    "body_en": "Brent crude fell $2.31, or 2.58%, to $87.06 a barrel, and WTI fell 2.69% to $76.81. US crude stocks rose 5 million barrels to 428.3 million, while analysts had expected a 2.1 million barrel draw."
+  },
+  {
+    "cat": "security",
+    "country": "یەمەن",
+    "at": "2026-12-30T13:28:00Z",
+    "title": "یەمەن: هێرشی ئاسمانی سعودی 12 کەسی کوشت",
+    "body": "وەزارەتی تەندروستی سەر بە حووسییەکان دەڵێت هێرشێکی ئاسمانی سعودی لە پارێزگای زاڵیع ئۆتۆمبێلێکی پێکاوە و 12 کەس کوژراون. سعودیە هێشتا لێدوانی نەداوە، و ژمارەکە هێشتا پشتڕاست نەکراوەتەوە.",
+    "title_ar": "اليمن: غارة سعودية تقتل 12 شخصا",
+    "body_ar": "قالت وزارة الصحة التابعة للحوثيين إن غارة جوية سعودية استهدفت مركبة في محافظة الضالع وأسفرت عن مقتل 12 شخصا. ولم يصدر تعليق فوري من السعودية، ولم تتأكد الحصيلة بعد من مصدر مستقل.",
+    "title_en": "Yemen: Saudi airstrike kills 12, Houthis say",
+    "body_en": "The Houthi-run health ministry says a Saudi airstrike hit a vehicle in Al Dalea province, killing 12 people. Saudi Arabia did not immediately comment, and the toll is not yet confirmed."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-30T12:44:00Z",
+    "title": "بەغدا 3 دەروازەی سنووری هەرێم دادەخات",
+    "body": "سەعد مەعن، بەرپرسی شانەی ڕاگەیاندنی ئەمنی عێراق، ڕایگەیاند دەروازەکانی زێت، فیشخابوور و سەرزێری دادەخرێن، و هەموو دەروازە فەرمییەکان و فڕۆکەخانەکانی هەولێر و سلێمانی دەچنە ژێر بەڕێوەبردنی فیدراڵ. بەڕێوەبەرایەتی گومرگی هەرێم دەڵێت ئەو دەروازانە هێشتا کار دەکەن و بڕیارەکە سیاسییە. حکومەتی هەرێم بڕیارەکەی بە پێشێلکاری دەستووری ناوبرد.",
+    "title_ar": "بغداد تقرر إغلاق 3 منافذ حدودية في إقليم كوردستان",
+    "body_ar": "أعلن سعد معن، رئيس خلية الإعلام الأمني، إغلاق منافذ زيت وفيشخابور وسرزيري، ونقل إدارة جميع المنافذ الرسمية ومطاري أربيل والسليمانية إلى السلطات الاتحادية. وقالت مديرية جمارك إقليم كوردستان إن المنافذ الثلاثة لا تزال تعمل، ووصفت القرار بأنه سياسي. واعتبرت حكومة الإقليم الخطوة انتهاكا للحقوق الدستورية.",
+    "title_en": "Baghdad to close 3 Kurdistan Region border crossings",
+    "body_en": "Saad Maan, head of Iraq's Security Media Cell, said the Zeit, Faysh Khabur and Sar Zer crossings will close, and all official crossings plus Erbil and Sulaymaniyah airports will move to federal management. The Kurdistan Region customs directorate says the three crossings are still working and called the decision political. The KRG called the move a breach of constitutional rights."
+  },
+  {
+    "cat": "security",
+    "country": "ئێران",
+    "at": "2026-12-30T11:51:00Z",
+    "title": "تەسنیم: ئیسرائیل زانایەکی ئێرانی کوشتووە",
+    "body": "ئاژانسی تەسنیم دەڵێت ئیسرائیل زانای ئێرانی عەلی ئەسغەر ئەبهەری کوشتووە، کە لە تەقینەوەی ئۆتۆمبێلێک لە 20ی کانوونی یەکەم لە ڕۆژئاوای تاران گیانی لەدەستدا. ئیسرائیل بەرپرسیارێتی نەگرتووەتە ئەستۆ، و ئەم بانگەشەیە هێشتا پشتڕاست نەکراوەتەوە.",
+    "title_ar": "تسنيم: إسرائيل اغتالت عالما إيرانيا",
+    "body_ar": "قالت وكالة تسنيم إن إسرائيل اغتالت العالم الإيراني علي أصغر أبهري، الذي قُتل في انفجار شاحنة صغيرة غرب طهران في 20 ديسمبر. ولم تعلن إسرائيل مسؤوليتها، ولم يتأكد الاتهام بعد من مصدر مستقل.",
+    "title_en": "Tasnim says Israel killed Iranian scientist",
+    "body_en": "Iran's Tasnim news agency says Israel assassinated Iranian scientist Aliasghar Abhari, who died in a pickup truck blast west of Tehran on December 20. Israel has not claimed the attack, and the claim is not yet confirmed."
+  },
+  {
+    "cat": "politics",
+    "country": "ئێران",
+    "at": "2026-12-30T09:21:00Z",
+    "title": "ڕاوێژکاری خامنەیی: هورمز داخراو دەمێنێتەوە",
+    "body": "محەمەد موخبیر، ڕاوێژکاری باڵای ڕێبەری ئێران، لە کۆبوونەوەیەکی جەماوەری لە تاران وتی گەرووی هورمز دووبارە ناکرێتەوە. هەروەها وتی ئێران ڕێگە نادات گەمارۆی دەریایی ئەمریکا بمێنێتەوە.",
+    "title_ar": "مستشار خامنئي: مضيق هرمز سيبقى مغلقا",
+    "body_ar": "قال محمد مخبر، المستشار البارز للمرشد الإيراني، في تجمع حكومي بطهران إن مضيق هرمز لن يُعاد فتحه. وأضاف أن إيران لن تسمح باستمرار الحصار البحري الأمريكي.",
+    "title_en": "Khamenei aide: Hormuz will stay closed",
+    "body_en": "Mohammad Mokhber, a senior adviser to Iran's Supreme Leader, told a government rally in Tehran that the Strait of Hormuz will not reopen. He said Iran will not allow the US naval blockade to remain in place."
+  },
+  {
+    "cat": "economy",
+    "country": "جیهان",
     "at": "2026-12-30T09:05:00Z",
     "title": "زێڕ 0.3% بەرزبووەوە بۆ 3,555 دۆلار",
     "body": "زێڕی ئێستا 0.3% بەرزبووەوە بۆ 3,555.49 دۆلار بۆ هەر ئۆنسەیەک. سوودی بەندی 10 ساڵەی ئەمریکا 1 خاڵ بەرزبووەوە بۆ 5.08%. بازاڕەکان پتر لە 80% ئەگەری بەرزکردنەوەی سوود لە کانوونی دووەم دەدەن، و کۆنووسی فیدراڵ ئەمڕۆ بڵاو دەکرێتەوە.",
@@ -42,6 +108,17 @@
     "body_ar": "وافق البرلمان الكوري الجنوبي بأغلبية 215 صوتا مقابل 14 على توسيع منطقة عمل وحدة تشونغهاي البحرية لتشمل المياه جنوب عُمان. وقال المتحدث باسم الخارجية الإيرانية إسماعيل بقائي إن سيول ستتحمل عواقب القرار، بينما تؤكد سيول أن المهمة لحماية الملاحة.",
     "title_en": "Iran warns South Korea over naval mission",
     "body_en": "South Korea's parliament voted 215 to 14 to expand the Cheonghae naval unit's area to waters south of Oman. Iranian spokesman Esmaeil Baghaei said Seoul will be held responsible for the consequences. Seoul says the mission protects shipping."
+  },
+  {
+    "cat": "politics",
+    "country": "ئەمریکا",
+    "at": "2026-12-30T05:30:00Z",
+    "title": "ترەمپ: ڕووبیۆ مەرجەکانی ئەمریکای گەیاندە کووبا",
+    "body": "ترەمپ دەڵێت مارکۆ ڕووبیۆی ناردووە بۆ گەیاندنی مەرجەکانی ئەمریکا بە کووبا و ڕۆژانە قسە لەگەڵ سەرکردەکانی کووبا دەکات. نوێنەری کووبا لە نەتەوە یەکگرتووەکان دەڵێت لە دوای هێرشەکانەوە هیچ گفتوگۆیەک لەگەڵ ئەمریکا نەبووە.",
+    "title_ar": "ترامب: روبيو سلّم كوبا الشروط الأمريكية",
+    "body_ar": "قال ترامب إنه أوفد ماركو روبيو لتسليم كوبا الشروط الأمريكية، وإنه يتحدث مع القادة الكوبيين يوميا. في المقابل، قال مندوب كوبا لدى الأمم المتحدة إنه لم تجر أي محادثات مع واشنطن منذ الضربات.",
+    "title_en": "Trump says Rubio delivered US terms to Cuba",
+    "body_en": "Trump says he sent Marco Rubio to deliver US terms to Cuba and that Rubio talks with Cuban leaders daily. Cuba's UN envoy says there have been no talks with the US since the strikes."
   },
   {
     "cat": "security",
@@ -361,82 +438,5 @@
     "body_ar": "أوصى الممثلون الاتحاديون في اللجنة المشتركة بين أربيل وبغداد بتسليم مطاري أربيل والسليمانية الدوليين و4 منافذ حدودية، هي إبراهيم الخليل وباشماخ وبرويزخان وحاج عمران، إلى الحكومة الاتحادية. ورفض الأعضاء الكورد التوقيع على التقرير، وقدموا مقترحاتهم إلى رئيس حكومة إقليم كوردستان مسرور بارزاني.",
     "title_en": "Federal panel urges Baghdad takeover of Erbil, Sulaymaniyah airports",
     "body_en": "Federal members of a joint Erbil-Baghdad committee recommended handing Erbil and Sulaymaniyah international airports and 4 border crossings, Ibrahim Khalil, Bashmakh, Parvez Khan and Haji Omaran, to the federal government. Kurdish members refused to sign the report and sent their own proposals to KRG Prime Minister Masrour Barzani."
-  },
-  {
-    "cat": "economy",
-    "country": "جیهان",
-    "at": "2026-12-28T17:11:00Z",
-    "title": "زێڕ 1.1% دابەزی بۆ 3605 دۆلار",
-    "body": "نرخی زێڕ تا نیوەڕۆی دووشەممە لە نیویۆرک 1.1% دابەزی بۆ 3605 دۆلار. پێوەری دۆلار 0.3% بەرزبووەوە بۆ 106.45. قازانجی بۆندی 10 ساڵەی ئەمریکا لە 5.03% مایەوە.",
-    "title_ar": "الذهب يتراجع 1.1% إلى 3605 دولارات",
-    "body_ar": "انخفض سعر الذهب 1.1% إلى 3605 دولارات حتى منتصف تعاملات الإثنين في نيويورك. وارتفع مؤشر الدولار 0.3% إلى 106.45. واستقر عائد سندات الخزانة الأمريكية لأجل 10 سنوات عند 5.03%.",
-    "title_en": "Gold falls 1.1% to $3,605",
-    "body_en": "Gold fell 1.1% to $3,605 by midday Monday in New York. The dollar index rose 0.3% to 106.45. The US 10-year Treasury yield held at 5.03%."
-  },
-  {
-    "cat": "energy",
-    "country": "ئەمریکا",
-    "at": "2026-12-28T17:10:00Z",
-    "title": "وۆڵ ستریت دابەزی و نەوتی WTI گەیشتە 79.50 دۆلار",
-    "body": "تا نیوەڕۆی دووشەممە S&P 500 بە ڕێژەی 0.4% دابەزی بۆ 7403 خاڵ و نازداک 0.7% دابەزی. نەوتی WTI بە ڕێژەی 1.8% دابەزی بۆ 79.50 دۆلار، دوای ئەوەی شەو لە 82 دۆلار تێپەڕی بوو.",
-    "title_ar": "تراجع وول ستريت وخام WTI عند 79.50 دولار",
-    "body_ar": "حتى منتصف جلسة الإثنين، تراجع مؤشر S&P 500 بنسبة 0.4% إلى 7403 نقاط، وهبط ناسداك 0.7%. وانخفض خام WTI بنسبة 1.8% إلى 79.50 دولار، بعدما تجاوز 82 دولارا خلال الليل.",
-    "title_en": "Wall Street lower, WTI drops to $79.50",
-    "body_en": "By midday Monday the S&P 500 was down 0.4% at 7,403 and the Nasdaq was down 0.7%. WTI crude fell 1.8% to $79.50 after topping $82 overnight."
-  },
-  {
-    "cat": "politics",
-    "country": "ئەمریکا",
-    "at": "2026-12-28T15:25:00Z",
-    "title": "کووبا پەیوەندی دیپلۆماسی لەگەڵ ئەمریکا دەپچڕێنێت",
-    "body": "وەزیری دەرەوەی کووبا بڕونۆ ڕۆدریگێز ڕایگەیاند کووبا پەیوەندی دیپلۆماسی لەگەڵ ئەمریکا دەپچڕێنێت و دیپلۆماتە ئەمریکییەکان دەردەکات. هەروەها فڕۆکەکانی گەڕاندنەوەی کووبییەکان لە ئەمریکا وەردەگیرێن. ئەمە دوای لێدانی ئەمریکا لە بەندەری هاڤانا دێت.",
-    "title_ar": "كوبا تقطع علاقاتها الدبلوماسية مع الولايات المتحدة",
-    "body_ar": "أعلن وزير الخارجية الكوبي برونو رودريغيز قطع العلاقات الدبلوماسية مع الولايات المتحدة وطرد الدبلوماسيين الأمريكيين. كما أعلن وقف استقبال رحلات ترحيل الكوبيين من الولايات المتحدة. وجاء القرار بعد الضربة الأمريكية على ميناء هافانا.",
-    "title_en": "Cuba cuts diplomatic ties with the US",
-    "body_en": "Cuban Foreign Minister Bruno Rodriguez said Cuba is cutting diplomatic ties with the US and expelling American diplomats. Cuba will also stop accepting deportation flights from the US. The move follows the US strike on Havana port."
-  },
-  {
-    "cat": "politics",
-    "country": "ئێران",
-    "at": "2026-12-28T15:06:00Z",
-    "title": "ترەمپ: ئەمریکا کۆنترۆڵی تەواوی هورمزی هەیە",
-    "body": "دۆناڵد ترەمپ گوتی ئێران ئێستا تەنها قاڵبێکە و دەیەوێت گفتوگۆ بکات. گوتیشی ئەمریکا کۆنترۆڵی تەواوی گەرووی هورمزی هەیە و ماوەی چەند مانگە لەگەڵ ئێران شەڕ ناکات. هیچ بەڵگەیەکی بۆ قسەکانی نەخستەڕوو.",
-    "title_ar": "ترامب: لدينا سيطرة كاملة على مضيق هرمز",
-    "body_ar": "قال الرئيس الأمريكي دونالد ترامب إن إيران أصبحت \"هيكلا فارغا\" وإنها تريد التفاوض. وأضاف أن الولايات المتحدة تسيطر سيطرة كاملة على مضيق هرمز وأنها لم تقاتل إيران منذ أشهر. ولم يقدم تفاصيل تدعم تصريحاته.",
-    "title_en": "Trump: US has total control of Hormuz",
-    "body_en": "Donald Trump said Iran is \"a shell of itself\" and wants to talk. He said the US has total control of the Strait of Hormuz and has not fought Iran for months. He gave no details to back the claims."
-  },
-  {
-    "cat": "security",
-    "country": "یەمەن",
-    "at": "2026-12-28T14:40:00Z",
-    "title": "حکومەتی یەمەن: لە تەعز و لەحج پێشڕەوییمان کردووە",
-    "body": "هێزەکانی حکومەتی یەمەن دەڵێن چەند پێگەیەکیان لە تەعز و لەحج گرتووە و ئامێرەکانی حووسییەکانیان تێکشکاندووە. ئەم بانگەشانە هێشتا پشتڕاست نەکراونەتەوە. سعودیەش دەڵێت دووشەممە 3 درۆنی حووسییەکانی خستووەتە خوارەوە.",
-    "title_ar": "الحكومة اليمنية تعلن تقدما في تعز ولحج",
-    "body_ar": "أعلنت القوات الحكومية اليمنية سيطرتها على مواقع في تعز ولحج وتدمير آليات تابعة للحوثيين، ولم يتأكد ذلك بعد من مصادر مستقلة. وقالت السعودية إنها اعترضت 3 مسيرات أطلقها الحوثيون يوم الإثنين.",
-    "title_en": "Yemen government says it advanced in Taiz and Lahij",
-    "body_en": "Yemeni government forces said they took positions in Taiz and Lahij and destroyed Houthi vehicles. The claims are not yet confirmed. Saudi forces said they intercepted 3 Houthi drones on Monday."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-28T10:26:00Z",
-    "title": "هەرێم: بەغدا داوای بەڕێوەبردنی فڕۆکەخانەکانی نەکردووە",
-    "body": "سامی جەلال، سەرۆکی شاندی هەرێم لە لیژنەی دەروازە سنوورییەکان، وتی هیچ داوایەک بۆ بەڕێوەبردنی فیدراڵی فڕۆکەخانەکانی هەولێر و سلێمانی نەکراوە. ڕاپۆرتی کۆتایی لیژنەکە هێشتا تەواو نەبووە. حکومەتی عێراق بڕیاری داوە 7 دەروازەی نافەرمی بکاتە فەرمی.",
-    "title_ar": "الإقليم ينفي طلب بغداد إدارة مطارات إقليم كوردستان",
-    "body_ar": "قال سامي جلال، رئيس وفد إقليم كوردستان في لجنة المنافذ الحدودية، إنه لم يُقدَّم أي طلب لإدارة اتحادية لمطاري أربيل والسليمانية. وأوضح أن التقرير النهائي للجنة لم يكتمل بعد. وقررت الحكومة العراقية تحويل 7 منافذ غير رسمية إلى منافذ رسمية.",
-    "title_en": "KRG official denies Baghdad asked to run Kurdistan airports",
-    "body_en": "Sami Jalal, head of the Kurdistan Region's delegation on the border crossings committee, said no request has been made for federal control of Erbil and Sulaymaniyah airports. The committee's final report is not finished yet. The Iraqi government has decided to make 7 unofficial crossings official."
-  },
-  {
-    "cat": "politics",
-    "country": "ڕووسیا",
-    "at": "2026-12-28T09:56:00Z",
-    "title": "ڕووسیا لێدانی ئەمریکا لە کووبا ڕەت دەکاتەوە",
-    "body": "یوری ئوشاکۆف ڕاوێژکاری کرێملین لێدانی ئەمریکای لە کووبا بە دەستدرێژی بێ هۆ ناو برد. گوتی ئەمە لەوانەیە کار لە پەیوەندی ڕووسیا و ئەمریکا بکات. وەزارەتی دەرەوەی ڕووسیاش لێدانەکەی بە نایاسایی ناو برد.",
-    "title_ar": "روسيا تدين الضربة الأمريكية على كوبا",
-    "body_ar": "وصف يوري أوشاكوف، مساعد الكرملين، الضربة الأمريكية على كوبا بأنها عدوان غير مبرر. وقال إنها قد تؤثر في العلاقات الروسية الأمريكية. كما وصفت الخارجية الروسية الضربة بأنها استخدام غير قانوني للقوة.",
-    "title_en": "Russia condemns US strike on Cuba",
-    "body_en": "Kremlin aide Yuri Ushakov called the US strike on Cuba an act of unprovoked aggression. He said it could affect Russia-US ties. Russia's foreign ministry called it an illegal use of force."
   }
 ]
