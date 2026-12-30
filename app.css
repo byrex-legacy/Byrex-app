@@ -946,12 +946,7 @@ html.lt .pf-c{background:radial-gradient(90% 80% at 50% 0%,rgba(201,160,78,.14),
 .av-m{margin-top:10px;font-size:13px;color:var(--mut);text-align:center}
 .av-rl{margin-top:10px;font-size:12px;color:var(--mut);text-align:center;line-height:1.7}
 .av-rl button{color:var(--dn);font-weight:700;font-size:12px}
-.trc{display:flex;align-items:center;gap:12px;width:100%;margin-top:12px;padding:16px;text-align:start;border-radius:24px;border:1px solid rgba(228,194,122,.35);background:linear-gradient(150deg,rgba(201,160,78,.28),rgba(201,160,78,.06))}
-.trc-i{width:44px;height:44px;flex:0 0 44px;border-radius:50%;display:grid;place-items:center;background:var(--vig);color:var(--onv);box-shadow:var(--vglow)}
-.trc>div{flex:1}
-.trc b{display:block;font-size:15px}
-.trc-b{height:36px;padding:0 14px;border-radius:999px;background:#fff;color:#14110A;font:700 12px/36px var(--f);white-space:nowrap}
-.trc.card{padding:16px}
+
 
 /* ---------- settings ---------- */
 .stg{display:block;padding:16px}
@@ -1256,3 +1251,63 @@ html.lt .ric,html.lt .stg-i,html.lt .mnu-i>span,html.lt .pcd-i,html.lt .az-ni.mk
 html.lt .gx-tri>div.g{background:rgba(53,208,127,.12)}
 html.lt .ztr-t>div.ok{background:rgba(53,208,127,.12)}
 html.lt .ib,html.lt .nh-acc,html.lt .lx-dy button,html.lt .chips button,html.lt .symchips button,html.lt .tfchips button,html.lt .mkf button,html.lt .az-cat button,html.lt .cqs button,html.lt .seg,html.lt .seg2,html.lt .nseg:not(.az-cat),html.lt .az-seg,html.lt .nsw{background:#fff}
+/* ---------- the window never scrolls, only the page inside it: the bottom bar stays exactly in its place ---------- */
+html,body{height:100%;overflow:hidden;overscroll-behavior:none;touch-action:pan-x pan-y}
+body{position:fixed;inset:0;width:100%;min-height:0}
+.app{position:absolute;inset:0;min-height:0}
+.view{height:100%;min-height:0;max-width:none;overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;padding-left:max(20px,calc(50% - 260px));padding-right:max(20px,calc(50% - 260px));scrollbar-width:none}
+.view::-webkit-scrollbar{display:none}
+.tab{transform:none!important;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.tab a{-webkit-user-drag:none}
+/* ---------- the free 3 days ---------- */
+.trc{position:relative;overflow:hidden;display:flex;align-items:center;gap:14px;width:100%;margin:14px 0;padding:14px;text-align:start;border-radius:26px;border:0;background:var(--vig);color:var(--onv);box-shadow:var(--vglow)}
+.trc::after{content:"";position:absolute;top:0;bottom:0;width:70px;left:-90px;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-18deg);animation:trcs 4.5s ease-in-out infinite;pointer-events:none}
+@keyframes trcs{0%,55%{left:-90px}85%,100%{left:110%}}
+.trc-n{flex:0 0 62px;height:62px;border-radius:20px;background:#17120A;color:#F3D58E;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.trc-n b{font:700 29px/1 IN,var(--f)}
+.trc-n small{font:600 12px/1 var(--f);margin-top:5px}
+.trc-x{flex:1;min-width:0}
+.trc-x b{display:block;font-size:17px;line-height:1.45}
+.trc-x small{display:block;font-size:12.5px;line-height:1.6;opacity:.78;font-weight:600}
+.trc-b{flex:none;height:40px;padding:0 16px;border-radius:999px;background:#17120A;color:#F3D58E;font:700 13px/40px var(--f);white-space:nowrap}
+.gx-bt button.m[data-trial]{background:var(--vig);color:var(--onv);border-color:transparent;box-shadow:var(--vglow)}
+button.unlock{width:100%}
+.gf-l{display:grid;gap:8px;margin:14px 0 18px;text-align:start}
+.gf-l>div{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:18px;background:rgba(var(--inkc),.05);font-size:14.5px;font-weight:600}
+.gf-l svg{flex:none;width:26px;height:26px;padding:6px;border-radius:50%;background:var(--vig);color:var(--onv)}
+.gf-h img{width:128px}
+/* ---------- signing in: small steps, a big waiting part ---------- */
+.acs-hd{display:flex;align-items:center;justify-content:center;gap:10px}
+.acs-hd .acs-i{width:34px;height:34px;margin:0;box-shadow:none}
+.acs-hd b{font-size:15px}
+.acw .acs-st{gap:0;margin:10px 0 14px;padding:4px 14px;border-radius:18px;background:rgba(var(--inkc),.045)}
+.acw .acs-st>div,html.lt .acw .acs-st>div{padding:7px 0;border:0;border-radius:0;background:none;font-size:12.5px;line-height:1.5;color:var(--ink2);box-shadow:none}
+.acw .acs-st span{width:20px;height:20px;font-size:11px}
+.acw .acs-w{flex-direction:column;gap:0;margin:0 0 16px;padding:28px 18px 24px;border-radius:30px;color:var(--ink);background:radial-gradient(80% 70% at 50% 20%,rgba(228,194,122,.24),rgba(228,194,122,.05) 75%);border:1px solid rgba(228,194,122,.32)}
+.acs-w[hidden]{display:none!important}
+.acw-r{position:relative;width:132px;height:132px;display:grid;place-items:center}
+.acw-r svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.acw-r circle{fill:none;stroke:rgba(var(--inkc),.09);stroke-width:8}
+.acw-r circle.p{stroke:url(#acwg);stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset 1s linear}
+.acw .acw-r i{position:absolute;inset:15px;width:auto;height:auto;border-radius:50%;border:2px solid transparent;border-top-color:rgba(243,213,142,.85);animation:acsp 1.3s linear infinite}
+.acw-r img{width:58px;height:auto;animation:acwb 2.2s ease-in-out infinite}
+@keyframes acwb{50%{transform:scale(1.07);filter:drop-shadow(0 0 16px rgba(243,213,142,.6))}}
+.acw-t{font-size:22px;line-height:1.5;margin-top:18px}
+.acw-p{margin:6px 0 0;max-width:300px;font-size:14px;line-height:1.85;color:var(--ink2)}
+.acw-c{display:none;margin-top:12px;font:700 20px/1 IN,var(--f);color:var(--acc2);font-variant-numeric:tabular-nums}
+html.lt .acw-c{color:#8A6420}
+.acw:not(.ret) .acw-r{width:104px;height:104px}
+.acw:not(.ret) .acw-r img{width:46px}
+.acw.ret .acw-c{display:block}
+.acw.ret .acs-hd,.acw.ret .acs-st>div:nth-child(3){display:none}
+.acw.ret .acs-st{margin-top:4px}
+.acw.ret .acw-r{width:164px;height:164px}
+.acw.ret .acw-r img{width:74px}
+.acw.ret .acs-w{padding:34px 18px 28px}
+.acw .btn{margin-top:0}.acw .btn+.btn{margin-top:8px}
+.trc .trc-x small{color:inherit;opacity:.82}
+.trc .trc-n small{color:inherit}
+.acw .acs{padding:14px 16px calc(var(--sab) + 16px)}
+html.lt .trc{background:var(--vig);border:0;box-shadow:0 14px 30px -14px rgba(160,115,35,.75)}
+.acw.ret .acw-t{font-size:19px}
+.view .chd{top:calc(-14px - var(--sat));margin-top:calc(-4px - var(--sat));padding-top:calc(var(--sat) + 10px)}

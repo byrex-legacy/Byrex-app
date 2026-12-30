@@ -203,13 +203,14 @@ async function ownerPro(env, req) {
 // ---------- free 3-day trial: once per account, phone and device ----------
 const TRIAL_DAYS = 3;
 async function trialApi(env, req) {
-  const { sess, dev, agree } = await req.json().catch(() => ({}));
+  const { sess, dev, agree, peek } = await req.json().catch(() => ({}));
   if (!env.TG_BOT_TOKEN) return json({ ok: false, err: 'not_ready' });
   if (!validDev(dev)) return json({ ok: false, err: 'login' });
   const u = await acctOf(env, sess, dev, readToken);
   if (!u) return json({ ok: false, err: 'login' });
   if (u.trial || await env.KV.get('tr:' + u.phone) || await env.KV.get('trd:' + dev)) return json({ ok: false, err: 'trial_used' });
   if (await env.KV.get('pd:' + dev)) return json({ ok: false, err: 'trial_used' }); // this phone had Pro before
+  if (peek) return json({ ok: true, can: true }); // only asking whether the free days are still there
   const ag = await getAg(env, agree);
   if (!ag || ag.dev !== dev) return json({ ok: false, err: 'agree' });
   let code;
