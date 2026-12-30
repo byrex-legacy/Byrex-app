@@ -1,6 +1,61 @@
 [
   {
     "cat": "economy",
+    "country": "جیهان",
+    "at": "2026-12-30T02:08:00Z",
+    "title": "زێڕ بۆ 3,536 دۆلار، چاوەڕوانی کۆنووسی فیدراڵ",
+    "body": "زێڕی ئێستا 0.15% دابەزی بۆ 3,536.30 دۆلار بۆ هەر ئۆنسەیەک. دۆلار نزیکە لە بەرزترین ئاستی 22 مانگی ڕابردوو. کۆنووسی دوایین کۆبوونەوەی فیدراڵ ئەمڕۆ بڵاو دەکرێتەوە.",
+    "title_ar": "الذهب عند 3,536 دولارا وترقب لمحضر الفيدرالي",
+    "body_ar": "انخفض الذهب في المعاملات الفورية 0.15% إلى 3,536.30 دولار للأوقية. ويحوم الدولار قرب أعلى مستوى له في 22 شهرا، بينما تصدر اليوم محاضر آخر اجتماع للاحتياطي الفيدرالي.",
+    "title_en": "Gold at $3,536 as Fed minutes awaited",
+    "body_en": "Spot gold slipped 0.15% to $3,536.30 an ounce. The dollar is near a 22-month high. Minutes of the Fed's last meeting are due later today."
+  },
+  {
+    "cat": "energy",
+    "country": "جیهان",
+    "at": "2026-12-30T01:27:00Z",
+    "title": "برێنت 0.84% دابەزی بۆ 88.62 دۆلار",
+    "body": "نرخی نەوتی برێنت 75 سەنت دابەزی بۆ 88.62 دۆلار بۆ هەر بەرمیلێک. نەوتی ئەمریکی 0.6% دابەزی بۆ 78.46 دۆلار. داتای API دەریخست کۆگای نەوتی خاوی ئەمریکا 8.5 ملیۆن بەرمیل زیادی کردووە.",
+    "title_ar": "برنت يتراجع 0.84% إلى 88.62 دولار",
+    "body_ar": "تراجع خام برنت 75 سنتا إلى 88.62 دولار للبرميل، فيما هبط الخام الأمريكي 0.6% إلى 78.46 دولار. وأظهرت بيانات معهد البترول الأمريكي ارتفاع مخزونات الخام في الولايات المتحدة بمقدار 8.5 مليون برميل.",
+    "title_en": "Brent falls 0.84% to $88.62",
+    "body_en": "Brent crude fell 75 cents to $88.62 a barrel. US crude dropped 0.6% to $78.46. API data showed US crude stocks rose by 8.5 million barrels last week."
+  },
+  {
+    "cat": "security",
+    "country": "سعودیە",
+    "at": "2026-12-30T01:15:00Z",
+    "title": "حووسییەکان دەڵێن هێرشیان کردووەتە سەر وزەی سعودیە",
+    "body": "حووسییەکان دەڵێن هێرشیان کردووەتە سەر دامەزراوەی وزە لە نەجران و جازان و وێستگەیەکی ئەرامکۆ لە ڕۆژهەڵاتی یەنبوع. داوایان کردووە 7 بەندەری سعودی لە دەریای سوور چۆڵ بکرێن. سعودیە هێشتا پشتڕاستی نەکردووەتەوە.",
+    "title_ar": "الحوثيون يعلنون استهداف منشآت طاقة سعودية",
+    "body_ar": "أعلن الحوثيون مهاجمة منشآت للطاقة في نجران وجازان ومحطة ضخ تابعة لأرامكو شرق ينبع، ودعوا إلى إخلاء 7 موانئ سعودية على البحر الأحمر. ولم يصدر تأكيد سعودي بعد.",
+    "title_en": "Houthis claim attacks on Saudi energy sites",
+    "body_en": "The Houthis said they attacked energy sites in Najran and Jazan and an Aramco pumping station east of Yanbu. They called for 7 Saudi Red Sea ports to be evacuated. Saudi Arabia has not confirmed the attacks."
+  },
+  {
+    "cat": "economy",
+    "country": "ئەمریکا",
+    "at": "2026-12-29T21:00:00Z",
+    "title": "وۆڵ ستریت بە دابەزین داخرا",
+    "body": "S&P 500 بە 0.3% دابەزی بۆ 7,393.40 خاڵ و نازداک 0.6% دابەزی. داو جۆنز 0.1% دابەزی بۆ 50,455.94. قازانجی بەندی 10 ساڵەی ئەمریکا بەرز بووەوە بۆ 5.06%.",
+    "title_ar": "وول ستريت تغلق على انخفاض",
+    "body_ar": "أغلق مؤشر S&P 500 منخفضا 0.3% عند 7,393.40 نقطة، وتراجع ناسداك 0.6%، بينما هبط داو جونز 0.1% إلى 50,455.94 نقطة. وارتفع عائد سندات الخزانة لأجل 10 سنوات إلى 5.06%.",
+    "title_en": "Wall Street closes lower",
+    "body_en": "The S&P 500 fell 0.3% to 7,393.40 and the Nasdaq lost 0.6%. The Dow slipped 0.1% to 50,455.94. The US 10-year Treasury yield rose to 5.06%."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-29T20:28:00Z",
+    "title": "زیاتر لە 7.6 ملیار دۆلار پرۆژەی گەشتیاری لە هەرێم",
+    "body": "کوردستان24 ڕایگەیاند لە کابینەی نۆیەمدا زیاتر لە 7.6 ملیار دۆلار پرۆژەی گەشتیاری جێبەجێ کراوە. هەرێم ئێستا 512 هۆتێل و زیاتر لە 300 مۆتێلی هەیە. توانای وەرگرتنی نزیکەی 100,000 گەشتیار لە یەک شەودا هەیە.",
+    "title_ar": "مشاريع سياحية بأكثر من 7.6 مليار دولار في إقليم كوردستان",
+    "body_ar": "أفادت كوردستان24 بتنفيذ مشاريع سياحية تتجاوز قيمتها 7.6 مليار دولار خلال الكابينة التاسعة. ويضم الإقليم حاليا 512 فندقا وأكثر من 300 موتيل، وبات قادرا على استيعاب نحو 100,000 سائح في الليلة.",
+    "title_en": "Over $7.6 billion in tourism projects in Kurdistan Region",
+    "body_en": "Kurdistan24 reported that tourism projects worth over $7.6 billion were carried out under the ninth cabinet. The region now has 512 hotels and more than 300 motels. It can host nearly 100,000 tourists a night."
+  },
+  {
+    "cat": "economy",
     "country": "ئەمریکا",
     "at": "2026-12-29T18:03:00Z",
     "title": "قازانجی بۆندی 7 ساڵەی ئەمریکا گەیشتە 4.985%",
@@ -77,6 +132,17 @@
     "body_en": "Iraqi Prime Minister Ali al-Zaidi ordered the Baghdad Belt Operations Command and the 12th Brigade to separate from Harakat al-Nujaba and come under PMF command. The move is part of his push to bring armed groups under state control."
   },
   {
+    "cat": "politics",
+    "country": "تورکیا",
+    "at": "2026-12-29T12:00:00Z",
+    "title": "ئۆجەلان کرا بە هەماهەنگکاری پرۆسەی ئاشتی",
+    "body": "دەم پارتی ڕایگەیاند عەبدوڵا ئۆجەلان کراوە بە هەماهەنگکاری پرۆسەی ئاشتی نێوان پەکەکە و ئەنقەرە. یەکەم کۆبوونەوەی دەستەی نوێ لە دوورگەی ئیمراڵی کرا. ئەمە یەکەمجارە ڕۆڵێکی فەرمی پێ دەدرێت.",
+    "title_ar": "تعيين أوجلان منسقا لعملية السلام في تركيا",
+    "body_ar": "أعلن حزب الديمقراطية والمساواة للشعوب تعيين عبد الله أوجلان منسقا لعملية السلام بين حزب العمال الكردستاني وأنقرة. وعقدت الهيئة الجديدة اجتماعها الأول في جزيرة إمرالي، في أول دور رسمي يُمنح له في العملية.",
+    "title_en": "Ocalan named coordinator of Turkey peace process",
+    "body_en": "The DEM Party said Abdullah Ocalan was appointed coordinator of the peace process between the PKK and Ankara. The new body held its first meeting on Imrali Island. It is the first official role he has been given in the process."
+  },
+  {
     "cat": "economy",
     "country": "ئەمریکا",
     "at": "2026-12-29T10:03:00Z",
@@ -141,6 +207,17 @@
     "body_ar": "قال المتحدث باسم الخارجية الإيرانية إسماعيل بقائي إن طهران تلقت \"رسالة شفهية\" وليس خطابا، متهما واشنطن بشن حرب نفسية. وأكد أن المقترح الإيراني المكتوب لا يزال قائما. وتفيد مصادر بأنه لم يُقدَّم أي رد حتى الآن.",
     "title_en": "Iran calls US message psychological warfare",
     "body_en": "Iranian Foreign Ministry spokesman Esmaeil Baghaei said Tehran received a \"message\", not a letter, and accused Washington of psychological warfare. He said Iran's written proposal still stands. Sources say no reply has been sent yet."
+  },
+  {
+    "cat": "energy",
+    "country": "قەتەر",
+    "at": "2026-12-29T06:11:00Z",
+    "title": "کەشتییەکی LNGی قەتەری لە هورمز پێکرا",
+    "body": "کۆمپانیای ناقیلات ڕایگەیاند کەشتی Bu Samra بە چەند تەنێکی نەناسراو پێکراوە لە کاتی تێپەڕینی گەرووی هورمز. هیچ کەسێک لە کارمەندانی بریندار نەبووە. هێشتا ئەندازەی زیانەکە دیار نییە.",
+    "title_ar": "استهداف ناقلة غاز قطرية في مضيق هرمز",
+    "body_ar": "أكدت شركة ناقلات أن ناقلة الغاز المسال بو سمرة تعرضت لإصابة بعدة أجسام مجهولة أثناء عبورها مضيق هرمز. ولم يصب أي من أفراد الطاقم، فيما لا يزال حجم الأضرار قيد التقييم.",
+    "title_en": "Qatari LNG carrier hit in Hormuz",
+    "body_en": "Nakilat said its LNG carrier Bu Samra was hit by several unidentified objects while crossing the Strait of Hormuz. No crew were hurt. The extent of the damage is still being assessed."
   },
   {
     "cat": "economy",
@@ -361,82 +438,5 @@
     "body_ar": "أعلن ترامب أنه سيسمح بأن يصبح قانون تحديث ضوابط التصدير نافذا دون أن يوقعه. ويقيّد القانون تصدير الرقائق المتقدمة إلى الصين وخصوم آخرين للولايات المتحدة. وتراجعت الأسهم الآسيوية في تعاملات الاثنين.",
     "title_en": "Trump to let chip export bill become law unsigned",
     "body_en": "Trump said he will let the Export Controls Modernisation Act become law without his signature. The law restricts exports of advanced chips to China and other US adversaries. Asian stocks fell on Monday."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-28T03:51:00Z",
-    "title": "نەوتی برێنت بەرزبووەوە بۆ 91.1 دۆلار",
-    "body": "نرخی نەوتی برێنت بە ڕێژەی 0.3% بەرزبووەوە بۆ 91.1 دۆلار بۆ هەر بەرمیلێک، و نەوتی ئەمریکی گەیشتە 81.2 دۆلار. هێرشەکان بۆ سەر کەشتییە نەوتهەڵگرەکان نزیک عومان و گرژی نێوان سعودیە و حووسییەکان کاریگەرییان هەبوو. لە بەرامبەردا، زیادبوونی یەدەگی نەوتی ئەمریکا بەرزبوونەوەکەی سنووردار کرد.",
-    "title_ar": "خام برنت يرتفع إلى 91.1 دولارا",
-    "body_ar": "ارتفع خام برنت بنسبة 0.3% إلى 91.1 دولارا للبرميل، فيما بلغ الخام الأمريكي 81.2 دولارا. وجاء الصعود بفعل الهجمات على ناقلات قرب سواحل عُمان وتصاعد التوتر بين السعودية والحوثيين. في المقابل، حدّت زيادة المخزونات الأمريكية من المكاسب.",
-    "title_en": "Brent rises to $91.1 a barrel",
-    "body_en": "Brent crude rose 0.3% to $91.1 a barrel, while US crude reached $81.2. Attacks on tankers near Oman and rising Saudi-Houthi tension supported prices. A rise in US crude inventories limited the gains."
-  },
-  {
-    "cat": "tech",
-    "country": "یابان",
-    "at": "2026-12-28T01:48:00Z",
-    "title": "نیکەی بە هۆی نیگەرانی چیپەوە دابەزی",
-    "body": "پێوەری نیکەیی ژاپۆن 0.53% دابەزی بۆ 59,926 خاڵ. هۆکارەکەی یاسای ئەمریکایە بۆ سنووردارکردنی چیپی AI بۆ چین. پشکی کیۆکسیا 2.23% و ئەدڤانتێست 1.18% دابەزین.",
-    "title_ar": "نيكي يتراجع بفعل مخاوف قطاع الرقائق",
-    "body_ar": "تراجع مؤشر نيكي الياباني 0.53% إلى 59,926 نقطة، متأثراً بقانون أمريكي يقيّد وصول الصين إلى رقائق الذكاء الاصطناعي. وهبط سهم كيوكسيا 2.23% وأدفانتست 1.18%.",
-    "title_en": "Nikkei falls on chip worries",
-    "body_en": "Japan's Nikkei fell 0.53% to 59,926 points after a US law to curb China's access to AI chips. Kioxia dropped 2.23% and Advantest 1.18%."
-  },
-  {
-    "cat": "economy",
-    "country": "ئێران",
-    "at": "2026-12-28T01:00:00Z",
-    "title": "بودجەی ئێران 38 ملیار دۆلارە و 13%ی بۆ بەرگرییە",
-    "body": "ئێران بودجەیەکی بە بڕی 110,162 تریلیۆن ڕیاڵ ئاشکرا کرد، کە نزیکەی 38 ملیار دۆلارە. نزیکەی 13%ی بودجەکە بۆ بەهێزکردنی توانای بەرگری تەرخان کراوە.",
-    "title_ar": "إيران تخصص 13% من موازنتها للدفاع",
-    "body_ar": "كشفت إيران عن موازنة بقيمة 110,162 تريليون ريال، أي نحو 38 مليار دولار. وتذهب قرابة 13% منها إلى تعزيز القدرات الدفاعية.",
-    "title_en": "Iran budget puts 13% toward defense",
-    "body_en": "Iran unveiled a budget of 110,162 trillion rials, about $38 billion. Around 13% of it is set aside for strengthening defense capabilities."
-  },
-  {
-    "cat": "politics",
-    "country": "ئێران",
-    "at": "2026-12-27T20:25:00Z",
-    "title": "بەرپرسێکی ئێرانی: ئەمریکا داوای گفتوگۆی ڕاستەوخۆی کردووە",
-    "body": "بەرپرسێکی باڵای ئێران بە ڕۆیتەرزی وت ڤانس، جێگری سەرۆکی ئەمریکا، لەم مانگەدا پێشنیازی گفتوگۆی ڕاستەوخۆی کردووە. بەپێی ئەکسیۆس، نامەکە واژۆی بێسێنت، وەزیری دارایی، شی لەسەر بووە. تاران هێشتا وەڵامی نەداوەتەوە.",
-    "title_ar": "مسؤول إيراني: واشنطن عرضت محادثات مباشرة",
-    "body_ar": "قال مسؤول إيراني رفيع لرويترز إن نائب الرئيس الأمريكي جي دي فانس اقترح هذا الشهر إجراء محادثات مباشرة مع طهران. وأفاد موقع أكسيوس بأن وزير الخزانة سكوت بيسنت شارك في توقيع الرسالة. ولم ترد طهران على العرض حتى الآن.",
-    "title_en": "Iranian official: US asked for direct talks",
-    "body_en": "A senior Iranian official told Reuters that US Vice President JD Vance proposed direct talks with Iran this month. Axios reported the message was also signed by Treasury Secretary Scott Bessent. Tehran has not yet responded."
-  },
-  {
-    "cat": "security",
-    "country": "سعودیە",
-    "at": "2026-12-27T19:22:00Z",
-    "title": "حووسییەکان بەرپرسیارێتی هێرشی سەر وێستگەی کارەبای جیددە دەگرنە ئەستۆ",
-    "body": "حووسییەکان ڕایانگەیاند هێرشیان کردۆتە سەر وێستگەیەکی گواستنەوەی کارەبا لە جیددە. پێشتر هاوپەیمانی سعودی وتبووی هێرشەکە ترانسفۆرمەرێکی کارەبای کردۆتە ئامانج. زیانەکان هێشتا ڕوون نین.",
-    "title_ar": "الحوثيون يتبنون هجوما على محطة كهرباء في جدة",
-    "body_ar": "أعلن الحوثيون مسؤوليتهم عن هجوم استهدف محطة لنقل الكهرباء في جدة. وكان التحالف بقيادة السعودية قد أفاد بأن الهجوم طال محولا كهربائيا. ولم تتضح حجم الأضرار بعد.",
-    "title_en": "Houthis claim attack on Jeddah power station",
-    "body_en": "The Houthis claimed an attack on a power transmission station in Jeddah. The Saudi-led coalition had earlier said the attack targeted a power transformer. The extent of the damage is not yet clear."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-27T18:45:00Z",
-    "title": "درۆنێک لە نزیک کەمپی خەبات لە هەولێر کەوت",
-    "body": "درۆنێک بێ تەقینەوە نزیکەی 200 مەتر دوور لە کەمپێکی ڕێکخراوی خەباتی کوردستانی ئێران لە نزیک هەولێر کەوت. بەختیار عەزیزی وتی وا دیارە بە هۆی کێشەی تەکنیکییەوە کەوتووە. هیچ قوربانییەک ڕانەگەیەنراوە.",
-    "title_ar": "سقوط مسيّرة قرب مخيم لمنظمة خبات في أربيل",
-    "body_ar": "سقطت مسيّرة دون أن تنفجر على بعد نحو 200 متر من مخيم لمنظمة خبات الكوردستانية الإيرانية قرب أربيل. وقال بختيار عزيزي إنها سقطت على ما يبدو بسبب عطل فني. ولم تُسجَّل إصابات.",
-    "title_en": "Drone crashes near Khabat camp in Erbil",
-    "body_en": "A drone crashed without exploding about 200 meters from a camp of the Iranian Kurdish group Khabat near Erbil. Khabat official Bakhtiyar Azizi said it seems to have failed due to a technical fault. No casualties were reported."
-  },
-  {
-    "cat": "security",
-    "country": "یەمەن",
-    "at": "2026-12-27T18:38:00Z",
-    "title": "قوربانییانی بازاڕی تەعز گەیشتە 18 کەس",
-    "body": "حووسییەکان دەڵێن ژمارەی کوژراوانی هێرشی سەر بازاڕێک لە تەعز گەیشتۆتە 18 کەس و سعودیە تۆمەتبار دەکەن. حکومەتی یەمەن ئەم تۆمەتە ڕەت دەکاتەوە و دەڵێت مووشەکێکی حووسییەکان هۆکار بووە. هیچ لایەنێکی سەربەخۆ ئەمەی پشتڕاست نەکردۆتەوە.",
-    "title_ar": "ارتفاع حصيلة قتلى سوق تعز إلى 18",
-    "body_ar": "قال الحوثيون إن حصيلة قتلى الهجوم على سوق في تعز ارتفعت إلى 18، متهمين السعودية بتنفيذه. ونفت الحكومة اليمنية ذلك، مؤكدة أن صاروخا حوثيا هو السبب. ولم تتأكد أي جهة مستقلة من الروايتين.",
-    "title_en": "Taiz market death toll rises to 18",
-    "body_en": "The Houthis said the death toll from an attack on a market in Taiz rose to 18 and blamed Saudi Arabia. Yemen's government denied this and blamed a Houthi missile. Neither account has been independently confirmed."
   }
 ]
