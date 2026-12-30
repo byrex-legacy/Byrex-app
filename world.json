@@ -2,6 +2,61 @@
   {
     "cat": "economy",
     "country": "جیهان",
+    "at": "2026-12-30T09:05:00Z",
+    "title": "زێڕ 0.3% بەرزبووەوە بۆ 3,555 دۆلار",
+    "body": "زێڕی ئێستا 0.3% بەرزبووەوە بۆ 3,555.49 دۆلار بۆ هەر ئۆنسەیەک. سوودی بەندی 10 ساڵەی ئەمریکا 1 خاڵ بەرزبووەوە بۆ 5.08%. بازاڕەکان پتر لە 80% ئەگەری بەرزکردنەوەی سوود لە کانوونی دووەم دەدەن، و کۆنووسی فیدراڵ ئەمڕۆ بڵاو دەکرێتەوە.",
+    "title_ar": "الذهب يرتفع 0.3% إلى 3,555 دولارا",
+    "body_ar": "ارتفع الذهب في المعاملات الفورية 0.3% إلى 3,555.49 دولار للأوقية. وصعد عائد السندات الأمريكية لأجل 10 سنوات نقطة أساس واحدة إلى 5.08%. وتسعّر الأسواق احتمالا يفوق 80% لرفع الفائدة في يناير، فيما تصدر محاضر الفيدرالي اليوم.",
+    "title_en": "Gold up 0.3% to $3,555",
+    "body_en": "Spot gold rose 0.3% to $3,555.49 an ounce. The US 10-year Treasury yield rose 1 basis point to 5.08%. Markets price an over 80% chance of a January rate hike, and Fed minutes are due today."
+  },
+  {
+    "cat": "energy",
+    "country": "ئەمریکا",
+    "at": "2026-12-30T09:04:00Z",
+    "title": "برێنت 1.1% دابەزی دوای زیادبوونی کۆگای نەوتی ئەمریکا",
+    "body": "نرخی برێنت 1.1% دابەزی بۆ 88.37 دۆلار بۆ هەر بەرمیلێک. بەپێی سەرچاوەکانی پیشەسازی، API ڕایگەیاند کۆگای نەوتی خاوی ئەمریکا لە هەفتەیەکدا 8.5 ملیۆن بەرمیل زیادی کردووە. ڕاپۆرتی فەرمی EIA ئەمڕۆ دەردەچێت.",
+    "title_ar": "برنت يتراجع 1.1% بعد زيادة المخزونات الأمريكية",
+    "body_ar": "تراجع خام برنت 1.1% إلى 88.37 دولار للبرميل. وأفادت مصادر في القطاع بأن معهد البترول الأمريكي سجل ارتفاع مخزونات الخام الأمريكية 8.5 مليون برميل خلال أسبوع. ويصدر التقرير الرسمي لإدارة معلومات الطاقة اليوم.",
+    "title_en": "Brent falls 1.1% after US crude stock build",
+    "body_en": "Brent crude fell 1.1% to $88.37 a barrel. Industry sources said API data showed US crude stocks rose 8.5 million barrels in a week. The official EIA report is due today."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-30T06:11:00Z",
+    "title": "کەتائیب حزبوڵڵا پابەندبوونی بە بەڵگەنامەی سەروەری دووپات کردەوە",
+    "body": "کەتائیب حزبوڵڵا دوای کۆبوونەوە لەگەڵ سەرۆک وەزیران عەلی زەیدی، پابەندبوونی بە بەڵگەنامەی سەروەری دووپات کردەوە. هادی عامری ناوبژیوانی کۆبوونەوەکەی کرد. گرووپەکە بە ڕوونی ڕازی نەبوو چەکەکانی ڕادەست بکات.",
+    "title_ar": "كتائب حزب الله تجدد التزامها بوثيقة السيادة",
+    "body_ar": "جددت كتائب حزب الله التزامها بوثيقة السيادة عقب محادثات مع رئيس الوزراء علي الزيدي، بوساطة من زعيم منظمة بدر هادي العامري. ولم تعلن الكتائب صراحة موافقتها على تسليم سلاحها.",
+    "title_en": "Kataib Hezbollah reaffirms sovereignty pact",
+    "body_en": "Kataib Hezbollah reaffirmed its commitment to the Sovereignty Document after talks with Prime Minister Ali al-Zaidi. Badr leader Hadi al-Amiri brokered the meeting. The group did not clearly agree to hand over its weapons."
+  },
+  {
+    "cat": "security",
+    "country": "ئێران",
+    "at": "2026-12-30T06:00:00Z",
+    "title": "ئێران هۆشداری دا بە کۆریای باشوور لەسەر ئەرکی دەریایی",
+    "body": "پەرلەمانی کۆریای باشوور بە 215 دەنگ دژی 14 دەنگ، ناوچەی کاری یەکەی دەریایی چیۆنگهێی فراوان کرد بۆ ئاوەکانی باشووری عومان. بەقایی وتەبێژی دەرەوەی ئێران وتی سیئۆل بەرپرسیار دەبێت لە دەرئەنجامەکان. سیئۆل دەڵێت ئەرکەکە بۆ پاراستنی کەشتیوانییە.",
+    "title_ar": "إيران تحذر كوريا الجنوبية من توسيع مهمتها البحرية",
+    "body_ar": "وافق البرلمان الكوري الجنوبي بأغلبية 215 صوتا مقابل 14 على توسيع منطقة عمل وحدة تشونغهاي البحرية لتشمل المياه جنوب عُمان. وقال المتحدث باسم الخارجية الإيرانية إسماعيل بقائي إن سيول ستتحمل عواقب القرار، بينما تؤكد سيول أن المهمة لحماية الملاحة.",
+    "title_en": "Iran warns South Korea over naval mission",
+    "body_en": "South Korea's parliament voted 215 to 14 to expand the Cheonghae naval unit's area to waters south of Oman. Iranian spokesman Esmaeil Baghaei said Seoul will be held responsible for the consequences. Seoul says the mission protects shipping."
+  },
+  {
+    "cat": "security",
+    "country": "ئێران",
+    "at": "2026-12-30T05:00:00Z",
+    "title": "ئێران دەڵێت چەند تانکەرێک لە هورمز بەر مین کەوتوون",
+    "body": "هێزی دەریایی ئێران وتی 3 تانکەر لە شەوی ڕابردوودا بەر مین کەوتوون و ئاگریان گرتووە. سوپای پاسداران وتی 2 تانکەری تر تەقینەوە و ئاگریان گرت. ئەم بانگەشانە هێشتا پشتڕاست نەکراونەتەوە.",
+    "title_ar": "إيران تقول إن ناقلات أصابتها ألغام في هرمز",
+    "body_ar": "قالت البحرية الإيرانية إن 3 ناقلات اصطدمت بألغام واشتعلت فيها النيران خلال الليل. وأضاف الحرس الثوري أن ناقلتين أخريين انفجرتا واحترقتا. ولم يتأكد بعد صحة هذه الادعاءات من مصدر مستقل.",
+    "title_en": "Iran says tankers hit mines in Hormuz",
+    "body_en": "Iran's navy said 3 tankers hit mines and caught fire overnight. The Revolutionary Guards said 2 more tankers exploded and burned. The claims are not yet confirmed."
+  },
+  {
+    "cat": "economy",
+    "country": "جیهان",
     "at": "2026-12-30T02:08:00Z",
     "title": "زێڕ بۆ 3,536 دۆلار، چاوەڕوانی کۆنووسی فیدراڵ",
     "body": "زێڕی ئێستا 0.15% دابەزی بۆ 3,536.30 دۆلار بۆ هەر ئۆنسەیەک. دۆلار نزیکە لە بەرزترین ئاستی 22 مانگی ڕابردوو. کۆنووسی دوایین کۆبوونەوەی فیدراڵ ئەمڕۆ بڵاو دەکرێتەوە.",
@@ -9,6 +64,17 @@
     "body_ar": "انخفض الذهب في المعاملات الفورية 0.15% إلى 3,536.30 دولار للأوقية. ويحوم الدولار قرب أعلى مستوى له في 22 شهرا، بينما تصدر اليوم محاضر آخر اجتماع للاحتياطي الفيدرالي.",
     "title_en": "Gold at $3,536 as Fed minutes awaited",
     "body_en": "Spot gold slipped 0.15% to $3,536.30 an ounce. The dollar is near a 22-month high. Minutes of the Fed's last meeting are due later today."
+  },
+  {
+    "cat": "security",
+    "country": "سعودیە",
+    "at": "2026-12-30T01:46:00Z",
+    "title": "تانکەرێک لە پاڵاوگەی جازان پێکرا",
+    "body": "UKMTO ڕایگەیاند تەنێکی نەناسراو تانکەرێکی لە پاڵاوگەی جازانی ئارامکۆ پێکاوە. دەستەی کەشتییەکە سەلامەتن و هیچ کاریگەرییەکی ژینگەیی نییە. سعودیە هێشتا سەرچاوەی هێرشەکەی ئاشکرا نەکردووە.",
+    "title_ar": "مقذوف يصيب ناقلة في مصفاة جازان",
+    "body_ar": "أعلنت هيئة عمليات التجارة البحرية البريطانية أن مقذوفا مجهولا أصاب ناقلة في مصفاة أرامكو بجازان. وأكدت سلامة الطاقم وعدم وجود أثر بيئي، فيما لم تحدد السلطات السعودية مصدر الهجوم.",
+    "title_en": "Tanker hit at Saudi Jazan refinery",
+    "body_en": "UKMTO said an unknown projectile hit a tanker at Aramco's Jazan refinery. The crew are safe and there is no environmental impact. Saudi authorities have not named the source of the attack."
   },
   {
     "cat": "energy",
@@ -174,6 +240,17 @@
     "body_ar": "صعد خام غرب تكساس الوسيط الأمريكي يوم الثلاثاء بنسبة 1.49% إلى 81.08 دولارا للبرميل. وارتفع خام برنت 0.97% إلى 91.02 دولارا. ويعود الصعود بشكل رئيسي إلى الهجمات على السفن في مضيق هرمز.",
     "title_en": "WTI crude up 1.5% to $81.08",
     "body_en": "US WTI crude rose 1.49% to $81.08 a barrel on Tuesday. Brent gained 0.97% to $91.02. The main driver is the attacks on ships in the Strait of Hormuz."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-29T07:58:00Z",
+    "title": "هاوردەی هەرێمی کوردستان لە 2026 لە 20 ملیار دۆلار تێپەڕی",
+    "body": "یەکێتی هاوردەکاران و هەناردەکارانی هەرێم ڕایگەیاند هاوردە لە 2026 پتر لە 20 ملیار دۆلار بووە. لە 4,918 پڕۆژەی پیشەسازی، 2,837 کار ناکەن. حکومەتی هەرێم پلانی هەیە باجی گومرگ بکات بە 5%.",
+    "title_ar": "واردات إقليم كوردستان تتجاوز 20 مليار دولار في 2026",
+    "body_ar": "قال اتحاد المستوردين والمصدرين في إقليم كوردستان إن واردات الإقليم تجاوزت 20 مليار دولار خلال 2026. ومن أصل 4,918 مشروعا صناعيا مرخصا، تتوقف 2,837 عن العمل. وتعتزم حكومة الإقليم خفض الرسوم الجمركية إلى 5%.",
+    "title_en": "Kurdistan Region imports top $20 billion in 2026",
+    "body_en": "The Kurdistan Region importers and exporters union said imports passed $20 billion in 2026. Of 4,918 licensed industrial projects, 2,837 are not operating. The KRG plans to cut customs duties to 5%."
   },
   {
     "cat": "security",
@@ -361,82 +438,5 @@
     "body_ar": "وصف يوري أوشاكوف، مساعد الكرملين، الضربة الأمريكية على كوبا بأنها عدوان غير مبرر. وقال إنها قد تؤثر في العلاقات الروسية الأمريكية. كما وصفت الخارجية الروسية الضربة بأنها استخدام غير قانوني للقوة.",
     "title_en": "Russia condemns US strike on Cuba",
     "body_en": "Kremlin aide Yuri Ushakov called the US strike on Cuba an act of unprovoked aggression. He said it could affect Russia-US ties. Russia's foreign ministry called it an illegal use of force."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-28T09:53:00Z",
-    "title": "هێزە ئەمنییەکان ئاڵای کوردستان لە کەرکووک لادەبەن",
-    "body": "بەپێی کوردستان24، هێزە ئەمنییەکانی عێراق بە فەرمانی فەرماندەیی ئۆپەراسیۆنەکانی کەرکووک ئاڵای کوردستان لە گەڕەکە کوردنشینەکان لادەبەن. دوو گەنج و خاوەنی مۆڵێک دەستگیر کراون. پارتی ئەم کارەی بە پێچەوانەی دەستوور ناوبرد.",
-    "title_ar": "قوات الأمن تزيل أعلام كوردستان في كركوك",
-    "body_ar": "أفادت كوردستان24 بأن قوات الأمن العراقية تزيل أعلام كوردستان من الأحياء الكوردية بأمر من قيادة عمليات كركوك. واعتُقل شابان وصاحب مركز تجاري. ووصف الحزب الديمقراطي الكوردستاني الإجراء بأنه مخالف للدستور.",
-    "title_en": "Security forces remove Kurdistan flags in Kirkuk",
-    "body_en": "Iraqi security forces are taking down Kurdistan flags in Kurdish neighborhoods on orders from the Kirkuk Operations Command, Kurdistan24 reported. Two young men and a mall owner were detained. The KDP called the move unconstitutional."
-  },
-  {
-    "cat": "security",
-    "country": "ئەمریکا",
-    "at": "2026-12-28T09:15:00Z",
-    "title": "ئەمریکا بنکەیەکی سەربازی لە بەندەری هاڤانا لێدا",
-    "body": "ترامپ وتی هێزەکانی ئەمریکا بنکەیەکی سەربازی و کارگەیەکی کەشتی لە بەندەری هاڤانا لێدا کە بە وتەی ئەو بۆ درۆنی هێرشبەر بوو. هێگسێس وتی فڕۆکەی F-35 بەشدار بوون و هۆشداری دا کە هەر وەڵامێکی کووبا بە هێزێکی زۆر بەرپەرچ دەدرێتەوە. کووبا ئەوە ڕەت دەکاتەوە کە هەڕەشە بێت، ئامانجەکانیش هێشتا پشتڕاست نەکراونەتەوە.",
-    "title_ar": "الولايات المتحدة تضرب منشأة عسكرية في ميناء هافانا",
-    "body_ar": "قال ترامب إن القوات الأمريكية ضربت منشأة عسكرية وحوض سفن في ميناء هافانا، مؤكداً أنها كانت تضم برنامج مسيّرات هجومية. وأكد هيغسيث مشاركة مقاتلات F-35، محذراً من رد بقوة ساحقة على أي انتقام كوبي. وترفض كوبا وصفها بالتهديد، ولم يتأكد بعد ما أصابته الضربة.",
-    "title_en": "US strikes military site at Havana port",
-    "body_en": "Trump said US forces hit a military facility and shipyard at Havana port that he said housed an attack drone program. Hegseth said F-35 jets took part and warned any Cuban retaliation would meet overwhelming force. Cuba rejects being called a threat, and the targets are not yet confirmed."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-28T08:28:00Z",
-    "title": "ڕۆژانە 35 کەشتی بە هورمزدا تێدەپەڕن",
-    "body": "هێزەکانی ئەمریکا لە 24 تا 26ی دیسەمبەر یارمەتی 105 کەشتییان دا بە هورمزدا تێپەڕن، واتە ڕۆژانە 35 کەشتی. پێش شەڕ ڕۆژانە نزیکەی 138 کەشتی تێدەپەڕین. لە 27ی دیسەمبەر نزیکەی 310 کەشتی ڕاوەستابوون.",
-    "title_ar": "35 سفينة يوميا تعبر مضيق هرمز",
-    "body_ar": "ساعدت القوات الأمريكية 105 سفن على عبور مضيق هرمز بين 24 و26 ديسمبر، بمعدل 35 سفينة يوميا. وكان المعدل قبل الحرب نحو 138 سفينة يوميا. وفي 27 ديسمبر كانت نحو 310 سفن متوقفة في مناطق الرسو.",
-    "title_en": "35 ships a day crossing Hormuz",
-    "body_en": "US forces helped 105 vessels cross the Strait of Hormuz from December 24 to 26, about 35 a day. Before the war about 138 ships crossed daily. Around 310 vessels were waiting at anchor on December 27."
-  },
-  {
-    "cat": "security",
-    "country": "لوبنان",
-    "at": "2026-12-28T05:28:00Z",
-    "title": "حیزبوڵڵا: تەقینەوەکانی بەیروت هێرش نەبوون",
-    "body": "سێ تەقینەوە نزیکەی کاتژمێر 1:20ی بەیانی لە باشووری بەیروت ڕوویاندا. پەرلەمانتارێکی حیزبوڵڵا وتی هۆکارەکەی ئاگرێک بوو لە کارگەیەکی پێڵاو و کەس بریندار نەبووە. سوپای ئیسرائیلیش وتی ئەو شەوە لە بەیروت هێرشی نەکردووە.",
-    "title_ar": "حزب الله: انفجارات بيروت ليست غارات",
-    "body_ar": "وقعت ثلاثة انفجارات في الضاحية الجنوبية لبيروت نحو الساعة 1:20 فجراً. وقال نائب عن حزب الله إن السبب حريق في مصنع أحذية، مؤكداً عدم وقوع إصابات. كما نفى الجيش الإسرائيلي تنفيذ أي غارة على بيروت تلك الليلة.",
-    "title_en": "Hezbollah: Beirut blasts were not strikes",
-    "body_en": "Three blasts hit Beirut's southern suburbs at around 1:20 am. A Hezbollah lawmaker said a fire in a shoe factory caused them and no one was hurt. The Israeli military also said it did not strike Beirut overnight."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-28T05:10:00Z",
-    "title": "برێنت دابەزی بۆ 90.67 دۆلار",
-    "body": "نرخی نەوتی برێنت 13 سەنت دابەزی بۆ 90.67 دۆلار بۆ هەر بەرمیلێک. هۆکارەکەی هیوای گفتوگۆی ڕاستەوخۆی ئەمریکا و ئێرانە. نەوتی ئەمریکی WTI بە 42 سەنت بەرز بووەوە بۆ 81.35 دۆلار.",
-    "title_ar": "برنت يتراجع إلى 90.67 دولار",
-    "body_ar": "تراجع خام برنت 13 سنتاً إلى 90.67 دولار للبرميل، وسط آمال بمحادثات مباشرة بين واشنطن وطهران. في المقابل، ارتفع خام غرب تكساس الأمريكي 42 سنتاً إلى 81.35 دولار.",
-    "title_en": "Brent slips to $90.67",
-    "body_en": "Brent crude fell 13 cents to $90.67 a barrel on hopes of direct US-Iran talks. US WTI crude rose 42 cents to $81.35."
-  },
-  {
-    "cat": "economy",
-    "country": "جیهان",
-    "at": "2026-12-28T05:00:00Z",
-    "title": "زێڕ بۆ هەفتەی چوارەم دادەبەزێت",
-    "body": "نرخی زێڕ لە بازاڕەکانی ئاسیا بە ڕێژەی 1.5% دابەزی بۆ نزیکەی 3,585 دۆلار بۆ هەر ئۆنسەیەک. هۆکارەکەی بەهێزبوونی دۆلار و چاوەڕوانی بەرزکردنەوەی سوود لەلایەن فیدراڵ ڕیزێرڤە. بازاڕەکان چاوەڕێی بڵاوکردنەوەی کۆنووسی کۆبوونەوەی فیدراڵ ڕیزێرڤن ڕۆژی چوارشەممە.",
-    "title_ar": "الذهب يواصل التراجع مع صعود الدولار",
-    "body_ar": "تراجع سعر الذهب في التعاملات الآسيوية بنسبة تصل إلى 1.5% ليقترب من 3,585 دولارا للأونصة. ويأتي الهبوط وسط قوة الدولار وتوقعات برفع جديد لأسعار الفائدة من قبل الاحتياطي الفيدرالي. وتترقب الأسواق محضر اجتماع الفيدرالي يوم الأربعاء.",
-    "title_en": "Gold extends losses as dollar firms",
-    "body_en": "Gold fell as much as 1.5% in Asian trade to near $3,585 an ounce. The drop comes amid a strong dollar and expectations of more Federal Reserve rate hikes. Markets are waiting for the Fed meeting minutes on Wednesday."
-  },
-  {
-    "cat": "tech",
-    "country": "ئەمریکا",
-    "at": "2026-12-28T04:30:00Z",
-    "title": "ترەمپ: یاسای سنووردارکردنی هەناردەی چیپ واژۆ ناکەم بەڵام ڕێگری ناکەم",
-    "body": "ترەمپ ڕایگەیاند یاسای نوێی کۆنترۆڵی هەناردە بەبێ واژۆی ئەو دەبێتە یاسا. یاساکە هەناردەی چیپی پێشکەوتوو بۆ چین و نەیارانی تری ئەمریکا سنووردار دەکات. پشکەکانی ئاسیا ڕۆژی دووشەممە دابەزین.",
-    "title_ar": "ترامب يترك قانون قيود تصدير الرقائق يمر دون توقيعه",
-    "body_ar": "أعلن ترامب أنه سيسمح بأن يصبح قانون تحديث ضوابط التصدير نافذا دون أن يوقعه. ويقيّد القانون تصدير الرقائق المتقدمة إلى الصين وخصوم آخرين للولايات المتحدة. وتراجعت الأسهم الآسيوية في تعاملات الاثنين.",
-    "title_en": "Trump to let chip export bill become law unsigned",
-    "body_en": "Trump said he will let the Export Controls Modernisation Act become law without his signature. The law restricts exports of advanced chips to China and other US adversaries. Asian stocks fell on Monday."
   }
 ]
