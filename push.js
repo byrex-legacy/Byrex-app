@@ -39,7 +39,10 @@ const subId = async endpoint => b64u(await crypto.subtle.digest('SHA-256', enc.e
 
 // ---------- messages ----------
 // the owner can remove a message from the notifications page (it stays removed)
+// ids of removed messages are remembered, so nothing can ever send a removed message again
 export async function pushDel(env, id) {
+  const gone = await kget(env, 'push:gone', []);
+  if (!gone.includes(id)) await kput(env, 'push:gone', [id, ...gone].slice(0, 300));
   const log = await kget(env, 'push:log', []);
   await kput(env, 'push:log', log.filter(m => m.id !== id));
   const q = await kget(env, 'push:q', []);
@@ -50,6 +53,7 @@ export async function pushDel(env, id) {
 export async function addMessage(env, m) {
   const log = await kget(env, 'push:log', []);
   if (log.some(x => x.id === m.id)) return;
+  if ((await kget(env, 'push:gone', [])).includes(m.id)) return; // the owner removed it
   m.at = new Date().toISOString();
   log.unshift(m);
   await kput(env, 'push:log', log.slice(0, 40));
