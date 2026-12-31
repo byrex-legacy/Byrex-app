@@ -60,10 +60,23 @@ export async function addMessage(env, m) {
 
 const LOCKED = false; // true = only the owner's phone gets notifications (app closed to the public)
 
+// The push itself carries no text, the phone asks what to show. While a round is being sent the answer is THAT message, not
+// simply the newest one (two messages added together used to show the newer one twice). "more" = other recent messages this
+// phone may show instead when it has already shown that one.
+async function current(env, sub) {
+  const log = await kget(env, 'push:log', []), cur = await kget(env, 'push:cur', null), now = Date.now();
+  const off = (sub && sub.off) || [], ok = m => !off.includes(m.kind === 'week' ? 'review' : m.kind);
+  const loc = m => { const t = m && sub && sub.lang && m.i18n && m.i18n[sub.lang]; return t ? { ...m, ...t, i18n: undefined } : m; };
+  const m = (cur && now - cur.at < 4 * 6e4 && log.find(x => x.id === cur.id)) || log[0] || null;
+  const more = log.filter(x => m && x.id !== m.id && now - Date.parse(x.at) < 36e5 && ok(x)).slice(0, 4);
+  return { ok: true, m: loc(m), more: more.map(loc), lang: sub && sub.lang };
+}
+
 async function sendBatch(env) {
   const q = await kget(env, 'push:q', []);
   if (!q.length) return;
   const job = q[0];
+  await kput(env, 'push:cur', { id: job.id, at: Date.now() }); // which message this round of sending is about
   const page = await env.KV.list({ prefix: 'ps:', cursor: job.cursor || undefined, limit: PER_RUN });
   // app closed for now (LOCKED): only the owner's phone gets notifications
   const oid = LOCKED && await env.KV.get('sys:owner'), odev = oid && ((await kget(env, 'u:' + oid, null)) || {}).dev;
@@ -158,11 +171,14 @@ export async function pushTick(env, now = Date.now()) {
     }
     // 2c) an analysis without a tracked trade has finished: say how it ended (tracked trades already send entry, targets and stop)
     {
-      const seen = new Set();
+      const seen = new Set(), LOG = await kget(env, 'push:log', []);
       for (const a of [...(j.analyses || []), ...(j.markets || []), ...(j.archive || [])]) {
         if (!a || !a.outcome || seen.has(a.id)) continue; seen.add(a.id);
         if (!['hit', 'miss', 'partial'].includes(a.outcome) || !a.outcome_at || now - Date.parse(a.outcome_at) > 36 * 3600e3) continue;
         if (await env.KV.get('tr:' + a.id)) continue;
+        // it ended before we had published it: people never had it, so there is nothing to report
+        const pub = LOG.find(x => x.id === 'ana-' + a.id);
+        if (pub && Date.parse(pub.at) >= Date.parse(a.outcome_at) + 36e5) continue;
         const nm = pnm(a.sym), p = Math.abs(Math.round(+a.pips || 0)), when = dm(a.created_at), tf = a.tf ? a.tf + ' ' : '';
         const pk = p ? (a.outcome === 'miss' ? ` · −${p.toLocaleString('en-US')} پیپ` : ` · +${p.toLocaleString('en-US')} پیپ`) : '';
         const pa = p ? (a.outcome === 'miss' ? ` · −${p.toLocaleString('en-US')} نقطة` : ` · +${p.toLocaleString('en-US')} نقطة`) : '';
@@ -243,12 +259,10 @@ export async function pushApi(env, req, path) {
       if (b && typeof b.ep === 'string' && /^https:\/\//.test(b.ep)) {
         const sid = await subId(b.ep), pm = await kget(env, 'pm:' + sid, null), sub = await kget(env, 'ps:' + sid, null);
         if (pm) { await env.KV.delete('pm:' + sid); return json({ ok: true, m: pm, lang: sub && sub.lang }); }
-        const log = await kget(env, 'push:log', []), m = log[0] || null;
-        const loc = m && sub && sub.lang && m.i18n && m.i18n[sub.lang];
-        return json({ ok: true, m: loc ? { ...m, ...loc, i18n: undefined } : m, lang: sub && sub.lang });
+        return json(await current(env, sub));
       }
     }
-    const log = await kget(env, 'push:log', []); return json({ ok: true, m: log[0] || null });
+    return json(await current(env, null));
   }
   if (path === 'list') { const log = await kget(env, 'push:log', []); return json({ ok: true, list: log.slice(0, 30) }); }
   if ((path === 'sub' || path === 'unsub' || path === 'prefs') && req.method === 'POST') {

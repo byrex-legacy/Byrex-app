@@ -346,8 +346,11 @@ async function tradeTick(env, now = Date.now()) {
     for (const b of bars[a.sym]) {
       if (b.t < st.ts) continue;
       st.ts = b.t + 1;
+      // candles from before the analysis went into the app: nobody could take the trade yet. If it ended there, it is
+      // not a trade: no message, no result, the app shows the analysis without a plan
+      const early = t.pub && b.t < Date.parse(t.pub), late = () => { st.done = 1; st.late = 1; st.res = { o: 'late', p: 0, n: 0, at: new Date(b.t).toISOString() }; };
       if (!st.live) {
-        if (b.l <= t.entry && t.entry <= b.h) { st.live = 1; await say('in', [`${nm[0]}: مامەڵەی ${side[0]} کرایەوە`, 'نرخ گەیشتە ئینتری. ستۆپ و ئامانجەکان لە بەشی شیکاریدان'], [`${nm[1]}: فُتحت صفقة ال${side[1]}`, 'وصل السعر إلى نقطة الدخول. الوقف والأهداف في قسم التحليلات'], [`${nm[2]}: the ${side[2]} trade is open`, 'Price reached the entry. Stop and targets are in Analyses']); }
+        if (b.l <= t.entry && t.entry <= b.h) { st.live = 1; if (!early) await say('in', [`${nm[0]}: مامەڵەی ${side[0]} کرایەوە`, 'نرخ گەیشتە ئینتری. ستۆپ و ئامانجەکان لە بەشی شیکاریدان'], [`${nm[1]}: فُتحت صفقة ال${side[1]}`, 'وصل السعر إلى نقطة الدخول. الوقف والأهداف في قسم التحليلات'], [`${nm[2]}: the ${side[2]} trade is open`, 'Price reached the entry. Stop and targets are in Analyses']); }
         else continue;
       }
       const stop = st.best ? t.entry : t.sl;
@@ -365,6 +368,7 @@ async function tradeTick(env, now = Date.now()) {
           }
           st.hold = 0;
         }
+        if (early) { late(); break; }
         st.done = 1;
         st.res = st.best ? { o: 'hit', p: tps[st.best - 1], n: st.best, at: new Date(b.t).toISOString() } : { o: 'miss', p: -Math.round(Math.abs(t.entry - t.sl) / P), n: 0, at: new Date(b.t).toISOString() };
         if (st.best) await say('be', [`${nm[0]}: گەڕایەوە سەر ئینتری`, `مامەڵەکە بێ زەرەر داخرا. ئامانجی ${st.best} گیرابوو (+${tps[st.best - 1]} پیپ)`], [`${nm[1]}: عاد إلى نقطة الدخول`, `أُغلقت الصفقة بلا خسارة بعد الوصول إلى الهدف ${st.best} (+${tps[st.best - 1]} نقطة)`], [`${nm[2]}: back to the entry`, `The trade closed with no loss after target ${st.best} (+${tps[st.best - 1]} pips)`]);
@@ -373,10 +377,12 @@ async function tradeTick(env, now = Date.now()) {
       }
       for (let i = st.best; i < 3; i++) {
         if (buy ? b.h >= t.tp[i] : b.l <= t.tp[i]) {
+          if (early) { late(); break; }
           st.best = i + 1;
           await say('tp' + (i + 1), [`${nm[0]}: گەیشتە ئامانجی ${i + 1} ✅`, `+${tps[i]} پیپ قازانج.${i === 0 ? ' ستۆپ دەبەینە سەر ئینتری' : ''}`], [`${nm[1]}: وصل إلى الهدف ${i + 1} ✅`, `ربح +${tps[i]} نقطة.${i === 0 ? ' ننقل الوقف إلى نقطة الدخول' : ''}`], [`${nm[2]}: target ${i + 1} reached ✅`, `+${tps[i]} pips.${i === 0 ? ' We move the stop to the entry' : ''}`]);
         }
       }
+      if (st.late) break;
       if (st.best === 3) { st.done = 1; st.res = { o: 'hit', p: tps[2], n: 3, at: new Date(b.t).toISOString() }; break; }
     }
     if (!raw || sig(st) !== sig0 || st.ts - ts0 > 6 * 36e5) await env.KV.put(k, JSON.stringify(st), { expirationTtl: 14 * 864e5 });

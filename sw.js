@@ -10,7 +10,7 @@ self.addEventListener('install', e => {
 
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys()
-    .then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
+    .then(keys => Promise.all(keys.filter(k => k !== CACHE && k !== 'byrex-shown').map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 
@@ -51,15 +51,23 @@ self.addEventListener('fetch', e => {
 // Notifications: the push carries no text; ask the server what to show (same text for everyone).
 self.addEventListener('push', e => {
   e.waitUntil((async () => {
-    let m = null, nm = 'ڕێکسۆ', lg = '';
+    let m = null, more = [], again = false, nm = 'ڕێکسۆ', lg = '';
     try {
       const sub = await self.registration.pushManager.getSubscription();
-      const r = (await (await fetch('/api/push/latest', { method: 'POST', cache: 'no-store', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ ep: sub ? sub.endpoint : '' }) })).json()); m = r.m; lg = r.lang || ''; nm = ({ ar: 'ريكسو', en: 'Rexo' })[lg] || nm;
+      const r = (await (await fetch('/api/push/latest', { method: 'POST', cache: 'no-store', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ ep: sub ? sub.endpoint : '' }) })).json()); m = r.m; more = r.more || []; lg = r.lang || ''; nm = ({ ar: 'ريكسو', en: 'Rexo' })[lg] || nm;
+    } catch (err) {}
+    // every message is shown once on this phone: if it was already shown, show another new one, else repeat it without a sound
+    try {
+      const c = await caches.open('byrex-shown'), k = './shown-ids', old = await c.match(k), ids = old ? await old.json() : [];
+      if (m && m.id) {
+        if (ids.includes(m.id)) { const n = more.find(x => x && x.id && !ids.includes(x.id)); if (n) m = n; else again = true; }
+        if (!ids.includes(m.id)) await c.put(k, new Response(JSON.stringify([m.id, ...ids].slice(0, 60))));
+      }
     } catch (err) {}
     const title = m && m.title ? nm + ' · ' + m.title : nm + ' · BYREX';
     return self.registration.showNotification(title, {
       body: (m && m.body) || ({ ar: 'يوجد جديد في التطبيق', en: 'Something new is in the app' })[lg] || 'شتێکی نوێ لە ئەپەکە هەیە',
-      icon: 'img/rx-icon4.png', badge: 'icon-192-g.png', tag: (m && m.id) || 'byrex', dir: 'rtl', lang: 'ckb',
+      icon: 'img/rx-icon4.png', badge: 'icon-192-g.png', tag: (m && m.id) || 'byrex', dir: 'rtl', lang: 'ckb', silent: again,
       data: { url: (m && m.url) || '#inbox' }
     });
   })());

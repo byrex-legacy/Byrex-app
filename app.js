@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20261230a';
+const APPV='20261231a';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -32,9 +32,9 @@ function renewBar(){const n=proLeft();
  return ''}
 
 /* styles live in app.css; if an older cached index.html did not link it, add it here */
-if(!document.querySelector('link[href^="app.css"]'))document.head.insertAdjacentHTML('beforeend','<link rel="stylesheet" href="app.css?v=20261230a">');
+if(!document.querySelector('link[href^="app.css"]'))document.head.insertAdjacentHTML('beforeend','<link rel="stylesheet" href="app.css?v=20261231a">');
 /* errors on users' phones are sent to our server (each one once, at most 5 per visit) so we can fix them */
-(()=>{if(window.BYREX_PREVIEW||!/^https:/.test(location.protocol))return;const seen=new Set();const send=(m,s,st)=>{try{m=String(m||'').slice(0,300);if(!m||m==='Script error.'||seen.size>=5||seen.has(m))return;if(s&&!String(s).includes(location.host))return;seen.add(m);const b=JSON.stringify({m,s:String(s||''),st:String(st||'').slice(0,300),p:location.hash,v:'20261230a'});if(navigator.sendBeacon)navigator.sendBeacon('/api/err',new Blob([b],{type:'application/json'}));else fetch('/api/err',{method:'POST',body:b,keepalive:true})}catch(e){}};
+(()=>{if(window.BYREX_PREVIEW||!/^https:/.test(location.protocol))return;const seen=new Set();const send=(m,s,st)=>{try{m=String(m||'').slice(0,300);if(!m||m==='Script error.'||seen.size>=5||seen.has(m))return;if(s&&!String(s).includes(location.host))return;seen.add(m);const b=JSON.stringify({m,s:String(s||''),st:String(st||'').slice(0,300),p:location.hash,v:'20261231a'});if(navigator.sendBeacon)navigator.sendBeacon('/api/err',new Blob([b],{type:'application/json'}));else fetch('/api/err',{method:'POST',body:b,keepalive:true})}catch(e){}};
 window.addEventListener('error',e=>{if(e&&e.message)send(e.message,(e.filename||'')+':'+(e.lineno||0)+':'+(e.colno||0),e.error&&e.error.stack)});
 window.addEventListener('unhandledrejection',e=>{const r=e&&e.reason;if(r&&(r.name==='AbortError'||/Failed to fetch|NetworkError|Load failed|network/i.test(String(r.message||r))))return;send('promise: '+(r&&r.message||r),location.host,r&&r.stack)})})();
 /* weak phones (2 GB memory or less): drop the glass blur on bars that sit over scrolling content */
@@ -163,6 +163,7 @@ let TRR={};const TRR_FROM=Date.parse('2026-12-24T15:30:00Z');
 async function loadTRR(){try{const r=await fetch('/api/trades',{cache:'no-store'});const j=await r.json();if(j&&j.ok&&j.r){TRR=j.r;return true}}catch(e){}return false}
 function applyTRR(j){const NT={hit:['{d}: نرخ گەیشتە ئامانجی {n}، واتە {p} پیپ قازانج.','{d}: وصل السعر إلى الهدف {n}، أي ربح {p} نقطة.','{d}: price reached target {n}, a gain of {p} pips.'],miss:['{d}: نرخ پێش ئامانجی یەکەم ستۆپی گرت، واتە {p} پیپ زەرەر.','{d}: ضرب السعر وقف الخسارة قبل الهدف الأول، أي خسارة {p} نقطة.','{d}: price hit the stop before target 1, a loss of {p} pips.']};
  for(const x of [...(j.analyses||[]),...(j.markets||[]),...(j.archive||[])]){const r=x&&TRR[x.id];if(!r||Date.parse(x.created_at)<TRR_FROM)continue;
+  if(r.o==='late'){delete x.trade;continue} // it was over before we published it: an analysis only
   const w=new Date(r.at),dd=w.getUTCDate()+'/'+(w.getUTCMonth()+1),p=Math.abs(+r.p).toLocaleString('en-US'),F=t=>t.replace('{d}',dd).replace('{n}',r.n).replace('{p}',p);
   x.outcome=r.o;x.pips=+r.p;x.outcome_at=r.at;[x.outcome_note,x.outcome_note_ar,x.outcome_note_en]=NT[r.o].map(F)}
  return j}
