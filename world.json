@@ -1,5 +1,71 @@
 [
   {
+    "cat": "security",
+    "country": "ئێران",
+    "at": "2026-12-31T04:45:00Z",
+    "title": "ئێران: شەشەمین تانکەر لە 24 کاتژمێردا لە هورمز گڕی گرت",
+    "body": "هێزی دەریایی ئێران ڕایگەیاند شەشەمین تانکەری نەوت لە ماوەی 24 کاتژمێردا لە گەرووی هورمز بەر مین کەوتووە و گڕی گرتووە. ئەم زانیارییە لەلایەن سەرچاوەی سەربەخۆوە هێشتا پشتڕاست نەکراوەتەوە.",
+    "title_ar": "إيران: احتراق سادس ناقلة في هرمز خلال 24 ساعة",
+    "body_ar": "أعلنت البحرية الإيرانية أن ناقلة نفط سادسة اصطدمت بلغم واشتعلت فيها النيران في مضيق هرمز خلال 24 ساعة. ولم يتأكد بعد هذا الرقم من مصادر مستقلة.",
+    "title_en": "Iran: sixth tanker on fire in Hormuz in 24 hours",
+    "body_en": "Iran's navy said a sixth oil tanker hit a mine and caught fire in the Strait of Hormuz within 24 hours. The figure is not yet confirmed by independent sources."
+  },
+  {
+    "cat": "energy",
+    "country": "جیهان",
+    "at": "2026-12-31T03:56:00Z",
+    "title": "نەوتی برێنت 3.7% بەرزبووەوە بۆ 87.5 دۆلار",
+    "body": "نرخی نەوتی برێنت بەیانی پێنجشەممە 3.7% بەرزبووەوە بۆ نزیکەی 87.5 دۆلار بۆ هەر بەرمیلێک، و WTI گەیشتە 79.29 دۆلار. هۆکارەکە هێرشەکانی حوسییەکان بۆ سەر سعودیە و هەواڵی بیرکردنەوەی ترەمپ لە هێرشی نوێ بۆ سەر ئێرانە. برێنت لە ساڵی 2026دا نزیکەی 43% بەرزبووەتەوە.",
+    "title_ar": "خام برنت يرتفع 3.7% إلى 87.5 دولار",
+    "body_ar": "صعد خام برنت صباح الخميس بنسبة 3.7% إلى نحو 87.5 دولار للبرميل، فيما بلغ خام غرب تكساس 79.29 دولار. وجاء الارتفاع على وقع هجمات الحوثيين على السعودية وتقارير عن دراسة ترامب توجيه ضربات جديدة لإيران. وارتفع برنت بنحو 43% منذ بداية 2026.",
+    "title_en": "Brent jumps 3.7% to $87.5",
+    "body_en": "Brent crude rose 3.7% on Thursday morning to about $87.5 a barrel, while WTI reached $79.29. The gains followed Houthi attacks on Saudi Arabia and reports that Trump is weighing new strikes on Iran. Brent is up about 43% in 2026."
+  },
+  {
+    "cat": "politics",
+    "country": "ئەمریکا",
+    "at": "2026-12-31T03:24:00Z",
+    "title": "ترەمپ بیر لە هێرشی نوێ بۆ سەر ئێران دەکاتەوە",
+    "body": "بەپێی ئەکسیۆس و نیویۆرک تایمز، ترەمپ ئێوارەی چوارشەممە لە مار-ئا-لاگۆ لەگەڵ ڕاوێژکارانی ئاسایشی نیشتمانی کۆبووەوە بۆ تاوتوێکردنی گەڕانەوە بۆ هێرشی سەربازی گەورە بۆ سەر ئێران. ئیسرائیل سوپاکەی خستە ئامادەباشی بەرز.",
+    "title_ar": "ترامب يدرس استئناف الضربات على إيران",
+    "body_ar": "أفاد موقع أكسيوس وصحيفة نيويورك تايمز بأن ترامب اجتمع مساء الأربعاء في مار-أ-لاغو مع مستشاريه للأمن القومي لبحث العودة إلى عمليات عسكرية كبيرة ضد إيران. ورفعت إسرائيل حالة التأهب في جيشها إلى الدرجة القصوى.",
+    "title_en": "Trump weighs renewed strikes on Iran",
+    "body_en": "Axios and The New York Times reported that Trump met his national security advisers at Mar-a-Lago on Wednesday evening to discuss resuming major military action against Iran. Israel put its military on high alert."
+  },
+  {
+    "cat": "security",
+    "country": "سعودیە",
+    "at": "2026-12-31T01:06:00Z",
+    "title": "حوسییەکان داوای چۆڵکردنی بورجێکی ڕیاز دەکەن",
+    "body": "حوسییەکان داوایان کرد بورجی بازرگانی مەجدوول لە ڕیاز بە خێرایی چۆڵ بکرێت و وتیان بووەتە ئامانجێکی ڕەوا. بەرگری شارستانی سعودیە ئاگادارییەکی مەترسی بۆ ڕیاز بڵاوکردەوە و دواتر ڕایگەیاند مەترسییەکە نەماوە. ڕوون نییە ئاگادارییەکە پەیوەندی بە هەڕەشەکەوە هەبووبێت.",
+    "title_ar": "الحوثيون يطالبون بإخلاء برج تجاري في الرياض",
+    "body_ar": "دعا الحوثيون إلى الإخلاء الفوري لبرج المجدول التجاري في الرياض، معتبرين أنه أصبح هدفا مشروعا. وأصدر الدفاع المدني السعودي تحذيرا من خطر محتمل في الرياض ثم أعلن زواله لاحقا. ولم يتضح ما إذا كان التحذير مرتبطا بتهديد الحوثيين.",
+    "title_en": "Houthis urge evacuation of Riyadh tower",
+    "body_en": "The Houthis called for the immediate evacuation of Riyadh's Al Majdoul commercial tower, saying it had become a legitimate target. Saudi Civil Defence issued a danger warning for Riyadh and later gave the all clear. It is unclear whether the warning was linked to the threat."
+  },
+  {
+    "cat": "economy",
+    "country": "جیهان",
+    "at": "2026-12-31T00:13:00Z",
+    "title": "زێڕ 0.2% دابەزی بۆ 3,518.75 دۆلار",
+    "body": "نرخی زێڕ 0.2% دابەزی بۆ 3,518.75 دۆلار بۆ هەر ئۆنسەیەک و زیو گەیشتە 40.38 دۆلار. زێڕ لەم ساڵدا زیاتر لە 18% دابەزیوە، کە گەورەترین دابەزینی ساڵانەیە لە 2013ەوە. کۆنووسی فیدراڵ ڕیزەرڤ ئاماژەی بە بەرزکردنەوەی زیاتری سوود دا.",
+    "title_ar": "الذهب يتراجع 0.2% إلى 3,518.75 دولار",
+    "body_ar": "تراجع الذهب 0.2% إلى 3,518.75 دولار للأوقية، وبلغت الفضة 40.38 دولار. وخسر الذهب أكثر من 18% هذا العام، في أكبر تراجع سنوي له منذ 2013. وأشار محضر الاحتياطي الفيدرالي إلى مزيد من رفع الفائدة.",
+    "title_en": "Gold down 0.2% to $3,518.75",
+    "body_en": "Gold fell 0.2% to $3,518.75 an ounce, and silver stood at $40.38. Gold has lost more than 18% this year, its biggest annual drop since 2013. Fed minutes pointed to more rate hikes."
+  },
+  {
+    "cat": "economy",
+    "country": "ئەمریکا",
+    "at": "2026-12-30T21:00:00Z",
+    "title": "وۆڵ ستریت دوای کۆنووسی فیدراڵ دابەزی",
+    "body": "ئیندێکسی S&P 500 بە 0.84% دابەزی بۆ 7,331.44 خاڵ، داو جۆنز 493 خاڵ کەم بووەوە و نازداک 0.83% دابەزی. کۆنووسی کۆبوونەوەی 8 و 9ی دیسەمبەری فیدراڵ ڕیزەرڤ نیشانی دا کە زۆربەی بەرپرسان چاوەڕێی بەرزکردنەوەی زیاتری سوودن. ئەمە سێیەم ڕۆژی دابەزینی بازاڕە.",
+    "title_ar": "وول ستريت تتراجع بعد محضر الفيدرالي",
+    "body_ar": "انخفض مؤشر S&P 500 بنسبة 0.84% إلى 7,331.44 نقطة، وخسر داو جونز 493 نقطة، وتراجع ناسداك 0.83%. وأظهر محضر اجتماع الاحتياطي الفيدرالي يومي 8 و9 ديسمبر أن معظم المسؤولين يتوقعون مزيدا من رفع الفائدة. وهذه ثالث جلسة خسائر على التوالي.",
+    "title_en": "Wall Street falls after Fed minutes",
+    "body_en": "The S&P 500 fell 0.84% to 7,331.44, the Dow lost 493 points and the Nasdaq dropped 0.83%. Minutes of the Fed's December 8 and 9 meeting showed almost all officials expect further rate hikes. It was the third straight losing day."
+  },
+  {
     "cat": "economy",
     "country": "جیهان",
     "at": "2026-12-30T17:33:00Z",
@@ -20,6 +86,28 @@
     "body_ar": "هبط خام برنت 2.31 دولار أو 2.58% إلى 87.06 دولارا للبرميل، وتراجع خام غرب تكساس 2.69% إلى 76.81 دولارا. وارتفعت مخزونات الخام الأمريكية 5 ملايين برميل إلى 428.3 مليون برميل، بينما كان المحللون يتوقعون سحبا بمقدار 2.1 مليون برميل.",
     "title_en": "Brent falls 2.58% to $87.06",
     "body_en": "Brent crude fell $2.31, or 2.58%, to $87.06 a barrel, and WTI fell 2.69% to $76.81. US crude stocks rose 5 million barrels to 428.3 million, while analysts had expected a 2.1 million barrel draw."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-30T15:07:00Z",
+    "title": "عێراق هێزی دەریایی بەهێز دەکات دوای هێرشی سەر تانکەرەکان",
+    "body": "عێراق هێزی دەریایی نوێ دەکاتەوە و پاسەوانی لە کەناری باشوور زیاد دەکات. وەزیری بەرگری نایف شەمەری لەگەڵ شاندێکی سەربازی سەردانی بەسرەی کرد. حکوومەت زیانی 13 هێرشی درۆنی بە نزیکەی 700 ملیۆن دۆلار مەزەندە دەکات.",
+    "title_ar": "العراق يعزز قوته البحرية بعد الهجمات على الناقلات",
+    "body_ar": "يعمل العراق على تحديث قواته البحرية وتكثيف الدوريات على سواحله الجنوبية. وزار وزير الدفاع نايف الشمري البصرة على رأس وفد عسكري. وتقدّر الحكومة خسائر 13 هجوما بطائرات مسيرة بنحو 700 مليون دولار.",
+    "title_en": "Iraq boosts navy after tanker attacks",
+    "body_en": "Iraq is modernizing its navy and stepping up patrols on its southern coast. Defense Minister Nayef al-Shammari visited Basra with a military delegation. The government puts losses from 13 drone attacks at about $700 million."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-30T13:49:00Z",
+    "title": "نوجەبا جیابوونەوە لە حەشدی شەعبی قبووڵ کرد",
+    "body": "بزووتنەوەی نوجەبا ڕایگەیاند ڕێز لە بڕیاری حکوومەتی عێراق دەگرێت بۆ جیاکردنەوەی لە حەشدی شەعبی، بەڵام بەڵێنی چەکداماڵینی نەدا. سەرۆک وەزیران عەلی زەیدی حوزەیرانی 2027ی وەک دواوادە بۆ چەکداماڵینی گرووپە نزیکەکانی ئێران داناوە.",
+    "title_ar": "النجباء تقبل فك ارتباطها بالحشد الشعبي",
+    "body_ar": "أعلنت حركة النجباء أنها تحترم قرار الحكومة العراقية فك ارتباطها بالحشد الشعبي، لكنها لم تتعهد بنزع سلاحها. وحدد رئيس الوزراء علي الزيدي حزيران 2027 موعدا نهائيا لنزع سلاح الفصائل المقربة من إيران.",
+    "title_en": "Nujaba accepts split from PMF",
+    "body_en": "Harakat al-Nujaba said it respects the Iraqi government's decision to separate it from the Popular Mobilization Forces, but it did not commit to disarming. PM Ali al-Zaidi has set June 2027 as the deadline to disarm pro-Iran groups."
   },
   {
     "cat": "security",
@@ -350,93 +438,5 @@
     "body_ar": "قال وزير الخارجية الإيراني عباس عراقجي إن بلاده مستعدة للمساعدة في حل الخلافات في العراق. ووصف الولايات المتحدة بأنها \"مارقة\" بسبب ضربتها على كوبا. واتفقت وزارتا الخارجية والنفط في إيران على الاستعانة بخبراء نفط في السفارات لزيادة صادرات النفط.",
     "title_en": "Araghchi: Iran ready to help resolve Iraq's disputes",
     "body_en": "Iranian Foreign Minister Abbas Araghchi said Iran is ready to help resolve disputes in Iraq. He called the US \"rogue\" over its strike on Cuba. Iran's foreign and oil ministries agreed to use petroleum specialists in embassies to raise oil exports."
-  },
-  {
-    "cat": "politics",
-    "country": "ئێران",
-    "at": "2026-12-29T07:15:00Z",
-    "title": "ئێران: نامەکەی ئەمریکا شەڕی دەروونییە",
-    "body": "ئیسماعیل بەقایی، وتەبێژی وەزارەتی دەرەوەی ئێران، گوت تاران \"پەیامێک\" وەرگرتووە نەک نامە، و ئەمریکای بە شەڕی دەروونی تۆمەتبار کرد. گوتی پێشنیازە نووسراوەکەی ئێران هێشتا لە جێی خۆیەتی. سەرچاوەکان دەڵێن تا ئێستا هیچ وەڵامێک نەدراوەتەوە.",
-    "title_ar": "إيران: الرسالة الأمريكية حرب نفسية",
-    "body_ar": "قال المتحدث باسم الخارجية الإيرانية إسماعيل بقائي إن طهران تلقت \"رسالة شفهية\" وليس خطابا، متهما واشنطن بشن حرب نفسية. وأكد أن المقترح الإيراني المكتوب لا يزال قائما. وتفيد مصادر بأنه لم يُقدَّم أي رد حتى الآن.",
-    "title_en": "Iran calls US message psychological warfare",
-    "body_en": "Iranian Foreign Ministry spokesman Esmaeil Baghaei said Tehran received a \"message\", not a letter, and accused Washington of psychological warfare. He said Iran's written proposal still stands. Sources say no reply has been sent yet."
-  },
-  {
-    "cat": "energy",
-    "country": "قەتەر",
-    "at": "2026-12-29T06:11:00Z",
-    "title": "کەشتییەکی LNGی قەتەری لە هورمز پێکرا",
-    "body": "کۆمپانیای ناقیلات ڕایگەیاند کەشتی Bu Samra بە چەند تەنێکی نەناسراو پێکراوە لە کاتی تێپەڕینی گەرووی هورمز. هیچ کەسێک لە کارمەندانی بریندار نەبووە. هێشتا ئەندازەی زیانەکە دیار نییە.",
-    "title_ar": "استهداف ناقلة غاز قطرية في مضيق هرمز",
-    "body_ar": "أكدت شركة ناقلات أن ناقلة الغاز المسال بو سمرة تعرضت لإصابة بعدة أجسام مجهولة أثناء عبورها مضيق هرمز. ولم يصب أي من أفراد الطاقم، فيما لا يزال حجم الأضرار قيد التقييم.",
-    "title_en": "Qatari LNG carrier hit in Hormuz",
-    "body_en": "Nakilat said its LNG carrier Bu Samra was hit by several unidentified objects while crossing the Strait of Hormuz. No crew were hurt. The extent of the damage is still being assessed."
-  },
-  {
-    "cat": "economy",
-    "country": "جیهان",
-    "at": "2026-12-29T04:30:00Z",
-    "title": "زێڕ 0.5% بەرزبووەوە بۆ نزیکەی 3,610 دۆلار",
-    "body": "نرخی زێڕ لە بازاڕەکانی ئاسیا ڕۆژی سێشەممە 0.5% بەرزبووەوە بۆ نزیکەی 3,610 دۆلار بۆ هەر ئۆنسەیەک. نیکەیی ژاپۆن نزیکەی 0.8% بەرزبووەوە بۆ نزیک 60,400 خاڵ و کۆسپی کۆریای باشوور 1.1% بەرزبووەوە. بازاڕەکان کاریگەرییەکی ئەوتۆیان لە هێرشەکانی ئەمریکا بۆ سەر کووبا وەرنەگرت.",
-    "title_ar": "الذهب يرتفع 0.5% إلى نحو 3,610 دولارات",
-    "body_ar": "ارتفع الذهب في المعاملات الفورية 0.5% إلى نحو 3,610 دولارات للأوقية خلال التداولات الآسيوية يوم الثلاثاء. وصعد مؤشر نيكي الياباني نحو 0.8% إلى قرابة 60,400 نقطة، وارتفع مؤشر كوسبي الكوري الجنوبي 1.1%. ولم تتأثر الأسواق كثيرا بالضربات الأمريكية على كوبا.",
-    "title_en": "Gold up 0.5% to about $3,610, Asian stocks rise",
-    "body_en": "Spot gold rose 0.5% to about $3,610 an ounce in Asian trade on Tuesday. Japan's Nikkei gained about 0.8% to near 60,400 and South Korea's KOSPI rose 1.1%. Markets largely shrugged off the US strikes on Cuba."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-29T03:54:00Z",
-    "title": "بڕێنت 1% بەرزبووەوە بۆ 91.1 دۆلار",
-    "body": "نرخی نەوتی بڕێنت ڕۆژی سێشەممە 1% بەرزبووەوە بۆ 91.1 دۆلار بۆ هەر بەرمیلێک، دوای ئەوەی دووشەممە لەسەر 90.15 دۆلار داخرا. نەوتی ئەمریکی WTI 1.1% بەرزبووەوە بۆ 80.8 دۆلار. هێرشە نوێیەکان بۆ سەر کەشتییەکان لە نزیک هورمز و ڕاوەستانی گفتوگۆی ئەمریکا و ئێران نیگەرانی لەسەر دابینکردنی نەوت زیاد کرد.",
-    "title_ar": "برنت يرتفع 1% إلى 91.1 دولار",
-    "body_ar": "ارتفع خام برنت 1% يوم الثلاثاء إلى 91.1 دولار للبرميل، بعدما أغلق الاثنين عند 90.15 دولار. وصعد خام غرب تكساس الأمريكي 1.1% إلى 80.8 دولار. وزادت الهجمات الجديدة على السفن قرب هرمز وتعثر المحادثات الأمريكية الإيرانية المخاوف بشأن الإمدادات.",
-    "title_en": "Brent rises 1% to $91.1",
-    "body_en": "Brent crude rose 1% to $91.1 a barrel on Tuesday after settling at $90.15 on Monday. US WTI crude rose 1.1% to $80.8. New attacks on ships near Hormuz and stalled US-Iran talks raised supply worries."
-  },
-  {
-    "cat": "security",
-    "country": "ئێران",
-    "at": "2026-12-29T03:50:00Z",
-    "title": "ئەمریکا بەلەمێکی بێ سەرنشینی ئێرانی لە هورمز تێکدا",
-    "body": "فەرماندەیی ناوەندی ئەمریکا ڕایگەیاند فڕۆکەیەکی ئەمریکی لە 28ی دیسەمبەر بەلەمێکی بێ سەرنشینی ئێرانی تێکداوە کە گومانی لێدەکرا مین لە گەرووی هورمز دابنێت. UKMTO ڕایگەیاند تانکەرێک لە کاتی دەرچوون لە گەرووەکە بە تەنێکی نەناسراو پێکرا، بەڵام هەموو کارمەندەکانی سەلامەتن و کەشتییەکە گەشتەکەی بەردەوام کرد.",
-    "title_ar": "واشنطن تدمر زورقا مسيرا إيرانيا يشتبه بزرعه ألغاما في هرمز",
-    "body_ar": "أعلنت القيادة المركزية الأمريكية أن طائرة أمريكية دمرت في 28 ديسمبر زورقا مسيرا إيرانيا يشتبه في محاولته زرع ألغام في مضيق هرمز. وقالت هيئة UKMTO إن ناقلة أصيبت بمقذوف مجهول أثناء خروجها من المضيق، لكن طاقمها بخير وواصلت رحلتها.",
-    "title_en": "US destroys Iranian sea drone suspected of laying mines in Hormuz",
-    "body_en": "US Central Command said a US aircraft destroyed an Iranian sea drone suspected of trying to lay mines in the Strait of Hormuz on December 28. UKMTO said a tanker leaving the strait was hit by an unknown projectile, but all crew are safe and the ship continued its voyage."
-  },
-  {
-    "cat": "politics",
-    "country": "جیهان",
-    "at": "2026-12-28T21:51:00Z",
-    "title": "ئەنجومەنی ئاسایش لەسەر هێرشی ئەمریکا بۆ سەر کووبا کۆدەبێتەوە",
-    "body": "ئەنجومەنی ئاسایشی نەتەوە یەکگرتووەکان ڕۆژی سێشەممە کاتژمێر 15:00ی گرینیچ کۆبوونەوەیەکی نائاسایی لەسەر هێرشەکانی ئەمریکا بۆ سەر کووبا دەکات. باڵیۆزی کووبا لە نەتەوە یەکگرتووەکان، ئێرنێستۆ سۆبێرۆن گوزمان، هێرشەکانی ئیدانە کرد و داوای لە ئەندامانی ئەنجومەن کرد هەڵوێست وەربگرن.",
-    "title_ar": "مجلس الأمن يعقد جلسة طارئة بشأن الضربات الأمريكية على كوبا",
-    "body_ar": "يعقد مجلس الأمن الدولي جلسة طارئة يوم الثلاثاء عند الساعة 15:00 بتوقيت غرينتش لبحث الضربات الأمريكية على كوبا. وأدان سفير كوبا لدى الأمم المتحدة إرنستو سوبيرون غوزمان الضربات، ودعا أعضاء المجلس إلى التحرك.",
-    "title_en": "UN Security Council to meet on US strikes on Cuba",
-    "body_en": "The UN Security Council will hold an emergency meeting on Tuesday at 15:00 GMT over the US strikes on Cuba. Cuba's UN ambassador Ernesto Soberon Guzman condemned the strikes and urged Council members to act."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-28T21:00:00Z",
-    "title": "وۆڵ ستریت بە کەمێک دابەزین داخرا",
-    "body": "پێوەری S&P 500 ڕۆژی دووشەممە 0.2% دابەزی بۆ 7,418.97 خاڵ. داو جۆنز 0.1% دابەزی بۆ 50,481.92 خاڵ و نازداک 0.4% دابەزی بۆ 25,090.63 خاڵ.",
-    "title_ar": "وول ستريت تغلق على تراجع طفيف",
-    "body_ar": "تراجع مؤشر S&P 500 بنسبة 0.2% يوم الاثنين إلى 7,418.97 نقطة. وانخفض داو جونز 0.1% إلى 50,481.92 نقطة، فيما هبط ناسداك 0.4% إلى 25,090.63 نقطة.",
-    "title_en": "Wall Street ends slightly lower",
-    "body_en": "The S&P 500 fell 0.2% to 7,418.97 on Monday. The Dow lost 0.1% to 50,481.92 and the Nasdaq dropped 0.4% to 25,090.63."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-28T19:21:00Z",
-    "title": "لیژنەی فیدراڵی: فڕۆکەخانەکانی هەولێر و سلێمانی بدرێنە بەغدا",
-    "body": "نوێنەرانی فیدراڵی لە لیژنەی هاوبەشی هەولێر و بەغدا پێشنیاریان کردووە فڕۆکەخانەکانی هەولێر و سلێمانی و 4 دەروازەی سنووری ئیبراهیم خەلیل، باشماخ، پەروێزخان و حاجی ئۆمەران بدرێنە دەست حکومەتی فیدراڵ. ئەندامانی کورد ڕاپۆرتەکەیان واژۆ نەکرد و پێشنیاری خۆیان دایە مەسرور بارزانی، سەرۆکی حکومەتی هەرێم.",
-    "title_ar": "لجنة اتحادية توصي بتسليم مطاري أربيل والسليمانية إلى بغداد",
-    "body_ar": "أوصى الممثلون الاتحاديون في اللجنة المشتركة بين أربيل وبغداد بتسليم مطاري أربيل والسليمانية الدوليين و4 منافذ حدودية، هي إبراهيم الخليل وباشماخ وبرويزخان وحاج عمران، إلى الحكومة الاتحادية. ورفض الأعضاء الكورد التوقيع على التقرير، وقدموا مقترحاتهم إلى رئيس حكومة إقليم كوردستان مسرور بارزاني.",
-    "title_en": "Federal panel urges Baghdad takeover of Erbil, Sulaymaniyah airports",
-    "body_en": "Federal members of a joint Erbil-Baghdad committee recommended handing Erbil and Sulaymaniyah international airports and 4 border crossings, Ibrahim Khalil, Bashmakh, Parvez Khan and Haji Omaran, to the federal government. Kurdish members refused to sign the report and sent their own proposals to KRG Prime Minister Masrour Barzani."
   }
 ]
