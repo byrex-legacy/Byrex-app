@@ -1,5 +1,82 @@
 [
   {
+    "cat": "energy",
+    "country": "جیهان",
+    "at": "2026-12-31T17:50:00Z",
+    "title": "نەوتی برێنت 6.5% بەرزبووەوە بۆ 89.79 دۆلار",
+    "body": "نرخی نەوتی برێنت لە دوایین ڕۆژی بازرگانی 2026 بە ڕێژەی 6.5% بەرزبووەوە بۆ 89.79 دۆلار. نەوتی ئەمریکی WTI بە 5.7% گەیشتە 80.70 دۆلار. هۆکارەکە هەواڵی بیرکردنەوەی ترەمپە لە هێرشی نوێ بۆ سەر ئێران.",
+    "title_ar": "خام برنت يقفز 6.5% إلى 89.79 دولار",
+    "body_ar": "ارتفع خام برنت بنسبة 6.5% إلى 89.79 دولار في آخر جلسات تداول عام 2026. وصعد الخام الأمريكي WTI بنسبة 5.7% إلى 80.70 دولار. وجاء الارتفاع بعد تقارير عن دراسة ترامب توجيه ضربات جديدة لإيران.",
+    "title_en": "Brent jumps 6.5% to $89.79",
+    "body_en": "Brent crude rose 6.5% to $89.79 on the last trading day of 2026. US WTI crude gained 5.7% to $80.70. The rise follows reports that Trump is weighing new strikes on Iran."
+  },
+  {
+    "cat": "economy",
+    "country": "جیهان",
+    "at": "2026-12-31T17:49:00Z",
+    "title": "زێڕ 1.6% بەرزبووەوە بۆ 3,590 دۆلار",
+    "body": "نرخی زێڕ بە ڕێژەی 1.6% بەرزبووەوە بۆ 3,590 دۆلار بۆ هەر ئۆنسەیەک. زیو بە 5% گەیشتە 42.58 دۆلار. ئەمە لە کاتی گرژیی ئێران و بەرزبوونەوەی نەوتدایە.",
+    "title_ar": "الذهب يرتفع 1.6% إلى 3,590 دولار",
+    "body_ar": "صعد سعر الذهب بنسبة 1.6% إلى 3,590 دولار للأونصة. وارتفعت الفضة بنسبة 5% إلى 42.58 دولار. ويأتي ذلك وسط التوتر مع إيران وصعود أسعار النفط.",
+    "title_en": "Gold up 1.6% to $3,590",
+    "body_en": "Gold rose 1.6% to $3,590 an ounce. Silver gained 5% to $42.58. The move comes amid Iran tensions and higher oil prices."
+  },
+  {
+    "cat": "economy",
+    "country": "ئەمریکا",
+    "at": "2026-12-31T17:48:00Z",
+    "title": "وۆڵ ستریت لە دوایین ڕۆژی 2026 دابەزی",
+    "body": "لە نیوەڕۆدا S&P 500 بە 1.2% دابەزی بۆ 7,245 و داو جۆنز 538 خاڵ دابەزی. سوودی بۆندی 10 ساڵەی ئەمریکا گەیشتە 5.18%. بەرزبوونەوەی نەوت و گرژیی ئێران فشاریان خستە سەر بازاڕ.",
+    "title_ar": "وول ستريت تتراجع في آخر جلسات 2026",
+    "body_ar": "تراجع مؤشر S&P 500 بنسبة 1.2% إلى 7,245 نقطة في منتصف الجلسة، وخسر داو جونز 538 نقطة. وارتفع عائد السندات الأمريكية لأجل 10 سنوات إلى 5.18%. وضغط صعود النفط والتوتر مع إيران على الأسواق.",
+    "title_en": "Wall Street falls on last day of 2026",
+    "body_en": "By midday the S&P 500 was down 1.2% at 7,245 and the Dow had lost 538 points. The US 10-year Treasury yield rose to 5.18%. Higher oil and Iran tensions weighed on markets."
+  },
+  {
+    "cat": "economy",
+    "country": "ئەمریکا",
+    "at": "2026-12-31T17:45:00Z",
+    "title": "ئەمریکا باجی 15% دەخاتە سەر مسی پاڵێوراو",
+    "body": "ترەمپ باجی گومرگی 15% دەخاتە سەر هاوردەی مسی پاڵێوراو، لە ڕۆژی هەینییەوە. ئەم باجە لە 2028 دەبێتە 30%. نرخی مس لە نیویۆرک 9.9% بەرزبووەوە بۆ 6.02 دۆلار بۆ هەر پاوەندێک.",
+    "title_ar": "واشنطن تفرض رسوما بنسبة 15% على النحاس المكرر",
+    "body_ar": "تبدأ الولايات المتحدة يوم الجمعة تطبيق رسوم جمركية بنسبة 15% على واردات النحاس المكرر، على أن ترتفع إلى 30% في 2028. وقفزت عقود النحاس في نيويورك بنسبة 9.9% إلى 6.02 دولار للرطل.",
+    "title_en": "US puts 15% tariff on refined copper",
+    "body_en": "A 15% US tariff on refined copper imports takes effect on Friday and rises to 30% in 2028. New York copper futures jumped 9.9% to $6.02 a pound."
+  },
+  {
+    "cat": "security",
+    "country": "ئێران",
+    "at": "2026-12-31T16:29:00Z",
+    "title": "ئێران: 9 تانکەر لە هورموز مینیان پێکەوت",
+    "body": "سوپای ئێران دەڵێت 9 تانکەری نەوت دوای پێکەوتنی مینی دەریایی لە گەرووی هورموز ئاگریان گرت. هۆشداری دا کە ڕێگای بێ مۆڵەت تەقینەوەی تر بەدوای خۆیدا دەهێنێت. ئەم ژمارەیە هێشتا پشتڕاست نەکراوەتەوە.",
+    "title_ar": "إيران: 9 ناقلات اصطدمت بألغام في هرمز",
+    "body_ar": "قال الجيش الإيراني إن 9 ناقلات نفط اشتعلت فيها النيران بعد اصطدامها بألغام بحرية في مضيق هرمز. وحذر من أن العبور عبر مسارات غير مصرح بها سيؤدي إلى مزيد من الانفجارات. ولم يتأكد هذا الرقم بعد.",
+    "title_en": "Iran says 9 tankers hit mines in Hormuz",
+    "body_en": "Iran's military says 9 oil tankers caught fire after hitting sea mines in the Strait of Hormuz. It warned that using unauthorised routes will bring more explosions. The figure is not yet confirmed."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-31T12:46:00Z",
+    "title": "مەسرور بارزانی: پارێزگاری لە مافە دەستوورییەکان دەکەین",
+    "body": "سەرۆکی حکومەتی هەرێمی کوردستان لە پەیامی ساڵی نوێدا گوتی پابەندن بە پاراستنی مافە دەستوورییەکانی خەڵکی کوردستان. گوتیشی گفتوگۆ لەگەڵ بەغدا بەردەوام دەبێت. ئەمە لە کاتی ناکۆکیی بودجەی 2027دایە.",
+    "title_ar": "مسرور بارزاني: سندافع عن الحقوق الدستورية لكوردستان",
+    "body_ar": "قال رئيس حكومة إقليم كوردستان في رسالة العام الجديد إن حكومته ملتزمة بحماية الحقوق الدستورية لشعب كوردستان. وأكد استمرار الحوار مع بغداد. ويأتي ذلك في ظل الخلاف على موازنة 2027.",
+    "title_en": "Masrour Barzani vows to defend constitutional rights",
+    "body_en": "The Kurdistan Region prime minister said in his New Year message that his government is committed to protecting the constitutional rights of the people of Kurdistan. He said dialogue with Baghdad will continue. This comes amid the dispute over the 2027 budget."
+  },
+  {
+    "cat": "politics",
+    "country": "ئێران",
+    "at": "2026-12-31T10:02:00Z",
+    "title": "عێراقچی: ئامادەین بۆ شەڕ زیاتر لە هەر کاتێک",
+    "body": "عەباس عێراقچی وەزیری دەرەوەی ئێران گوتی ئێران ئامادەی شەڕە زیاتر لە هەر کاتێکی تر. هۆشداریی دا کە هێرشی نوێ هەموو ناوچەکە دەخاتە مەترسییەوە. ئەمە دوای هەواڵی بیرکردنەوەی ترەمپ لە هێرشی نوێ دێت.",
+    "title_ar": "عراقجي: نحن مستعدون للحرب أكثر من أي وقت مضى",
+    "body_ar": "قال وزير الخارجية الإيراني عباس عراقجي إن بلاده مستعدة للحرب أكثر من أي وقت مضى. وحذر من أن أي هجمات جديدة ستهدد المنطقة بأكملها. ويأتي ذلك بعد تقارير عن دراسة ترامب شن ضربات جديدة.",
+    "title_en": "Araghchi: Iran more ready for war than ever",
+    "body_en": "Iranian Foreign Minister Abbas Araghchi said Iran is more ready for war than ever before. He warned that new attacks would threaten the whole region. This follows reports that Trump is weighing new strikes."
+  },
+  {
     "cat": "security",
     "country": "ئێران",
     "at": "2026-12-31T09:42:00Z",
@@ -361,82 +438,5 @@
     "body_ar": "باعت وزارة الخزانة الأمريكية سندات لأجل 7 سنوات بقيمة 44 مليار دولار بعائد 4.985%. وكان العائد في المزاد السابق 4.708%. وتترقب الأسواق محضر اجتماع الاحتياطي الفيدرالي المقرر نشره غدا.",
     "title_en": "US 7-year note auction yields 4.985%",
     "body_en": "The US Treasury sold $44 billion of 7-year notes at a yield of 4.985%. The previous auction yielded 4.708%. Markets are waiting for the Fed meeting minutes due tomorrow."
-  },
-  {
-    "cat": "tech",
-    "country": "ئەمریکا",
-    "at": "2026-12-29T16:04:00Z",
-    "title": "پشکی کانزا دەگمەنەکان بەرزبوونەوە لە ترسی چین",
-    "body": "پشکی Critical Metals نزیکەی 22% و USA Rare Earth نزیکەی 6.5% بەرزبوونەوە. هۆکارەکە ترسە لەوەی چین هەناردەی کانزا دەگمەنەکان سنووردار بکات وەک وەڵامی یاسایەکی ئەمریکا بۆ سنووردارکردنی فرۆشتنی چیپی AI بە چین. چین هیچ هەنگاوێکی لەو جۆرەی ڕانەگەیاندووە.",
-    "title_ar": "أسهم المعادن النادرة ترتفع وسط مخاوف من خطوة صينية",
-    "body_ar": "ارتفع سهم Critical Metals بنحو 22% وسهم USA Rare Earth بنحو 6.5%. ويعود الصعود إلى مخاوف من أن تقيد الصين صادرات المعادن النادرة ردا على قانون أمريكي يحد من بيع رقائق الذكاء الاصطناعي إلى الصين. ولم تعلن بكين أي خطوة من هذا النوع.",
-    "title_en": "Rare earth stocks jump on China fears",
-    "body_en": "Critical Metals rose about 22% and USA Rare Earth about 6.5%. Investors fear China could limit rare earth exports in response to a US bill restricting AI chip sales to China. China has announced no such step."
-  },
-  {
-    "cat": "tech",
-    "country": "ئەمریکا",
-    "at": "2026-12-29T16:03:00Z",
-    "title": "پشکی ئەلفابێت دابەزی دوای ئاشکراکردنی هێرشێکی ئەلیکترۆنی",
-    "body": "پشکی ئەلفابێت 1.67% دابەزی دوای ئەوەی لە بەڵگەنامەیەکدا هێرشێکی ئەلیکترۆنی ئاشکرا کرد. گووگڵ دەڵێت هێرشبەرێک کۆدی 2 مۆدێلی AI لە ژینگەیەکی تاقیکردنەوەدا کۆپی کردووە. کۆمپانیاکە دەڵێت هیچ نیشانەیەک نییە داتای بەکارهێنەران گەیشتبێتێ.",
-    "title_ar": "تراجع سهم ألفابت بعد الكشف عن اختراق إلكتروني",
-    "body_ar": "تراجع سهم ألفابت 1.67% بعد أن كشفت الشركة في إفصاح رسمي عن اختراق إلكتروني. وقالت غوغل إن مهاجما نسخ شيفرة نموذجين للذكاء الاصطناعي في بيئة اختبار. وأكدت الشركة أنها لم ترصد أي مؤشر على الوصول إلى بيانات المستخدمين.",
-    "title_en": "Alphabet shares fall after cyber intrusion disclosure",
-    "body_en": "Alphabet shares fell 1.67% after a filing disclosed a cyber intrusion. Google says an attacker copied code from 2 AI models in a test environment. The company says it sees no sign that user data was reached."
-  },
-  {
-    "cat": "politics",
-    "country": "ئەمریکا",
-    "at": "2026-12-29T15:31:00Z",
-    "title": "گوتێرێس هێرشی ئەمریکا بۆ سەر کووبا بە پێشێلکاری ناوبرد",
-    "body": "ئەنتۆنیۆ گوتێرێس لە کۆبوونەوەی فریاکەوتنی ئەنجومەنی ئاسایش هێرشەکانی ئەمریکای بە پێشێلکاری یاسای نێودەوڵەتی ناوبرد. مایک واڵتز نوێنەری ئەمریکا بەرگری لە هێرشەکان کرد و توانای درۆنی کووبای بە مەترسی ناوبرد. ڕووسیا و چینیش هێرشەکانیان مەحکووم کرد.",
-    "title_ar": "غوتيريش: الضربات الأمريكية على كوبا انتهاك للقانون الدولي",
-    "body_ar": "وصف الأمين العام للأمم المتحدة أنطونيو غوتيريش الضربات الأمريكية على كوبا بأنها انتهاك للقانون الدولي، خلال جلسة طارئة لمجلس الأمن. ودافع المندوب الأمريكي مايك والتز عن الضربات، معتبرا قدرات كوبا في مجال المسيرات تهديدا. كما دانت روسيا والصين الضربات.",
-    "title_en": "Guterres calls US strikes on Cuba a breach of law",
-    "body_en": "UN chief Antonio Guterres called the US strikes on Cuba a violation of international law at an emergency Security Council meeting. US envoy Mike Waltz defended the strikes, citing Cuba's drone capabilities as a threat. Russia and China also condemned the strikes."
-  },
-  {
-    "cat": "security",
-    "country": "عێراق",
-    "at": "2026-12-29T14:13:00Z",
-    "title": "تەقینەوەی تەنێک لە نزیک تانکەرێک لە باشووری فاو",
-    "body": "UKMTO ڕایگەیاند تەنێکی نەناسراو لە نزیک لای ڕاستی تانکەرێک تەقیوەتەوە، 42 میلی دەریایی باشووری فاوی عێراق. ئێران دەڵێت دانوستان لەگەڵ ئەمریکا ناکات تا سزاکان لا نەبرێن و گەمارۆی دەریایی کۆتایی نەیەت.",
-    "title_ar": "انفجار مقذوف قرب ناقلة جنوب الفاو",
-    "body_ar": "أفادت هيئة UKMTO بأن مقذوفا مجهولا انفجر قرب الجانب الأيمن لناقلة على بعد 42 ميلا بحريا جنوب الفاو العراقية. وتقول إيران إنها لن تتفاوض مع واشنطن قبل رفع العقوبات وإنهاء الحصار البحري.",
-    "title_en": "Projectile explodes near tanker south of Al Faw",
-    "body_en": "UKMTO said an unidentified projectile exploded near a tanker's starboard side, 42 nautical miles south of Iraq's Al Faw. Iran says it will not negotiate with the US unless sanctions are lifted and the naval blockade ends."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-29T13:20:00Z",
-    "title": "برێنت لە 89.92 دۆلار، یەدەگی نەوتی ئەمریکا نزمترینە",
-    "body": "نرخی برێنت 0.3% دابەزی بۆ 89.92 دۆلار و WTI بۆ 79.81 دۆلار، دوای ئەوەی پێشتر زیاتر لە 1% بەرزبووبوونەوە. یەدەگی ستراتیژی نەوتی ئەمریکا دابەزی بۆ 255.7 ملیۆن بەرمیل، نزمترین ئاست لە 1982ـەوە.",
-    "title_ar": "برنت عند 89.92 دولار والاحتياطي الأمريكي في أدنى مستوى",
-    "body_ar": "تراجع خام برنت 0.3% إلى 89.92 دولار للبرميل وخام WTI إلى 79.81 دولار، بعد أن صعدا أكثر من 1% في وقت سابق. وانخفض الاحتياطي النفطي الاستراتيجي الأمريكي إلى 255.7 مليون برميل، وهو أدنى مستوى منذ 1982.",
-    "title_en": "Brent at $89.92, US oil reserve at record low",
-    "body_en": "Brent fell 0.3% to $89.92 a barrel and WTI to $79.81, after both gained over 1% earlier. The US Strategic Petroleum Reserve fell to 255.7 million barrels, the lowest since records began in 1982."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-29T12:17:00Z",
-    "title": "زەیدی فەرمانی جیاکردنەوەی یەکەکانی حەشد لە نوجەبا دا",
-    "body": "سەرۆک وەزیرانی عێراق عەلی زەیدی فەرمانی دا فەرماندەیی ئۆپەراسیۆنەکانی پشتێنەی بەغدا و لیوای 12 لە بزووتنەوەی نوجەبا جیا بکرێنەوە و بخرێنە ژێر فەرماندەیی حەشد. ئەمە بەشێکە لە هەوڵی خستنە ژێر کۆنترۆڵی دەوڵەتی گرووپە چەکدارەکان.",
-    "title_ar": "الزيدي يأمر بفصل وحدات من الحشد عن حركة النجباء",
-    "body_ar": "أمر رئيس الوزراء العراقي علي الزيدي بفصل قيادة عمليات حزام بغداد واللواء 12 عن حركة النجباء وإلحاقهما بقيادة الحشد الشعبي. وتأتي الخطوة ضمن مساعيه لوضع الفصائل المسلحة تحت سيطرة الدولة.",
-    "title_en": "Iraqi PM orders PMF units split from Nujaba",
-    "body_en": "Iraqi Prime Minister Ali al-Zaidi ordered the Baghdad Belt Operations Command and the 12th Brigade to separate from Harakat al-Nujaba and come under PMF command. The move is part of his push to bring armed groups under state control."
-  },
-  {
-    "cat": "politics",
-    "country": "تورکیا",
-    "at": "2026-12-29T12:00:00Z",
-    "title": "ئۆجەلان کرا بە هەماهەنگکاری پرۆسەی ئاشتی",
-    "body": "دەم پارتی ڕایگەیاند عەبدوڵا ئۆجەلان کراوە بە هەماهەنگکاری پرۆسەی ئاشتی نێوان پەکەکە و ئەنقەرە. یەکەم کۆبوونەوەی دەستەی نوێ لە دوورگەی ئیمراڵی کرا. ئەمە یەکەمجارە ڕۆڵێکی فەرمی پێ دەدرێت.",
-    "title_ar": "تعيين أوجلان منسقا لعملية السلام في تركيا",
-    "body_ar": "أعلن حزب الديمقراطية والمساواة للشعوب تعيين عبد الله أوجلان منسقا لعملية السلام بين حزب العمال الكردستاني وأنقرة. وعقدت الهيئة الجديدة اجتماعها الأول في جزيرة إمرالي، في أول دور رسمي يُمنح له في العملية.",
-    "title_en": "Ocalan named coordinator of Turkey peace process",
-    "body_en": "The DEM Party said Abdullah Ocalan was appointed coordinator of the peace process between the PKK and Ankara. The new body held its first meeting on Imrali Island. It is the first official role he has been given in the process."
   }
 ]
