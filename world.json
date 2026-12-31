@@ -2,6 +2,39 @@
   {
     "cat": "security",
     "country": "ئێران",
+    "at": "2026-12-31T09:42:00Z",
+    "title": "ئێران: 7 نەوتهەڵگر لە هورمز بەر مین کەوتوون",
+    "body": "میدیای فەرمی ئێران بە پشتبەستن بە سوپا ڕایگەیاند لە ئێوارەی چوارشەممەوە 7 نەوتهەڵگر لە گەرووی هورمز بەر مینی دەریایی کەوتوون و ئاگریان گرتووە. ناوی کەشتییەکان و ژمارەی قوربانی بڵاو نەکراوەتەوە. ئەم ڕاپۆرتە هێشتا پشتڕاست نەکراوەتەوە.",
+    "title_ar": "إيران: 7 ناقلات نفط اصطدمت بألغام في هرمز",
+    "body_ar": "أفادت وسائل الإعلام الرسمية الإيرانية، نقلاً عن الجيش، بأن 7 ناقلات نفط اصطدمت بألغام بحرية في مضيق هرمز منذ مساء الأربعاء واشتعلت فيها النيران. ولم تُكشف أسماء السفن أو أعداد الضحايا. ولم يتأكد هذا التقرير بعد.",
+    "title_en": "Iran says 7 tankers hit mines in Hormuz",
+    "body_en": "Iranian state media, citing the army, said 7 oil tankers have hit naval mines in the Strait of Hormuz since late Wednesday and caught fire. The ships and any casualties were not named. The report is not yet confirmed."
+  },
+  {
+    "cat": "energy",
+    "country": "جیهان",
+    "at": "2026-12-31T09:28:00Z",
+    "title": "برێنت 5.57% بەرزبووەوە بۆ 89.02 دۆلار",
+    "body": "نرخی نەوتی برێنت لە دوایین ڕۆژی بازرگانی 2026 بە 4.70 دۆلار بەرزبووەوە بۆ 89.02 دۆلار. نەوتی ئەمریکی WTI بە 5.74% بەرزبووەوە بۆ 80.74 دۆلار. بەرزبوونەوەکە دوای ئەوە هات کە ترەمپ بیر لە هێرشی نوێ بۆ سەر ئێران دەکاتەوە.",
+    "title_ar": "برنت يقفز 5.57% إلى 89.02 دولار",
+    "body_ar": "ارتفع خام برنت في آخر يوم تداول من عام 2026 بمقدار 4.70 دولار ليصل إلى 89.02 دولار للبرميل. وصعد الخام الأمريكي غرب تكساس 5.74% إلى 80.74 دولار. وجاء الارتفاع بعد تقارير عن دراسة ترامب توجيه ضربات جديدة لإيران.",
+    "title_en": "Brent jumps 5.57% to $89.02",
+    "body_en": "Brent crude rose $4.70 to $89.02 a barrel on the last trading day of 2026. US WTI crude gained 5.74% to $80.74. The rise follows reports that Trump is weighing new strikes on Iran."
+  },
+  {
+    "cat": "economy",
+    "country": "جیهان",
+    "at": "2026-12-31T09:16:00Z",
+    "title": "زێڕ 1.2% بەرزبووەوە بۆ 3,567.70 دۆلار",
+    "body": "نرخی زێڕ لە دوایین ڕۆژی ساڵدا 1.2% بەرزبووەوە بۆ 3,567.70 دۆلار بۆ هەر ئۆنسەیەک. بەڵام زێڕ لە 2026دا نزیکەی 17% دابەزیوە، کە گەورەترین دابەزینی ساڵانەیە لە 2013ەوە. زیو 4.4% بەرزبووەوە بۆ 42.26 دۆلار.",
+    "title_ar": "الذهب يرتفع 1.2% إلى 3,567.70 دولار",
+    "body_ar": "صعد الذهب في آخر أيام العام بنسبة 1.2% إلى 3,567.70 دولار للأوقية. لكنه تراجع نحو 17% خلال 2026، في أكبر خسارة سنوية منذ 2013. وارتفعت الفضة 4.4% إلى 42.26 دولار.",
+    "title_en": "Gold up 1.2% to $3,567.70",
+    "body_en": "Gold rose 1.2% to $3,567.70 an ounce on the last day of the year. But it is down about 17% in 2026, its biggest yearly fall since 2013. Silver rose 4.4% to $42.26."
+  },
+  {
+    "cat": "security",
+    "country": "ئێران",
     "at": "2026-12-31T04:45:00Z",
     "title": "ئێران: شەشەمین تانکەر لە 24 کاتژمێردا لە هورمز گڕی گرت",
     "body": "هێزی دەریایی ئێران ڕایگەیاند شەشەمین تانکەری نەوت لە ماوەی 24 کاتژمێردا لە گەرووی هورمز بەر مین کەوتووە و گڕی گرتووە. ئەم زانیارییە لەلایەن سەرچاوەی سەربەخۆوە هێشتا پشتڕاست نەکراوەتەوە.",
@@ -53,6 +86,17 @@
     "body_ar": "تراجع الذهب 0.2% إلى 3,518.75 دولار للأوقية، وبلغت الفضة 40.38 دولار. وخسر الذهب أكثر من 18% هذا العام، في أكبر تراجع سنوي له منذ 2013. وأشار محضر الاحتياطي الفيدرالي إلى مزيد من رفع الفائدة.",
     "title_en": "Gold down 0.2% to $3,518.75",
     "body_en": "Gold fell 0.2% to $3,518.75 an ounce, and silver stood at $40.38. Gold has lost more than 18% this year, its biggest annual drop since 2013. Fed minutes pointed to more rate hikes."
+  },
+  {
+    "cat": "politics",
+    "country": "ئێران",
+    "at": "2026-12-30T23:44:00Z",
+    "title": "پزیشکیان: ئاسایشی ئێران جێی دانوستان نییە",
+    "body": "مەسعود پزیشکیان، سەرۆکی ئێران، لە پۆستێکدا لە X جەختی لە سەقامگیری ناوچەکە لە دەوروبەری هورمز کردەوە. وتی ئاسایشی ئێران جێی دانوستان نییە و تێکدانی بارودۆخەکە لە بەرژەوەندی کەس نییە.",
+    "title_ar": "بزشكيان: أمن إيران غير قابل للتفاوض",
+    "body_ar": "شدد الرئيس الإيراني مسعود بزشكيان في منشور على منصة X على أهمية الاستقرار الإقليمي حول مضيق هرمز. وقال إن أمن إيران غير قابل للتفاوض، وإن زعزعة الاستقرار لا تخدم أحداً.",
+    "title_en": "Pezeshkian: Iran's security is non-negotiable",
+    "body_en": "Iranian President Masoud Pezeshkian stressed regional stability around Hormuz in a post on X. He said Iran's security is non-negotiable and that disruption serves no one."
   },
   {
     "cat": "economy",
@@ -174,6 +218,28 @@
     "body_ar": "تراجع خام برنت 1.1% إلى 88.37 دولار للبرميل. وأفادت مصادر في القطاع بأن معهد البترول الأمريكي سجل ارتفاع مخزونات الخام الأمريكية 8.5 مليون برميل خلال أسبوع. ويصدر التقرير الرسمي لإدارة معلومات الطاقة اليوم.",
     "title_en": "Brent falls 1.1% after US crude stock build",
     "body_en": "Brent crude fell 1.1% to $88.37 a barrel. Industry sources said API data showed US crude stocks rose 8.5 million barrels in a week. The official EIA report is due today."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-30T08:38:00Z",
+    "title": "عێراق: کەتائیب حزبوڵڵا خرایە ناو حەشدی شەعبی",
+    "body": "سەباح نوعمان، وتەبێژی فەرماندەی گشتی هێزە چەکدارەکان، ڕایگەیاند کەتائیب حزبوڵڵا تێکەڵی حەشدی شەعبی کراوە. وتی فایلی ڕێکخستنی چەک پێش 30ی حوزەیرانی 2027 کۆتایی دێت. کەتائیب حزبوڵڵا بە ئاشکرا نەیوتووە چەک دادەنێت.",
+    "title_ar": "العراق يعلن دمج كتائب حزب الله في الحشد الشعبي",
+    "body_ar": "أعلن صباح النعمان، الناطق باسم القائد العام للقوات المسلحة، دمج كتائب حزب الله في هيئة الحشد الشعبي. وأوضح أن ملف حصر السلاح سيُغلق قبل 30 حزيران 2027. ولم تعلن الكتائب صراحة أنها ستنزع سلاحها.",
+    "title_en": "Iraq says Kataib Hezbollah merged into PMF",
+    "body_en": "Sabah al-Numan, spokesman for Iraq's commander in chief, said Kataib Hezbollah has been merged into the Popular Mobilization Forces. He said the weapons file will close before June 30, 2027. Kataib Hezbollah has not publicly said it will disarm."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2026-12-30T07:27:00Z",
+    "title": "دەنگدان لەسەر بودجەی 2027 بۆ دوای سەری ساڵ دواخرا",
+    "body": "دەنگدانی ئەنجومەنی وەزیرانی عێراق لەسەر پڕۆژەی بودجەی 2027 بۆ دوای پشووی سەری ساڵ دواخرا. شاخەوان عەبدوڵڵا، سەرۆکی فراکسیۆنی پارتی، وتی شاندی هەرێم و بەغدا پێش دەنگدان جارێکی تر کۆدەبنەوە. هەرێم داوای 14.14% دەکات، بەڵام پڕۆژەکە نزیکەی 12 بۆ 12.67% دیاری کردووە.",
+    "title_ar": "تأجيل التصويت على موازنة 2027 إلى ما بعد رأس السنة",
+    "body_ar": "أُرجئ تصويت مجلس الوزراء العراقي على مشروع موازنة 2027 إلى ما بعد عطلة رأس السنة. وقال شاخوان عبدالله، رئيس كتلة الحزب الديمقراطي الكوردستاني، إن وفدي إقليم كوردستان وبغداد سيجتمعان مجدداً قبل التصويت. ويطالب الإقليم بنسبة 14.14%، فيما يحدد المشروع نحو 12 إلى 12.67%.",
+    "title_en": "Iraq 2027 budget vote delayed until after New Year",
+    "body_en": "Iraq's cabinet vote on the draft 2027 budget has been delayed until after the New Year holiday. KDP bloc head Shakhawan Abdullah said Kurdistan Region and Baghdad delegations will meet again before the vote. The Region wants 14.14%, while the draft sets about 12 to 12.67%."
   },
   {
     "cat": "kurdistan",
@@ -372,71 +438,5 @@
     "body_ar": "أعلن حزب الديمقراطية والمساواة للشعوب تعيين عبد الله أوجلان منسقا لعملية السلام بين حزب العمال الكردستاني وأنقرة. وعقدت الهيئة الجديدة اجتماعها الأول في جزيرة إمرالي، في أول دور رسمي يُمنح له في العملية.",
     "title_en": "Ocalan named coordinator of Turkey peace process",
     "body_en": "The DEM Party said Abdullah Ocalan was appointed coordinator of the peace process between the PKK and Ankara. The new body held its first meeting on Imrali Island. It is the first official role he has been given in the process."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-29T10:03:00Z",
-    "title": "قازانجی بۆندی 10 ساڵەی ئەمریکا بەرزبووەوە بۆ 5.10%",
-    "body": "نرخی بۆندەکانی خەزێنەی ئەمریکا ڕۆژی سێشەممە دابەزی و قازانجی بۆندی 10 ساڵە گەیشتە 5.10%. داهاتووی S&P 500 بە 0.1% و داهاتووی نازداک 100 بە 0.3% دابەزین. زێڕ 0.5% بەرزبووەوە بۆ 3,609 دۆلار و برێنت گەیشتە 90.90 دۆلار.",
-    "title_ar": "عائد السندات الأمريكية لأجل 10 سنوات يصعد إلى 5.10%",
-    "body_ar": "تراجعت سندات الخزانة الأمريكية يوم الثلاثاء، وارتفع العائد على السندات لأجل 10 سنوات إلى 5.10%. وانخفضت العقود الآجلة لمؤشر S&P 500 بنسبة 0.1% ولمؤشر ناسداك 100 بنسبة 0.3%. وصعد الذهب 0.5% إلى 3,609 دولارات، فيما بلغ خام برنت 90.90 دولارا.",
-    "title_en": "US 10-year Treasury yield climbs to 5.10%",
-    "body_en": "US Treasuries fell on Tuesday, pushing the 10-year yield to 5.10%. S&P 500 futures slipped 0.1% and Nasdaq 100 futures fell 0.3%. Gold rose 0.5% to $3,609 and Brent stood at $90.90."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-29T09:40:00Z",
-    "title": "وەزیرێکی عێراقی: پەسەندکردنی بودجە دواخرا بۆ هەفتەی داهاتوو",
-    "body": "محەممەد نووری، وەزیر لە حکوومەتی عێراق، بە کوردستان24ی گوت ئەنجومەنی وەزیران ئەمڕۆ پڕۆژەی بودجەی 2027 پەسەند ناکات، چونکە دانوستان لەگەڵ هەولێر بەردەوامە. گوتیشی هیچ کێشەیەک لەگەڵ هەرێمی کوردستان نییە. هەرێم داوای 14.14% دەکات، بەڵام پڕۆژەکە 12.67%ی بۆ داناوە.",
-    "title_ar": "وزير عراقي: تأجيل إقرار الموازنة إلى الأسبوع المقبل",
-    "body_ar": "قال الوزير في الحكومة العراقية محمد نوري لكوردستان24 إن مجلس الوزراء لن يقر مشروع موازنة 2027 اليوم، لأن المفاوضات مع أربيل ما زالت جارية. وأضاف أنه لا توجد أي مشكلة مع إقليم كوردستان. ويطالب الإقليم بحصة 14.14%، في حين حددها المشروع بنسبة 12.67%.",
-    "title_en": "Iraqi minister: budget approval pushed to next week",
-    "body_en": "Iraqi minister Mohammed Nouri told Kurdistan24 the cabinet will not pass the 2027 draft budget on Tuesday as talks with Erbil continue. He said there is no problem with the Kurdistan Region. The Region wants a 14.14% share, while the draft sets 12.67%."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-29T09:09:00Z",
-    "title": "نەوتی WTI بە 1.5% بەرزبووەوە بۆ 81.08 دۆلار",
-    "body": "نەوتی WTI ی ئەمریکا ڕۆژی سێشەممە 1.49% بەرزبووەوە بۆ 81.08 دۆلار بۆ هەر بەرمیلێک. برێنت 0.97% بەرزبووەوە بۆ 91.02 دۆلار. هۆکاری سەرەکی هێرشەکانە بۆ سەر کەشتییەکان لە گەرووی هورمز.",
-    "title_ar": "خام غرب تكساس يرتفع 1.5% إلى 81.08 دولارا",
-    "body_ar": "صعد خام غرب تكساس الوسيط الأمريكي يوم الثلاثاء بنسبة 1.49% إلى 81.08 دولارا للبرميل. وارتفع خام برنت 0.97% إلى 91.02 دولارا. ويعود الصعود بشكل رئيسي إلى الهجمات على السفن في مضيق هرمز.",
-    "title_en": "WTI crude up 1.5% to $81.08",
-    "body_en": "US WTI crude rose 1.49% to $81.08 a barrel on Tuesday. Brent gained 0.97% to $91.02. The main driver is the attacks on ships in the Strait of Hormuz."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-29T07:58:00Z",
-    "title": "هاوردەی هەرێمی کوردستان لە 2026 لە 20 ملیار دۆلار تێپەڕی",
-    "body": "یەکێتی هاوردەکاران و هەناردەکارانی هەرێم ڕایگەیاند هاوردە لە 2026 پتر لە 20 ملیار دۆلار بووە. لە 4,918 پڕۆژەی پیشەسازی، 2,837 کار ناکەن. حکومەتی هەرێم پلانی هەیە باجی گومرگ بکات بە 5%.",
-    "title_ar": "واردات إقليم كوردستان تتجاوز 20 مليار دولار في 2026",
-    "body_ar": "قال اتحاد المستوردين والمصدرين في إقليم كوردستان إن واردات الإقليم تجاوزت 20 مليار دولار خلال 2026. ومن أصل 4,918 مشروعا صناعيا مرخصا، تتوقف 2,837 عن العمل. وتعتزم حكومة الإقليم خفض الرسوم الجمركية إلى 5%.",
-    "title_en": "Kurdistan Region imports top $20 billion in 2026",
-    "body_en": "The Kurdistan Region importers and exporters union said imports passed $20 billion in 2026. Of 4,918 licensed industrial projects, 2,837 are not operating. The KRG plans to cut customs duties to 5%."
-  },
-  {
-    "cat": "security",
-    "country": "جیهان",
-    "at": "2026-12-29T07:41:00Z",
-    "title": "دەریاوانێک کوژرا لە هێرش بۆ سەر کەشتییەک لە هورمز",
-    "body": "کەشتی بارهەڵگری Ocean Freedom ڕۆژی دووشەممە نزیکەی 9 میل ڕۆژهەڵاتی کومزاری عومان پێکرا. کۆمپانیای بەڕێوەبەری کەشتییەکە کوژرانی دەریاوانێکی ڕاگەیاند. لە نێوان 26 و 28ی دیسەمبەر لانیکەم 4 کەشتی لە گەرووی هورمز بە تەنی نەناسراو پێکران.",
-    "title_ar": "مقتل بحار في هجوم على سفينة في مضيق هرمز",
-    "body_ar": "أصيبت سفينة الشحن Ocean Freedom يوم الاثنين على بعد نحو 9 أميال بحرية شرق كمزار في عُمان. وأكدت الشركة المشغلة للسفينة مقتل أحد البحارة. وتعرضت 4 سفن على الأقل لإصابات بمقذوفات مجهولة في مضيق هرمز بين 26 و28 ديسمبر.",
-    "title_en": "Seafarer killed in attack on ship in Hormuz",
-    "body_en": "The bulk carrier Ocean Freedom was hit on Monday about 9 nautical miles east of Kumzar, Oman. Its manager confirmed a seafarer was killed. At least 4 vessels were struck by unidentified projectiles in the Strait of Hormuz between December 26 and 28."
-  },
-  {
-    "cat": "politics",
-    "country": "ئێران",
-    "at": "2026-12-29T07:20:00Z",
-    "title": "عێراقچی: ئێران ئامادەیە یارمەتی چارەسەری کێشەکانی عێراق بدات",
-    "body": "عەباس عێراقچی، وەزیری دەرەوەی ئێران، گوت وڵاتەکەی ئامادەیە یارمەتی چارەسەرکردنی ناکۆکییەکانی عێراق بدات. هەروەها ئەمریکای بە \"یاخی\" ناوبرد بەهۆی هێرشەکەی بۆ سەر کووبا. وەزارەتەکانی دەرەوە و نەوتی ئێران ڕێککەوتن بۆ بەکارهێنانی پسپۆڕی نەوت لە باڵیۆزخانەکان بۆ زیادکردنی هەناردەی نەوت.",
-    "title_ar": "عراقجي: إيران مستعدة للمساعدة في حل خلافات العراق",
-    "body_ar": "قال وزير الخارجية الإيراني عباس عراقجي إن بلاده مستعدة للمساعدة في حل الخلافات في العراق. ووصف الولايات المتحدة بأنها \"مارقة\" بسبب ضربتها على كوبا. واتفقت وزارتا الخارجية والنفط في إيران على الاستعانة بخبراء نفط في السفارات لزيادة صادرات النفط.",
-    "title_en": "Araghchi: Iran ready to help resolve Iraq's disputes",
-    "body_en": "Iranian Foreign Minister Abbas Araghchi said Iran is ready to help resolve disputes in Iraq. He called the US \"rogue\" over its strike on Cuba. Iran's foreign and oil ministries agreed to use petroleum specialists in embassies to raise oil exports."
   }
 ]
