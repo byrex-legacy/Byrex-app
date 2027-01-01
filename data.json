@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:45:00Z",
+ "updated": "2027-01-01T22:35:06Z",
  "analyses": [
   {
    "id": "xau-h2-20261230-19213",
@@ -339,6 +339,17 @@
   }
  ],
  "notes": [
+  {
+   "id": "byrex-news-pips-2027-01",
+   "at": "2027-01-01T22:35:06Z",
+   "kind": "news",
+   "title": "بۆچی هەواڵەکان کەمتر زێڕ دەجووڵێنن؟",
+   "text": "لێمان پرسراوە بۆچی ئەم ماوەیە هەواڵەکان کەمتر زێڕ دەجووڵێنن. دوای CPI ی 10/12 هیچ هەواڵێکی گەورەی وەک NFP و CPI و FOMC نەبووە. هەندێک لە ژمارەکانیش وەک پێشبینی دەرچوون، و پشووی سەری ساڵیش بوو. بۆ بەراورد، زێڕ لە FOMC ی 9/12 لە دوو کاتژمێردا زیاتر لە 1,300 پیپ جووڵا، بەڵام لە هەواڵەکانی 23/12 تەنها نزیکەی 340 پیپ. بازاڕ شەوی یەکشەممە بۆ دووشەممە (4/1) کاتژمێر 2ی شەو دەکرێتەوە. هەواڵی گەورەی داهاتوو NFP ـە، هەینی 8/1 کاتژمێر 16:30 بە کاتی عێراق.",
+   "title_ar": "لماذا أصبحت الأخبار تحرّك الذهب أقل؟",
+   "text_ar": "سُئلنا لماذا أصبحت الأخبار تحرّك الذهب أقل في هذه الفترة. بعد CPI يوم 10/12 لم يصدر خبر كبير مثل NFP أو CPI أو FOMC، وجاءت بعض الأرقام كما كان متوقعاً، كما أنها فترة عطلة رأس السنة. للمقارنة، تحرّك الذهب عند FOMC يوم 9/12 أكثر من 1,300 نقطة خلال ساعتين، بينما تحرّك عند أخبار 23/12 نحو 340 نقطة فقط. تعود الأسواق ليلة الأحد على الاثنين (4/1) الساعة 2 فجراً. الخبر الكبير القادم هو NFP، الجمعة 8/1 الساعة 16:30 بتوقيت العراق.",
+   "title_en": "Why is news moving gold less?",
+   "text_en": "We were asked why news has been moving gold less lately. Since the CPI of 10/12 there has been no big release such as NFP, CPI or FOMC. Some figures came out as forecast, and it was the New Year holiday period. For comparison, gold moved more than 1,300 pips in two hours at the FOMC of 9/12, but only about 340 pips at the news of 23/12. Markets reopen Sunday night into Monday (4/1) at 2 AM. The next big release is NFP, Friday 8/1 at 16:30 Iraq time."
+  },
   {
    "id": "livemarketoutlook-19229",
    "at": "2026-12-31T16:14:18Z",
@@ -767,17 +778,6 @@
    "text_ar": "على الرسم البياني لإطار اليومين، وجد اليورو مقابل الفرنك السويسري (EURCHF) مشترين عند الخط السفلي لقناته، ويتجه الآن صعوداً. نعتقد أنه إذا صمدت هذه المنطقة، فسيحاول التقدم صعوداً لملء الفجوة السعرية (FVG) في الأعلى.",
    "title_en": "Euro/Franc: trying to bounce higher",
    "text_en": "On the 2-day chart, the euro against the Swiss franc (EURCHF) found buyers at the lower line of its channel and is now heading up. We think that if this area holds, it will try to move higher and fill the price gap (FVG) above."
-  },
-  {
-   "id": "livemarketoutlook-19033",
-   "at": "2026-12-06T20:29:19Z",
-   "kind": "news",
-   "title": "زیو: نیشانەی گەڕانەوە لە ناوچەی نزم",
-   "text": "زیو لە چارتی 2 ڕۆژیدا دوای دابەزینێکی درێژ، لە خوارەوەی کەناڵەکەی کڕیاری بینی و دەستی کردووە بە گەڕانەوە بۆ سەرەوە. پێمان وایە ئەگەر تۆزێک بگەڕێتەوە و ڕاوەستێ، دەتوانێ بەرز بێتەوە بۆ پڕکردنەوەی ئەو بۆشاییەی (IMB) کە لە سەرەوە ماوە.",
-   "title_ar": "الفضة: إشارات ارتداد من منطقة منخفضة",
-   "text_ar": "على الرسم البياني لإطار اليومين، وبعد هبوط طويل، وجدت الفضة مشترين عند أسفل قناتها وبدأت بالارتداد صعوداً. نعتقد أنه إذا تراجعت قليلاً ثم استقرت، فقد ترتفع لملء الفجوة (IMB) المتبقية في الأعلى.",
-   "title_en": "Silver: signs of a bounce from a low area",
-   "text_en": "On the 2-day chart, after a long decline, silver found buyers at the bottom of its channel and has started to bounce higher. We think that if it pulls back a little and holds, it can rise to fill the gap (IMB) left above."
   }
  ],
  "markets": [
