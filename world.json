@@ -1,5 +1,71 @@
 [
   {
+    "cat": "security",
+    "country": "یەمەن",
+    "at": "2027-01-01T09:14:00Z",
+    "title": "حووسییەکان: هێرشێک بۆ بەندەری سەلیف 6 کەسی کوشت",
+    "body": "وەزارەتی تەندروستی حووسییەکان دەڵێت هێرشێکی ئاسمانی ئێوارەی پێنجشەممە لە بەندەری سەلیف لە حودەیدە لانیکەم 6 کەسی کوشت و سعودیەی تۆمەتبار کرد. AP نەیتوانی ئەمە پشتڕاست بکاتەوە و لایەنی سعودی وەڵامی نەدایەوە.",
+    "title_ar": "الحوثيون: مقتل 6 في غارة على ميناء الصليف",
+    "body_ar": "قالت وزارة الصحة التابعة للحوثيين إن غارة جوية مساء الخميس على ميناء الصليف في محافظة الحديدة أسفرت عن مقتل 6 أشخاص على الأقل، واتهمت السعودية بتنفيذها. ولم تتمكن وكالة AP من التحقق من ذلك، فيما لم يرد الجانب السعودي.",
+    "title_en": "Houthis say strike on Salif port killed 6",
+    "body_en": "The Houthi-run health ministry said a Thursday evening air strike on Salif port in Hodeidah province killed at least 6 people and blamed Saudi Arabia. AP could not verify the claim and the Saudi side did not respond."
+  },
+  {
+    "cat": "security",
+    "country": "فەلەستین",
+    "at": "2027-01-01T08:45:00Z",
+    "title": "هێرشەکانی ئیسرائیل لە غەززە بەلایەنی کەم 9 کەسیان کوشت",
+    "body": "بەپێی وەزارەتی تەندروستی غەززە، تۆپبارانی ماڵێک لە شاری غەززە 7 کەسی کوشت و هێرشێکی تر 2 کەسی تر. AP بە پشتبەستن بە نەخۆشخانەکان ژمارەی کوژراوانی بە لانیکەم 14 ڕاگەیاند. سوپای ئیسرائیل دەڵێت چەکدارانی حەماسی کردۆتە ئامانج.",
+    "title_ar": "غارات إسرائيلية على غزة تقتل 9 على الأقل",
+    "body_ar": "أفادت وزارة الصحة في غزة بأن قصفا مدفعيا استهدف منزلا في مدينة غزة وأودى بحياة 7 أشخاص، فيما قتل اثنان في غارة أخرى. ونقلت وكالة AP عن مستشفيات أن الحصيلة بلغت 14 قتيلا على الأقل. وقال الجيش الإسرائيلي إنه استهدف عناصر من حماس.",
+    "title_en": "Israeli strikes in Gaza kill at least 9",
+    "body_en": "Gaza's health ministry said shelling of a home in Gaza City killed 7 people and another strike killed 2. AP, citing hospitals, put the toll at at least 14. Israel's military said it targeted Hamas militants."
+  },
+  {
+    "cat": "politics",
+    "country": "ئۆکرانیا",
+    "at": "2027-01-01T07:20:00Z",
+    "title": "ڕووسیا و ئۆکرانیا 700 دیل دەگۆڕنەوە لە ئاگربەستی سەری ساڵدا",
+    "body": "هەر لایەک 350 سەربازی ئازاد کرد لە ئاڵوگۆڕێکدا کە ئەمریکا و ئیمارات نێوەندگیرییان کرد. ئاگربەستی 48 کاتژمێری سەری ساڵ لە 31ی دیسەمبەرەوە دەستی پێکرد. هەردوو لا یەکتر بە پێشێلکردنی تۆمەتبار دەکەن و کیێڤ دەڵێت 3 کەس کوژراون.",
+    "title_ar": "روسيا وأوكرانيا تتبادلان 700 أسير خلال هدنة رأس السنة",
+    "body_ar": "أفرج كل طرف عن 350 جنديا في عملية تبادل توسطت فيها الولايات المتحدة والإمارات. وبدأت هدنة رأس السنة لمدة 48 ساعة في 31 ديسمبر. ويتبادل الطرفان الاتهامات بخرقها، وتقول كييف إن 3 أشخاص قتلوا.",
+    "title_en": "Russia and Ukraine swap 700 POWs during New Year truce",
+    "body_en": "Each side freed 350 soldiers in a swap brokered by the US and the UAE. A 48-hour New Year truce began on December 31. Both sides accuse each other of violations, and Kyiv says 3 people were killed."
+  },
+  {
+    "cat": "energy",
+    "country": "ئێران",
+    "at": "2027-01-01T06:30:00Z",
+    "title": "قەدەغەی هورمز بۆ ئەو کەشتیانەی دەچنە بەندەرەکانی ئیسرائیل دەست پێدەکات",
+    "body": "لە ئەمڕۆوە، ئیدارەی گەرووی کەنداوی ئێران ڕێگە نادات هەر کەشتییەک کە سەردانی بەندەرێکی ئیسرائیل بکات بۆ ماوەی 24 مانگ بە هورمزدا تێپەڕێت. ئەمە جگە لە قەدەغەی پێشووی کەشتییە پەیوەندیدارەکان بە ئیسرائیلە. ئێران ڕوونی نەکردۆتەوە چۆن جێبەجێی دەکات.",
+    "title_ar": "بدء حظر إيراني على عبور هرمز للسفن التي ترسو في موانئ إسرائيل",
+    "body_ar": "اعتبارا من اليوم، تمنع هيئة مضيق الخليج الفارسي الإيرانية أي سفينة ترسو في ميناء إسرائيلي من عبور مضيق هرمز لمدة 24 شهرا. ويضاف ذلك إلى الحظر القائم على السفن المرتبطة بإسرائيل. ولم توضح طهران آلية تطبيق القرار.",
+    "title_en": "Iran's Hormuz ban on ships calling at Israeli ports takes effect",
+    "body_en": "From today, Iran's Persian Gulf Strait Authority bars any ship that calls at an Israeli port from crossing Hormuz for 24 months. This adds to an existing ban on Israel-linked ships. Iran has not said how it will enforce it."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2027-01-01T05:35:00Z",
+    "title": "هەرێمی کوردستان بە ئاهەنگ و گەشتیارەوە پێشوازی لە 2027 کرد",
+    "body": "پارێزگاری هەولێر دەڵێت ژمارەیەکی زۆر گەشتیار گەیشتوونە شارەکە و هوتێل و چێشتخانەکان ئامادەن. لە سلێمانی زیاتر لە 1,500 شوێنی گەشتیاری لە پشووەکەدا کراوەن و 21 تیمی فریاکەوتن ئامادەباشن.",
+    "title_ar": "إقليم كوردستان يستقبل 2027 باحتفالات وتدفق للسياح",
+    "body_ar": "قال محافظ أربيل إن أعدادا كبيرة من السياح وصلت إلى المدينة، وإن الفنادق والمطاعم استعدت بالكامل. وفي السليمانية تعمل أكثر من 1,500 منشأة سياحية خلال العطلة، مع 21 فريقا للاستجابة السريعة في حالة تأهب.",
+    "title_en": "Kurdistan Region greets 2027 with celebrations and tourists",
+    "body_en": "Erbil's governor said large numbers of tourists have arrived and hotels and restaurants are fully prepared. In Sulaimani, more than 1,500 tourism facilities are open over the holiday, with 21 rapid response teams on alert."
+  },
+  {
+    "cat": "politics",
+    "country": "ئیمارات",
+    "at": "2027-01-01T04:55:00Z",
+    "title": "عێراقچی پەیوەندی بە وەزیری دەرەوەی ئیماراتەوە کرد",
+    "body": "وەزیری دەرەوەی ئێران پەیوەندی تەلەفۆنی بە شێخ عەبدوڵڵا بن زایدەوە کرد و پیرۆزبایی ساڵی نوێیان ئاڵوگۆڕ کرد و باسی دۆخی ناوچەکەیان کرد. ئیمارات جەختی لە پشتگیری بۆ ئاسایشی ناوچەکە کردەوە.",
+    "title_ar": "عراقجي يتصل بوزير الخارجية الإماراتي",
+    "body_ar": "تلقى الشيخ عبدالله بن زايد اتصالا هاتفيا من وزير الخارجية الإيراني عباس عراقجي، تبادلا خلاله التهاني بالعام الجديد وبحثا التطورات في المنطقة. وأكد الوزير الإماراتي دعم بلاده لأمن المنطقة.",
+    "title_en": "Araghchi calls UAE foreign minister",
+    "body_en": "Iran's foreign minister Abbas Araghchi called Sheikh Abdullah bin Zayed. They exchanged New Year greetings and discussed regional developments. The UAE minister reaffirmed support for regional security."
+  },
+  {
     "cat": "economy",
     "country": "ئەمریکا",
     "at": "2027-01-01T02:27:00Z",
@@ -42,6 +108,17 @@
     "body_ar": "أعلن التحالف بقيادة السعودية اعتراض وتدمير صاروخ كروز ومسيرتين وزورق مفخخ أطلقها الحوثيون. وكان الصاروخ يستهدف منطقة الرياض. كما أعلن التحالف إزالة 26 لغما بحريا في جنوب البحر الأحمر.",
     "title_en": "Coalition downs Houthi missile and drones aimed at Riyadh",
     "body_en": "The Saudi-led coalition said it destroyed a Houthi cruise missile, two drones and an explosive-laden boat. The missile was aimed at the Riyadh region. The coalition also said it removed 26 naval mines from the southern Red Sea."
+  },
+  {
+    "cat": "security",
+    "country": "عومان",
+    "at": "2026-12-31T22:56:00Z",
+    "title": "تەقینەوەیەک لە نزیک کەشتییەکی نەوت لە ڕۆخی سوحاری عومان",
+    "body": "UKMTO ڕایگەیاند تەقینەوەیەک لە تەنێکی نەناسراوەوە نزیکەی 9 میلی دەریایی لە باکووری سوحار ڕوویداوە. هیچ قوربانییەک ڕانەگەیەندراوە و ناوی کەشتییەکە و سەرچاوەی تەنەکە ئاشکرا نەکراوە.",
+    "title_ar": "انفجار قرب ناقلة قبالة صحار في عُمان",
+    "body_ar": "أعلنت هيئة عمليات التجارة البحرية البريطانية UKMTO وقوع انفجار ناجم عن مقذوف مجهول على بعد نحو 9 أميال بحرية شمال صحار. ولم يبلغ عن إصابات، ولم يكشف عن اسم السفينة أو مصدر المقذوف.",
+    "title_en": "Explosion near tanker off Sohar, Oman",
+    "body_en": "UKMTO reported an explosion from an unknown projectile about 9 nautical miles north of Sohar. No casualties were reported, and the ship and the source of the projectile were not named."
   },
   {
     "cat": "security",
@@ -361,82 +438,5 @@
     "body_ar": "ارتفع الذهب في المعاملات الفورية 0.3% إلى 3,555.49 دولار للأوقية. وصعد عائد السندات الأمريكية لأجل 10 سنوات نقطة أساس واحدة إلى 5.08%. وتسعّر الأسواق احتمالا يفوق 80% لرفع الفائدة في يناير، فيما تصدر محاضر الفيدرالي اليوم.",
     "title_en": "Gold up 0.3% to $3,555",
     "body_en": "Spot gold rose 0.3% to $3,555.49 an ounce. The US 10-year Treasury yield rose 1 basis point to 5.08%. Markets price an over 80% chance of a January rate hike, and Fed minutes are due today."
-  },
-  {
-    "cat": "energy",
-    "country": "ئەمریکا",
-    "at": "2026-12-30T09:04:00Z",
-    "title": "برێنت 1.1% دابەزی دوای زیادبوونی کۆگای نەوتی ئەمریکا",
-    "body": "نرخی برێنت 1.1% دابەزی بۆ 88.37 دۆلار بۆ هەر بەرمیلێک. بەپێی سەرچاوەکانی پیشەسازی، API ڕایگەیاند کۆگای نەوتی خاوی ئەمریکا لە هەفتەیەکدا 8.5 ملیۆن بەرمیل زیادی کردووە. ڕاپۆرتی فەرمی EIA ئەمڕۆ دەردەچێت.",
-    "title_ar": "برنت يتراجع 1.1% بعد زيادة المخزونات الأمريكية",
-    "body_ar": "تراجع خام برنت 1.1% إلى 88.37 دولار للبرميل. وأفادت مصادر في القطاع بأن معهد البترول الأمريكي سجل ارتفاع مخزونات الخام الأمريكية 8.5 مليون برميل خلال أسبوع. ويصدر التقرير الرسمي لإدارة معلومات الطاقة اليوم.",
-    "title_en": "Brent falls 1.1% after US crude stock build",
-    "body_en": "Brent crude fell 1.1% to $88.37 a barrel. Industry sources said API data showed US crude stocks rose 8.5 million barrels in a week. The official EIA report is due today."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-30T08:38:00Z",
-    "title": "عێراق: کەتائیب حزبوڵڵا خرایە ناو حەشدی شەعبی",
-    "body": "سەباح نوعمان، وتەبێژی فەرماندەی گشتی هێزە چەکدارەکان، ڕایگەیاند کەتائیب حزبوڵڵا تێکەڵی حەشدی شەعبی کراوە. وتی فایلی ڕێکخستنی چەک پێش 30ی حوزەیرانی 2027 کۆتایی دێت. کەتائیب حزبوڵڵا بە ئاشکرا نەیوتووە چەک دادەنێت.",
-    "title_ar": "العراق يعلن دمج كتائب حزب الله في الحشد الشعبي",
-    "body_ar": "أعلن صباح النعمان، الناطق باسم القائد العام للقوات المسلحة، دمج كتائب حزب الله في هيئة الحشد الشعبي. وأوضح أن ملف حصر السلاح سيُغلق قبل 30 حزيران 2027. ولم تعلن الكتائب صراحة أنها ستنزع سلاحها.",
-    "title_en": "Iraq says Kataib Hezbollah merged into PMF",
-    "body_en": "Sabah al-Numan, spokesman for Iraq's commander in chief, said Kataib Hezbollah has been merged into the Popular Mobilization Forces. He said the weapons file will close before June 30, 2027. Kataib Hezbollah has not publicly said it will disarm."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-30T07:27:00Z",
-    "title": "دەنگدان لەسەر بودجەی 2027 بۆ دوای سەری ساڵ دواخرا",
-    "body": "دەنگدانی ئەنجومەنی وەزیرانی عێراق لەسەر پڕۆژەی بودجەی 2027 بۆ دوای پشووی سەری ساڵ دواخرا. شاخەوان عەبدوڵڵا، سەرۆکی فراکسیۆنی پارتی، وتی شاندی هەرێم و بەغدا پێش دەنگدان جارێکی تر کۆدەبنەوە. هەرێم داوای 14.14% دەکات، بەڵام پڕۆژەکە نزیکەی 12 بۆ 12.67% دیاری کردووە.",
-    "title_ar": "تأجيل التصويت على موازنة 2027 إلى ما بعد رأس السنة",
-    "body_ar": "أُرجئ تصويت مجلس الوزراء العراقي على مشروع موازنة 2027 إلى ما بعد عطلة رأس السنة. وقال شاخوان عبدالله، رئيس كتلة الحزب الديمقراطي الكوردستاني، إن وفدي إقليم كوردستان وبغداد سيجتمعان مجدداً قبل التصويت. ويطالب الإقليم بنسبة 14.14%، فيما يحدد المشروع نحو 12 إلى 12.67%.",
-    "title_en": "Iraq 2027 budget vote delayed until after New Year",
-    "body_en": "Iraq's cabinet vote on the draft 2027 budget has been delayed until after the New Year holiday. KDP bloc head Shakhawan Abdullah said Kurdistan Region and Baghdad delegations will meet again before the vote. The Region wants 14.14%, while the draft sets about 12 to 12.67%."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-30T06:11:00Z",
-    "title": "کەتائیب حزبوڵڵا پابەندبوونی بە بەڵگەنامەی سەروەری دووپات کردەوە",
-    "body": "کەتائیب حزبوڵڵا دوای کۆبوونەوە لەگەڵ سەرۆک وەزیران عەلی زەیدی، پابەندبوونی بە بەڵگەنامەی سەروەری دووپات کردەوە. هادی عامری ناوبژیوانی کۆبوونەوەکەی کرد. گرووپەکە بە ڕوونی ڕازی نەبوو چەکەکانی ڕادەست بکات.",
-    "title_ar": "كتائب حزب الله تجدد التزامها بوثيقة السيادة",
-    "body_ar": "جددت كتائب حزب الله التزامها بوثيقة السيادة عقب محادثات مع رئيس الوزراء علي الزيدي، بوساطة من زعيم منظمة بدر هادي العامري. ولم تعلن الكتائب صراحة موافقتها على تسليم سلاحها.",
-    "title_en": "Kataib Hezbollah reaffirms sovereignty pact",
-    "body_en": "Kataib Hezbollah reaffirmed its commitment to the Sovereignty Document after talks with Prime Minister Ali al-Zaidi. Badr leader Hadi al-Amiri brokered the meeting. The group did not clearly agree to hand over its weapons."
-  },
-  {
-    "cat": "security",
-    "country": "ئێران",
-    "at": "2026-12-30T06:00:00Z",
-    "title": "ئێران هۆشداری دا بە کۆریای باشوور لەسەر ئەرکی دەریایی",
-    "body": "پەرلەمانی کۆریای باشوور بە 215 دەنگ دژی 14 دەنگ، ناوچەی کاری یەکەی دەریایی چیۆنگهێی فراوان کرد بۆ ئاوەکانی باشووری عومان. بەقایی وتەبێژی دەرەوەی ئێران وتی سیئۆل بەرپرسیار دەبێت لە دەرئەنجامەکان. سیئۆل دەڵێت ئەرکەکە بۆ پاراستنی کەشتیوانییە.",
-    "title_ar": "إيران تحذر كوريا الجنوبية من توسيع مهمتها البحرية",
-    "body_ar": "وافق البرلمان الكوري الجنوبي بأغلبية 215 صوتا مقابل 14 على توسيع منطقة عمل وحدة تشونغهاي البحرية لتشمل المياه جنوب عُمان. وقال المتحدث باسم الخارجية الإيرانية إسماعيل بقائي إن سيول ستتحمل عواقب القرار، بينما تؤكد سيول أن المهمة لحماية الملاحة.",
-    "title_en": "Iran warns South Korea over naval mission",
-    "body_en": "South Korea's parliament voted 215 to 14 to expand the Cheonghae naval unit's area to waters south of Oman. Iranian spokesman Esmaeil Baghaei said Seoul will be held responsible for the consequences. Seoul says the mission protects shipping."
-  },
-  {
-    "cat": "politics",
-    "country": "ئەمریکا",
-    "at": "2026-12-30T05:30:00Z",
-    "title": "ترەمپ: ڕووبیۆ مەرجەکانی ئەمریکای گەیاندە کووبا",
-    "body": "ترەمپ دەڵێت مارکۆ ڕووبیۆی ناردووە بۆ گەیاندنی مەرجەکانی ئەمریکا بە کووبا و ڕۆژانە قسە لەگەڵ سەرکردەکانی کووبا دەکات. نوێنەری کووبا لە نەتەوە یەکگرتووەکان دەڵێت لە دوای هێرشەکانەوە هیچ گفتوگۆیەک لەگەڵ ئەمریکا نەبووە.",
-    "title_ar": "ترامب: روبيو سلّم كوبا الشروط الأمريكية",
-    "body_ar": "قال ترامب إنه أوفد ماركو روبيو لتسليم كوبا الشروط الأمريكية، وإنه يتحدث مع القادة الكوبيين يوميا. في المقابل، قال مندوب كوبا لدى الأمم المتحدة إنه لم تجر أي محادثات مع واشنطن منذ الضربات.",
-    "title_en": "Trump says Rubio delivered US terms to Cuba",
-    "body_en": "Trump says he sent Marco Rubio to deliver US terms to Cuba and that Rubio talks with Cuban leaders daily. Cuba's UN envoy says there have been no talks with the US since the strikes."
-  },
-  {
-    "cat": "security",
-    "country": "ئێران",
-    "at": "2026-12-30T05:00:00Z",
-    "title": "ئێران دەڵێت چەند تانکەرێک لە هورمز بەر مین کەوتوون",
-    "body": "هێزی دەریایی ئێران وتی 3 تانکەر لە شەوی ڕابردوودا بەر مین کەوتوون و ئاگریان گرتووە. سوپای پاسداران وتی 2 تانکەری تر تەقینەوە و ئاگریان گرت. ئەم بانگەشانە هێشتا پشتڕاست نەکراونەتەوە.",
-    "title_ar": "إيران تقول إن ناقلات أصابتها ألغام في هرمز",
-    "body_ar": "قالت البحرية الإيرانية إن 3 ناقلات اصطدمت بألغام واشتعلت فيها النيران خلال الليل. وأضاف الحرس الثوري أن ناقلتين أخريين انفجرتا واحترقتا. ولم يتأكد بعد صحة هذه الادعاءات من مصدر مستقل.",
-    "title_en": "Iran says tankers hit mines in Hormuz",
-    "body_en": "Iran's navy said 3 tankers hit mines and caught fire overnight. The Revolutionary Guards said 2 more tankers exploded and burned. The claims are not yet confirmed."
   }
 ]
