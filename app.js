@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20270101d';
+const APPV='20270101e';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -32,9 +32,9 @@ function renewBar(){const n=proLeft();
  return ''}
 
 /* styles live in app.css; if an older cached index.html did not link it, add it here */
-if(!document.querySelector('link[href^="app.css"]'))document.head.insertAdjacentHTML('beforeend','<link rel="stylesheet" href="app.css?v=20270101d">');
+if(!document.querySelector('link[href^="app.css"]'))document.head.insertAdjacentHTML('beforeend','<link rel="stylesheet" href="app.css?v=20270101e">');
 /* errors on users' phones are sent to our server (each one once, at most 5 per visit) so we can fix them */
-(()=>{if(window.BYREX_PREVIEW||!/^https:/.test(location.protocol))return;const seen=new Set();const send=(m,s,st)=>{try{m=String(m||'').slice(0,300);if(!m||m==='Script error.'||seen.size>=5||seen.has(m))return;if(s&&!String(s).includes(location.host))return;seen.add(m);const b=JSON.stringify({m,s:String(s||''),st:String(st||'').slice(0,300),p:location.hash,v:'20270101d'});if(navigator.sendBeacon)navigator.sendBeacon('/api/err',new Blob([b],{type:'application/json'}));else fetch('/api/err',{method:'POST',body:b,keepalive:true})}catch(e){}};
+(()=>{if(window.BYREX_PREVIEW||!/^https:/.test(location.protocol))return;const seen=new Set();const send=(m,s,st)=>{try{m=String(m||'').slice(0,300);if(!m||m==='Script error.'||seen.size>=5||seen.has(m))return;if(s&&!String(s).includes(location.host))return;seen.add(m);const b=JSON.stringify({m,s:String(s||''),st:String(st||'').slice(0,300),p:location.hash,v:'20270101e'});if(navigator.sendBeacon)navigator.sendBeacon('/api/err',new Blob([b],{type:'application/json'}));else fetch('/api/err',{method:'POST',body:b,keepalive:true})}catch(e){}};
 window.addEventListener('error',e=>{if(e&&e.message)send(e.message,(e.filename||'')+':'+(e.lineno||0)+':'+(e.colno||0),e.error&&e.error.stack)});
 window.addEventListener('unhandledrejection',e=>{const r=e&&e.reason;if(r&&(r.name==='AbortError'||/Failed to fetch|NetworkError|Load failed|network/i.test(String(r.message||r))))return;send('promise: '+(r&&r.message||r),location.host,r&&r.stack)})})();
 /* weak phones (2 GB memory or less): drop the glass blur on bars that sit over scrolling content */
@@ -179,11 +179,16 @@ const predFor=n=>{if(!n.pred||n.pred==='locked')return null;if(Date.parse(n.at)<
 const ZF={};const zp=(d,tz)=>{const f=ZF[tz]||(ZF[tz]=new Intl.DateTimeFormat('en-US',{timeZone:tz,hour:'numeric',weekday:'short',hourCycle:'h23'}));const o={};f.formatToParts(d).forEach(p=>o[p.type]=p.value);return {h:+o.hour%24,w:o.weekday}};
 // full closures of gold, silver and index trading (CME Globex): shut from 17:00 New York the evening before; each is a Friday, so it runs into the weekend
 const MKTH=['2027-01-01','2027-03-26','2027-12-24'];const NYD=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'});
-function mktOff(d){const ny=zp(d,'America/New_York');return ny.w==='Sat'||(ny.w==='Fri'&&ny.h>=17)||(ny.w==='Sun'&&ny.h<17)||MKTH.includes(NYD.format(d))||(ny.h>=17&&MKTH.includes(NYD.format(new Date(+d+864e5))))}
-function light(){const d=new Date(),ny=zp(d,'America/New_York');
- if(mktOff(d))return ['x','بازاڕ داخراوە','بازاڕ یەکشەممە شەو دووبارە ئەکرێتەوە'];
+// US holidays when trading only stops early: [Nasdaq, gold and silver] in New York minutes; back at 18:00 the same day, or on Sunday when it is a Friday
+const MKTE={'2027-01-18':[780,870],'2027-02-15':[780,870],'2027-05-31':[780,870],'2027-06-18':[780,780],'2027-07-05':[780,870],'2027-09-06':[780,870],'2027-11-25':[780,870],'2027-11-26':[795,885]};
+const usHol=d=>{const k=NYD.format(d);return !!MKTE[k]&&k!=='2027-11-26'};
+function mktEarly(d,k){const e=MKTE[NYD.format(d)];if(!e)return false;const ny=zp(d,'America/New_York'),m=ny.h*60+d.getUTCMinutes();return m>=e[k==='NAS100'?0:1]&&m<1080}
+function mktOff(d,k){const ny=zp(d,'America/New_York');return ny.w==='Sat'||(ny.w==='Fri'&&ny.h>=17)||(ny.w==='Sun'&&ny.h<18)||MKTH.includes(NYD.format(d))||(ny.h>=17&&MKTH.includes(NYD.format(new Date(+d+864e5))))||mktEarly(d,k)}
+function light(k){const d=new Date(),ny=zp(d,'America/New_York');
+ if(mktOff(d,k))return ['x','بازاڕ داخراوە',mktEarly(d,k)&&ny.w!=='Fri'?'پشووی ئەمریکایە، بازاڕ ئەمشەو دووبارە دەکرێتەوە':'بازاڕ یەکشەممە شەو دووبارە ئەکرێتەوە'];
  const now=Date.now(),near=D.news.find(n=>(n.imp||0)>=3&&Date.parse(n.at)-now<3600e3&&now-Date.parse(n.at)<1800e3);
  if(near)return ['r','ئاگادار بە، هەواڵی بەهێز نزیکە',esc(near.name)+' · '+fTime(near.at)];
+ if(usHol(d)&&ny.h>=8&&ny.h<17)return ['y','بازاڕ هێمنە','ئەمڕۆ پشووی ئەمریکایە'];
  const lo=zp(d,'Europe/London'),nyo=ny.h>=8&&ny.h<17,lon=lo.h>=8&&lo.h<17;
  if(lon&&nyo)return ['g','باشترین کاتی بازاڕە','لەندەن و نیویۆرک پێکەوە کراوەن'];
  if(lon||nyo)return ['g','بازاڕ چالاکە',lon?'سێشنی لەندەن کراوەیە':'سێشنی نیویۆرک کراوەیە'];
@@ -942,7 +947,7 @@ function rexoCard(k,t,d,cta){return `<${cta?'a href="#rexo"':'div'} class="rxc c
 // which trading sessions are open now (local working hours of each centre; weekend = none)
 function sessNow(){const d=new Date(),ny=zp(d,'America/New_York');if(mktOff(d))return [];
  const o=(tz,a,b)=>{const h=zp(d,tz).h;return h>=a&&h<b},s=[];
- if(o('Australia/Sydney',7,16))s.push('سیدنی');if(o('Asia/Tokyo',9,18))s.push('تۆکیۆ');if(o('Europe/London',8,17))s.push('لەندەن');if(ny.h>=8&&ny.h<17)s.push('نیویۆرک');return s}
+ if(o('Australia/Sydney',7,16))s.push('سیدنی');if(o('Asia/Tokyo',9,18))s.push('تۆکیۆ');if(o('Europe/London',8,17))s.push('لەندەن');if(ny.h>=8&&ny.h<17&&!usHol(d))s.push('نیویۆرک');return s}
 function sessSeg(){const s=sessNow();return ['سیدنی','تۆکیۆ','لەندەن','نیویۆرک'].map(n=>`<span class="${s.includes(n)?'on':''}"><i></i><em>${n}</em></span>`).join('')}
 function sessTxt(){const s=sessNow();return s.length?'سێشنی '+s.join(' و '):''}
 // smooth line through the points
@@ -978,7 +983,7 @@ function hxQ(){const h=$('hrx');if(!h)return;const N=v=>Number(v).toLocaleString
   const cc=sl.querySelector('.hrc');if(cc&&c!=null){const u=c>=0;cc.style.visibility='';cc.className='chg hrc'+(u?'':' dn');cc.innerHTML=`<svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor"><path d="${u?'M12 5l8 12H4z':'M12 19L4 7h16z'}"/></svg><span class="ltr">${Math.abs(c).toFixed(2)}%</span>`}
   const dd=sl.querySelector('.hrd');if(dd)dd.textContent=dl;const du=sl.querySelector('.hru');if(du){const z=QD&&QD.iqd;du.textContent=z&&z.t?' · نوێکراوە '+fTime(z.t):''}
   const gg=sl.querySelector('.hrg'),sp=k==='IQD'?(QD&&QD.iqd&&QD.iqd.hist):(qx(k)||{}).spark;if(gg&&sp&&sp.length>2){const h2=nHero(sp);if(gg._k!==h2){gg._k=h2;gg.innerHTML=h2}}});
- h.querySelectorAll('.hr-s[data-hs="XAGUSD"] .hrl,.hr-s[data-hs="NAS100"] .hrl').forEach(e=>{const l=light();const t=`<i class="${l[0]}"></i>${l[1]}`;if(e.innerHTML!==t)e.innerHTML=t})}
+ h.querySelectorAll('.hr-s[data-hs="XAGUSD"] .hrl,.hr-s[data-hs="NAS100"] .hrl').forEach(e=>{const l=light(e.closest('.hr-s').dataset.hs);const t=`<i class="${l[0]}"></i>${l[1]}`;if(e.innerHTML!==t)e.innerHTML=t})}
 function vHome(){const l=light(),st=trackStats(),nb=nextBig(),la=D.latestFull||D.done||null,G=QD&&QD.gold_iq,N=v=>Number(v).toLocaleString('en-US'),ss=sessTxt();
  const sv=p=>`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`,cap='<path d="M2.5 9.5 12 5l9.5 4.5L12 14z"/><path d="M6.5 11.6V16c1.5 1.4 3.4 2.1 5.5 2.1s4-.7 5.5-2.1v-4.4"/><path d="M21.5 9.5v4.8"/>';
  const chev='<svg class="nchev" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>';
@@ -1402,7 +1407,7 @@ setInterval(tick,1000);
 // Auto update: when a newer version is published, the app reloads itself once (no button needed)
 async function verCheck(){try{const j=await (await fetch('/version.json?t='+Date.now(),{cache:'no-store'})).json();if(j&&j.v&&j.v!==APPV&&sessionStorage.getItem('byx_rl')!==j.v){sessionStorage.setItem('byx_rl',j.v);location.reload()}}catch(e){}}
 setTimeout(verCheck,4000);setTimeout(()=>payStatus(false),5500);setTimeout(accCheck,5000);gateCheck();setTimeout(chPeek,3500);setTimeout(pushDev,6000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)verCheck()});
-setInterval(()=>{const lt=$('light');if(lt){const l=light();lt.innerHTML=`<i class="${l[0]}"></i>${l[1]}`}const sx=$('lsess');if(sx){const t=sessTxt();if(sx.textContent!==t&&sx.dataset.k!==t){sx.dataset.k=t;sx.textContent=t}}const sg=$('lsegs');if(sg){const h=sessSeg();if(sg._k!==h){sg._k=h;sg.innerHTML=h}}},30000);
+setInterval(()=>{hxQ();const lt=$('light');if(lt){const l=light();lt.innerHTML=`<i class="${l[0]}"></i>${l[1]}`}const sx=$('lsess');if(sx){const t=sessTxt();if(sx.textContent!==t&&sx.dataset.k!==t){sx.dataset.k=t;sx.textContent=t}}const sg=$('lsegs');if(sg){const h=sessSeg();if(sg._k!==h){sg._k=h;sg.innerHTML=h}}},30000);
 setInterval(()=>{if($('mq')||$('mstrip')||$('hsp'))mountQuotes(true)},300000);
 setInterval(()=>{const e=$('hnc');if(e)e.innerHTML=cdHTML(e.dataset.at)},20000);
 setInterval(()=>{if(($('mq')||$('mstrip')||$('hsp'))&&!document.hidden)liveQ()},30000);
