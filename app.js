@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20270101c';
+const APPV='20270101d';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -32,9 +32,9 @@ function renewBar(){const n=proLeft();
  return ''}
 
 /* styles live in app.css; if an older cached index.html did not link it, add it here */
-if(!document.querySelector('link[href^="app.css"]'))document.head.insertAdjacentHTML('beforeend','<link rel="stylesheet" href="app.css?v=20270101c">');
+if(!document.querySelector('link[href^="app.css"]'))document.head.insertAdjacentHTML('beforeend','<link rel="stylesheet" href="app.css?v=20270101d">');
 /* errors on users' phones are sent to our server (each one once, at most 5 per visit) so we can fix them */
-(()=>{if(window.BYREX_PREVIEW||!/^https:/.test(location.protocol))return;const seen=new Set();const send=(m,s,st)=>{try{m=String(m||'').slice(0,300);if(!m||m==='Script error.'||seen.size>=5||seen.has(m))return;if(s&&!String(s).includes(location.host))return;seen.add(m);const b=JSON.stringify({m,s:String(s||''),st:String(st||'').slice(0,300),p:location.hash,v:'20270101c'});if(navigator.sendBeacon)navigator.sendBeacon('/api/err',new Blob([b],{type:'application/json'}));else fetch('/api/err',{method:'POST',body:b,keepalive:true})}catch(e){}};
+(()=>{if(window.BYREX_PREVIEW||!/^https:/.test(location.protocol))return;const seen=new Set();const send=(m,s,st)=>{try{m=String(m||'').slice(0,300);if(!m||m==='Script error.'||seen.size>=5||seen.has(m))return;if(s&&!String(s).includes(location.host))return;seen.add(m);const b=JSON.stringify({m,s:String(s||''),st:String(st||'').slice(0,300),p:location.hash,v:'20270101d'});if(navigator.sendBeacon)navigator.sendBeacon('/api/err',new Blob([b],{type:'application/json'}));else fetch('/api/err',{method:'POST',body:b,keepalive:true})}catch(e){}};
 window.addEventListener('error',e=>{if(e&&e.message)send(e.message,(e.filename||'')+':'+(e.lineno||0)+':'+(e.colno||0),e.error&&e.error.stack)});
 window.addEventListener('unhandledrejection',e=>{const r=e&&e.reason;if(r&&(r.name==='AbortError'||/Failed to fetch|NetworkError|Load failed|network/i.test(String(r.message||r))))return;send('promise: '+(r&&r.message||r),location.host,r&&r.stack)})})();
 /* weak phones (2 GB memory or less): drop the glass blur on bars that sit over scrolling content */
@@ -177,8 +177,11 @@ const predFor=n=>{if(!n.pred||n.pred==='locked')return null;if(Date.parse(n.at)<
 
 /* ---------- market time ---------- */
 const ZF={};const zp=(d,tz)=>{const f=ZF[tz]||(ZF[tz]=new Intl.DateTimeFormat('en-US',{timeZone:tz,hour:'numeric',weekday:'short',hourCycle:'h23'}));const o={};f.formatToParts(d).forEach(p=>o[p.type]=p.value);return {h:+o.hour%24,w:o.weekday}};
+// full closures of gold, silver and index trading (CME Globex): shut from 17:00 New York the evening before; each is a Friday, so it runs into the weekend
+const MKTH=['2027-01-01','2027-03-26','2027-12-24'];const NYD=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'});
+function mktOff(d){const ny=zp(d,'America/New_York');return ny.w==='Sat'||(ny.w==='Fri'&&ny.h>=17)||(ny.w==='Sun'&&ny.h<17)||MKTH.includes(NYD.format(d))||(ny.h>=17&&MKTH.includes(NYD.format(new Date(+d+864e5))))}
 function light(){const d=new Date(),ny=zp(d,'America/New_York');
- if(ny.w==='Sat'||(ny.w==='Fri'&&ny.h>=17)||(ny.w==='Sun'&&ny.h<17))return ['x','بازاڕ داخراوە','بازاڕ یەکشەممە شەو دووبارە ئەکرێتەوە'];
+ if(mktOff(d))return ['x','بازاڕ داخراوە','بازاڕ یەکشەممە شەو دووبارە ئەکرێتەوە'];
  const now=Date.now(),near=D.news.find(n=>(n.imp||0)>=3&&Date.parse(n.at)-now<3600e3&&now-Date.parse(n.at)<1800e3);
  if(near)return ['r','ئاگادار بە، هەواڵی بەهێز نزیکە',esc(near.name)+' · '+fTime(near.at)];
  const lo=zp(d,'Europe/London'),nyo=ny.h>=8&&ny.h<17,lon=lo.h>=8&&lo.h<17;
@@ -398,9 +401,19 @@ function chPaint(scroll){const el=$('cms');if(!el)return;el.innerHTML=chList();c
 const RM={room:'all',m:[],busy:false,poll:0,owner:false,muted:false,loaded:false};
 const RMERR={slow:'کەمێک چاوەڕێ بکە، هەر 5 چرکە جارێک دەتوانیت بنووسیت.',link:'ناردنی لینک و ئەکاونت لە چاتدا ڕێگەپێدراو نییە.',muted:'ناتوانیت لە چاتی گشتی بنووسیت، چونکە یاساکانی چاتت شکاندووە.',banned:'لە چاتی گشتی دەرکرایت، چونکە یاساکانی چاتت شکاند (ڕیکلام، سیگناڵ، جنێو یان شتی نایاسایی).',long:'نامەکە درێژە، تەنها 300 پیت.',login:'سەرەتا بە تێلێگرام بچۆ ژوورەوە.',net:'ئینتەرنێت نییە.'};
 function rmTime(at){const d=iq(at);return `${d.hour}:${d.minute}`}
+const RMC=['#E4C27A','#7FC8F8','#8FD9A8','#F4A78B','#C7B1F5','#F2B5D4','#9ADBD3'];
+const rmCol=n=>{let h=0;for(const c of String(n||''))h=(h*31+c.codePointAt(0))>>>0;return RMC[h%RMC.length]};
+const rmAva=m=>m.o?'<span class="rma by"><img src="logo-g.png" alt=""></span>':`<span class="rma" style="--nc:${rmCol(m.n)}">${esc(String(m.n||'?').trim().charAt(0).toUpperCase())}${avImg(m.a)}</span>`;
+const rmDay=at=>{const k=d=>{const o=iq(d);return o.year+'-'+o.month+'-'+o.day},t=k(at);return t===k(Date.now())?'ئەمڕۆ':t===k(Date.now()-864e5)?'دوێنێ':`${+iq(at).day}/${+iq(at).month}`};
 function rmList(){if(!RM.loaded)return '<div class="rm-e">...</div>';if(!RM.m.length)return `<div class="rm-e">${ic('chat',28,1.8)}<b>یەکەم کەس بە کە قسە دەکات</b><small>سڵاو لە ترەیدەرەکانی تر بکە</small></div>`;
- let prev='';return RM.m.map(m=>{const same=prev===(m.me?'me':m.n);prev=m.me?'me':m.n;
-  return `<div class="rmm${m.me?' me':''}${m.o?' own':''}${same?' cont':''}">${!m.me&&!same?`<small class="rmn">${m.a?`<span class="rmav">${avImg(m.a)}</span>`:''}${m.o?`<span class="rmb">${ic('check',10,3)}</span>`:''}${esc(m.n)}</small>`:''}<p>${esc(m.x)}<time class="ltr">${rmTime(m.at)}</time></p>${RM.owner&&!m.me?`<span class="rmo"><button type="button" data-rdel="${m.id}" aria-label="سڕینەوە">${ic('x',13,2.4)}</button>${m.u?`<button type="button" data-rmute="${m.u}" aria-label="بێدەنگکردن">${ic('bell',13,2.2)}</button>`:''}</span>`:''}</div>`}).join('')}
+ let prev='',day='';return RM.m.map((m,i)=>{const who=x=>x?(x.me?'me':x.o?'by':x.n):'',d=rmDay(m.at),nd=d!==day;if(nd)prev='';day=d;const same=prev===who(m);prev=who(m);const nx=RM.m[i+1],last=!nx||who(nx)!==who(m)||rmDay(nx.at)!==d;
+  return `${nd?`<div class="rmd"><span>${d}</span></div>`:''}<div class="rmm${m.me?' me':''}${m.o?' own':''}${same?' cont':''}${last?' end':''}" style="--nc:${rmCol(m.n)}">${m.me?'':last?rmAva(m):'<i class="rma no"></i>'}<div class="rmx">${!m.me&&!same?`<small class="rmn">${esc(m.n)}${m.o?`<span class="rmb">${ic('check',10,3)}</span>`:''}</small>`:''}<p>${esc(m.x)}<time class="ltr">${rmTime(m.at)}</time></p></div>${RM.owner&&!m.me?`<span class="rmo"><button type="button" data-rdel="${m.id}" aria-label="سڕینەوە">${ic('x',13,2.4)}</button>${m.u?`<button type="button" data-rmute="${m.u}" aria-label="بێدەنگکردن">${ic('bell',13,2.2)}</button>`:''}</span>`:''}</div>`}).join('')}
+// the rules people see are the ones room.js enforces
+const RMRULES=[['ڕیکلام مەکە','ژمارەی مۆبایل، کەناڵ، گروپ و پەیج دامەنێ.'],['لینک مەنێرە','هیچ لینک و ئەکاونتێک ڕێگەپێدراو نییە.'],['سیگناڵ دامەنێ','کڕین و فرۆشتن بە نرخ و ستۆپ و ئامانجەوە مەنووسە.'],['جنێو مەدە','ڕێز لە هەمووان بگرە.'],['باسی شتی نایاسایی مەکە','وەک قومار، ماددەی هۆشبەر و هاک.']];
+const rmNo=`<span class="rno">${['ڕیکلام','لینک','سیگناڵ','جنێو'].map(x=>`<em>${ic('x',11,3)}${x}</em>`).join('')}</span>`;
+function rmRules(first){if(document.querySelector('.agr.rmk'))return;const o=document.createElement('div');o.className='agr rmk';o.innerHTML=`<div class="agr-s" role="dialog" aria-modal="true" aria-labelledby="rmkT"><span class="rmk-i">${ic('shield',30,1.9)}</span><b id="rmkT" class="agr-t">یاساکانی چات</b><p class="agr-p">پێش ئەوەی بنووسیت، ئەمانە بزانە</p><ol class="rmk-l">${RMRULES.map((r,i)=>`<li><i>${i+1}</i><span><b>${r[0]}</b><small>${r[1]}</small></span></li>`).join('')}</ol><div class="rmk-w">${ic('lock',18,2)}<span>هەر کەسێک یاسایەک بشکێنێ، یەکسەر لە چات دەردەکرێ و نامەکانی دەسڕدرێنەوە.</span></div><button type="button" class="btn pri" data-rok>${first?'تێگەیشتم، با دەست پێ بکەین':'تێگەیشتم'}</button></div>`;
+ document.body.appendChild(o);const c=()=>{ls.set('byx_rmr','1');o.classList.add('out');setTimeout(()=>o.remove(),250)};o.onclick=e=>{if(e.target.closest('[data-rok]')||(!first&&e.target===o))c()}}
+document.addEventListener('click',e=>{if(e.target.closest('[data-rules]'))rmRules()});
 const AVU=a=>{if(!a)return '';const p=String(a).split('.');return /^[0-9a-f]{16}$/.test(p[0])?`/api/av/img/${p[0]}?v=${encodeURIComponent(p[1]||'')}`:''};
 const avImg=a=>{const u=AVU(a);return u?`<img src="${u}" alt="" loading="lazy" onerror="this.remove()">`:''};
 const AVWHY={nudity:'وێنەی ڕووت ڕێگەپێدراو نیە.',sexual:'وێنەی سێکسی ڕێگەپێدراو نیە.',ads:'وێنەی ڕیکلام، ژمارە، لینک، کەناڵ یان سیگناڵ ڕێگەپێدراو نیە.',violence:'وێنەی توندوتیژی ڕێگەپێدراو نیە.',drugs:'وێنەی ماددەی هۆشبەر ڕێگەپێدراو نیە.',hate:'ئەم جۆرە وێنەیە ڕێگەپێدراو نیە.'};
@@ -437,18 +450,22 @@ async function banList(){const o=document.createElement('div');o.className='agr'
 function rmPaint(scroll){const el=$('rmm');if(!el)return;const V0=$('vw'),atEnd=V0.clientHeight+V0.scrollTop>=V0.scrollHeight-80;el.innerHTML=rmList();const bb=$('rmbans');if(bb)bb.hidden=!RM.owner;const mt=$('rmmt');if(mt){mt.hidden=!RM.muted;mt.innerHTML=RM.ban?banCard(RM.ban):trS('ناتوانیت لە چاتی گشتی بنووسیت، چونکە یاساکانی چاتت شکاندووە.')}const cb=document.querySelector('.cbar');if(cb)cb.hidden=!!RM.muted;
  if(scroll||atEnd)requestAnimationFrame(()=>scrollTo({top:1e9,behavior:RM.loaded&&!scroll?'smooth':'auto'}))}
 function hcAgo(t){const m=Math.max(0,Math.round((Date.now()-t)/6e4));return m<1?'ئێستا':m<60?m+' خولەک':m<1440?Math.round(m/60)+' کاتژمێر':Math.round(m/1440)+' ڕۆژ'}
-function hcRow(m,k,st){return `<div class="hl-r${m.o?' own':''}${st?' st':''}" data-id="${esc(m.id||'')}"${st?` style="animation-delay:${k*.22}s"`:''}><span class="hl-a">${esc(String(m.n||'?').trim().charAt(0).toUpperCase())}${avImg(m.a)}</span><p><b>${esc(m.n||'')}${m.o&&!/byrex/i.test(m.n||'')?' <em>BYREX</em>':''}</b> ${esc(m.x||'')}</p></div>`}
-function hcRows(M,st){const L=(M||[]).slice(-6);if(!L.length)return `<p class="hl-e">${trS('هێشتا کەس قسەی نەکردووە. یەکەم کەس بە!')}</p>`;return L.map((m,k)=>hcRow(m,k,st)).join('')}
+function hcRow(m,k,st){return `<div class="hl-r${m.o?' own':''}${m.me?' me':''}" data-id="${esc(m.id||'')}"${st?` style="animation-delay:${k*.18}s"`:''}>${rmAva(m)}<p><b style="--nc:${rmCol(m.n)}">${esc(m.n||'')}</b><span dir="auto">${esc(m.x||'')}</span></p><small>${hcAgo(+new Date(m.at))}</small></div>`}
+const HCN=2;function hcRows(M,st){const L=(M||[]).slice(-HCN);if(!L.length)return `<p class="hl-e">${trS('هێشتا کەس قسەی نەکردووە. یەکەم کەس بە!')}</p>`;return L.map((m,k)=>hcRow(m,k,st)).join('')}
+const hcCard=()=>`<div class="hcx" id="hcx"><a class="hcx-h" href="#room"><span class="hcx-i">${ic('chat',24,1.9)}</span><span class="hm-ct"><b>چاتی گشتی</b><small>لەگەڵ ترەیدەرەکانی تر قسە بکە</small></span><span class="nlive"><i></i>زیندوو</span></a>
+  <a class="hcx-m" id="hcm" href="#room">${RM.m.length?hcRows(RM.m):ls.get('byx_sess')?'<i class="hcx-s"></i><i class="hcx-s"></i>':'<p class="hl-e">بچۆ ژوورەوە تا نامەکان ببینیت و قسە بکەیت.</p>'}</a>
+  <a class="hcx-b" href="#room"><span>نامەکەت بنووسە...</span><i>${ic('send',18,2)}</i></a>
+  <button type="button" class="hcx-r" data-rules>${ic('shield',15,2.1)}<b>یاساکان</b>${rmNo}</button></div>`;
 let HCT=0;async function homeChat(){clearTimeout(HCT);if(!ls.get('byx_sess')||!$('hcm'))return;
- if(!document.hidden){const j=await api('room/list',{sess:ls.get('byx_sess'),dev:devId(),room:'all'}).catch(()=>({}));if(j&&j.ok){RM.m=j.m;const e=$('hcm');if(e){const L=j.m.slice(-6),have=new Set([...e.querySelectorAll('.hl-r')].map(x=>x.dataset.id));if(!e.querySelector('.hl-r')||[...have].some(id=>!L.some(m=>m.id===id))&&!L.some(m=>have.has(m.id))){e.innerHTML=hcRows(j.m,true)}else{const nw=L.filter(m=>!have.has(m.id));nw.forEach((m,k)=>{const d=document.createElement('div');d.innerHTML=hcRow(m,k,false);const r=d.firstChild;r.classList.add('nw');r.style.animationDelay=(k*.35)+'s';e.appendChild(r)});const R=[...e.querySelectorAll('.hl-r')];R.slice(0,Math.max(0,R.length-6)).forEach(x=>x.remove())}}}}
+ if(!document.hidden){const j=await api('room/list',{sess:ls.get('byx_sess'),dev:devId(),room:'all'}).catch(()=>({}));if(j&&j.ok){RM.m=j.m;const e=$('hcm');if(e){const L=j.m.slice(-HCN),have=new Set([...e.querySelectorAll('.hl-r')].map(x=>x.dataset.id));if(!e.querySelector('.hl-r')||[...have].some(id=>!L.some(m=>m.id===id))&&!L.some(m=>have.has(m.id))){e.innerHTML=hcRows(j.m,true)}else{const nw=L.filter(m=>!have.has(m.id));nw.forEach((m,k)=>{const d=document.createElement('div');d.innerHTML=hcRow(m,k,false);const r=d.firstChild;r.classList.add('nw');r.style.animationDelay=(k*.35)+'s';e.appendChild(r)});const R=[...e.querySelectorAll('.hl-r')];R.slice(0,Math.max(0,R.length-HCN)).forEach(x=>x.remove())}}}}
  HCT=setTimeout(()=>{if(location.hash===''||location.hash==='#home')homeChat()},20000)}
 async function rmLoad(first){if(!ls.get('byx_sess'))return;const j=await api('room/list',{sess:ls.get('byx_sess'),dev:devId(),room:RM.room});if(j.ok){const ch=j.m.length!==RM.m.length||(j.m.at(-1)||{}).id!==(RM.m.at(-1)||{}).id;RM.m=j.m;RM.owner=j.owner;RM.muted=j.muted;const bch=JSON.stringify(j.ban||null)!==JSON.stringify(RM.ban||null)||!!j.muted!==!!RM._mu||!!j.owner!==!!RM._ow;RM._mu=!!j.muted;RM._ow=!!j.owner;RM.ban=j.ban||null;const was=RM.loaded;RM.loaded=true;if(ch||!was||bch)rmPaint(first)}}
 async function rmSend(v){v=(v||'').replace(/\s+/g,' ').trim();if(!v||RM.busy)return;const n=$('rmn');RM.busy=true;
  const j=await api('room/send',{sess:ls.get('byx_sess'),dev:devId(),room:RM.room,text:v});RM.busy=false;
  if(j.ok){RM.m=j.m;rmPaint(true);if(n)n.hidden=true}else if(j.err==='banned'){RM.muted=true;RM.ban=j.ban||null;RM.m=RM.m.filter(m=>!m.me);rmPaint(true);const i=$('rmt');if(i)i.value='';if(n){n.textContent=RMERR.banned;n.hidden=false}}else{const i=$('rmt');if(i&&!i.value)i.value=v;if(n){n.textContent=RMERR[j.err]||'نامەکە نەنێردرا.';n.hidden=false}}}
 function vRoom(){const me=ls.get('byx_sess');
- return `<div class="chd"><a class="ib" href="#home" aria-label="گەڕانەوە">${ic('back',18,2)}</a><span class="hav rmh">${ic('chat',20,2)}</span><div class="hnm" style="flex:1"><b>چاتی گشتی</b><small>قسە لەگەڵ ترەیدەرەکانی تر</small></div><button type="button" class="ib" id="rmbans" data-rbans aria-label="دەرکراوەکان"${RM.owner?'':' hidden'}>${ic('shield',18,2)}</button></div>
- <div class="rmr">${ic('shield',14,2.2)}<span>ڕێز لە یەکتر بگرن. ڕیکلام، لینک، سیگناڵ، جنێو و هەر شتێکی نایاسایی = دەرکردنی یەکسەر لە چات.</span></div>
+ return `<i class="rmbg" aria-hidden="true"></i><div class="rmtop"><div class="chd"><a class="ib" href="#home" aria-label="گەڕانەوە">${ic('back',18,2)}</a><span class="hav rmh">${ic('chat',22,2)}</span><div class="hnm" style="flex:1"><b>چاتی گشتی</b><small class="nlive"><i></i>زیندوو</small></div><button type="button" class="ib" id="rmbans" data-rbans aria-label="دەرکراوەکان"${RM.owner?'':' hidden'}>${ic('lock',18,2)}</button></div>
+ <button type="button" class="rmr" data-rules>${ic('shield',16,2.1)}<b>یاساکان</b>${rmNo}</button></div>
  ${me?`<div class="rml" id="rmm">${rmList()}</div><div class="rmmt" id="rmmt" hidden>ناتوانیت لە چاتی گشتی بنووسیت، چونکە یاساکانی چاتت شکاندووە.</div>
  <div class="cbar"><div class="rmerr" id="rmn" hidden></div><form class="cin" id="rmf"><input id="rmt" placeholder="نامەکەت بنووسە..." autocomplete="off" maxlength="300" enterkeyhint="send"><button type="submit" aria-label="ناردن">${ic('send',20,2)}</button></form></div>`
  :`<div class="rm-e" style="margin-top:30px">${ic('chat',30,1.8)}<b>بۆ بەشداربوون لە چاتەکە بچۆ ژوورەوە</b><small>بە هەژماری تێلێگرامەکەت، بە یەک کلیک</small><button type="button" class="btn pri" data-rlogin style="margin-top:12px">${ic('tg',18,1.8)}چوونەژوورەوە</button></div>`}`}
@@ -456,7 +473,7 @@ function rmBind(){const f=$('rmf');if(f)f.onsubmit=e=>{e.preventDefault();const 
  $('vw').onclick=async e=>{if(e.target.closest('[data-rlogin]')){accLogin();return}if(e.target.closest('[data-rbans]')){banList();return}
   const d=e.target.closest('[data-rdel]');if(d){if(confirm2(d))return;const j=await api('room/del',{sess:ls.get('byx_sess'),dev:devId(),room:RM.room,id:d.dataset.rdel});if(j.ok){RM.m=j.m;rmPaint()}return}
   const mu=e.target.closest('[data-rmute]');if(mu){if(confirm2(mu))return;const j=await api('room/mute',{sess:ls.get('byx_sess'),dev:devId(),room:RM.room,uid:mu.dataset.rmute,hours:24});if(j.ok)rmLoad();return}};
- rmPaint(true);rmLoad(true);clearInterval(RM.poll);RM.poll=setInterval(()=>{if(location.hash!=='#room'){clearInterval(RM.poll);return}if(document.visibilityState==='visible')rmLoad()},4000)}
+ if(ls.get('byx_sess')&&!ls.get('byx_rmr'))rmRules(true);rmPaint(true);rmLoad(true);clearInterval(RM.poll);RM.poll=setInterval(()=>{if(location.hash!=='#room'){clearInterval(RM.poll);return}if(document.visibilityState==='visible')rmLoad()},4000)}
 function vRexo(){return `<div class="chd"><a class="ib" href="#home" aria-label="گەڕانەوە">${ic('back',18,2)}</a><span class="hav rx"><img src="img/rx-av4.png" alt="ڕێکسۆ"><i class="on"></i></span><div class="hnm" style="flex:1"><b>ڕێکسۆ</b><small id="chs">هاوڕێی ترەیدەرەکان</small></div></div>${rxBody()}`}
 function rxBody(){return `<div class="ctb" id="ctb" hidden><span>ئێستا لەگەڵ تیمی بایڕێکسیت</span><button type="button" class="btn gh sm" data-bot>گەڕانەوە بۆ ڕێکسۆ</button></div>
  <div class="cms" id="cms">${chList()}</div>
@@ -923,7 +940,7 @@ function rexoSay(){const now=Date.now(),hr=+iq(now).hour,greet=hr<12?'بەیان
  return ['wave',`${greet}، ${light()[1]}`]}
 function rexoCard(k,t,d,cta){return `<${cta?'a href="#rexo"':'div'} class="rxc card an"${d?` style="animation-delay:${d}s"`:''}><img src="img/rg-${k}.webp" alt="ڕێکسۆ"><div class="rxb"><small class="rxnm">ڕێکسۆ<i></i></small><p>${t}</p>${cta?`<span class="rxcta">${ic('chat',14,2)}پرسیارت هەیە؟ لێرە بنووسە</span>`:''}</div></${cta?'a':'div'}>`}
 // which trading sessions are open now (local working hours of each centre; weekend = none)
-function sessNow(){const d=new Date(),ny=zp(d,'America/New_York');if(ny.w==='Sat'||(ny.w==='Fri'&&ny.h>=17)||(ny.w==='Sun'&&ny.h<17))return [];
+function sessNow(){const d=new Date(),ny=zp(d,'America/New_York');if(mktOff(d))return [];
  const o=(tz,a,b)=>{const h=zp(d,tz).h;return h>=a&&h<b},s=[];
  if(o('Australia/Sydney',7,16))s.push('سیدنی');if(o('Asia/Tokyo',9,18))s.push('تۆکیۆ');if(o('Europe/London',8,17))s.push('لەندەن');if(ny.h>=8&&ny.h<17)s.push('نیویۆرک');return s}
 function sessSeg(){const s=sessNow();return ['سیدنی','تۆکیۆ','لەندەن','نیویۆرک'].map(n=>`<span class="${s.includes(n)?'on':''}"><i></i><em>${n}</em></span>`).join('')}
@@ -988,7 +1005,7 @@ function vHome(){const l=light(),st=trackStats(),nb=nextBig(),la=D.latestFull||D
   <div class="hc-stk" role="group" aria-label="بازاڕەکان">${HXS.map((x,i)=>x[0]==='NAS100'?'':`<button type="button" data-hxt="${i}" style="--tc:${tc[x[0]]}"${i===HXI?' class="on"':''}>${symIc(x[0])}<span>${({XAUUSD:'زێڕ',XAGUSD:'زیو',IQD:'دۆلار',BTCUSD:'بیتکۆین',NAS100:'ناسداک'})[x[0]]}</span></button>`).join('')}</div>
   <i class="hr-sw" aria-hidden="true"></i><div class="hr-dots" aria-hidden="true">${HXS.map((x,i)=>`<i${i?'':' class="on"'}></i>`).join('')}</div>
   <div class="nss gx-ss" id="lsegs" hidden>${sessSeg()}</div></div>
-  <a class="hm-chat gc hm-chat-top" href="#room"><span class="ric v">${ic('chat',20,1.6)}</span><span class="hm-ct"><b>چاتی گشتی</b><small>لەگەڵ تریدەرەکانی تر قسە بکە</small></span><span class="nlive"><i></i>زیندوو</span>${chev}</a>
+  ${hcCard()}
   ${hmNow(nb)}
   <a class="hm-gc gc" href="#results">${gauge(TS.na?TS.ah/TS.na:0,`<b class="ltr">${TS.na?TS.ah+'/'+TS.na:'—'}</b><small>گەیشتە ئامانج</small>`,'h')}<div class="hm-gi"><b>ئەنجامەکانمان</b><small>هەموو شیکارییە تەواوبووەکان، بە ئاشکرا</small><div class="hm-gs"><span><b class="ltr">${TS.pips?(TS.pips>0?'+':'−')+N(Math.abs(TS.pips)):'—'}</b><small>کۆی پیپ</small></span><span><b class="ltr">${TS.nn?TS.nh+'/'+TS.nn:'—'}</b><small>پێشبینیی هەواڵ</small></span></div></div></a>
   <div class="ntl"><b><em>هەموو</em> نرخەکان!</b><a href="#chart">هەمووی${chev}</a></div><div class="ng" id="hsp">${nRows()}</div>`}
