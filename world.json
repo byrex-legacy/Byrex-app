@@ -1,5 +1,82 @@
 [
   {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2027-01-01T17:50:00Z",
+    "title": "عێراق 3 سەرکردەی داعشی دەستگیر کرد",
+    "body": "دەزگای هەواڵگری نیشتمانیی عێراق ڕایگەیاند 3 سەرکردەی داعشی دەستگیر کردووە دوای بەدواداچوونیان لە چەند وڵاتێکی ناوچەکە. یەکێکیان بە سەرپەرشتیکردنی لەسێدارەدانی چەند پێشمەرگەیەک تۆمەتبارە. شوێنی دەستگیرکردنەکە ئاشکرا نەکراوە.",
+    "title_ar": "العراق يعتقل 3 من قادة داعش",
+    "body_ar": "أعلن جهاز المخابرات الوطني العراقي اعتقال 3 من قادة تنظيم داعش بعد تعقبهم في عدة دول بالمنطقة. ويتهم أحدهم بالإشراف على إعدام عدد من مقاتلي البيشمركة. ولم يكشف عن مكان الاعتقال.",
+    "title_en": "Iraq captures 3 ISIS leaders",
+    "body_en": "Iraq's National Intelligence Service said it captured 3 ISIS leaders after tracking them across several regional countries. One is accused of overseeing the execution of several Peshmerga fighters. The place of arrest was not disclosed."
+  },
+  {
+    "cat": "security",
+    "country": "ئێران",
+    "at": "2027-01-01T16:05:00Z",
+    "title": "ئێران دەڵێت 4 تانکەری نەوت لە هورمز بەر مین کەوتن",
+    "body": "هێزی دەریایی سوپا و سپای پاسداران دەڵێن 4 تانکەر لە دەوروبەری گەرووی هورمز بەر مین کەوتن و ئاگریان گرت. ئێران دەڵێت کەشتییەکان بێ هەماهەنگی چوونەتە ناوچەی قەدەغەکراو. هێشتا پشتڕاست نەکراوەتەوە و ناوی تانکەرەکان و زیانی گیانی ئاشکرا نەکراوە.",
+    "title_ar": "إيران تعلن اصطدام 4 ناقلات نفط بألغام في هرمز",
+    "body_ar": "قالت القوة البحرية للجيش الإيراني والحرس الثوري إن 4 ناقلات اصطدمت بألغام بحرية قرب مضيق هرمز واشتعلت فيها النيران. وتقول طهران إن السفن دخلت منطقة محظورة دون تنسيق. ولم يتأكد ذلك بعد، ولم تكشف أسماء الناقلات أو أي إصابات.",
+    "title_en": "Iran says 4 oil tankers hit mines near Hormuz",
+    "body_en": "Iran's army navy and the IRGC said 4 tankers hit naval mines near the Strait of Hormuz and caught fire. Tehran says the ships entered a restricted area without coordination. Not yet confirmed, and no tanker names or casualties were given."
+  },
+  {
+    "cat": "energy",
+    "country": "جیهان",
+    "at": "2027-01-01T15:30:00Z",
+    "title": "هاتوچۆی گەرووی هورمز 75% کەمتر لە پێش شەڕ",
+    "body": "بەپێی UKMTO، لە 7 ڕۆژی ڕابردوودا 217 کەشتی بە گەرووی هورمزدا تێپەڕیون. ئەمە نزیکەی 75% کەمترە لە ئاستی پێش شەڕ. هەروەها 14 ڕووداوی دەریایی لە هورمز و کەنداوی عومان و کەنداو تۆمار کراون.",
+    "title_ar": "حركة الملاحة في هرمز أقل بنحو 75% من مستواها قبل الحرب",
+    "body_ar": "أفادت هيئة UKMTO بعبور 217 سفينة مضيق هرمز خلال الأيام السبعة الماضية. ويقل ذلك بنحو 75% عن مستويات ما قبل الحرب. كما سجلت الهيئة 14 حادثا بحريا في هرمز وخليج عمان والخليج العربي.",
+    "title_en": "Hormuz traffic about 75% below pre-war levels",
+    "body_en": "UKMTO recorded 217 transits through the Strait of Hormuz in the past 7 days. That is about 75% below pre-war levels. It also logged 14 maritime incidents across Hormuz, the Gulf of Oman and the Gulf."
+  },
+  {
+    "cat": "politics",
+    "country": "ئێران",
+    "at": "2027-01-01T13:20:00Z",
+    "title": "ئێران بە فەرمی میوانداری وەزیرانی دەرەوەی 5 وڵات دەکات",
+    "body": "بەقائی، وتەبێژی وەزارەتی دەرەوەی ئێران، ڕایگەیاند وەزیرانی دەرەوەی سعودیە و میسر و تورکیا و قەتەر و پاکستان سەردانی تاران دەکەن. باسی ئاسایشی ناوچەکە دەکەن. ئێران دەڵێت لەم هەفتەیەدا دەبێت و ئەکسیۆس دەڵێت ڕۆژی یەکشەممەیە.",
+    "title_ar": "إيران تؤكد استضافة وزراء خارجية 5 دول",
+    "body_ar": "أعلن المتحدث باسم الخارجية الإيرانية إسماعيل بقائي أن وزراء خارجية السعودية ومصر وتركيا وقطر وباكستان سيزورون طهران. وسيبحث الاجتماع أمن المنطقة. وقالت طهران إنه سيعقد مطلع الأسبوع، فيما أفاد موقع أكسيوس بأنه يوم الأحد.",
+    "title_en": "Iran confirms it will host 5 foreign ministers",
+    "body_en": "Iran's foreign ministry spokesman Esmaeil Baghaei said the foreign ministers of Saudi Arabia, Egypt, Turkey, Qatar and Pakistan will visit Tehran. They will discuss regional security. Iran said early this week, and Axios reported Sunday."
+  },
+  {
+    "cat": "security",
+    "country": "لوبنان",
+    "at": "2027-01-01T13:00:00Z",
+    "title": "لوبنان: 24 سەرباز لە خۆپیشاندانەکانی سەری ساڵ برینداربوون",
+    "body": "سوپای لوبنان دەڵێت 24 سەرباز و ئەندامی هێزە ئەمنییەکان لە خۆپیشاندانەکانی شەوی سەری ساڵ لە بەیروت بریندار بوون، 2یان بە سەختی. خۆپیشاندانەکان دژی سنووردارکردنی چالاکیی سەربازیی حیزبوڵڵا بوون. 2 کەس دەستگیر کراون.",
+    "title_ar": "لبنان: إصابة 24 عسكريا في احتجاجات ليلة رأس السنة",
+    "body_ar": "قال الجيش اللبناني إن 24 عسكريا وعنصرا أمنيا أصيبوا خلال احتجاجات ليلة رأس السنة في بيروت ومحيطها، بينهم 2 في حالة خطرة. وجاءت الاحتجاجات رفضا لتقييد النشاط العسكري لحزب الله. وأوقف شخصان.",
+    "title_en": "Lebanon: 24 troops hurt in New Year's Eve protests",
+    "body_en": "Lebanon's army said 24 soldiers and security personnel were wounded in New Year's Eve protests in and around Beirut, 2 seriously. The protests were against limits on Hezbollah's military activity. 2 people were arrested."
+  },
+  {
+    "cat": "security",
+    "country": "ئۆکرانیا",
+    "at": "2027-01-01T10:45:00Z",
+    "title": "ئۆکرانیا: 6 هاووڵاتی لە کاتی ئاگربەستدا کوژران",
+    "body": "سوپای ئۆکرانیا دەڵێت هێرشەکانی ڕووسیا لە کاتی ئاگربەستی سەری ساڵدا 6 هاووڵاتییان کوشت و 15یان بریندار کرد. کیێڤ دەڵێت ڕووسیا زیاتر لە 5,000 جار ئاگربەستەکەی شکاندووە. ڕووسیا دەڵێت ئۆکرانیا زیاتر لە 4,000 جار شکاندوویەتی.",
+    "title_ar": "أوكرانيا: مقتل 6 مدنيين خلال هدنة رأس السنة",
+    "body_ar": "قال الجيش الأوكراني إن هجمات روسية خلال هدنة رأس السنة أسفرت عن مقتل 6 مدنيين وإصابة 15. وتقول كييف إن روسيا خرقت الهدنة أكثر من 5,000 مرة. في المقابل تقول موسكو إن أوكرانيا خرقتها أكثر من 4,000 مرة.",
+    "title_en": "Ukraine: 6 civilians killed during New Year truce",
+    "body_en": "Ukraine's military said Russian attacks during the New Year truce killed 6 civilians and wounded 15. Kyiv says Russia broke the truce more than 5,000 times. Moscow says Ukraine broke it more than 4,000 times."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2027-01-01T09:16:00Z",
+    "title": "سەرکردە کوردەکان لە پەیامی سەری ساڵدا داوای یەکڕیزی دەکەن",
+    "body": "نێچیرڤان بارزانی و مەسرور بارزانی و بافڵ تاڵەبانی لە پەیامی سەری ساڵدا داوای یەکڕیزی و گفتوگۆیان کرد. مەسرور بارزانی گوتی گفتوگۆ لەگەڵ بەغدا بۆ چارەسەری کێشەکان بەردەوام دەبێت. ئەنجومەنی وەزیرانی عێراق تا 5ی کانوونی دووەم کاتی هەیە بودجەی 2027 پەسەند بکات.",
+    "title_ar": "قادة كورد يدعون إلى الوحدة في رسائل رأس السنة",
+    "body_ar": "دعا نيجيرفان بارزاني ومسرور بارزاني وبافل طالباني في رسائل رأس السنة إلى الوحدة والحوار. وقال مسرور بارزاني إن الحوار مع بغداد لحل القضايا العالقة سيستمر. ويفترض أن يقر مجلس الوزراء الاتحادي موازنة 2027 قبل 5 يناير.",
+    "title_en": "Kurdish leaders call for unity in New Year messages",
+    "body_en": "Nechirvan Barzani, Masrour Barzani and Bafel Talabani called for unity and dialogue in New Year messages. Masrour Barzani said talks with Baghdad on outstanding issues will continue. Iraq's cabinet faces a January 5 deadline to approve the 2027 budget."
+  },
+  {
     "cat": "security",
     "country": "یەمەن",
     "at": "2027-01-01T09:14:00Z",
@@ -361,82 +438,5 @@
     "body_ar": "هبط خام برنت 2.31 دولار أو 2.58% إلى 87.06 دولارا للبرميل، وتراجع خام غرب تكساس 2.69% إلى 76.81 دولارا. وارتفعت مخزونات الخام الأمريكية 5 ملايين برميل إلى 428.3 مليون برميل، بينما كان المحللون يتوقعون سحبا بمقدار 2.1 مليون برميل.",
     "title_en": "Brent falls 2.58% to $87.06",
     "body_en": "Brent crude fell $2.31, or 2.58%, to $87.06 a barrel, and WTI fell 2.69% to $76.81. US crude stocks rose 5 million barrels to 428.3 million, while analysts had expected a 2.1 million barrel draw."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-30T15:07:00Z",
-    "title": "عێراق هێزی دەریایی بەهێز دەکات دوای هێرشی سەر تانکەرەکان",
-    "body": "عێراق هێزی دەریایی نوێ دەکاتەوە و پاسەوانی لە کەناری باشوور زیاد دەکات. وەزیری بەرگری نایف شەمەری لەگەڵ شاندێکی سەربازی سەردانی بەسرەی کرد. حکوومەت زیانی 13 هێرشی درۆنی بە نزیکەی 700 ملیۆن دۆلار مەزەندە دەکات.",
-    "title_ar": "العراق يعزز قوته البحرية بعد الهجمات على الناقلات",
-    "body_ar": "يعمل العراق على تحديث قواته البحرية وتكثيف الدوريات على سواحله الجنوبية. وزار وزير الدفاع نايف الشمري البصرة على رأس وفد عسكري. وتقدّر الحكومة خسائر 13 هجوما بطائرات مسيرة بنحو 700 مليون دولار.",
-    "title_en": "Iraq boosts navy after tanker attacks",
-    "body_en": "Iraq is modernizing its navy and stepping up patrols on its southern coast. Defense Minister Nayef al-Shammari visited Basra with a military delegation. The government puts losses from 13 drone attacks at about $700 million."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-30T13:49:00Z",
-    "title": "نوجەبا جیابوونەوە لە حەشدی شەعبی قبووڵ کرد",
-    "body": "بزووتنەوەی نوجەبا ڕایگەیاند ڕێز لە بڕیاری حکوومەتی عێراق دەگرێت بۆ جیاکردنەوەی لە حەشدی شەعبی، بەڵام بەڵێنی چەکداماڵینی نەدا. سەرۆک وەزیران عەلی زەیدی حوزەیرانی 2027ی وەک دواوادە بۆ چەکداماڵینی گرووپە نزیکەکانی ئێران داناوە.",
-    "title_ar": "النجباء تقبل فك ارتباطها بالحشد الشعبي",
-    "body_ar": "أعلنت حركة النجباء أنها تحترم قرار الحكومة العراقية فك ارتباطها بالحشد الشعبي، لكنها لم تتعهد بنزع سلاحها. وحدد رئيس الوزراء علي الزيدي حزيران 2027 موعدا نهائيا لنزع سلاح الفصائل المقربة من إيران.",
-    "title_en": "Nujaba accepts split from PMF",
-    "body_en": "Harakat al-Nujaba said it respects the Iraqi government's decision to separate it from the Popular Mobilization Forces, but it did not commit to disarming. PM Ali al-Zaidi has set June 2027 as the deadline to disarm pro-Iran groups."
-  },
-  {
-    "cat": "security",
-    "country": "یەمەن",
-    "at": "2026-12-30T13:28:00Z",
-    "title": "یەمەن: هێرشی ئاسمانی سعودی 12 کەسی کوشت",
-    "body": "وەزارەتی تەندروستی سەر بە حووسییەکان دەڵێت هێرشێکی ئاسمانی سعودی لە پارێزگای زاڵیع ئۆتۆمبێلێکی پێکاوە و 12 کەس کوژراون. سعودیە هێشتا لێدوانی نەداوە، و ژمارەکە هێشتا پشتڕاست نەکراوەتەوە.",
-    "title_ar": "اليمن: غارة سعودية تقتل 12 شخصا",
-    "body_ar": "قالت وزارة الصحة التابعة للحوثيين إن غارة جوية سعودية استهدفت مركبة في محافظة الضالع وأسفرت عن مقتل 12 شخصا. ولم يصدر تعليق فوري من السعودية، ولم تتأكد الحصيلة بعد من مصدر مستقل.",
-    "title_en": "Yemen: Saudi airstrike kills 12, Houthis say",
-    "body_en": "The Houthi-run health ministry says a Saudi airstrike hit a vehicle in Al Dalea province, killing 12 people. Saudi Arabia did not immediately comment, and the toll is not yet confirmed."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-30T12:44:00Z",
-    "title": "بەغدا 3 دەروازەی سنووری هەرێم دادەخات",
-    "body": "سەعد مەعن، بەرپرسی شانەی ڕاگەیاندنی ئەمنی عێراق، ڕایگەیاند دەروازەکانی زێت، فیشخابوور و سەرزێری دادەخرێن، و هەموو دەروازە فەرمییەکان و فڕۆکەخانەکانی هەولێر و سلێمانی دەچنە ژێر بەڕێوەبردنی فیدراڵ. بەڕێوەبەرایەتی گومرگی هەرێم دەڵێت ئەو دەروازانە هێشتا کار دەکەن و بڕیارەکە سیاسییە. حکومەتی هەرێم بڕیارەکەی بە پێشێلکاری دەستووری ناوبرد.",
-    "title_ar": "بغداد تقرر إغلاق 3 منافذ حدودية في إقليم كوردستان",
-    "body_ar": "أعلن سعد معن، رئيس خلية الإعلام الأمني، إغلاق منافذ زيت وفيشخابور وسرزيري، ونقل إدارة جميع المنافذ الرسمية ومطاري أربيل والسليمانية إلى السلطات الاتحادية. وقالت مديرية جمارك إقليم كوردستان إن المنافذ الثلاثة لا تزال تعمل، ووصفت القرار بأنه سياسي. واعتبرت حكومة الإقليم الخطوة انتهاكا للحقوق الدستورية.",
-    "title_en": "Baghdad to close 3 Kurdistan Region border crossings",
-    "body_en": "Saad Maan, head of Iraq's Security Media Cell, said the Zeit, Faysh Khabur and Sar Zer crossings will close, and all official crossings plus Erbil and Sulaymaniyah airports will move to federal management. The Kurdistan Region customs directorate says the three crossings are still working and called the decision political. The KRG called the move a breach of constitutional rights."
-  },
-  {
-    "cat": "security",
-    "country": "ئێران",
-    "at": "2026-12-30T11:51:00Z",
-    "title": "تەسنیم: ئیسرائیل زانایەکی ئێرانی کوشتووە",
-    "body": "ئاژانسی تەسنیم دەڵێت ئیسرائیل زانای ئێرانی عەلی ئەسغەر ئەبهەری کوشتووە، کە لە تەقینەوەی ئۆتۆمبێلێک لە 20ی کانوونی یەکەم لە ڕۆژئاوای تاران گیانی لەدەستدا. ئیسرائیل بەرپرسیارێتی نەگرتووەتە ئەستۆ، و ئەم بانگەشەیە هێشتا پشتڕاست نەکراوەتەوە.",
-    "title_ar": "تسنيم: إسرائيل اغتالت عالما إيرانيا",
-    "body_ar": "قالت وكالة تسنيم إن إسرائيل اغتالت العالم الإيراني علي أصغر أبهري، الذي قُتل في انفجار شاحنة صغيرة غرب طهران في 20 ديسمبر. ولم تعلن إسرائيل مسؤوليتها، ولم يتأكد الاتهام بعد من مصدر مستقل.",
-    "title_en": "Tasnim says Israel killed Iranian scientist",
-    "body_en": "Iran's Tasnim news agency says Israel assassinated Iranian scientist Aliasghar Abhari, who died in a pickup truck blast west of Tehran on December 20. Israel has not claimed the attack, and the claim is not yet confirmed."
-  },
-  {
-    "cat": "politics",
-    "country": "ئێران",
-    "at": "2026-12-30T09:21:00Z",
-    "title": "ڕاوێژکاری خامنەیی: هورمز داخراو دەمێنێتەوە",
-    "body": "محەمەد موخبیر، ڕاوێژکاری باڵای ڕێبەری ئێران، لە کۆبوونەوەیەکی جەماوەری لە تاران وتی گەرووی هورمز دووبارە ناکرێتەوە. هەروەها وتی ئێران ڕێگە نادات گەمارۆی دەریایی ئەمریکا بمێنێتەوە.",
-    "title_ar": "مستشار خامنئي: مضيق هرمز سيبقى مغلقا",
-    "body_ar": "قال محمد مخبر، المستشار البارز للمرشد الإيراني، في تجمع حكومي بطهران إن مضيق هرمز لن يُعاد فتحه. وأضاف أن إيران لن تسمح باستمرار الحصار البحري الأمريكي.",
-    "title_en": "Khamenei aide: Hormuz will stay closed",
-    "body_en": "Mohammad Mokhber, a senior adviser to Iran's Supreme Leader, told a government rally in Tehran that the Strait of Hormuz will not reopen. He said Iran will not allow the US naval blockade to remain in place."
-  },
-  {
-    "cat": "economy",
-    "country": "جیهان",
-    "at": "2026-12-30T09:05:00Z",
-    "title": "زێڕ 0.3% بەرزبووەوە بۆ 3,555 دۆلار",
-    "body": "زێڕی ئێستا 0.3% بەرزبووەوە بۆ 3,555.49 دۆلار بۆ هەر ئۆنسەیەک. سوودی بەندی 10 ساڵەی ئەمریکا 1 خاڵ بەرزبووەوە بۆ 5.08%. بازاڕەکان پتر لە 80% ئەگەری بەرزکردنەوەی سوود لە کانوونی دووەم دەدەن، و کۆنووسی فیدراڵ ئەمڕۆ بڵاو دەکرێتەوە.",
-    "title_ar": "الذهب يرتفع 0.3% إلى 3,555 دولارا",
-    "body_ar": "ارتفع الذهب في المعاملات الفورية 0.3% إلى 3,555.49 دولار للأوقية. وصعد عائد السندات الأمريكية لأجل 10 سنوات نقطة أساس واحدة إلى 5.08%. وتسعّر الأسواق احتمالا يفوق 80% لرفع الفائدة في يناير، فيما تصدر محاضر الفيدرالي اليوم.",
-    "title_en": "Gold up 0.3% to $3,555",
-    "body_en": "Spot gold rose 0.3% to $3,555.49 an ounce. The US 10-year Treasury yield rose 1 basis point to 5.08%. Markets price an over 80% chance of a January rate hike, and Fed minutes are due today."
   }
 ]
