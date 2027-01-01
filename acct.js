@@ -194,6 +194,8 @@ export async function tgHook(env, req) {
     const u = { ...(old || {}), id: uid, name, user: m.from.username || '', phone, dev: s.dev, created: old ? old.created : Date.now(), last: Date.now() };
     await Promise.all([putJ(env, 'u:' + uid, u), env.KV.put('up:' + phone, uid), env.KV.put('ud:' + s.dev, uid), putJ(env, 'lg:' + t, { ...s, st: 'ok', uid }, 900), env.KV.delete('lgt:' + uid)]);
     await sayPhoto(env, m.chat.id, IMG_OK, old ? L({ ku: '<b>بەخێربێیتەوە</b>\n\nهەژمارەکەت پشتڕاست کرایەوە.\nئێستا بگەڕێوە بۆ ئەپی BYREX، خۆی دەچێتە ژوورەوە.', ar: '<b>أهلاً بعودتك</b>\n\nتم تأكيد حسابك.\nارجع الآن إلى تطبيق BYREX، وسيتم الدخول تلقائياً.', en: '<b>Welcome back</b>\n\nYour account is confirmed.\nGo back to the BYREX app now, it will sign you in by itself.' }) : L({ ku: '<b>هەژمارەکەت ئامادەیە</b>\n\nئێستا بگەڕێوە بۆ ئەپی BYREX، خۆی دەچێتە ژوورەوە.\nئەگەر ئەپەکەت داخستبوو، دووبارە بیکەرەوە.\n\nخۆشحاڵین کە لەگەڵمانیت.', ar: '<b>حسابك جاهز</b>\n\nارجع الآن إلى تطبيق BYREX، وسيتم الدخول تلقائياً.\nإذا أغلقت التطبيق، افتحه من جديد.\n\nسعداء بانضمامك إلينا.', en: '<b>Your account is ready</b>\n\nGo back to the BYREX app now, it will sign you in by itself.\nIf you closed the app, just open it again.\n\nGlad to have you with us.' }), done);
+    // tell the owner about every new account (not about old users signing in again); never let it disturb the sign-in
+    if (!old && uid !== await env.KV.get('sys:owner')) await tellOwner(env, `کەسێکی نوێ هاتە ئەپی BYREX\n\nناو: ${name}\n${u.user ? 'تێلیگرام:\n@' + u.user : 'یوزەرنەیمی تێلیگرامی نییە'}`).catch(() => false);
     return new Response('ok');
   }
   return new Response('ok');
