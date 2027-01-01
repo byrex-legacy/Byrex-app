@@ -1,5 +1,71 @@
 [
   {
+    "cat": "economy",
+    "country": "ئەمریکا",
+    "at": "2027-01-01T02:27:00Z",
+    "title": "ئەمریکا 475 ملیۆن دۆلار دراوی دیجیتاڵی پەیوەست بە ئێران دەستی بەسەردا گرت",
+    "body": "سەنتکۆم ڕایگەیاند لە ساڵی 2026 نزیکەی 475 ملیۆن دۆلار دراوی دیجیتاڵی پەیوەست بە بانکی ناوەندی ئێران دەستی بەسەردا گیراوە. 350 ملیۆنی لە ئۆکتۆبەر بلۆک کراوە و 125 ملیۆنی لە دوو مانگی ڕابردوودا. پارەکە بەسەر زیاتر لە 1,300 کەسی ئەمریکیدا دابەش دەکرێت کە زیانیان لە هێرشەکان بینیوە.",
+    "title_ar": "واشنطن تصادر 475 مليون دولار من العملات المشفرة المرتبطة بإيران",
+    "body_ar": "أعلنت القيادة المركزية الأمريكية مصادرة نحو 475 مليون دولار من العملات المشفرة المرتبطة بالبنك المركزي الإيراني خلال 2026. وتشمل الحصيلة 350 مليون دولار جُمدت في أكتوبر و125 مليونا صودرت خلال الشهرين الماضيين. وستوزع الأموال على أكثر من 1,300 مستفيد أمريكي تضرروا من هجمات مدعومة من إيران.",
+    "title_en": "US seizes $475 million in Iran-linked crypto",
+    "body_en": "CENTCOM said it seized nearly $475 million in cryptocurrency linked to Iran's Central Bank in 2026. The total includes $350 million frozen in October and $125 million seized over the past two months. The money goes to more than 1,300 US victims of Iran-backed attacks."
+  },
+  {
+    "cat": "politics",
+    "country": "ئەمریکا",
+    "at": "2027-01-01T00:40:00Z",
+    "title": "ترەمپ: هیچ هێرشێک بۆ سەر ئێران نزیک نییە",
+    "body": "دۆناڵد ترەمپ لە فلۆریدا بە ڕۆژنامەنووسانی گوت هیچ شتێکی نزیک لە دژی ئێران پلان نەکراوە، بەڵام ئێران \"خراپ ڕەفتار دەکات\". ئەمە یەک ڕۆژ دوای ئەو هەواڵانە دێت کە لەگەڵ ڕاوێژکارە سەرەکییەکانی باسی هێرشی نوێی کردووە.",
+    "title_ar": "ترامب: لا ضربات وشيكة ضد إيران",
+    "body_ar": "قال الرئيس الأمريكي دونالد ترامب للصحفيين في فلوريدا إنه لا يوجد شيء وشيك ضد إيران، لكنه وصفها بأنها \"تسيء التصرف\". وجاءت تصريحاته بعد يوم من تقارير عن اجتماعه بكبار مساعديه لبحث ضربات جديدة.",
+    "title_en": "Trump says nothing imminent on Iran",
+    "body_en": "Donald Trump told reporters in Florida there is \"nothing imminent\" planned against Iran, but said Iran is \"misbehaving\". His remarks came a day after reports that he met top aides about possible new strikes."
+  },
+  {
+    "cat": "security",
+    "country": "ئێران",
+    "at": "2027-01-01T00:00:00Z",
+    "title": "تەقینەوە لە بەندەر عەباس و قەشم، ئەمریکا هێرش ڕەت دەکاتەوە",
+    "body": "میدیای فەرمی ئێران باسی تەقینەوەی لە بەندەر عەباس و دوورگەی قەشم کرد. بەرپرسانی ئێران گوتیان تەقینەوەکان کۆنترۆڵکراو بوون و لە دەریادا ڕوویانداوە. کۆشکی سپی هەر هێرشێکی ئەمریکی ڕەتکردەوە.",
+    "title_ar": "انفجارات في بندر عباس وقشم وواشنطن تنفي شن ضربات",
+    "body_ar": "أفادت وسائل الإعلام الرسمية الإيرانية بوقوع انفجارات في بندر عباس وجزيرة قشم. وقال مسؤولون إيرانيون إنها تفجيرات محكومة في البحر. ونفى البيت الأبيض تنفيذ أي ضربات أمريكية.",
+    "title_en": "Blasts in Bandar Abbas and Qeshm, US denies strikes",
+    "body_en": "Iranian state media reported explosions in Bandar Abbas and on Qeshm Island. Iranian officials said they were controlled blasts at sea. The White House denied any US strikes."
+  },
+  {
+    "cat": "security",
+    "country": "سعودیە",
+    "at": "2026-12-31T23:16:00Z",
+    "title": "هاوپەیمانی: مووشەک و درۆنی حووسییەکان بۆ ڕیاز گیران",
+    "body": "هاوپەیمانی بە سەرکردایەتی سعودیە گوتی مووشەکێکی کرووز و دوو درۆن و بەلەمێکی بۆمبڕێژکراوی حووسییەکانی لەناوبردووە. مووشەکەکە ڕووی لە ناوچەی ڕیاز بووە. هاوپەیمانی هەروەها گوتی 26 مینی دەریایی لە باشووری دەریای سوور لابردووە.",
+    "title_ar": "التحالف يعترض صاروخا ومسيرتين للحوثيين باتجاه الرياض",
+    "body_ar": "أعلن التحالف بقيادة السعودية اعتراض وتدمير صاروخ كروز ومسيرتين وزورق مفخخ أطلقها الحوثيون. وكان الصاروخ يستهدف منطقة الرياض. كما أعلن التحالف إزالة 26 لغما بحريا في جنوب البحر الأحمر.",
+    "title_en": "Coalition downs Houthi missile and drones aimed at Riyadh",
+    "body_en": "The Saudi-led coalition said it destroyed a Houthi cruise missile, two drones and an explosive-laden boat. The missile was aimed at the Riyadh region. The coalition also said it removed 26 naval mines from the southern Red Sea."
+  },
+  {
+    "cat": "security",
+    "country": "هیندستان",
+    "at": "2026-12-31T20:15:00Z",
+    "title": "3 دەریاوان دوای هێرش لە هورمز ونن، 2یان هیندین",
+    "body": "دوای هێرش بۆ سەر تانکەری MT Al Faya لە گەرووی هورمز، 3 کەس لە دەستەی کارمەندان ونن. 2 لەوانە هیندین. کۆنسوڵخانەی هیندستان لە دوبەی گوتی گەڕان و ڕزگارکردن بەردەوامە.",
+    "title_ar": "فقدان 3 بحارة بينهم هنديان بعد هجوم على ناقلة في هرمز",
+    "body_ar": "فُقد 3 من أفراد طاقم الناقلة MT Al Faya بعد تعرضها لهجوم في مضيق هرمز، بينهم بحاران هنديان. وقالت القنصلية الهندية في دبي إن عمليات البحث والإنقاذ مستمرة.",
+    "title_en": "3 crew missing after Hormuz tanker attack, 2 Indian",
+    "body_en": "Three crew members are missing after the tanker MT Al Faya was attacked in the Strait of Hormuz. Two of them are Indian. India's consulate in Dubai said search and rescue is underway."
+  },
+  {
+    "cat": "politics",
+    "country": "ئێران",
+    "at": "2026-12-31T19:45:00Z",
+    "title": "ئێران کۆبوونەوەیەک لەگەڵ وڵاتانی ناوچەکە ساز دەکات",
+    "body": "بەپێی ڕۆیتەرز، ئێران پلانی کۆبوونەوەیەک لەگەڵ وەزیرانی دەرەوەی قەتەر و تورکیا و سعودیە و میسر و پاکستان دادەنێت. گوتراوە کۆبوونەوەکە ڕۆژی یەکشەممە دەبێت، هێشتا پشتڕاست نەکراوەتەوە. میری قەتەر و ترەمپ تەلەفۆنیان کرد بۆ کەمکردنەوەی گرژی.",
+    "title_ar": "إيران تخطط لاجتماع مع وزراء خارجية دول المنطقة",
+    "body_ar": "ذكرت رويترز أن إيران تعتزم عقد اجتماع مع وزراء خارجية قطر وتركيا والسعودية ومصر وباكستان. وأفادت تقارير بأنه سيعقد يوم الأحد، ولم يتأكد ذلك بعد. وبحث أمير قطر وترامب هاتفيا سبل خفض التصعيد.",
+    "title_en": "Iran plans meeting with regional foreign ministers",
+    "body_en": "Iran plans a meeting with the foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan, Reuters reported. It is reportedly set for Sunday, not yet confirmed. Qatar's emir and Trump spoke by phone about de-escalation."
+  },
+  {
     "cat": "energy",
     "country": "جیهان",
     "at": "2026-12-31T17:50:00Z",
@@ -108,6 +174,17 @@
     "body_ar": "صعد الذهب في آخر أيام العام بنسبة 1.2% إلى 3,567.70 دولار للأوقية. لكنه تراجع نحو 17% خلال 2026، في أكبر خسارة سنوية منذ 2013. وارتفعت الفضة 4.4% إلى 42.26 دولار.",
     "title_en": "Gold up 1.2% to $3,567.70",
     "body_en": "Gold rose 1.2% to $3,567.70 an ounce on the last day of the year. But it is down about 17% in 2026, its biggest yearly fall since 2013. Silver rose 4.4% to $42.26."
+  },
+  {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2026-12-31T05:28:00Z",
+    "title": "زەیدی پێشوازی لە بەڵێنی 4 گرووپی چەکدار دەکات",
+    "body": "سەرۆک وەزیرانی عێراق عەلی زەیدی پێشوازی لە بەڵێنی 4 گرووپ کرد بۆ خستنە ژێر کۆنترۆڵی دەوڵەت. گرووپەکان کەتائیب حزبوڵا و نوجەبا و ئەنسارواڵڵا ئەلئەوفیا و کەتائیب سەیید ئەلشوهەدان. دوا وادەی تێکەڵبوونیان 30ی حوزەیرانی 2027یە.",
+    "title_ar": "الزيدي يرحب بتعهد 4 فصائل بحصر السلاح بيد الدولة",
+    "body_ar": "رحب رئيس الوزراء العراقي علي الزيدي بتعهد 4 فصائل بالخضوع لسيطرة الدولة الحصرية. والفصائل هي كتائب حزب الله والنجباء وأنصار الله الأوفياء وكتائب سيد الشهداء. ويبلغ الموعد النهائي لاستكمال الدمج 30 يونيو 2027.",
+    "title_en": "Zaidi welcomes pledge by 4 armed groups",
+    "body_en": "Iraqi PM Ali al-Zaidi welcomed a pledge by 4 armed groups to come under exclusive state control. They are Kataib Hezbollah, Nujaba, Ansar Allah al-Awfiya and Kataib Sayyid al-Shuhada. The deadline to complete integration is June 30, 2027."
   },
   {
     "cat": "security",
@@ -361,82 +438,5 @@
     "body_ar": "قالت البحرية الإيرانية إن 3 ناقلات اصطدمت بألغام واشتعلت فيها النيران خلال الليل. وأضاف الحرس الثوري أن ناقلتين أخريين انفجرتا واحترقتا. ولم يتأكد بعد صحة هذه الادعاءات من مصدر مستقل.",
     "title_en": "Iran says tankers hit mines in Hormuz",
     "body_en": "Iran's navy said 3 tankers hit mines and caught fire overnight. The Revolutionary Guards said 2 more tankers exploded and burned. The claims are not yet confirmed."
-  },
-  {
-    "cat": "economy",
-    "country": "جیهان",
-    "at": "2026-12-30T02:08:00Z",
-    "title": "زێڕ بۆ 3,536 دۆلار، چاوەڕوانی کۆنووسی فیدراڵ",
-    "body": "زێڕی ئێستا 0.15% دابەزی بۆ 3,536.30 دۆلار بۆ هەر ئۆنسەیەک. دۆلار نزیکە لە بەرزترین ئاستی 22 مانگی ڕابردوو. کۆنووسی دوایین کۆبوونەوەی فیدراڵ ئەمڕۆ بڵاو دەکرێتەوە.",
-    "title_ar": "الذهب عند 3,536 دولارا وترقب لمحضر الفيدرالي",
-    "body_ar": "انخفض الذهب في المعاملات الفورية 0.15% إلى 3,536.30 دولار للأوقية. ويحوم الدولار قرب أعلى مستوى له في 22 شهرا، بينما تصدر اليوم محاضر آخر اجتماع للاحتياطي الفيدرالي.",
-    "title_en": "Gold at $3,536 as Fed minutes awaited",
-    "body_en": "Spot gold slipped 0.15% to $3,536.30 an ounce. The dollar is near a 22-month high. Minutes of the Fed's last meeting are due later today."
-  },
-  {
-    "cat": "security",
-    "country": "سعودیە",
-    "at": "2026-12-30T01:46:00Z",
-    "title": "تانکەرێک لە پاڵاوگەی جازان پێکرا",
-    "body": "UKMTO ڕایگەیاند تەنێکی نەناسراو تانکەرێکی لە پاڵاوگەی جازانی ئارامکۆ پێکاوە. دەستەی کەشتییەکە سەلامەتن و هیچ کاریگەرییەکی ژینگەیی نییە. سعودیە هێشتا سەرچاوەی هێرشەکەی ئاشکرا نەکردووە.",
-    "title_ar": "مقذوف يصيب ناقلة في مصفاة جازان",
-    "body_ar": "أعلنت هيئة عمليات التجارة البحرية البريطانية أن مقذوفا مجهولا أصاب ناقلة في مصفاة أرامكو بجازان. وأكدت سلامة الطاقم وعدم وجود أثر بيئي، فيما لم تحدد السلطات السعودية مصدر الهجوم.",
-    "title_en": "Tanker hit at Saudi Jazan refinery",
-    "body_en": "UKMTO said an unknown projectile hit a tanker at Aramco's Jazan refinery. The crew are safe and there is no environmental impact. Saudi authorities have not named the source of the attack."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-30T01:27:00Z",
-    "title": "برێنت 0.84% دابەزی بۆ 88.62 دۆلار",
-    "body": "نرخی نەوتی برێنت 75 سەنت دابەزی بۆ 88.62 دۆلار بۆ هەر بەرمیلێک. نەوتی ئەمریکی 0.6% دابەزی بۆ 78.46 دۆلار. داتای API دەریخست کۆگای نەوتی خاوی ئەمریکا 8.5 ملیۆن بەرمیل زیادی کردووە.",
-    "title_ar": "برنت يتراجع 0.84% إلى 88.62 دولار",
-    "body_ar": "تراجع خام برنت 75 سنتا إلى 88.62 دولار للبرميل، فيما هبط الخام الأمريكي 0.6% إلى 78.46 دولار. وأظهرت بيانات معهد البترول الأمريكي ارتفاع مخزونات الخام في الولايات المتحدة بمقدار 8.5 مليون برميل.",
-    "title_en": "Brent falls 0.84% to $88.62",
-    "body_en": "Brent crude fell 75 cents to $88.62 a barrel. US crude dropped 0.6% to $78.46. API data showed US crude stocks rose by 8.5 million barrels last week."
-  },
-  {
-    "cat": "security",
-    "country": "سعودیە",
-    "at": "2026-12-30T01:15:00Z",
-    "title": "حووسییەکان دەڵێن هێرشیان کردووەتە سەر وزەی سعودیە",
-    "body": "حووسییەکان دەڵێن هێرشیان کردووەتە سەر دامەزراوەی وزە لە نەجران و جازان و وێستگەیەکی ئەرامکۆ لە ڕۆژهەڵاتی یەنبوع. داوایان کردووە 7 بەندەری سعودی لە دەریای سوور چۆڵ بکرێن. سعودیە هێشتا پشتڕاستی نەکردووەتەوە.",
-    "title_ar": "الحوثيون يعلنون استهداف منشآت طاقة سعودية",
-    "body_ar": "أعلن الحوثيون مهاجمة منشآت للطاقة في نجران وجازان ومحطة ضخ تابعة لأرامكو شرق ينبع، ودعوا إلى إخلاء 7 موانئ سعودية على البحر الأحمر. ولم يصدر تأكيد سعودي بعد.",
-    "title_en": "Houthis claim attacks on Saudi energy sites",
-    "body_en": "The Houthis said they attacked energy sites in Najran and Jazan and an Aramco pumping station east of Yanbu. They called for 7 Saudi Red Sea ports to be evacuated. Saudi Arabia has not confirmed the attacks."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-29T21:00:00Z",
-    "title": "وۆڵ ستریت بە دابەزین داخرا",
-    "body": "S&P 500 بە 0.3% دابەزی بۆ 7,393.40 خاڵ و نازداک 0.6% دابەزی. داو جۆنز 0.1% دابەزی بۆ 50,455.94. قازانجی بەندی 10 ساڵەی ئەمریکا بەرز بووەوە بۆ 5.06%.",
-    "title_ar": "وول ستريت تغلق على انخفاض",
-    "body_ar": "أغلق مؤشر S&P 500 منخفضا 0.3% عند 7,393.40 نقطة، وتراجع ناسداك 0.6%، بينما هبط داو جونز 0.1% إلى 50,455.94 نقطة. وارتفع عائد سندات الخزانة لأجل 10 سنوات إلى 5.06%.",
-    "title_en": "Wall Street closes lower",
-    "body_en": "The S&P 500 fell 0.3% to 7,393.40 and the Nasdaq lost 0.6%. The Dow slipped 0.1% to 50,455.94. The US 10-year Treasury yield rose to 5.06%."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-29T20:28:00Z",
-    "title": "زیاتر لە 7.6 ملیار دۆلار پرۆژەی گەشتیاری لە هەرێم",
-    "body": "کوردستان24 ڕایگەیاند لە کابینەی نۆیەمدا زیاتر لە 7.6 ملیار دۆلار پرۆژەی گەشتیاری جێبەجێ کراوە. هەرێم ئێستا 512 هۆتێل و زیاتر لە 300 مۆتێلی هەیە. توانای وەرگرتنی نزیکەی 100,000 گەشتیار لە یەک شەودا هەیە.",
-    "title_ar": "مشاريع سياحية بأكثر من 7.6 مليار دولار في إقليم كوردستان",
-    "body_ar": "أفادت كوردستان24 بتنفيذ مشاريع سياحية تتجاوز قيمتها 7.6 مليار دولار خلال الكابينة التاسعة. ويضم الإقليم حاليا 512 فندقا وأكثر من 300 موتيل، وبات قادرا على استيعاب نحو 100,000 سائح في الليلة.",
-    "title_en": "Over $7.6 billion in tourism projects in Kurdistan Region",
-    "body_en": "Kurdistan24 reported that tourism projects worth over $7.6 billion were carried out under the ninth cabinet. The region now has 512 hotels and more than 300 motels. It can host nearly 100,000 tourists a night."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-29T18:03:00Z",
-    "title": "قازانجی بۆندی 7 ساڵەی ئەمریکا گەیشتە 4.985%",
-    "body": "وەزارەتی دارایی ئەمریکا 44 ملیار دۆلار بۆندی 7 ساڵەی فرۆشت بە قازانجی 4.985%. لە فرۆشتنی پێشوودا قازانجەکە 4.708% بوو. بازاڕ چاوەڕێی کۆنووسی کۆبوونەوەی فیدراڵ ڕیزێرڤە کە سبەی بڵاو دەکرێتەوە.",
-    "title_ar": "عائد سندات الخزانة الأمريكية لأجل 7 سنوات يبلغ 4.985%",
-    "body_ar": "باعت وزارة الخزانة الأمريكية سندات لأجل 7 سنوات بقيمة 44 مليار دولار بعائد 4.985%. وكان العائد في المزاد السابق 4.708%. وتترقب الأسواق محضر اجتماع الاحتياطي الفيدرالي المقرر نشره غدا.",
-    "title_en": "US 7-year note auction yields 4.985%",
-    "body_en": "The US Treasury sold $44 billion of 7-year notes at a yield of 4.985%. The previous auction yielded 4.708%. Markets are waiting for the Fed meeting minutes due tomorrow."
   }
 ]
