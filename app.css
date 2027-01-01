@@ -1311,3 +1311,60 @@ html.lt .acw-c{color:#8A6420}
 html.lt .trc{background:var(--vig);border:0;box-shadow:0 14px 30px -14px rgba(160,115,35,.75)}
 .acw.ret .acw-t{font-size:19px}
 .view .chd{top:calc(-14px - var(--sat));margin-top:calc(-4px - var(--sat));padding-top:calc(var(--sat) + 10px)}
+html.sa,html.sa body{height:var(--H)}
+html.sa body{position:relative;inset:auto}
+html.sa .app{inset:0 0 auto;height:var(--H)}
+html.sa .tab{position:absolute}
+html.sa .agr{bottom:auto;height:var(--H)}
+/* ---------- analysis page: the active ones first, each one clear at a glance ---------- */
+.az-ht{margin:20px 2px 0}
+.az-ht b{display:block;font-size:18px;line-height:1.5}
+.az-ht small{display:block;margin-top:2px;font-size:13px;color:var(--mut)}
+.ak{display:block;margin-top:14px;padding:18px;border-radius:28px;background:var(--card);border:1px solid var(--bd);--k:var(--warn);--kb:rgba(255,181,71,.12)}
+.ak.up{--k:var(--up);--kb:rgba(53,208,127,.12)}.ak.down{--k:var(--dn);--kb:rgba(255,92,97,.12)}
+html.lt .ak{box-shadow:0 14px 34px -20px rgba(90,62,12,.3)}
+.ak span{display:block}
+.ak .ltr{display:inline-block}
+.ak .ak-h{display:flex;align-items:center;gap:12px}
+.ak-h .pic,.ak-h .coin{flex:none;width:46px;height:46px}
+.ak-n b{display:block;font-size:20px;line-height:1.4}
+.ak-n small{display:block;font-size:13px;color:var(--mut)}
+.ak .ak-d{display:flex;align-items:center;gap:12px;margin-top:14px;padding:12px 14px;border-radius:20px;background:var(--kb);color:var(--k)}
+.ak-d>svg{flex:none}
+.ak-d>span:not(.cfc){flex:1}
+.ak-d small{display:block;font-size:12px;color:var(--ink2)}
+.ak-d b{display:block;font-size:19px;line-height:1.4;color:var(--k)}
+.ak .ak-d .cfc{display:inline-flex;flex:none;margin:0;background:none;border-color:rgba(var(--inkc),.14)}
+.ak .ak-t{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin:14px 2px 0;font-size:15px;line-height:1.85;color:var(--ink)}
+.ak .ak-g{display:flex;gap:8px;margin-top:14px}
+.ak-g>span{flex:1;padding:10px 12px;border-radius:16px;background:rgba(var(--inkc),.05);min-width:0}
+.ak-g small{display:block;font-size:12px;color:var(--mut)}
+.ak-g b{font:700 16px/1.5 IN,sans-serif}
+.ak-g .s b{color:var(--dn)}.ak-g .g b{color:var(--up)}
+.ak .ak-b{display:flex;align-items:center;justify-content:center;gap:8px;height:48px;margin-top:16px;border-radius:999px;background:var(--vig);color:var(--onv);font:700 15px/1 var(--f)}
+.az-l{display:flex;align-items:center;gap:12px;margin-top:22px;padding:16px;border-radius:24px;background:var(--card);border:1px solid var(--bd)}
+.az-li{flex:0 0 40px;height:40px;border-radius:50%;display:grid;place-items:center;background:rgba(228,194,122,.14);color:var(--vi3)}
+html.lt .az-li{color:var(--vi)}
+.az-lt{flex:1;min-width:0}
+.az-lt b{display:block;font-size:14.5px;line-height:1.5}
+.az-lt small{display:block;font-size:12px;color:var(--mut)}
+.az-lp{text-align:end}
+.az-lp b{display:block;font:700 18px/1.2 IN,sans-serif;color:var(--up)}
+.az-lp small{font-size:12px;color:var(--mut)}
+.ak,.ak.up,.ak.down{color:var(--ink)}
+.ak-n b{color:var(--ink)}
+/* our own notice: one slim row, opens in place */
+.az-n.an{position:relative;align-items:center;padding:12px 14px;border-radius:20px}
+.az-n.an.op{align-items:flex-start}
+.az-n.an .az-ni{width:36px;height:36px;flex-basis:36px;background:rgba(228,194,122,.18);color:var(--vi3)}
+html.lt .az-n.an .az-ni{color:var(--vi)}
+.az-n.an .az-nh{padding-inline-end:34px}
+.az-n.an .az-nh small{display:none}
+.az-n.an .az-nm{position:absolute;top:13px;left:14px;width:34px;height:34px;margin:0;padding:0;justify-content:center}
+.az-n.an .az-nm em{display:none!important}
+/* chart zoom with two fingers */
+.tvw>svg{touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.tvw.pz>svg{touch-action:none}
+.pzr{position:absolute;bottom:8px;left:50px;z-index:3;width:36px;height:30px;border-radius:999px;display:grid;place-items:center;background:var(--vig);color:var(--onv)}
+/* the page is right to left, a chart is not: without this, axis prices and the title sit on the wrong side of their place */
+.tvw svg{direction:ltr}
