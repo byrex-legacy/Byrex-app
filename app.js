@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20270101b';
+const APPV='20270101c';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -32,9 +32,9 @@ function renewBar(){const n=proLeft();
  return ''}
 
 /* styles live in app.css; if an older cached index.html did not link it, add it here */
-if(!document.querySelector('link[href^="app.css"]'))document.head.insertAdjacentHTML('beforeend','<link rel="stylesheet" href="app.css?v=20270101b">');
+if(!document.querySelector('link[href^="app.css"]'))document.head.insertAdjacentHTML('beforeend','<link rel="stylesheet" href="app.css?v=20270101c">');
 /* errors on users' phones are sent to our server (each one once, at most 5 per visit) so we can fix them */
-(()=>{if(window.BYREX_PREVIEW||!/^https:/.test(location.protocol))return;const seen=new Set();const send=(m,s,st)=>{try{m=String(m||'').slice(0,300);if(!m||m==='Script error.'||seen.size>=5||seen.has(m))return;if(s&&!String(s).includes(location.host))return;seen.add(m);const b=JSON.stringify({m,s:String(s||''),st:String(st||'').slice(0,300),p:location.hash,v:'20270101b'});if(navigator.sendBeacon)navigator.sendBeacon('/api/err',new Blob([b],{type:'application/json'}));else fetch('/api/err',{method:'POST',body:b,keepalive:true})}catch(e){}};
+(()=>{if(window.BYREX_PREVIEW||!/^https:/.test(location.protocol))return;const seen=new Set();const send=(m,s,st)=>{try{m=String(m||'').slice(0,300);if(!m||m==='Script error.'||seen.size>=5||seen.has(m))return;if(s&&!String(s).includes(location.host))return;seen.add(m);const b=JSON.stringify({m,s:String(s||''),st:String(st||'').slice(0,300),p:location.hash,v:'20270101c'});if(navigator.sendBeacon)navigator.sendBeacon('/api/err',new Blob([b],{type:'application/json'}));else fetch('/api/err',{method:'POST',body:b,keepalive:true})}catch(e){}};
 window.addEventListener('error',e=>{if(e&&e.message)send(e.message,(e.filename||'')+':'+(e.lineno||0)+':'+(e.colno||0),e.error&&e.error.stack)});
 window.addEventListener('unhandledrejection',e=>{const r=e&&e.reason;if(r&&(r.name==='AbortError'||/Failed to fetch|NetworkError|Load failed|network/i.test(String(r.message||r))))return;send('promise: '+(r&&r.message||r),location.host,r&&r.stack)})})();
 /* weak phones (2 GB memory or less): drop the glass blur on bars that sit over scrolling content */
@@ -945,8 +945,7 @@ function nRows(){const N=v=>Number(v).toLocaleString('en-US'),z=QD&&QD.iqd,o=[];
  return o.join('')}
 const HXS=[['XAUUSD','au','زێڕ','XAU/USD'],['XAGUSD','silver','زیو','XAG/USD'],['IQD','usd','100 دۆلار بە دینار','USD/IQD'],['BTCUSD','btc','بیتکۆین','BTC/USD'],['NAS100','nas','ناسداک','NAS100']];
 let HXI=0,HXT=0,HXP=0;
-function hxGo(i){const h=$('hrx');if(!h)return;const S=h.querySelectorAll('.hr-s'),n=S.length;HXI=(i+n)%n;S.forEach((x,k)=>{x.classList.toggle('on',k===HXI);x.setAttribute('aria-hidden',k===HXI?'false':'true');x.tabIndex=k===HXI?0:-1});h.querySelectorAll('.hr-dots i').forEach((x,k)=>{x.classList.remove('on');if(k===HXI){void x.offsetWidth;x.classList.add('on')}});const sw=h.querySelector('.hr-sw');if(sw){sw.classList.remove('go');void sw.offsetWidth;sw.classList.add('go')}document.querySelectorAll('[data-hxt]').forEach((t,q)=>t.classList.toggle('on',q===HXI));const k=HXS[HXI][0];h.dataset.k=k;if(!h.classList.contains('pz'))hxSched(6000);
- const bar=$('hrbar');if(bar)bar.innerHTML=k==='BTCUSD'?`<span>${ic('clock',14,2)}${T3('بیتکۆین هەموو ڕۆژێک و هەموو کاتێک کراوەیە','بيتكوين مفتوح كل يوم وفي كل وقت','Bitcoin trades every day, around the clock')}</span>`:k==='IQD'?`<span>${ic('clock',14,2)}${(()=>{const z=QD&&QD.iqd;return z&&z.t?T3('نوێکراوە ','آخر تحديث ','Updated ')+fTime(z.t):T3('نرخی بازاڕی کوردستان','سعر سوق كردستان','Kurdistan market price')})()}</span>`:''}
+function hxGo(i){const h=$('hrx');if(!h)return;const S=h.querySelectorAll('.hr-s'),n=S.length;HXI=(i+n)%n;S.forEach((x,k)=>{x.classList.toggle('on',k===HXI);x.setAttribute('aria-hidden',k===HXI?'false':'true');x.tabIndex=k===HXI?0:-1});h.querySelectorAll('.hr-dots i').forEach((x,k)=>{x.classList.remove('on');if(k===HXI){void x.offsetWidth;x.classList.add('on')}});const sw=h.querySelector('.hr-sw');if(sw){sw.classList.remove('go');void sw.offsetWidth;sw.classList.add('go')}document.querySelectorAll('[data-hxt]').forEach((t,q)=>t.classList.toggle('on',q===HXI));const k=HXS[HXI][0];h.dataset.k=k;if(!h.classList.contains('pz'))hxSched(6000);}
 function hxSched(ms){clearTimeout(HXT);HXT=setTimeout(hxTick,ms)}
 function hxTick(){const h=$('hrx');if(!h){HXT=0;return}if(document.hidden){hxSched(2000);return}if(Date.now()<HXP){hxSched(HXP-Date.now()+50);return}if(h.classList.contains('pz')){h.classList.remove('pz');hxGo(HXI);return}hxGo(HXI+1)}
 function hxBind(){const h=$('hrx');if(!h)return;HXI=0;h.querySelectorAll('.hr-im').forEach(im=>{im.onerror=()=>{if(!im.dataset.r){im.dataset.r=1;im.src=im.src.split('?')[0]+'?r='+Date.now()}}});hxSched(6000);let x0=null,y0=0,sw=false;
@@ -960,7 +959,7 @@ function hxQ(){const h=$('hrx');if(!h)return;const N=v=>Number(v).toLocaleString
   else{const q=qx(k);if(!q||!q.p)return;p=dec(q.p);c=q.chg;if(q.prev){const df=q.p-q.prev;dl=(df>=0?'+':'−')+Math.abs(df).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+(k==='NAS100'?' pts':' USD')}}
   const v=sl.querySelector('.hrv');if(v&&v.innerHTML!==p)v.innerHTML=p;
   const cc=sl.querySelector('.hrc');if(cc&&c!=null){const u=c>=0;cc.style.visibility='';cc.className='chg hrc'+(u?'':' dn');cc.innerHTML=`<svg viewBox="0 0 24 24" width="12" height="12" fill="currentColor"><path d="${u?'M12 5l8 12H4z':'M12 19L4 7h16z'}"/></svg><span class="ltr">${Math.abs(c).toFixed(2)}%</span>`}
-  const dd=sl.querySelector('.hrd');if(dd)dd.textContent=dl;
+  const dd=sl.querySelector('.hrd');if(dd)dd.textContent=dl;const du=sl.querySelector('.hru');if(du){const z=QD&&QD.iqd;du.textContent=z&&z.t?' · نوێکراوە '+fTime(z.t):''}
   const gg=sl.querySelector('.hrg'),sp=k==='IQD'?(QD&&QD.iqd&&QD.iqd.hist):(qx(k)||{}).spark;if(gg&&sp&&sp.length>2){const h2=nHero(sp);if(gg._k!==h2){gg._k=h2;gg.innerHTML=h2}}});
  h.querySelectorAll('.hr-s[data-hs="XAGUSD"] .hrl,.hr-s[data-hs="NAS100"] .hrl').forEach(e=>{const l=light();const t=`<i class="${l[0]}"></i>${l[1]}`;if(e.innerHTML!==t)e.innerHTML=t})}
 function vHome(){const l=light(),st=trackStats(),nb=nextBig(),la=D.latestFull||D.done||null,G=QD&&QD.gold_iq,N=v=>Number(v).toLocaleString('en-US'),ss=sessTxt();
@@ -982,13 +981,13 @@ function vHome(){const l=light(),st=trackStats(),nb=nextBig(),la=D.latestFull||D
    <div class="gx-lt" id="light"><i class="${l[0]}"></i>${l[1]}</div><div class="hz-ch" id="hgl"></div></a>
   ${HXS.slice(1).map(x=>`<a class="hr-s" href="#chart" data-hs="${x[0]}" aria-hidden="true" tabindex="-1"><span class="hc-k">${symIc(x[0])}<b>${x[2]}</b><small class="ltr">${x[3]}</small></span>
    <div class="hc-p"><b class="gx-px ltr hrv">—</b><span class="chg hrc" style="visibility:hidden"></span></div>
-   <div class="hc-sub"><span class="ltr hrd"></span></div>
+   <div class="hc-sub"><span class="ltr hrd"></span>${x[0]==='IQD'?'<span class="hru"></span>':''}</div>
    <div class="gx-lt hrl">${x[0]==='BTCUSD'?'<i class="g"></i>بازاڕ کراوەیە':x[0]==='IQD'?'<i class="g"></i>نرخی بازاڕی کوردستان':`<i class="${l[0]}"></i>${l[1]}`}</div><div class="hz-ch hrg"></div></a>`).join('')}
   </div>
   <a class="btn wt hc-go" href="#chart">بینینی چارت</a>
   <div class="hc-stk" role="group" aria-label="بازاڕەکان">${HXS.map((x,i)=>x[0]==='NAS100'?'':`<button type="button" data-hxt="${i}" style="--tc:${tc[x[0]]}"${i===HXI?' class="on"':''}>${symIc(x[0])}<span>${({XAUUSD:'زێڕ',XAGUSD:'زیو',IQD:'دۆلار',BTCUSD:'بیتکۆین',NAS100:'ناسداک'})[x[0]]}</span></button>`).join('')}</div>
   <i class="hr-sw" aria-hidden="true"></i><div class="hr-dots" aria-hidden="true">${HXS.map((x,i)=>`<i${i?'':' class="on"'}></i>`).join('')}</div>
-  <div class="nss gx-ss" id="lsegs" hidden>${sessSeg()}</div><div class="hr-bar" id="hrbar"></div></div>
+  <div class="nss gx-ss" id="lsegs" hidden>${sessSeg()}</div></div>
   <a class="hm-chat gc hm-chat-top" href="#room"><span class="ric v">${ic('chat',20,1.6)}</span><span class="hm-ct"><b>چاتی گشتی</b><small>لەگەڵ تریدەرەکانی تر قسە بکە</small></span><span class="nlive"><i></i>زیندوو</span>${chev}</a>
   ${hmNow(nb)}
   <a class="hm-gc gc" href="#results">${gauge(TS.na?TS.ah/TS.na:0,`<b class="ltr">${TS.na?TS.ah+'/'+TS.na:'—'}</b><small>گەیشتە ئامانج</small>`,'h')}<div class="hm-gi"><b>ئەنجامەکانمان</b><small>هەموو شیکارییە تەواوبووەکان، بە ئاشکرا</small><div class="hm-gs"><span><b class="ltr">${TS.pips?(TS.pips>0?'+':'−')+N(Math.abs(TS.pips)):'—'}</b><small>کۆی پیپ</small></span><span><b class="ltr">${TS.nn?TS.nh+'/'+TS.nn:'—'}</b><small>پێشبینیی هەواڵ</small></span></div></div></a>
