@@ -1,7 +1,7 @@
 /* BYREX app — static site. Content comes from Supabase (config.js); without it the app runs in demo mode. */
 (function(){
 const CFG=window.BYREX_CONFIG||{};
-const APPV='20270101a';
+const APPV='20270101b';
 const APP=CFG.APP_NAME||'BYREX';
 const PREVIEW=!!window.BYREX_PREVIEW;
 const LIVE=true;
@@ -32,9 +32,9 @@ function renewBar(){const n=proLeft();
  return ''}
 
 /* styles live in app.css; if an older cached index.html did not link it, add it here */
-if(!document.querySelector('link[href^="app.css"]'))document.head.insertAdjacentHTML('beforeend','<link rel="stylesheet" href="app.css?v=20270101a">');
+if(!document.querySelector('link[href^="app.css"]'))document.head.insertAdjacentHTML('beforeend','<link rel="stylesheet" href="app.css?v=20270101b">');
 /* errors on users' phones are sent to our server (each one once, at most 5 per visit) so we can fix them */
-(()=>{if(window.BYREX_PREVIEW||!/^https:/.test(location.protocol))return;const seen=new Set();const send=(m,s,st)=>{try{m=String(m||'').slice(0,300);if(!m||m==='Script error.'||seen.size>=5||seen.has(m))return;if(s&&!String(s).includes(location.host))return;seen.add(m);const b=JSON.stringify({m,s:String(s||''),st:String(st||'').slice(0,300),p:location.hash,v:'20270101a'});if(navigator.sendBeacon)navigator.sendBeacon('/api/err',new Blob([b],{type:'application/json'}));else fetch('/api/err',{method:'POST',body:b,keepalive:true})}catch(e){}};
+(()=>{if(window.BYREX_PREVIEW||!/^https:/.test(location.protocol))return;const seen=new Set();const send=(m,s,st)=>{try{m=String(m||'').slice(0,300);if(!m||m==='Script error.'||seen.size>=5||seen.has(m))return;if(s&&!String(s).includes(location.host))return;seen.add(m);const b=JSON.stringify({m,s:String(s||''),st:String(st||'').slice(0,300),p:location.hash,v:'20270101b'});if(navigator.sendBeacon)navigator.sendBeacon('/api/err',new Blob([b],{type:'application/json'}));else fetch('/api/err',{method:'POST',body:b,keepalive:true})}catch(e){}};
 window.addEventListener('error',e=>{if(e&&e.message)send(e.message,(e.filename||'')+':'+(e.lineno||0)+':'+(e.colno||0),e.error&&e.error.stack)});
 window.addEventListener('unhandledrejection',e=>{const r=e&&e.reason;if(r&&(r.name==='AbortError'||/Failed to fetch|NetworkError|Load failed|network/i.test(String(r.message||r))))return;send('promise: '+(r&&r.message||r),location.host,r&&r.stack)})})();
 /* weak phones (2 GB memory or less): drop the glass blur on bars that sit over scrolling content */
@@ -1288,6 +1288,8 @@ let ADMIN=false;
 if(CFG.WA_TOKEN&&!window.BYREX_PREVIEW)try{const sc=document.createElement('script');sc.defer=true;sc.src='https://static.cloudflareinsights.com/beacon.min.js';sc.setAttribute('data-cf-beacon',JSON.stringify({token:CFG.WA_TOKEN}));document.head.appendChild(sc)}catch(e){}
 /* ---------- render ---------- */
 const VIEWS={room:vRoom,course:vCourse,rexo:vRexo,profile:vProfile,settings:vSettings,about:vAbout,terms:vTerms,privacy:vPrivacy,inbox:vInbox,home:vHome,analysis:vAnalysis,chart:vChart,news:vNews,world:vWorld,results:vResults,past:vPast,pa:vPa,oa:vOa,pro:vPro};
+// the middle button's candles, each in its own group so they can trade up and down like a live market
+const TICANA='<g class="k1"><path d="M8 3.5v3M8 15v5.5"/><rect x="5.6" y="6.5" width="4.8" height="8.5" rx="1.6"/></g><g class="k2"><path d="M16 3.5V8M16 16.5v4"/><rect x="13.6" y="8" width="4.8" height="8.5" rx="1.6"/></g>';
 /* bottom bar: two on each side, analysis is the raised button in the middle; profile is the avatar at the top */
 const TABS=[['home','سەرەکی','home'],['chart','نرخەکان','chart'],['analysis','شیکاری','ana'],['news','هەواڵ','news'],['course','کۆرسەکان','course']];
 const TI={"home": "<path d=\"M3.5 10.6 12 3.8l8.5 6.8V19a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2z\"/><path d=\"M9.5 21v-5.2a1.3 1.3 0 0 1 1.3-1.3h2.4a1.3 1.3 0 0 1 1.3 1.3V21\"/>", "chart": "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5.5\"/><path d=\"M7.2 14.6l3.1-3.4 2.9 2.4 3.6-4.4\"/><path d=\"M14.4 9.2h2.4v2.4\"/>", "analysis": "<path d=\"M8 3.5v3M8 15v5.5M16 3.5V8M16 16.5v4\"/><rect x=\"5.6\" y=\"6.5\" width=\"4.8\" height=\"8.5\" rx=\"1.6\"/><rect x=\"13.6\" y=\"8\" width=\"4.8\" height=\"8.5\" rx=\"1.6\"/>", "news": "<path d=\"M21 7v10c0 3-1.5 4-3.5 4h-11C4.5 21 3 20 3 17V7c0-3 1.5-4 3.5-4h11C19.5 3 21 4 21 7z\"/><path d=\"M14.5 6.5v2c0 1.1.9 2 2 2h2M8 13h4M8 17h8\"/>", "course": "<path d=\"M10.1 4.6 3.6 8.8c-1.4.9-1.4 3 0 3.9l6.5 4.2c.9.6 2.4.6 3.3 0l6.4-4.2c1.4-.9 1.4-3 0-3.9l-6.4-4.2c-.9-.6-2.4-.6-3.3 0z\"/><path d=\"M5.6 13.6V17c0 1.6 1.2 3.2 2.8 3.7l2.4.8c.7.2 1.7.2 2.4 0l2.4-.8c1.6-.5 2.8-2.1 2.8-3.7v-3.4M21 16.2V10\"/>", "profile": "<circle cx=\"12\" cy=\"7.8\" r=\"4.2\"/><path d=\"M19.5 21c0-3.6-3.4-6.5-7.5-6.5S4.5 17.4 4.5 21\"/>", "results": "<rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"5.5\"/><path d=\"M8 16.5v-3M12 16.5v-9M16 16.5v-6\"/>"};
@@ -1339,7 +1341,7 @@ function skelView(h){const v=SKV[h];return `${nTop(v[0],v[1])}<div class="skw" a
 function render(){gate();try{wmApply()}catch(e){}let h=location.hash.slice(1);if(h==='tour'){history.replaceState(null,'','#home');h='home';setTimeout(tour,300)}if(h==='rexo'){history.replaceState(null,'','#home');h='home';setTimeout(rxOpen,350)}if(!VIEWS[h])h='home';rxFab(h);
  if(GATE&&!ls.get('byx_sess')&&!['terms','privacy'].includes(h)){$('app').innerHTML=`<section class="view" id="vw">${vGate()}</section>`;return}
  if(GATE===false&&$('vw')&&!document.querySelector('.tab'))$('app').innerHTML='';
- if(!$('vw'))$('app').innerHTML=`<section class="view" id="vw"></section><nav class="tab" aria-label="بەشەکان">${TABS.map(t=>`<a href="#${t[0]}" data-t="${t[0]}" aria-label="${t[1]}"${t[0]==='analysis'?' class="c"':''}><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${TI[t[0]]}</svg></span><em>${t[1]}</em></a>`).join('')}</nav><div id="obw"></div>`;
+ if(!$('vw'))$('app').innerHTML=`<section class="view" id="vw"></section><nav class="tab" aria-label="بەشەکان">${TABS.map(t=>`<a href="#${t[0]}" data-t="${t[0]}" aria-label="${t[1]}"${t[0]==='analysis'?' class="c"':''}><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${t[0]==='analysis'?TICANA:TI[t[0]]}</svg></span><em>${t[1]}</em></a>`).join('')}</nav><div id="obw"></div>`;
  const vw=$('vw');vw.classList.remove('enter');
  if(UXNEW&&!DL&&SKV[h]){vw.innerHTML=skelView(h);void vw.offsetWidth;vw.classList.add('enter');document.querySelectorAll('.tab a').forEach(a=>{if(a.dataset.t===(TABOF[h]||h))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});bind(h);return}
  vw.innerHTML=VIEWS[h]();void vw.offsetWidth;vw.classList.add('enter');
