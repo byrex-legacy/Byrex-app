@@ -51,10 +51,10 @@ self.addEventListener('fetch', e => {
 // Notifications: the push carries no text; ask the server what to show (same text for everyone).
 self.addEventListener('push', e => {
   e.waitUntil((async () => {
-    let m = null, more = [], again = false, nm = 'ڕێکسۆ', lg = '';
+    let m = null, more = [], again = false, nm = 'گەرم و نەرم', lg = '';
     try {
       const sub = await self.registration.pushManager.getSubscription();
-      const r = (await (await fetch('/api/push/latest', { method: 'POST', cache: 'no-store', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ ep: sub ? sub.endpoint : '' }) })).json()); m = r.m; more = r.more || []; lg = r.lang || ''; nm = ({ ar: 'ريكسو', en: 'Rexo' })[lg] || nm;
+      const r = (await (await fetch('/api/push/latest', { method: 'POST', cache: 'no-store', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ ep: sub ? sub.endpoint : '' }) })).json()); m = r.m; more = r.more || []; lg = r.lang || ''; nm = ({ ar: 'BYREX', en: 'BYREX' })[lg] || nm;
     } catch (err) {}
     // every message is shown once on this phone: if it was already shown, show another new one, else repeat it without a sound
     try {
