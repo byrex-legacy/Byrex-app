@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:32:02Z",
+ "updated": "2027-01-02T00:51:34Z",
  "analyses": [
   {
    "id": "xau-h2-20261230-19213",
@@ -1713,6 +1713,17 @@
   }
  ],
  "announce": [
+  {
+   "id": "brk-20270102-0051-iran-nuclear-sites",
+   "at": "2027-01-02T00:51:34Z",
+   "url": "#news",
+   "title": "شوێنە ئەتۆمییەکانی ئێران کراونەتە ئامانج",
+   "body": "بەرپرسانی ئەمریکی ئەمەیان ڕاگەیاند. بە CBS یشیان وت موجتەبا خامنەیی ئامانج بووە، بەڵام دۆخی ئەو ڕوون نییە.",
+   "title_ar": "الضربات استهدفت مواقع نووية في إيران",
+   "body_ar": "هذا ما أعلنه مسؤولون أمريكيون. وقالوا لشبكة CBS إن مجتبى خامنئي كان هدفاً أيضاً، لكن وضعه غير واضح.",
+   "title_en": "Strikes targeted Iran's nuclear sites",
+   "body_en": "US officials said so. They also told CBS that Mojtaba Khamenei was a target, but his condition is unclear."
+  },
   {
    "id": "iran-strikes-20270102",
    "at": "2027-01-02T00:32:02Z",
