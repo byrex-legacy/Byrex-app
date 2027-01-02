@@ -1,5 +1,16 @@
 [
   {
+    "cat": "kurdistan",
+    "country": "عێراق",
+    "at": "2027-01-02T06:16:00Z",
+    "title": "بەلایەنی کەم 10 کوژراو لە هێرشەکان بۆ سەر حەشدی شەعبی",
+    "body": "بەپێی ڕاپۆرتەکان بەلایەنی کەم 10 کەس کوژران و 10 کەس برینداربوون لە هێرشەکان بۆ سەر بنکەکانی حەشدی شەعبی. هێرشەکان بەغدا، ئەنبار، سەڵاحەدین، واست و کەربەلایان گرتەوە. سەرۆک وەزیران عەلی زەیدی فەرمانی لێکۆڵینەوەی دا و گوتی ئەمە پێشێلکردنی سەروەریی عێراقە.",
+    "title_ar": "مقتل 10 على الأقل في ضربات استهدفت الحشد الشعبي",
+    "body_ar": "أفادت التقارير بمقتل 10 أشخاص على الأقل وإصابة 10 آخرين في ضربات طالت مواقع للحشد الشعبي. وشملت الضربات بغداد والأنبار وصلاح الدين وواسط وكربلاء. وأمر رئيس الوزراء علي الزيدي بفتح تحقيق، معتبراً الهجمات انتهاكاً لسيادة العراق.",
+    "title_en": "At least 10 killed in strikes on Iraq's PMF",
+    "body_en": "At least 10 people were killed and 10 wounded in strikes on Popular Mobilisation Forces sites, according to reports. The strikes hit Baghdad, Anbar, Salahaddin, Wasit and Karbala. Prime Minister Ali al-Zaidi ordered an investigation and called the attacks a violation of Iraq's sovereignty."
+  },
+  {
     "cat": "security",
     "country": "قەتەر",
     "at": "2027-01-02T05:42:47Z",
@@ -9,6 +20,17 @@
     "body_ar": "قالت وزارة الدفاع القطرية إنها اعترضت هجمات جوية، وقالت وزارة الداخلية إن التقييم الأولي لم يسجل إصابات. وقالت السعودية إنها دمرت 5 صواريخ باليستية أُطلقت من إيران باتجاه محافظة الخرج، التي تضم قاعدة عسكرية فيها قوات أمريكية. ودعت الخطوط الجوية القطرية المسافرين إلى التحقق من حالة رحلاتهم.",
     "title_en": "Qatar and Saudi Arabia intercept air attacks",
     "body_en": "Qatar's Defence Ministry said it intercepted air attacks, and the Interior Ministry said an initial assessment found no injuries. Saudi Arabia said it destroyed 5 ballistic missiles fired from Iran towards Al-Kharj, which has a military base hosting US troops. Qatar Airways told passengers to check their flight status."
+  },
+  {
+    "cat": "energy",
+    "country": "جیهان",
+    "at": "2027-01-02T04:53:00Z",
+    "title": "چاوەڕوان دەکرێت نرخی نەوت لە کردنەوەی بازاڕدا بەرز ببێتەوە",
+    "body": "نەوتی برێنت پێنجشەممە بە 90.33 دۆلار بۆ هەر بەرمیلێک داخرا، 7.1% بەرزبوونەوە. بازاڕەکانی داهاتوو یەکشەممە ئێوارە دەکرێنەوە. شیکارێک گوتی لەوانەیە نەوت لە هەفتەکانی داهاتوودا بەرەو 130 دۆلار بچێت و نرخی گازی شل 50% زیاتر بەرز ببێتەوە.",
+    "title_ar": "توقعات بارتفاع أسعار النفط مع إعادة فتح الأسواق",
+    "body_ar": "أغلق خام برنت يوم الخميس عند 90.33 دولار للبرميل، مرتفعاً 7.1%. وتستأنف أسواق العقود الآجلة التداول مساء الأحد. ورأى أحد المحللين أن النفط قد يعود نحو 130 دولاراً في الأسابيع المقبلة، وأن أسعار الغاز المسال قد ترتفع 50% إضافية.",
+    "title_en": "Oil expected to jump when markets reopen",
+    "body_en": "Brent settled at $90.33 a barrel on Thursday, up 7.1%. Futures markets reopen on Sunday evening. One analyst said oil could return towards $130 in the coming weeks and LNG prices could rise another 50%."
   },
   {
     "cat": "security",
@@ -24,6 +46,28 @@
   {
     "cat": "security",
     "country": "ئێران",
+    "at": "2027-01-02T04:14:00Z",
+    "title": "ئێران: کوژراو و بریندار لە مەشهەد و تەورێز",
+    "body": "ئاژانسی فارس گوتی لە مەشهەد 2 کەس کوژران و 20 کەس برینداربوون، لەنێویاندا منداڵێکی 2 ساڵان کوژراوە. لە تەورێزیش چەند کەسێک کوژران و برینداربوون. قالیباف، سەرۆکی پەرلەمان، گوتی ئێران \"زەبری وێرانکەر\" دەوەشێنێت.",
+    "title_ar": "إيران: قتلى وجرحى في مشهد وتبريز",
+    "body_ar": "ذكرت وكالة فارس أن شخصين قُتلا وأصيب 20 آخرون في مشهد، بينهم طفل في الثانية من عمره. كما سقط قتلى وجرحى في تبريز. وتوعد رئيس البرلمان محمد باقر قاليباف بأن إيران ستوجه \"ضربات مدمرة\".",
+    "title_en": "Iran reports deaths in Mashhad and Tabriz",
+    "body_en": "Fars news agency said 2 people were killed and 20 injured in Mashhad, including a 2-year-old boy who died. Several people were also killed and wounded in Tabriz. Parliament speaker Mohammad Bagher Ghalibaf said Iran will \"inflict devastating blows\"."
+  },
+  {
+    "cat": "security",
+    "country": "ئوردن",
+    "at": "2027-01-02T03:50:00Z",
+    "title": "ئوردن 7 مووشەکی بالیستیی ئێرانی تێکشکاند",
+    "body": "سوپای ئوردن گوتی 7 مووشەکی بالیستیی تێکشکاند کە لە ئێرانەوە هاوێژرابوون. بەحرەینیش گوتی هێرشی ئاسمانیی ئێرانی تێکشکاندووە. سوپای پاسداران دەڵێت بنکەی لیوا لە ئیمارات و عەلی سالم لە کوێتی کردۆتە ئامانج، بەڵام ئەمە هێشتا پشتڕاست نەکراوەتەوە.",
+    "title_ar": "الأردن يعترض 7 صواريخ باليستية إيرانية",
+    "body_ar": "أعلن الجيش الأردني تدمير 7 صواريخ باليستية أُطلقت من إيران. كما أعلنت البحرين اعتراض هجمات جوية إيرانية. ويقول الحرس الثوري إنه استهدف قاعدة ليوا في الإمارات وقاعدة علي السالم في الكويت، لكن ذلك لم يتأكد بعد.",
+    "title_en": "Jordan intercepts 7 Iranian ballistic missiles",
+    "body_en": "Jordan's military said it destroyed 7 ballistic missiles launched from Iran. Bahrain also said it intercepted Iranian air attacks. The IRGC says it hit the Liwa base in the UAE and Ali Al Salem air base in Kuwait, but this is not yet confirmed."
+  },
+  {
+    "cat": "security",
+    "country": "ئێران",
     "at": "2027-01-02T03:42:02Z",
     "title": "میدیای ئێران: سەعید جەلیلی کوژرا",
     "body": "میدیای فەرمیی ئێران دەڵێت سەعید جەلیلی، ڕاوێژکاری ڕابەری باڵا و سەرۆکی پێشووی دانوستانکارانی ئەتۆمی، لەگەڵ ئەندامانی خێزانەکەی لە هێرشەکانی ئەمریکا و ئیسرائیلدا کوژرا. هەروەها دەڵێت 4 کەس لە بەندەر عەباس کوژراون. سوپای کوەیتیش وتی بەرگریی ئاسمانییەکەی ڕووبەڕووی هێرشی مووشەکی بووەتەوە.",
@@ -31,6 +75,17 @@
     "body_ar": "قالت وسائل الإعلام الرسمية الإيرانية إن سعيد جليلي، مستشار المرشد الأعلى وكبير المفاوضين النوويين سابقاً، قُتل مع أفراد من عائلته في الضربات الأمريكية الإسرائيلية. وقالت أيضاً إن 4 أشخاص قُتلوا في بندر عباس. وأعلن الجيش الكويتي أن دفاعاته الجوية تصدت لهجمات صاروخية.",
     "title_en": "Iranian media: Saeed Jalili killed",
     "body_en": "Iranian state media say Saeed Jalili, an adviser to the supreme leader and former chief nuclear negotiator, was killed with members of his family in the US and Israeli strikes. They also say 4 people were killed in Bandar Abbas. Kuwait's army said its air defences were responding to missile attacks."
+  },
+  {
+    "cat": "security",
+    "country": "ئیسرائیل",
+    "at": "2027-01-02T02:45:00Z",
+    "title": "ئیسرائیل: 40 کەس لە هێرشی مووشەکیی ئێران چارەسەر کران",
+    "body": "ئەمبولانسی ماگن داڤید ئادۆم 40 کەسی چارەسەر کرد. 17 کەسیان بە برینی سووک گوازرانەوە بۆ نەخۆشخانە. سوپای پاسداران دەڵێت پیشەسازیی سەربازیی ئیسرائیلی لە حەیفا کردۆتە ئامانج، بەڵام ئەمە پشتڕاست نەکراوەتەوە.",
+    "title_ar": "إسرائيل: علاج 40 شخصاً بعد الهجوم الصاروخي الإيراني",
+    "body_ar": "قدمت خدمة نجمة داود الحمراء العلاج لـ40 شخصاً، نُقل 17 منهم إلى المستشفى بإصابات طفيفة. ويقول الحرس الثوري إنه استهدف منشآت للصناعات الدفاعية الإسرائيلية في حيفا، لكن ذلك لم يتأكد بعد.",
+    "title_en": "Israel: 40 treated after Iranian missile attack",
+    "body_en": "Magen David Adom treated 40 people, and 17 were taken to hospital with minor injuries. The IRGC says it hit Israeli defence industries in Haifa, but this is not confirmed."
   },
   {
     "cat": "security",
@@ -53,6 +108,17 @@
     "body_ar": "أعلنت وزارة الداخلية الإماراتية بعد الساعة 4 فجراً بتوقيت الإمارات أن الدفاعات الجوية تتعامل مع تهديد صاروخي. وبعد نحو 10 دقائق قالت إن الوضع آمن. ويقول الحرس الثوري الإيراني إنه يشن هجمات بالصواريخ والمسيّرات على أهداف أمريكية وإسرائيلية.",
     "title_en": "Missile alert in the UAE",
     "body_en": "The UAE Interior Ministry said shortly after 4 AM UAE time that air defences were dealing with a missile threat. About 10 minutes later it said the situation was safe. Iran's IRGC says it is striking US and Israeli targets with missiles and drones."
+  },
+  {
+    "cat": "politics",
+    "country": "ئەمریکا",
+    "at": "2027-01-02T01:14:00Z",
+    "title": "هیگسێس هۆکاری هێرشەکانی سەر ئێرانی ڕوونکردەوە",
+    "body": "هیگسێس گوتی ئێران پلانی تیرۆرکردنی کەسایەتییەکان، هێرشی کیمیایی لە شارەکانی ئەمریکا و هێرش بۆ سەر گەرووی هورمزی هەبووە. بەرپرسێکی ئەمریکی گوتی هێرشەکان \"چەند ڕۆژێک\" بەردەوام دەبن. تەقینەوە لە سنە و کرماشانیش ڕاپۆرت کراوە.",
+    "title_ar": "هيغسيث يشرح دوافع الضربات على إيران",
+    "body_ar": "قال وزير الدفاع الأمريكي بيت هيغسيث إن إيران كانت تخطط لعمليات اغتيال وهجمات كيميائية في مدن أمريكية وهجمات على مضيق هرمز. وأوضح مسؤول أمريكي أن الحملة ستستمر \"أياماً\". كما أفادت تقارير بوقوع انفجارات في سنندج وكرمانشاه.",
+    "title_en": "Hegseth explains reasons for Iran strikes",
+    "body_en": "Hegseth said Iran was plotting assassinations, chemical attacks in US cities and attacks on the Strait of Hormuz. A senior US official said the campaign will last \"days\". Explosions were also reported in Sanandaj and Kermanshah."
   },
   {
     "cat": "security",
@@ -372,71 +438,5 @@
     "body_ar": "قال وزير الخارجية الإيراني عباس عراقجي إن بلاده مستعدة للحرب أكثر من أي وقت مضى. وحذر من أن أي هجمات جديدة ستهدد المنطقة بأكملها. ويأتي ذلك بعد تقارير عن دراسة ترامب شن ضربات جديدة.",
     "title_en": "Araghchi: Iran more ready for war than ever",
     "body_en": "Iranian Foreign Minister Abbas Araghchi said Iran is more ready for war than ever before. He warned that new attacks would threaten the whole region. This follows reports that Trump is weighing new strikes."
-  },
-  {
-    "cat": "security",
-    "country": "ئێران",
-    "at": "2026-12-31T09:42:00Z",
-    "title": "ئێران: 7 نەوتهەڵگر لە هورمز بەر مین کەوتوون",
-    "body": "میدیای فەرمی ئێران بە پشتبەستن بە سوپا ڕایگەیاند لە ئێوارەی چوارشەممەوە 7 نەوتهەڵگر لە گەرووی هورمز بەر مینی دەریایی کەوتوون و ئاگریان گرتووە. ناوی کەشتییەکان و ژمارەی قوربانی بڵاو نەکراوەتەوە. ئەم ڕاپۆرتە هێشتا پشتڕاست نەکراوەتەوە.",
-    "title_ar": "إيران: 7 ناقلات نفط اصطدمت بألغام في هرمز",
-    "body_ar": "أفادت وسائل الإعلام الرسمية الإيرانية، نقلاً عن الجيش، بأن 7 ناقلات نفط اصطدمت بألغام بحرية في مضيق هرمز منذ مساء الأربعاء واشتعلت فيها النيران. ولم تُكشف أسماء السفن أو أعداد الضحايا. ولم يتأكد هذا التقرير بعد.",
-    "title_en": "Iran says 7 tankers hit mines in Hormuz",
-    "body_en": "Iranian state media, citing the army, said 7 oil tankers have hit naval mines in the Strait of Hormuz since late Wednesday and caught fire. The ships and any casualties were not named. The report is not yet confirmed."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-31T09:28:00Z",
-    "title": "برێنت 5.57% بەرزبووەوە بۆ 89.02 دۆلار",
-    "body": "نرخی نەوتی برێنت لە دوایین ڕۆژی بازرگانی 2026 بە 4.70 دۆلار بەرزبووەوە بۆ 89.02 دۆلار. نەوتی ئەمریکی WTI بە 5.74% بەرزبووەوە بۆ 80.74 دۆلار. بەرزبوونەوەکە دوای ئەوە هات کە ترەمپ بیر لە هێرشی نوێ بۆ سەر ئێران دەکاتەوە.",
-    "title_ar": "برنت يقفز 5.57% إلى 89.02 دولار",
-    "body_ar": "ارتفع خام برنت في آخر يوم تداول من عام 2026 بمقدار 4.70 دولار ليصل إلى 89.02 دولار للبرميل. وصعد الخام الأمريكي غرب تكساس 5.74% إلى 80.74 دولار. وجاء الارتفاع بعد تقارير عن دراسة ترامب توجيه ضربات جديدة لإيران.",
-    "title_en": "Brent jumps 5.57% to $89.02",
-    "body_en": "Brent crude rose $4.70 to $89.02 a barrel on the last trading day of 2026. US WTI crude gained 5.74% to $80.74. The rise follows reports that Trump is weighing new strikes on Iran."
-  },
-  {
-    "cat": "economy",
-    "country": "جیهان",
-    "at": "2026-12-31T09:16:00Z",
-    "title": "زێڕ 1.2% بەرزبووەوە بۆ 3,567.70 دۆلار",
-    "body": "نرخی زێڕ لە دوایین ڕۆژی ساڵدا 1.2% بەرزبووەوە بۆ 3,567.70 دۆلار بۆ هەر ئۆنسەیەک. بەڵام زێڕ لە 2026دا نزیکەی 17% دابەزیوە، کە گەورەترین دابەزینی ساڵانەیە لە 2013ەوە. زیو 4.4% بەرزبووەوە بۆ 42.26 دۆلار.",
-    "title_ar": "الذهب يرتفع 1.2% إلى 3,567.70 دولار",
-    "body_ar": "صعد الذهب في آخر أيام العام بنسبة 1.2% إلى 3,567.70 دولار للأوقية. لكنه تراجع نحو 17% خلال 2026، في أكبر خسارة سنوية منذ 2013. وارتفعت الفضة 4.4% إلى 42.26 دولار.",
-    "title_en": "Gold up 1.2% to $3,567.70",
-    "body_en": "Gold rose 1.2% to $3,567.70 an ounce on the last day of the year. But it is down about 17% in 2026, its biggest yearly fall since 2013. Silver rose 4.4% to $42.26."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "عێراق",
-    "at": "2026-12-31T05:28:00Z",
-    "title": "زەیدی پێشوازی لە بەڵێنی 4 گرووپی چەکدار دەکات",
-    "body": "سەرۆک وەزیرانی عێراق عەلی زەیدی پێشوازی لە بەڵێنی 4 گرووپ کرد بۆ خستنە ژێر کۆنترۆڵی دەوڵەت. گرووپەکان کەتائیب حزبوڵا و نوجەبا و ئەنسارواڵڵا ئەلئەوفیا و کەتائیب سەیید ئەلشوهەدان. دوا وادەی تێکەڵبوونیان 30ی حوزەیرانی 2027یە.",
-    "title_ar": "الزيدي يرحب بتعهد 4 فصائل بحصر السلاح بيد الدولة",
-    "body_ar": "رحب رئيس الوزراء العراقي علي الزيدي بتعهد 4 فصائل بالخضوع لسيطرة الدولة الحصرية. والفصائل هي كتائب حزب الله والنجباء وأنصار الله الأوفياء وكتائب سيد الشهداء. ويبلغ الموعد النهائي لاستكمال الدمج 30 يونيو 2027.",
-    "title_en": "Zaidi welcomes pledge by 4 armed groups",
-    "body_en": "Iraqi PM Ali al-Zaidi welcomed a pledge by 4 armed groups to come under exclusive state control. They are Kataib Hezbollah, Nujaba, Ansar Allah al-Awfiya and Kataib Sayyid al-Shuhada. The deadline to complete integration is June 30, 2027."
-  },
-  {
-    "cat": "security",
-    "country": "ئێران",
-    "at": "2026-12-31T04:45:00Z",
-    "title": "ئێران: شەشەمین تانکەر لە 24 کاتژمێردا لە هورمز گڕی گرت",
-    "body": "هێزی دەریایی ئێران ڕایگەیاند شەشەمین تانکەری نەوت لە ماوەی 24 کاتژمێردا لە گەرووی هورمز بەر مین کەوتووە و گڕی گرتووە. ئەم زانیارییە لەلایەن سەرچاوەی سەربەخۆوە هێشتا پشتڕاست نەکراوەتەوە.",
-    "title_ar": "إيران: احتراق سادس ناقلة في هرمز خلال 24 ساعة",
-    "body_ar": "أعلنت البحرية الإيرانية أن ناقلة نفط سادسة اصطدمت بلغم واشتعلت فيها النيران في مضيق هرمز خلال 24 ساعة. ولم يتأكد بعد هذا الرقم من مصادر مستقلة.",
-    "title_en": "Iran: sixth tanker on fire in Hormuz in 24 hours",
-    "body_en": "Iran's navy said a sixth oil tanker hit a mine and caught fire in the Strait of Hormuz within 24 hours. The figure is not yet confirmed by independent sources."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-31T03:56:00Z",
-    "title": "نەوتی برێنت 3.7% بەرزبووەوە بۆ 87.5 دۆلار",
-    "body": "نرخی نەوتی برێنت بەیانی پێنجشەممە 3.7% بەرزبووەوە بۆ نزیکەی 87.5 دۆلار بۆ هەر بەرمیلێک، و WTI گەیشتە 79.29 دۆلار. هۆکارەکە هێرشەکانی حوسییەکان بۆ سەر سعودیە و هەواڵی بیرکردنەوەی ترەمپ لە هێرشی نوێ بۆ سەر ئێرانە. برێنت لە ساڵی 2026دا نزیکەی 43% بەرزبووەتەوە.",
-    "title_ar": "خام برنت يرتفع 3.7% إلى 87.5 دولار",
-    "body_ar": "صعد خام برنت صباح الخميس بنسبة 3.7% إلى نحو 87.5 دولار للبرميل، فيما بلغ خام غرب تكساس 79.29 دولار. وجاء الارتفاع على وقع هجمات الحوثيين على السعودية وتقارير عن دراسة ترامب توجيه ضربات جديدة لإيران. وارتفع برنت بنحو 43% منذ بداية 2026.",
-    "title_en": "Brent jumps 3.7% to $87.5",
-    "body_en": "Brent crude rose 3.7% on Thursday morning to about $87.5 a barrel, while WTI reached $79.29. The gains followed Houthi attacks on Saudi Arabia and reports that Trump is weighing new strikes on Iran. Brent is up about 43% in 2026."
   }
 ]
