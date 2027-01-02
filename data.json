@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:42:12Z",
+ "updated": "2027-01-02T00:32:02Z",
  "analyses": [
   {
    "id": "xau-h2-20261230-19213",
@@ -1713,6 +1713,17 @@
   }
  ],
  "announce": [
+  {
+   "id": "iran-strikes-20270102",
+   "at": "2027-01-02T00:32:02Z",
+   "url": "#news",
+   "title": "ئەمریکا و ئیسرائیل هێرشیان کردە سەر ئێران",
+   "body": "ترەمپ پشتڕاستی کردەوە، ئێرانیش مووشەکی بەرەو ئیسرائیل هاویشت. ئاسمانی عێراق بۆ 24 کاتژمێر داخراوە. بیتکۆین زیاتر لە 4% دابەزی. زێڕ دووشەممە 2ی شەو دەکرێتەوە، لەوانەیە بە جیاوازییەکی گەورەی نرخ.",
+   "title_ar": "أمريكا وإسرائيل تشنّان هجوماً على إيران",
+   "body_ar": "أكد ترامب ذلك، وأطلقت إيران صواريخ نحو إسرائيل. أُغلقت أجواء العراق 24 ساعة. تراجعت بيتكوين أكثر من 4%. يفتح الذهب فجر الاثنين الساعة 2، وقد يفتح بفجوة سعرية كبيرة.",
+   "title_en": "US and Israel strike Iran",
+   "body_en": "Trump confirmed it, and Iran fired missiles towards Israel. Iraqi airspace is closed for 24 hours. Bitcoin is down more than 4%. Gold reopens Monday at 2 AM and may open with a large gap."
+  },
   {
    "id": "newyear-2027",
    "at": "2026-12-30T17:01:04Z",
