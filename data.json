@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:43:02Z",
+ "updated": "2027-01-02T08:35:07Z",
  "analyses": [
   {
    "id": "xau-h2-20261230-19213",
@@ -1713,6 +1713,17 @@
   }
  ],
  "announce": [
+  {
+   "id": "brk-20270102-1137-erbil-airport-four",
+   "at": "2027-01-02T08:35:07Z",
+   "url": "#world",
+   "title": "4 هێرش کراوەتە سەر فڕۆکەخانەی هەولێر",
+   "body": "دەزگای ڕاگەیاندنی ئەمنیی عێراق ڕایگەیاند. گەشتەکان وەستاون و هێشتا باسی قوربانی لە هەولێر نەکراوە. لە ڕوتبەش 3 سەربازی عێراق کوژران و 14 بریندار بوون.",
+   "title_ar": "مطار أربيل تعرّض لأربع هجمات اليوم",
+   "body_ar": "هذا ما أعلنته خلية الإعلام الأمني العراقية. الرحلات متوقفة، ولم ترد بعد تقارير عن ضحايا في أربيل. وفي الرطبة قُتل 3 جنود عراقيين وأصيب 14.",
+   "title_en": "Erbil airport attacked four times today",
+   "body_en": "Iraq's Security Media Cell said so. Flights are suspended and no casualties have been reported in Erbil so far. In Rutba, 3 Iraqi soldiers were killed and 14 wounded."
+  },
   {
    "id": "brk-20270102-0743-iran-tanker-ban",
    "at": "2027-01-02T07:43:02Z",

@@ -1,5 +1,16 @@
 [
   {
+    "cat": "security",
+    "country": "هەرێمی کوردستان",
+    "at": "2027-01-02T08:35:07Z",
+    "title": "4 هێرش کراوەتە سەر فڕۆکەخانەی هەولێر",
+    "body": "دەزگای ڕاگەیاندنی ئەمنیی عێراق ڕایگەیاند کە ئەمڕۆ 4 جار هێرش کراوەتە سەر فڕۆکەخانەی هەولێر. گەشتەکانی فڕۆکەخانەکە وەستاون و ئاسمانی عێراق داخراوە. وەزارەتی بەرگریی عێراق دەڵێت 3 سەرباز لە هێرشێکی ئاسمانیدا لە ڕوتبە کوژراون و 14 بریندار بوون.",
+    "title_ar": "مطار أربيل تعرّض لأربع هجمات اليوم",
+    "body_ar": "أعلنت خلية الإعلام الأمني العراقية أن مطار أربيل تعرّض لأربع هجمات اليوم. الرحلات في المطار متوقفة والأجواء العراقية مغلقة. وقالت وزارة الدفاع العراقية إن 3 جنود قُتلوا وأصيب 14 في ضربات جوية على الرطبة.",
+    "title_en": "Erbil airport attacked four times today",
+    "body_en": "Iraq's Security Media Cell said Erbil airport was attacked four times today. Flights at the airport are suspended and Iraqi airspace is closed. Iraq's Defence Ministry said 3 soldiers were killed and 14 wounded in airstrikes in Rutba."
+  },
+  {
     "cat": "energy",
     "country": "ئێران",
     "at": "2027-01-02T07:43:02Z",
@@ -427,16 +438,5 @@
     "body_ar": "تبدأ الولايات المتحدة يوم الجمعة تطبيق رسوم جمركية بنسبة 15% على واردات النحاس المكرر، على أن ترتفع إلى 30% في 2028. وقفزت عقود النحاس في نيويورك بنسبة 9.9% إلى 6.02 دولار للرطل.",
     "title_en": "US puts 15% tariff on refined copper",
     "body_en": "A 15% US tariff on refined copper imports takes effect on Friday and rises to 30% in 2028. New York copper futures jumped 9.9% to $6.02 a pound."
-  },
-  {
-    "cat": "security",
-    "country": "ئێران",
-    "at": "2026-12-31T16:29:00Z",
-    "title": "ئێران: 9 تانکەر لە هورموز مینیان پێکەوت",
-    "body": "سوپای ئێران دەڵێت 9 تانکەری نەوت دوای پێکەوتنی مینی دەریایی لە گەرووی هورموز ئاگریان گرت. هۆشداری دا کە ڕێگای بێ مۆڵەت تەقینەوەی تر بەدوای خۆیدا دەهێنێت. ئەم ژمارەیە هێشتا پشتڕاست نەکراوەتەوە.",
-    "title_ar": "إيران: 9 ناقلات اصطدمت بألغام في هرمز",
-    "body_ar": "قال الجيش الإيراني إن 9 ناقلات نفط اشتعلت فيها النيران بعد اصطدامها بألغام بحرية في مضيق هرمز. وحذر من أن العبور عبر مسارات غير مصرح بها سيؤدي إلى مزيد من الانفجارات. ولم يتأكد هذا الرقم بعد.",
-    "title_en": "Iran says 9 tankers hit mines in Hormuz",
-    "body_en": "Iran's military says 9 oil tankers caught fire after hitting sea mines in the Strait of Hormuz. It warned that using unauthorised routes will bring more explosions. The figure is not yet confirmed."
   }
 ]
