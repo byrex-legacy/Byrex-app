@@ -1,5 +1,16 @@
 [
   {
+    "cat": "energy",
+    "country": "ئێران",
+    "at": "2027-01-02T07:43:02Z",
+    "title": "ئێران تانکەری نەوت لە کەنداو قەدەغە دەکات",
+    "body": "ڕۆیتەرز لە زاری تەلەفزیۆنی دەوڵەتیی ئێرانەوە بڵاوی کردەوە کە سپای پاسداران ڕێگە نادات تانکەرەکان لە بەندەرە نەوتییەکانی کەنداو و کەنداوی عومان لەنگەر بگرن. بڕیارەکە ئەمڕۆ کاتژمێر 4:30ی ئێوارە بە کاتی عێراق دەست پێدەکات. سپا دەڵێت هەر بەندەرێک پابەند نەبێت، بە ئامانجی ڕەوا دادەنرێت.",
+    "title_ar": "إيران تحظر رسو ناقلات النفط في الخليج",
+    "body_ar": "نقلت رويترز عن التلفزيون الرسمي الإيراني أن الحرس الثوري يمنع ناقلات النفط من الرسو في الموانئ النفطية في الخليج وخليج عُمان. ويبدأ الحظر اليوم الساعة 4:30 عصراً بتوقيت العراق. ويقول الحرس إن أي ميناء لا يلتزم بالقرار سيُعد هدفاً مشروعاً.",
+    "title_en": "Iran bans oil tankers at Gulf terminals",
+    "body_en": "Reuters, citing Iranian state TV, reported that the IRGC is barring oil tankers from docking at oil terminals in the Gulf and the Gulf of Oman. The ban starts today at 4:30 PM Iraq time. The IRGC says any terminal that does not comply will be considered a legitimate target."
+  },
+  {
     "cat": "kurdistan",
     "country": "هەرێمی کوردستان",
     "at": "2027-01-02T06:43:24Z",
@@ -427,16 +438,5 @@
     "body_ar": "قال الجيش الإيراني إن 9 ناقلات نفط اشتعلت فيها النيران بعد اصطدامها بألغام بحرية في مضيق هرمز. وحذر من أن العبور عبر مسارات غير مصرح بها سيؤدي إلى مزيد من الانفجارات. ولم يتأكد هذا الرقم بعد.",
     "title_en": "Iran says 9 tankers hit mines in Hormuz",
     "body_en": "Iran's military says 9 oil tankers caught fire after hitting sea mines in the Strait of Hormuz. It warned that using unauthorised routes will bring more explosions. The figure is not yet confirmed."
-  },
-  {
-    "cat": "kurdistan",
-    "country": "هەرێمی کوردستان",
-    "at": "2026-12-31T12:46:00Z",
-    "title": "مەسرور بارزانی: پارێزگاری لە مافە دەستوورییەکان دەکەین",
-    "body": "سەرۆکی حکومەتی هەرێمی کوردستان لە پەیامی ساڵی نوێدا گوتی پابەندن بە پاراستنی مافە دەستوورییەکانی خەڵکی کوردستان. گوتیشی گفتوگۆ لەگەڵ بەغدا بەردەوام دەبێت. ئەمە لە کاتی ناکۆکیی بودجەی 2027دایە.",
-    "title_ar": "مسرور بارزاني: سندافع عن الحقوق الدستورية لكوردستان",
-    "body_ar": "قال رئيس حكومة إقليم كوردستان في رسالة العام الجديد إن حكومته ملتزمة بحماية الحقوق الدستورية لشعب كوردستان. وأكد استمرار الحوار مع بغداد. ويأتي ذلك في ظل الخلاف على موازنة 2027.",
-    "title_en": "Masrour Barzani vows to defend constitutional rights",
-    "body_en": "The Kurdistan Region prime minister said in his New Year message that his government is committed to protecting the constitutional rights of the people of Kurdistan. He said dialogue with Baghdad will continue. This comes amid the dispute over the 2027 budget."
   }
 ]

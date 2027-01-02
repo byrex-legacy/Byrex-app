@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:43:24Z",
+ "updated": "2027-01-02T07:43:02Z",
  "analyses": [
   {
    "id": "xau-h2-20261230-19213",
@@ -1713,6 +1713,17 @@
   }
  ],
  "announce": [
+  {
+   "id": "brk-20270102-0743-iran-tanker-ban",
+   "at": "2027-01-02T07:43:02Z",
+   "url": "#news",
+   "title": "ئێران تانکەری نەوت لە کەنداو قەدەغە دەکات",
+   "body": "سپای پاسداران دەڵێت بڕیارەکە ئەمڕۆ 4:30ی ئێوارە بە کاتی عێراق دەست پێدەکات (ڕۆیتەرز). هەروەها سەرچاوەیەکی ئەمنیی عێراق بە ئەلجەزیرەی گوت درۆنێک لە نزیک باڵیۆزخانەی ئەمریکا لە بەغدا تێکشکێنرا.",
+   "title_ar": "إيران تحظر رسو ناقلات النفط في الخليج",
+   "body_ar": "يقول الحرس الثوري إن الحظر يبدأ اليوم 4:30 عصراً بتوقيت العراق (رويترز). وقال مصدر أمني عراقي للجزيرة إن طائرة مسيّرة أُسقطت قرب السفارة الأمريكية في بغداد.",
+   "title_en": "Iran bans oil tankers at Gulf terminals",
+   "body_en": "The IRGC says the ban starts today at 4:30 PM Iraq time (Reuters). An Iraqi security source also told Al Jazeera that a drone was intercepted near the US embassy in Baghdad."
+  },
   {
    "id": "brk-20270102-0643-erbil-explosions",
    "at": "2027-01-02T06:43:24Z",
