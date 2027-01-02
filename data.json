@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:42:05Z",
+ "updated": "2027-01-02T02:42:07Z",
  "analyses": [
   {
    "id": "xau-h2-20261230-19213",
@@ -1713,6 +1713,17 @@
   }
  ],
  "announce": [
+  {
+   "id": "brk-20270102-0242-iraq-four-sites",
+   "at": "2027-01-02T02:42:07Z",
+   "url": "#news",
+   "title": "هێرش بۆ سەر 4 شوێن لە عێراق",
+   "body": "حکومەتی عێراق ڕایگەیاند. بارەگای حەشدی شەعبی لە ناوچەی سەوزی بەغدا و شوێنێک لە دووزخورماتوو لەنێویاندان. حەشد دەڵێت کوژراو و بریندار هەن.",
+   "title_ar": "هجمات على 4 مواقع في العراق",
+   "body_ar": "أعلنتها الحكومة العراقية. من بينها مقر للحشد الشعبي في المنطقة الخضراء ببغداد وموقع في طوزخورماتو. ويقول الحشد إن هناك قتلى وجرحى.",
+   "title_en": "Four sites attacked in Iraq",
+   "body_en": "Iraq's government confirmed it. They include a PMF headquarters in Baghdad's Green Zone and a site in Tuz Khurmatu. The PMF says people were killed and wounded."
+  },
   {
    "id": "brk-20270102-0142-uae-missile-alert",
    "at": "2027-01-02T01:42:05Z",

@@ -1,6 +1,17 @@
 [
   {
     "cat": "security",
+    "country": "عێراق",
+    "at": "2027-01-02T02:42:07Z",
+    "title": "هێرش بۆ سەر 4 شوێن لە عێراق",
+    "body": "حکومەتی عێراق ڕایگەیاند 4 شوێن کراونەتە ئامانج: بارەگای سەرۆکایەتی ئەرکانی حەشدی شەعبی لە ناوچەی سەوزی بەغدا، دوو بارەگای تری حەشد لە دووزخورماتوو و عەکاشاتی ئەنبار، و حوسەینییەیەک لە کەربەلا. حەشد دەڵێت کوژراو و بریندار هەن، بەڵام ژمارەی نەداوە. نەوتراوە کێ هێرشەکانی کردووە.",
+    "title_ar": "هجمات على 4 مواقع في العراق",
+    "body_ar": "أعلنت الحكومة العراقية استهداف 4 مواقع: مقر رئاسة أركان الحشد الشعبي في المنطقة الخضراء ببغداد، ومقرين آخرين للحشد في طوزخورماتو وعكاشات بالأنبار، وحسينية في كربلاء. ويقول الحشد إن هناك قتلى وجرحى دون ذكر عدد. ولم تُعلن الجهة المسؤولة عن الهجمات.",
+    "title_en": "Four sites attacked in Iraq",
+    "body_en": "Iraq's government said 4 sites were targeted: the PMF chief of staff headquarters in Baghdad's Green Zone, two other PMF sites in Tuz Khurmatu and Akashat in Anbar, and a Shiite religious hall in Karbala. The PMF says people were killed and wounded but gave no number. Neither said who was responsible."
+  },
+  {
+    "cat": "security",
     "country": "ئیمارات",
     "at": "2027-01-02T01:42:05Z",
     "title": "ئاگاداری مووشەک لە ئیمارات",
@@ -427,16 +438,5 @@
     "body_ar": "تراجع الذهب 0.2% إلى 3,518.75 دولار للأوقية، وبلغت الفضة 40.38 دولار. وخسر الذهب أكثر من 18% هذا العام، في أكبر تراجع سنوي له منذ 2013. وأشار محضر الاحتياطي الفيدرالي إلى مزيد من رفع الفائدة.",
     "title_en": "Gold down 0.2% to $3,518.75",
     "body_en": "Gold fell 0.2% to $3,518.75 an ounce, and silver stood at $40.38. Gold has lost more than 18% this year, its biggest annual drop since 2013. Fed minutes pointed to more rate hikes."
-  },
-  {
-    "cat": "politics",
-    "country": "ئێران",
-    "at": "2026-12-30T23:44:00Z",
-    "title": "پزیشکیان: ئاسایشی ئێران جێی دانوستان نییە",
-    "body": "مەسعود پزیشکیان، سەرۆکی ئێران، لە پۆستێکدا لە X جەختی لە سەقامگیری ناوچەکە لە دەوروبەری هورمز کردەوە. وتی ئاسایشی ئێران جێی دانوستان نییە و تێکدانی بارودۆخەکە لە بەرژەوەندی کەس نییە.",
-    "title_ar": "بزشكيان: أمن إيران غير قابل للتفاوض",
-    "body_ar": "شدد الرئيس الإيراني مسعود بزشكيان في منشور على منصة X على أهمية الاستقرار الإقليمي حول مضيق هرمز. وقال إن أمن إيران غير قابل للتفاوض، وإن زعزعة الاستقرار لا تخدم أحداً.",
-    "title_en": "Pezeshkian: Iran's security is non-negotiable",
-    "body_en": "Iranian President Masoud Pezeshkian stressed regional stability around Hormuz in a post on X. He said Iran's security is non-negotiable and that disruption serves no one."
   }
 ]
