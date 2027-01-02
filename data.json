@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T05:42:47Z",
+ "updated": "2027-01-02T06:43:24Z",
  "analyses": [
   {
    "id": "xau-h2-20261230-19213",
@@ -1713,6 +1713,17 @@
   }
  ],
  "announce": [
+  {
+   "id": "brk-20270102-0643-erbil-explosions",
+   "at": "2027-01-02T06:43:24Z",
+   "url": "#news",
+   "title": "چەند تەقینەوەیەک لە هەولێر بیستران",
+   "body": "فرانس پرێس دەڵێت دوو تەقینەوە لە نزیک فڕۆکەخانە بوون. ئاژانسی هەواڵی عێراقیش هێرشەکەی پشتڕاست کردەوە. هێشتا باسی ژمارەی قوربانی نەکراوە. حەشدی شەعبی دەڵێت لانیکەم 10 کەسی لە هێرشەکانی ئەمڕۆی عێراقدا کوژراون.",
+   "title_ar": "سماع دوي انفجارات في أربيل",
+   "body_ar": "أفادت فرانس برس بوقوع انفجارين قرب المطار، وأكدت وكالة الأنباء العراقية الهجوم. ولم تُذكر حصيلة للضحايا حتى الآن. ويقول الحشد الشعبي إن 10 على الأقل من أفراده قُتلوا في ضربات اليوم في العراق.",
+   "title_en": "Explosions heard in Erbil",
+   "body_en": "AFP reported two explosions near the airport, and the Iraqi News Agency also confirmed the attack. No casualty figures have been given so far. The PMF says at least 10 of its members were killed in today's strikes in Iraq."
+  },
   {
    "id": "brk-20270102-0542-qatar-saudi-intercept",
    "at": "2027-01-02T05:42:47Z",

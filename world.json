@@ -1,6 +1,17 @@
 [
   {
     "cat": "kurdistan",
+    "country": "هەرێمی کوردستان",
+    "at": "2027-01-02T06:43:24Z",
+    "title": "چەند تەقینەوەیەک لە هەولێر بیستران",
+    "body": "ئاژانسی فرانس پرێس دەڵێت دوو تەقینەوە لە نزیک فڕۆکەخانەی نێودەوڵەتیی هەولێر بیستران. پەیامنێری ئاژانسی هەواڵی عێراق لە هەولێر دەڵێت چەند شوێنێک هێرشیان کراوەتە سەر، بەڵام هێشتا ڕوون نییە بە درۆن بووە یان بە مووشەک. لە ڕاپۆرتەکاندا باسی ژمارەی قوربانی نەکراوە.",
+    "title_ar": "سماع دوي انفجارات في أربيل",
+    "body_ar": "أفادت وكالة فرانس برس بسماع انفجارين قرب مطار أربيل الدولي. وقال مراسل وكالة الأنباء العراقية في أربيل إن مواقع في المدينة تعرضت لهجوم، ولم يتضح بعد إن كان بطائرات مسيّرة أم بصواريخ. ولم تذكر التقارير أي حصيلة للضحايا.",
+    "title_en": "Explosions heard in Erbil",
+    "body_en": "AFP reported two explosions near Erbil International Airport. The Iraqi News Agency's correspondent in Erbil said sites in the city were attacked, but it is not yet clear whether drones or missiles were used. The reports gave no casualty figures."
+  },
+  {
+    "cat": "kurdistan",
     "country": "عێراق",
     "at": "2027-01-02T06:16:00Z",
     "title": "بەلایەنی کەم 10 کوژراو لە هێرشەکان بۆ سەر حەشدی شەعبی",
@@ -427,16 +438,5 @@
     "body_ar": "قال رئيس حكومة إقليم كوردستان في رسالة العام الجديد إن حكومته ملتزمة بحماية الحقوق الدستورية لشعب كوردستان. وأكد استمرار الحوار مع بغداد. ويأتي ذلك في ظل الخلاف على موازنة 2027.",
     "title_en": "Masrour Barzani vows to defend constitutional rights",
     "body_en": "The Kurdistan Region prime minister said in his New Year message that his government is committed to protecting the constitutional rights of the people of Kurdistan. He said dialogue with Baghdad will continue. This comes amid the dispute over the 2027 budget."
-  },
-  {
-    "cat": "politics",
-    "country": "ئێران",
-    "at": "2026-12-31T10:02:00Z",
-    "title": "عێراقچی: ئامادەین بۆ شەڕ زیاتر لە هەر کاتێک",
-    "body": "عەباس عێراقچی وەزیری دەرەوەی ئێران گوتی ئێران ئامادەی شەڕە زیاتر لە هەر کاتێکی تر. هۆشداریی دا کە هێرشی نوێ هەموو ناوچەکە دەخاتە مەترسییەوە. ئەمە دوای هەواڵی بیرکردنەوەی ترەمپ لە هێرشی نوێ دێت.",
-    "title_ar": "عراقجي: نحن مستعدون للحرب أكثر من أي وقت مضى",
-    "body_ar": "قال وزير الخارجية الإيراني عباس عراقجي إن بلاده مستعدة للحرب أكثر من أي وقت مضى. وحذر من أن أي هجمات جديدة ستهدد المنطقة بأكملها. ويأتي ذلك بعد تقارير عن دراسة ترامب شن ضربات جديدة.",
-    "title_en": "Araghchi: Iran more ready for war than ever",
-    "body_en": "Iranian Foreign Minister Abbas Araghchi said Iran is more ready for war than ever before. He warned that new attacks would threaten the whole region. This follows reports that Trump is weighing new strikes."
   }
 ]
