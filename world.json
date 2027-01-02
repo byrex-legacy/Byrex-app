@@ -1,6 +1,17 @@
 [
   {
     "cat": "security",
+    "country": "ئیمارات",
+    "at": "2027-01-02T01:42:05Z",
+    "title": "ئاگاداری مووشەک لە ئیمارات",
+    "body": "وەزارەتی ناوخۆی ئیمارات دوای کاتژمێر 4ی بەیانی بە کاتی ئیمارات ڕایگەیاند بەرگریی ئاسمانی ڕووبەڕووی هەڕەشەیەکی مووشەکی بووەتەوە. نزیکەی 10 خولەک دواتر وتی دۆخەکە ئارامە. سپای پاسداران دەڵێت بە مووشەک و درۆن هێرش دەکاتە سەر ئامانجی ئەمریکی و ئیسرائیلی.",
+    "title_ar": "إنذار صاروخي في الإمارات",
+    "body_ar": "أعلنت وزارة الداخلية الإماراتية بعد الساعة 4 فجراً بتوقيت الإمارات أن الدفاعات الجوية تتعامل مع تهديد صاروخي. وبعد نحو 10 دقائق قالت إن الوضع آمن. ويقول الحرس الثوري الإيراني إنه يشن هجمات بالصواريخ والمسيّرات على أهداف أمريكية وإسرائيلية.",
+    "title_en": "Missile alert in the UAE",
+    "body_en": "The UAE Interior Ministry said shortly after 4 AM UAE time that air defences were dealing with a missile threat. About 10 minutes later it said the situation was safe. Iran's IRGC says it is striking US and Israeli targets with missiles and drones."
+  },
+  {
+    "cat": "security",
     "country": "ئێران",
     "at": "2027-01-02T00:51:34Z",
     "title": "شوێنە ئەتۆمییەکانی ئێران کراونەتە ئامانج",
@@ -427,16 +438,5 @@
     "body_ar": "شدد الرئيس الإيراني مسعود بزشكيان في منشور على منصة X على أهمية الاستقرار الإقليمي حول مضيق هرمز. وقال إن أمن إيران غير قابل للتفاوض، وإن زعزعة الاستقرار لا تخدم أحداً.",
     "title_en": "Pezeshkian: Iran's security is non-negotiable",
     "body_en": "Iranian President Masoud Pezeshkian stressed regional stability around Hormuz in a post on X. He said Iran's security is non-negotiable and that disruption serves no one."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-30T21:00:00Z",
-    "title": "وۆڵ ستریت دوای کۆنووسی فیدراڵ دابەزی",
-    "body": "ئیندێکسی S&P 500 بە 0.84% دابەزی بۆ 7,331.44 خاڵ، داو جۆنز 493 خاڵ کەم بووەوە و نازداک 0.83% دابەزی. کۆنووسی کۆبوونەوەی 8 و 9ی دیسەمبەری فیدراڵ ڕیزەرڤ نیشانی دا کە زۆربەی بەرپرسان چاوەڕێی بەرزکردنەوەی زیاتری سوودن. ئەمە سێیەم ڕۆژی دابەزینی بازاڕە.",
-    "title_ar": "وول ستريت تتراجع بعد محضر الفيدرالي",
-    "body_ar": "انخفض مؤشر S&P 500 بنسبة 0.84% إلى 7,331.44 نقطة، وخسر داو جونز 493 نقطة، وتراجع ناسداك 0.83%. وأظهر محضر اجتماع الاحتياطي الفيدرالي يومي 8 و9 ديسمبر أن معظم المسؤولين يتوقعون مزيدا من رفع الفائدة. وهذه ثالث جلسة خسائر على التوالي.",
-    "title_en": "Wall Street falls after Fed minutes",
-    "body_en": "The S&P 500 fell 0.84% to 7,331.44, the Dow lost 493 points and the Nasdaq dropped 0.83%. Minutes of the Fed's December 8 and 9 meeting showed almost all officials expect further rate hikes. It was the third straight losing day."
   }
 ]

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:51:34Z",
+ "updated": "2027-01-02T01:42:05Z",
  "analyses": [
   {
    "id": "xau-h2-20261230-19213",
@@ -1713,6 +1713,17 @@
   }
  ],
  "announce": [
+  {
+   "id": "brk-20270102-0142-uae-missile-alert",
+   "at": "2027-01-02T01:42:05Z",
+   "url": "#news",
+   "title": "ئاگاداری مووشەک لە ئیمارات",
+   "body": "وەزارەتی ناوخۆی ئیمارات ڕایگەیاند، و نزیکەی 10 خولەک دواتر وتی دۆخەکە ئارامە. سپای پاسداران دەڵێت هێرش دەکاتە سەر ئامانجی ئەمریکی و ئیسرائیلی.",
+   "title_ar": "إنذار صاروخي في الإمارات",
+   "body_ar": "أعلنته وزارة الداخلية الإماراتية، وبعد نحو 10 دقائق قالت إن الوضع آمن. ويقول الحرس الثوري الإيراني إنه يهاجم أهدافاً أمريكية وإسرائيلية.",
+   "title_en": "Missile alert in the UAE",
+   "body_en": "The UAE Interior Ministry issued it, and about 10 minutes later said the situation was safe. Iran's IRGC says it is striking US and Israeli targets."
+  },
   {
    "id": "brk-20270102-0051-iran-nuclear-sites",
    "at": "2027-01-02T00:51:34Z",
