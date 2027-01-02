@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:42:07Z",
+ "updated": "2027-01-02T03:42:02Z",
  "analyses": [
   {
    "id": "xau-h2-20261230-19213",
@@ -1713,6 +1713,17 @@
   }
  ],
  "announce": [
+  {
+   "id": "brk-20270102-0342-jalili-killed",
+   "at": "2027-01-02T03:42:02Z",
+   "url": "#news",
+   "title": "میدیای ئێران: سەعید جەلیلی کوژرا",
+   "body": "ڕاوێژکاری ڕابەری باڵای ئێران بوو. سوپای کوەیت وتی ڕووبەڕووی هێرشی مووشەکی بووەتەوە. ترەمپ ئەمڕۆ کاتژمێر 5ی ئێوارە بە کاتی عێراق کۆنگرەی ڕۆژنامەوانی دەکات.",
+   "title_ar": "إعلام إيراني: مقتل سعيد جليلي",
+   "body_ar": "كان مستشاراً للمرشد الأعلى الإيراني. وقال الجيش الكويتي إنه يتصدى لهجمات صاروخية. ويعقد ترامب مؤتمراً صحفياً اليوم الساعة 5 مساءً بتوقيت العراق.",
+   "title_en": "Iranian media: Saeed Jalili killed",
+   "body_en": "He was an adviser to Iran's supreme leader. Kuwait's army said it was responding to missile attacks. Trump holds a press conference today at 5 PM Iraq time."
+  },
   {
    "id": "brk-20270102-0242-iraq-four-sites",
    "at": "2027-01-02T02:42:07Z",

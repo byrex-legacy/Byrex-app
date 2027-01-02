@@ -1,6 +1,17 @@
 [
   {
     "cat": "security",
+    "country": "ئێران",
+    "at": "2027-01-02T03:42:02Z",
+    "title": "میدیای ئێران: سەعید جەلیلی کوژرا",
+    "body": "میدیای فەرمیی ئێران دەڵێت سەعید جەلیلی، ڕاوێژکاری ڕابەری باڵا و سەرۆکی پێشووی دانوستانکارانی ئەتۆمی، لەگەڵ ئەندامانی خێزانەکەی لە هێرشەکانی ئەمریکا و ئیسرائیلدا کوژرا. هەروەها دەڵێت 4 کەس لە بەندەر عەباس کوژراون. سوپای کوەیتیش وتی بەرگریی ئاسمانییەکەی ڕووبەڕووی هێرشی مووشەکی بووەتەوە.",
+    "title_ar": "إعلام إيراني: مقتل سعيد جليلي",
+    "body_ar": "قالت وسائل الإعلام الرسمية الإيرانية إن سعيد جليلي، مستشار المرشد الأعلى وكبير المفاوضين النوويين سابقاً، قُتل مع أفراد من عائلته في الضربات الأمريكية الإسرائيلية. وقالت أيضاً إن 4 أشخاص قُتلوا في بندر عباس. وأعلن الجيش الكويتي أن دفاعاته الجوية تصدت لهجمات صاروخية.",
+    "title_en": "Iranian media: Saeed Jalili killed",
+    "body_en": "Iranian state media say Saeed Jalili, an adviser to the supreme leader and former chief nuclear negotiator, was killed with members of his family in the US and Israeli strikes. They also say 4 people were killed in Bandar Abbas. Kuwait's army said its air defences were responding to missile attacks."
+  },
+  {
+    "cat": "security",
     "country": "عێراق",
     "at": "2027-01-02T02:42:07Z",
     "title": "هێرش بۆ سەر 4 شوێن لە عێراق",
@@ -427,16 +438,5 @@
     "body_ar": "دعا الحوثيون إلى الإخلاء الفوري لبرج المجدول التجاري في الرياض، معتبرين أنه أصبح هدفا مشروعا. وأصدر الدفاع المدني السعودي تحذيرا من خطر محتمل في الرياض ثم أعلن زواله لاحقا. ولم يتضح ما إذا كان التحذير مرتبطا بتهديد الحوثيين.",
     "title_en": "Houthis urge evacuation of Riyadh tower",
     "body_en": "The Houthis called for the immediate evacuation of Riyadh's Al Majdoul commercial tower, saying it had become a legitimate target. Saudi Civil Defence issued a danger warning for Riyadh and later gave the all clear. It is unclear whether the warning was linked to the threat."
-  },
-  {
-    "cat": "economy",
-    "country": "جیهان",
-    "at": "2026-12-31T00:13:00Z",
-    "title": "زێڕ 0.2% دابەزی بۆ 3,518.75 دۆلار",
-    "body": "نرخی زێڕ 0.2% دابەزی بۆ 3,518.75 دۆلار بۆ هەر ئۆنسەیەک و زیو گەیشتە 40.38 دۆلار. زێڕ لەم ساڵدا زیاتر لە 18% دابەزیوە، کە گەورەترین دابەزینی ساڵانەیە لە 2013ەوە. کۆنووسی فیدراڵ ڕیزەرڤ ئاماژەی بە بەرزکردنەوەی زیاتری سوود دا.",
-    "title_ar": "الذهب يتراجع 0.2% إلى 3,518.75 دولار",
-    "body_ar": "تراجع الذهب 0.2% إلى 3,518.75 دولار للأوقية، وبلغت الفضة 40.38 دولار. وخسر الذهب أكثر من 18% هذا العام، في أكبر تراجع سنوي له منذ 2013. وأشار محضر الاحتياطي الفيدرالي إلى مزيد من رفع الفائدة.",
-    "title_en": "Gold down 0.2% to $3,518.75",
-    "body_en": "Gold fell 0.2% to $3,518.75 an ounce, and silver stood at $40.38. Gold has lost more than 18% this year, its biggest annual drop since 2013. Fed minutes pointed to more rate hikes."
   }
 ]
