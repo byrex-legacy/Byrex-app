@@ -1,6 +1,17 @@
 [
   {
     "cat": "security",
+    "country": "سعودیە",
+    "at": "2027-01-02T10:42:42Z",
+    "title": "هێرش کرایە سەر باڵیۆزخانەی ئەمریکا لە ڕیاز",
+    "body": "دوو بەرپرسی ئەمریکی دەڵێن ئەمڕۆ لانیکەم دوو جار باڵیۆزخانەکە پێکراوە و ئاگری تێکەوتووە. هێشتا ڕوون نییە کەس کوژراوە یان بریندار بووە. وەزارەتی بەرگریی سعودیە دەڵێت ئەمڕۆ 7 مووشەکی بالیستیی ئێرانی تێکشکاندووە. میدیای دەوڵەتیی ئێرانیش دەڵێت لانیکەم 37 کەس لە هێرشەکانی سەر ئێران کوژراون.",
+    "title_ar": "هجوم على السفارة الأمريكية في الرياض",
+    "body_ar": "قال مسؤولان أمريكيان إن السفارة أصيبت مرتين على الأقل اليوم واندلع فيها حريق. ولم يتضح بعد ما إذا كان هناك قتلى أو جرحى. وقالت وزارة الدفاع السعودية إنها دمّرت اليوم 7 صواريخ باليستية إيرانية. وتقول وسائل الإعلام الرسمية الإيرانية إن 37 شخصاً على الأقل قُتلوا في الضربات على إيران.",
+    "title_en": "US embassy in Riyadh hit, fire reported",
+    "body_en": "Two US officials said the embassy was hit at least twice today and caught fire. It is not yet clear whether anyone was killed or injured. Saudi Arabia's Defence Ministry said it destroyed 7 Iranian ballistic missiles today. Iranian state media say at least 37 people have been killed in the strikes on Iran."
+  },
+  {
+    "cat": "security",
     "country": "عێراق",
     "at": "2027-01-02T09:43:22Z",
     "title": "5 هێرشی درۆن بۆ باڵیۆزخانەی ئەمریکا لە بەغدا",
@@ -427,16 +438,5 @@
     "body_ar": "ارتفع خام برنت بنسبة 6.5% إلى 89.79 دولار في آخر جلسات تداول عام 2026. وصعد الخام الأمريكي WTI بنسبة 5.7% إلى 80.70 دولار. وجاء الارتفاع بعد تقارير عن دراسة ترامب توجيه ضربات جديدة لإيران.",
     "title_en": "Brent jumps 6.5% to $89.79",
     "body_en": "Brent crude rose 6.5% to $89.79 on the last trading day of 2026. US WTI crude gained 5.7% to $80.70. The rise follows reports that Trump is weighing new strikes on Iran."
-  },
-  {
-    "cat": "economy",
-    "country": "جیهان",
-    "at": "2026-12-31T17:49:00Z",
-    "title": "زێڕ 1.6% بەرزبووەوە بۆ 3,590 دۆلار",
-    "body": "نرخی زێڕ بە ڕێژەی 1.6% بەرزبووەوە بۆ 3,590 دۆلار بۆ هەر ئۆنسەیەک. زیو بە 5% گەیشتە 42.58 دۆلار. ئەمە لە کاتی گرژیی ئێران و بەرزبوونەوەی نەوتدایە.",
-    "title_ar": "الذهب يرتفع 1.6% إلى 3,590 دولار",
-    "body_ar": "صعد سعر الذهب بنسبة 1.6% إلى 3,590 دولار للأونصة. وارتفعت الفضة بنسبة 5% إلى 42.58 دولار. ويأتي ذلك وسط التوتر مع إيران وصعود أسعار النفط.",
-    "title_en": "Gold up 1.6% to $3,590",
-    "body_en": "Gold rose 1.6% to $3,590 an ounce. Silver gained 5% to $42.58. The move comes amid Iran tensions and higher oil prices."
   }
 ]

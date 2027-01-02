@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:43:22Z",
+ "updated": "2027-01-02T10:42:42Z",
  "analyses": [
   {
    "id": "xau-h2-20261230-19213",
@@ -1713,6 +1713,17 @@
   }
  ],
  "announce": [
+  {
+   "id": "brk-20270102-1042-riyadh-embassy-hit",
+   "at": "2027-01-02T10:42:42Z",
+   "url": "#world",
+   "title": "هێرش کرایە سەر باڵیۆزخانەی ئەمریکا لە ڕیاز",
+   "body": "دوو بەرپرسی ئەمریکی دەڵێن لانیکەم دوو جار پێکراوە و ئاگری تێکەوتووە. هێشتا ڕوون نییە کەس زیانی پێگەیشتووە. میدیای دەوڵەتیی ئێرانیش دەڵێت لانیکەم 37 کەس لە ئێران کوژراون.",
+   "title_ar": "هجوم على السفارة الأمريكية في الرياض",
+   "body_ar": "قال مسؤولان أمريكيان إنها أصيبت مرتين على الأقل واندلع فيها حريق. ولم يتضح بعد وقوع ضحايا. وتقول وسائل الإعلام الرسمية الإيرانية إن 37 شخصاً على الأقل قُتلوا في إيران.",
+   "title_en": "US embassy in Riyadh hit, fire reported",
+   "body_en": "Two US officials say it was hit at least twice and caught fire. It is not yet clear if anyone was hurt. Iranian state media say at least 37 people have been killed in Iran."
+  },
   {
    "id": "brk-20270102-0943-baghdad-embassy-drones",
    "at": "2027-01-02T09:43:22Z",
