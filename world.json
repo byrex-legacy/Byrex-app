@@ -1,6 +1,17 @@
 [
   {
     "cat": "security",
+    "country": "ئیمارات",
+    "at": "2027-01-02T08:42:45Z",
+    "title": "کەسێک لە دوبەی کوژرا و 2 بریندار بوون",
+    "body": "نووسینگەی ڕاگەیاندنی حکوومەتی دوبەی دەڵێت بەرگریی ئاسمانی هێرشێکی تێکشکاندووە و پاشماوەکەی بەر باڵەخانەیەک لە ناوچەی نەد شەبا کەوتووە. کوژراوەکە هاووڵاتییەکی هیندییە. سوپای پاسدارانی ئێرانیش دەڵێت شوێنی کەشتیگەلی پێنجەمی ئەمریکای لە بەحرەین و ڕاداری لە عومان پێکاوە، بەڵام ئەمە هێشتا پشتڕاست نەکراوەتەوە.",
+    "title_ar": "قتيل ومصابان في دبي",
+    "body_ar": "قال المكتب الإعلامي لحكومة دبي إن حطاماً ناتجاً عن اعتراض جوي سقط على مبنى في منطقة ند الشبا. والقتيل مواطن هندي. ويقول الحرس الثوري الإيراني إنه أصاب منشآت للأسطول الخامس الأمريكي في البحرين ورادارات في عُمان، لكن ذلك لم يتأكد بعد.",
+    "title_en": "One killed and 2 injured in Dubai",
+    "body_en": "The Dubai Media Office said debris from an air defence interception fell on a building in the Nad Al Sheba area. The person killed was an Indian national. Iran's IRGC says it hit US Fifth Fleet facilities in Bahrain and radars in Oman, but this is not yet confirmed."
+  },
+  {
+    "cat": "security",
     "country": "هەرێمی کوردستان",
     "at": "2027-01-02T08:35:07Z",
     "title": "4 هێرش کراوەتە سەر فڕۆکەخانەی هەولێر",
@@ -427,16 +438,5 @@
     "body_ar": "تراجع مؤشر S&P 500 بنسبة 1.2% إلى 7,245 نقطة في منتصف الجلسة، وخسر داو جونز 538 نقطة. وارتفع عائد السندات الأمريكية لأجل 10 سنوات إلى 5.18%. وضغط صعود النفط والتوتر مع إيران على الأسواق.",
     "title_en": "Wall Street falls on last day of 2026",
     "body_en": "By midday the S&P 500 was down 1.2% at 7,245 and the Dow had lost 538 points. The US 10-year Treasury yield rose to 5.18%. Higher oil and Iran tensions weighed on markets."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-31T17:45:00Z",
-    "title": "ئەمریکا باجی 15% دەخاتە سەر مسی پاڵێوراو",
-    "body": "ترەمپ باجی گومرگی 15% دەخاتە سەر هاوردەی مسی پاڵێوراو، لە ڕۆژی هەینییەوە. ئەم باجە لە 2028 دەبێتە 30%. نرخی مس لە نیویۆرک 9.9% بەرزبووەوە بۆ 6.02 دۆلار بۆ هەر پاوەندێک.",
-    "title_ar": "واشنطن تفرض رسوما بنسبة 15% على النحاس المكرر",
-    "body_ar": "تبدأ الولايات المتحدة يوم الجمعة تطبيق رسوم جمركية بنسبة 15% على واردات النحاس المكرر، على أن ترتفع إلى 30% في 2028. وقفزت عقود النحاس في نيويورك بنسبة 9.9% إلى 6.02 دولار للرطل.",
-    "title_en": "US puts 15% tariff on refined copper",
-    "body_en": "A 15% US tariff on refined copper imports takes effect on Friday and rises to 30% in 2028. New York copper futures jumped 9.9% to $6.02 a pound."
   }
 ]

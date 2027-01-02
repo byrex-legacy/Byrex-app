@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:35:07Z",
+ "updated": "2027-01-02T08:42:45Z",
  "analyses": [
   {
    "id": "xau-h2-20261230-19213",
@@ -1713,6 +1713,17 @@
   }
  ],
  "announce": [
+  {
+   "id": "brk-20270102-0842-dubai-debris",
+   "at": "2027-01-02T08:42:45Z",
+   "url": "#world",
+   "title": "کەسێک لە دوبەی کوژرا و 2 بریندار بوون",
+   "body": "حکوومەتی دوبەی دەڵێت پاشماوەی هێرشێکی تێکشکێنراو بەر باڵەخانەیەک کەوتووە. ئێرانیش دەڵێت شوێنی ئەمریکای لە بەحرەین و عومان پێکاوە، بەڵام هێشتا پشتڕاست نەکراوەتەوە.",
+   "title_ar": "قتيل ومصابان في دبي",
+   "body_ar": "قالت حكومة دبي إن حطام هجوم جرى اعتراضه سقط على مبنى. وتقول إيران إنها أصابت مواقع أمريكية في البحرين وعُمان، لكن ذلك لم يتأكد بعد.",
+   "title_en": "One killed and 2 injured in Dubai",
+   "body_en": "Dubai's government says debris from an intercepted attack fell on a building. Iran says it hit US sites in Bahrain and Oman, but this is not yet confirmed."
+  },
   {
    "id": "brk-20270102-1137-erbil-airport-four",
    "at": "2027-01-02T08:35:07Z",
