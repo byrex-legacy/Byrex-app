@@ -1,6 +1,17 @@
 [
   {
     "cat": "security",
+    "country": "قەتەر",
+    "at": "2027-01-02T05:42:47Z",
+    "title": "قەتەر و سعودیە هێرشی ئاسمانییان تێکشکاند",
+    "body": "وەزارەتی بەرگریی قەتەر دەڵێت هێرشی ئاسمانیی تێکشکاندووە، و وەزارەتی ناوخۆ دەڵێت بەپێی هەڵسەنگاندنی سەرەتایی کەس بریندار نەبووە. سعودیە دەڵێت 5 مووشەکی بالیستیی تێکشکاندووە کە لە ئێرانەوە بەرەو ناوچەی خەرج هاوێژرابوون، کە بنکەیەکی سەربازیی لێیە و هێزی ئەمریکای تێدایە. هێڵی ئاسمانیی قەتەر داوای لە گەشتیاران کردووە دۆخی گەشتەکانیان بپشکنن.",
+    "title_ar": "قطر والسعودية تعترضان هجمات جوية",
+    "body_ar": "قالت وزارة الدفاع القطرية إنها اعترضت هجمات جوية، وقالت وزارة الداخلية إن التقييم الأولي لم يسجل إصابات. وقالت السعودية إنها دمرت 5 صواريخ باليستية أُطلقت من إيران باتجاه محافظة الخرج، التي تضم قاعدة عسكرية فيها قوات أمريكية. ودعت الخطوط الجوية القطرية المسافرين إلى التحقق من حالة رحلاتهم.",
+    "title_en": "Qatar and Saudi Arabia intercept air attacks",
+    "body_en": "Qatar's Defence Ministry said it intercepted air attacks, and the Interior Ministry said an initial assessment found no injuries. Saudi Arabia said it destroyed 5 ballistic missiles fired from Iran towards Al-Kharj, which has a military base hosting US troops. Qatar Airways told passengers to check their flight status."
+  },
+  {
+    "cat": "security",
     "country": "ئێران",
     "at": "2027-01-02T04:41:42Z",
     "title": "ئێران: دامەزراوەی ئەتۆمیی فۆردۆ کراوەتە ئامانج",
@@ -427,16 +438,5 @@
     "body_ar": "صعد خام برنت صباح الخميس بنسبة 3.7% إلى نحو 87.5 دولار للبرميل، فيما بلغ خام غرب تكساس 79.29 دولار. وجاء الارتفاع على وقع هجمات الحوثيين على السعودية وتقارير عن دراسة ترامب توجيه ضربات جديدة لإيران. وارتفع برنت بنحو 43% منذ بداية 2026.",
     "title_en": "Brent jumps 3.7% to $87.5",
     "body_en": "Brent crude rose 3.7% on Thursday morning to about $87.5 a barrel, while WTI reached $79.29. The gains followed Houthi attacks on Saudi Arabia and reports that Trump is weighing new strikes on Iran. Brent is up about 43% in 2026."
-  },
-  {
-    "cat": "politics",
-    "country": "ئەمریکا",
-    "at": "2026-12-31T03:24:00Z",
-    "title": "ترەمپ بیر لە هێرشی نوێ بۆ سەر ئێران دەکاتەوە",
-    "body": "بەپێی ئەکسیۆس و نیویۆرک تایمز، ترەمپ ئێوارەی چوارشەممە لە مار-ئا-لاگۆ لەگەڵ ڕاوێژکارانی ئاسایشی نیشتمانی کۆبووەوە بۆ تاوتوێکردنی گەڕانەوە بۆ هێرشی سەربازی گەورە بۆ سەر ئێران. ئیسرائیل سوپاکەی خستە ئامادەباشی بەرز.",
-    "title_ar": "ترامب يدرس استئناف الضربات على إيران",
-    "body_ar": "أفاد موقع أكسيوس وصحيفة نيويورك تايمز بأن ترامب اجتمع مساء الأربعاء في مار-أ-لاغو مع مستشاريه للأمن القومي لبحث العودة إلى عمليات عسكرية كبيرة ضد إيران. ورفعت إسرائيل حالة التأهب في جيشها إلى الدرجة القصوى.",
-    "title_en": "Trump weighs renewed strikes on Iran",
-    "body_en": "Axios and The New York Times reported that Trump met his national security advisers at Mar-a-Lago on Wednesday evening to discuss resuming major military action against Iran. Israel put its military on high alert."
   }
 ]

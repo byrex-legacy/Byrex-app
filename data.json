@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:41:42Z",
+ "updated": "2027-01-02T05:42:47Z",
  "analyses": [
   {
    "id": "xau-h2-20261230-19213",
@@ -1713,6 +1713,17 @@
   }
  ],
  "announce": [
+  {
+   "id": "brk-20270102-0542-qatar-saudi-intercept",
+   "at": "2027-01-02T05:42:47Z",
+   "url": "#news",
+   "title": "قەتەر و سعودیە هێرشیان تێکشکاند",
+   "body": "وەزارەتی بەرگریی هەردوو وڵات ڕایانگەیاند. سعودیە دەڵێت 5 مووشەک لە ئێرانەوە هاوێژرابوون. قەتەر دەڵێت بەپێی زانیاریی سەرەتایی کەس بریندار نەبووە. ئەگەر گەشتت بە قەتەردا هەیە، دۆخی گەشتەکەت بپشکنە.",
+   "title_ar": "قطر والسعودية تعترضان هجمات جوية",
+   "body_ar": "أعلنت ذلك وزارتا الدفاع في البلدين. وقالت السعودية إن 5 صواريخ أُطلقت من إيران. وقالت قطر إن التقييم الأولي لم يسجل إصابات. إذا كانت رحلتك عبر قطر فتحقق من حالتها.",
+   "title_en": "Qatar and Saudi Arabia intercept attacks",
+   "body_en": "Both countries' defence ministries confirmed it. Saudi Arabia said 5 missiles were fired from Iran. Qatar said an initial assessment found no injuries. If you are flying via Qatar, check your flight status."
+  },
   {
    "id": "brk-20270102-0441-fordow-hit",
    "at": "2027-01-02T04:41:42Z",
