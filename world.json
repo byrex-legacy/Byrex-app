@@ -1,6 +1,17 @@
 [
   {
     "cat": "security",
+    "country": "عێراق",
+    "at": "2027-01-02T09:43:22Z",
+    "title": "5 هێرشی درۆن بۆ باڵیۆزخانەی ئەمریکا لە بەغدا",
+    "body": "دەزگای ڕاگەیاندنی ئەمنیی عێراق دەڵێت ئەمڕۆ 5 جار بە درۆن هێرش کراوەتە سەر باڵیۆزخانەکە، و هێشتا باسی قوربانی نەکراوە. حیزبی دیموکراتی کوردستانی ئێران دەڵێت ئێران بە درۆن هێرشی کردووەتە سەر بنکەیەکی حیزبەکە لە دۆڵی باڵیسان لە پارێزگای هەولێر. لە ئێرانیش، جێگری پارێزگاری فارس دەڵێت 13 کەس لەو پارێزگایە کوژراون و لانیکەم 20 کەس بریندار بوون.",
+    "title_ar": "5 هجمات بمسيّرات على السفارة الأمريكية ببغداد",
+    "body_ar": "قالت خلية الإعلام الأمني العراقية إن السفارة تعرّضت اليوم لخمس هجمات بطائرات مسيّرة، ولم ترد بعد تقارير عن ضحايا. وقال الحزب الديمقراطي الكردستاني الإيراني إن إيران هاجمت بمسيّرة مقراً له في وادي باليسان بمحافظة أربيل. وفي إيران، قال نائب محافظ فارس إن 13 شخصاً قُتلوا في المحافظة وأصيب 20 على الأقل.",
+    "title_en": "5 drone attacks on US embassy in Baghdad",
+    "body_en": "Iraq's Security Media Cell said the embassy came under five drone attacks today, and no casualties have been reported so far. The Kurdistan Democratic Party of Iran said Iran attacked one of its bases in the Balisan valley, Erbil province, with a drone. In Iran, the deputy governor of Fars said 13 people were killed in the province and at least 20 injured."
+  },
+  {
+    "cat": "security",
     "country": "ئیمارات",
     "at": "2027-01-02T08:42:45Z",
     "title": "کەسێک لە دوبەی کوژرا و 2 بریندار بوون",
@@ -427,16 +438,5 @@
     "body_ar": "صعد سعر الذهب بنسبة 1.6% إلى 3,590 دولار للأونصة. وارتفعت الفضة بنسبة 5% إلى 42.58 دولار. ويأتي ذلك وسط التوتر مع إيران وصعود أسعار النفط.",
     "title_en": "Gold up 1.6% to $3,590",
     "body_en": "Gold rose 1.6% to $3,590 an ounce. Silver gained 5% to $42.58. The move comes amid Iran tensions and higher oil prices."
-  },
-  {
-    "cat": "economy",
-    "country": "ئەمریکا",
-    "at": "2026-12-31T17:48:00Z",
-    "title": "وۆڵ ستریت لە دوایین ڕۆژی 2026 دابەزی",
-    "body": "لە نیوەڕۆدا S&P 500 بە 1.2% دابەزی بۆ 7,245 و داو جۆنز 538 خاڵ دابەزی. سوودی بۆندی 10 ساڵەی ئەمریکا گەیشتە 5.18%. بەرزبوونەوەی نەوت و گرژیی ئێران فشاریان خستە سەر بازاڕ.",
-    "title_ar": "وول ستريت تتراجع في آخر جلسات 2026",
-    "body_ar": "تراجع مؤشر S&P 500 بنسبة 1.2% إلى 7,245 نقطة في منتصف الجلسة، وخسر داو جونز 538 نقطة. وارتفع عائد السندات الأمريكية لأجل 10 سنوات إلى 5.18%. وضغط صعود النفط والتوتر مع إيران على الأسواق.",
-    "title_en": "Wall Street falls on last day of 2026",
-    "body_en": "By midday the S&P 500 was down 1.2% at 7,245 and the Dow had lost 538 points. The US 10-year Treasury yield rose to 5.18%. Higher oil and Iran tensions weighed on markets."
   }
 ]

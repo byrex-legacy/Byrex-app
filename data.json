@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:42:45Z",
+ "updated": "2027-01-02T09:43:22Z",
  "analyses": [
   {
    "id": "xau-h2-20261230-19213",
@@ -1713,6 +1713,17 @@
   }
  ],
  "announce": [
+  {
+   "id": "brk-20270102-0943-baghdad-embassy-drones",
+   "at": "2027-01-02T09:43:22Z",
+   "url": "#world",
+   "title": "5 هێرشی درۆن بۆ باڵیۆزخانەی ئەمریکا لە بەغدا",
+   "body": "دەزگای ڕاگەیاندنی ئەمنیی عێراق ڕایگەیاند، و هێشتا باسی قوربانی نەکراوە. حیزبی دیموکراتی کوردستانی ئێران دەڵێت ئێران بە درۆن هێرشی کردووەتە سەر بنکەیەکی لە باڵیسان. لە پارێزگای فارسی ئێرانیش 13 کەس کوژراون، بەپێی قسەی جێگری پارێزگار.",
+   "title_ar": "5 هجمات بمسيّرات على السفارة الأمريكية ببغداد",
+   "body_ar": "هذا ما أعلنته خلية الإعلام الأمني العراقية، ولم ترد بعد تقارير عن ضحايا. وقال الحزب الديمقراطي الكردستاني الإيراني إن إيران هاجمت بمسيّرة مقراً له في باليسان. وفي محافظة فارس الإيرانية قُتل 13 شخصاً، بحسب نائب المحافظ.",
+   "title_en": "5 drone attacks on US embassy in Baghdad",
+   "body_en": "Iraq's Security Media Cell said so, and no casualties have been reported so far. The Kurdistan Democratic Party of Iran said Iran attacked its base in Balisan with a drone. In Iran's Fars province, 13 people were killed, the deputy governor said."
+  },
   {
    "id": "brk-20270102-0842-dubai-debris",
    "at": "2027-01-02T08:42:45Z",
