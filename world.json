@@ -1,6 +1,17 @@
 [
   {
     "cat": "security",
+    "country": "ئیمارات",
+    "at": "2027-01-02T10:58:00Z",
+    "title": "ئیمارات: کەسێک کوژرا و 13 کەس بریندار بوون",
+    "body": "وەزارەتی دەرەوەی ئیمارات دەڵێت بریندارەکان هاووڵاتیی نیپاڵ و پاکستان و هیندستانن. لە ئەبوزەبی 2 کەسی تر بە سووکی بریندار بوون. وەزارەتی بەرگری تا دوای نیوەڕۆ چەند جارێکی تر ئاگاداریی هەڕەشەی مووشەکی بڵاو کردەوە.",
+    "title_ar": "الإمارات: قتيل و13 مصاباً",
+    "body_ar": "قالت وزارة الخارجية الإماراتية إن المصابين من الجنسيات النيبالية والباكستانية والهندية. وفي أبوظبي أصيب شخصان آخران بجروح طفيفة. وأصدرت وزارة الدفاع عدة تحذيرات أخرى من تهديد صاروخي حتى ما بعد الظهر.",
+    "title_en": "UAE: 1 killed and 13 injured",
+    "body_en": "The UAE Foreign Ministry said the injured are Nepali, Pakistani and Indian nationals. In Abu Dhabi, 2 more people were lightly injured. The Defence Ministry issued several more missile threat alerts into the afternoon."
+  },
+  {
+    "cat": "security",
     "country": "سعودیە",
     "at": "2027-01-02T10:42:42Z",
     "title": "هێرش کرایە سەر باڵیۆزخانەی ئەمریکا لە ڕیاز",
@@ -9,6 +20,17 @@
     "body_ar": "قال مسؤولان أمريكيان إن السفارة أصيبت مرتين على الأقل اليوم واندلع فيها حريق. ولم يتضح بعد ما إذا كان هناك قتلى أو جرحى. وقالت وزارة الدفاع السعودية إنها دمّرت اليوم 7 صواريخ باليستية إيرانية. وتقول وسائل الإعلام الرسمية الإيرانية إن 37 شخصاً على الأقل قُتلوا في الضربات على إيران.",
     "title_en": "US embassy in Riyadh hit, fire reported",
     "body_en": "Two US officials said the embassy was hit at least twice today and caught fire. It is not yet clear whether anyone was killed or injured. Saudi Arabia's Defence Ministry said it destroyed 7 Iranian ballistic missiles today. Iranian state media say at least 37 people have been killed in the strikes on Iran."
+  },
+  {
+    "cat": "security",
+    "country": "ئیسرائیل",
+    "at": "2027-01-02T10:17:00Z",
+    "title": "ئیسرائیل: خامنەیی لە مەشهەد پێکرا",
+    "body": "وتەبێژی سوپای ئیسرائیل دەڵێت مۆجتەبا خامنەیی لە هێرشەکانی شەوی ڕابردوو لە مەشهەد پێکراوە، بەڵام ئەنجامەکە هێشتا پشتڕاست نەکراوەتەوە. دەڵێت زیاتر لە 200 فڕۆکەی جەنگی سەدان ئامانجی سەربازییان لە ئێران پێکاوە.",
+    "title_ar": "إسرائيل: ضربنا خامنئي في مشهد",
+    "body_ar": "قال المتحدث باسم الجيش الإسرائيلي إن مجتبى خامنئي استُهدف في مشهد ضمن ضربات الليلة الماضية، لكن نتيجة الضربة لم تتأكد بعد. وأضاف أن أكثر من 200 طائرة حربية ضربت مئات الأهداف العسكرية في أنحاء إيران.",
+    "title_en": "Israel says it struck Khamenei in Mashhad",
+    "body_en": "The Israeli military spokesman said Mojtaba Khamenei was struck in Mashhad in last night's strikes, but the result is not yet confirmed. He said more than 200 warplanes hit hundreds of military targets across Iran."
   },
   {
     "cat": "security",
@@ -42,6 +64,28 @@
     "body_ar": "أعلنت خلية الإعلام الأمني العراقية أن مطار أربيل تعرّض لأربع هجمات اليوم. الرحلات في المطار متوقفة والأجواء العراقية مغلقة. وقالت وزارة الدفاع العراقية إن 3 جنود قُتلوا وأصيب 14 في ضربات جوية على الرطبة.",
     "title_en": "Erbil airport attacked four times today",
     "body_en": "Iraq's Security Media Cell said Erbil airport was attacked four times today. Flights at the airport are suspended and Iraqi airspace is closed. Iraq's Defence Ministry said 3 soldiers were killed and 14 wounded in airstrikes in Rutba."
+  },
+  {
+    "cat": "energy",
+    "country": "ئەمریکا",
+    "at": "2027-01-02T08:21:00Z",
+    "title": "ئەمریکا پشتیوانیی ئەمنیی کەشتییەکان لە هورمز ڕاگرت",
+    "body": "بلومبێرگ دەڵێت سوپای ئەمریکا بە کۆمپانیاکانی کەشتیوانیی ڕاگەیاندووە پشتیوانیی ئەمنیی بۆ پەڕینەوە لە گەرووی هورمز ڕاگرتووە. سوپا ئامۆژگاری کردووە کەشتییەکان نەپەڕنەوە و دەڵێت ناتوانێت سەلامەتییان دەستەبەر بکات. کاتی دەستپێکردنەوە دیاری نەکراوە.",
+    "title_ar": "واشنطن تعلّق الدعم الأمني للسفن في هرمز",
+    "body_ar": "ذكرت بلومبرغ أن الجيش الأمريكي أبلغ شركات الشحن بتعليق الدعم الأمني للسفن العابرة لمضيق هرمز. ونصح بعدم العبور، مؤكداً أنه لا يستطيع ضمان سلامة السفن وأطقمها. ولم يُحدَّد موعد لاستئناف الخدمة.",
+    "title_en": "US suspends security support for ships in Hormuz",
+    "body_en": "Bloomberg reported that the US military told shipping companies it has suspended security support for vessels crossing the Strait of Hormuz. It advised against transit and said it cannot guarantee the safety of ships or crews. No date was given for resuming the service."
+  },
+  {
+    "cat": "economy",
+    "country": "جیهان",
+    "at": "2027-01-02T08:00:00Z",
+    "title": "زێڕ و نەوت چاوەڕێی کرانەوەی بازاڕن",
+    "body": "زێڕی سپۆت ڕۆژی پێنجشەممە بە 3,578.50 دۆلار بۆ هەر ئۆنسەیەک داخرا، و بازاڕی کۆمێکس ئێوارەی یەکشەممە بە کاتی نیویۆرک دەکرێتەوە. نرخی نەوتی WTI لە بازرگانیی کۆتایی هەفتەی IG نزیکەی 8% بەرز بووەوە. هێرشەکانی سەر ئێران هێشتا لە نرخەکاندا دەرنەکەوتوون.",
+    "title_ar": "الذهب والنفط بانتظار افتتاح الأسواق",
+    "body_ar": "أغلق الذهب الفوري يوم الخميس عند 3,578.50 دولار للأونصة، وتُستأنف تداولات كومكس مساء الأحد بتوقيت نيويورك. وارتفع خام غرب تكساس نحو 8% في تداولات نهاية الأسبوع على منصة IG. ولم تنعكس الضربات على إيران بعد في أسعار الأسواق الرسمية.",
+    "title_en": "Gold and oil wait for markets to reopen",
+    "body_en": "Spot gold closed Thursday at $3,578.50 an ounce, and Comex trading reopens Sunday evening New York time. WTI crude rose nearly 8% in IG's weekend trading. The strikes on Iran are not yet reflected in regular market prices."
   },
   {
     "cat": "energy",
@@ -141,6 +185,28 @@
     "body_ar": "قالت وسائل الإعلام الرسمية الإيرانية إن سعيد جليلي، مستشار المرشد الأعلى وكبير المفاوضين النوويين سابقاً، قُتل مع أفراد من عائلته في الضربات الأمريكية الإسرائيلية. وقالت أيضاً إن 4 أشخاص قُتلوا في بندر عباس. وأعلن الجيش الكويتي أن دفاعاته الجوية تصدت لهجمات صاروخية.",
     "title_en": "Iranian media: Saeed Jalili killed",
     "body_en": "Iranian state media say Saeed Jalili, an adviser to the supreme leader and former chief nuclear negotiator, was killed with members of his family in the US and Israeli strikes. They also say 4 people were killed in Bandar Abbas. Kuwait's army said its air defences were responding to missile attacks."
+  },
+  {
+    "cat": "politics",
+    "country": "ئەمریکا",
+    "at": "2027-01-02T02:55:00Z",
+    "title": "دیموکراتەکان دەیانەوێت جەنگی ئێران ڕابگرن",
+    "body": "کۆنگرێسی نوێ ڕۆژی یەکشەممە دەست بە کار دەکات و دیموکراتەکان زۆرینەیان هەیە. حەکیم جێفریز دەڵێت ئەنجومەنی نوێنەران یاسایەکی پابەندکەر بۆ کۆتاییهێنان بە جەنگەکە پێشکەش دەکات و دەنگدان سەرەتای هەفتەی داهاتوو دەبێت. ترەمپ دەتوانێت ڤیتۆی بکات.",
+    "title_ar": "الديمقراطيون يسعون لوقف حرب إيران",
+    "body_ar": "يبدأ الكونغرس الجديد أعماله يوم الأحد بأغلبية ديمقراطية. وقال حكيم جيفريز إن مجلس النواب سيطرح تشريعاً ملزماً لإنهاء الحرب، على أن يجري التصويت مطلع الأسبوع المقبل. ويملك ترامب حق النقض.",
+    "title_en": "Democrats move to stop the Iran war",
+    "body_en": "The new Congress starts on Sunday with Democrats in control. Hakeem Jeffries said the House will advance binding legislation to end the war, with a vote early next week. Trump can veto it."
+  },
+  {
+    "cat": "security",
+    "country": "ئێران",
+    "at": "2027-01-02T02:48:00Z",
+    "title": "ئەمریکا بۆمبی GBU-43ی بەسەر دوورگەیەکی ئێراندا هاوێشت",
+    "body": "سەنتکۆم دەڵێت ئەم بۆمبە گەورەیەی بەسەر دوورگەیەکی ئێراندا هاویشتووە کە سوپای پاسداران بۆ هەڕەشە لە هاتوچۆی کەشتی لە گەرووی هورمز بەکاری دەهێنا. ئەمە یەکێکە لە گەورەترین بۆمبە نائەتۆمییەکانی ئەمریکا.",
+    "title_ar": "واشنطن تلقي قنبلة GBU-43 على جزيرة إيرانية",
+    "body_ar": "قالت القيادة المركزية الأمريكية إنها ألقت هذه القنبلة الضخمة على جزيرة إيرانية يستخدمها الحرس الثوري لتهديد الملاحة في مضيق هرمز. وتُعد من أكبر القنابل غير النووية لدى الولايات المتحدة.",
+    "title_en": "US drops GBU-43 bomb on an Iranian island",
+    "body_en": "CENTCOM said it dropped the massive bomb on an Iranian island that the IRGC used to threaten shipping in the Strait of Hormuz. It is one of the largest non-nuclear bombs in the US arsenal."
   },
   {
     "cat": "security",
@@ -372,71 +438,5 @@
     "body_ar": "قال الرئيس الأمريكي دونالد ترامب للصحفيين في فلوريدا إنه لا يوجد شيء وشيك ضد إيران، لكنه وصفها بأنها \"تسيء التصرف\". وجاءت تصريحاته بعد يوم من تقارير عن اجتماعه بكبار مساعديه لبحث ضربات جديدة.",
     "title_en": "Trump says nothing imminent on Iran",
     "body_en": "Donald Trump told reporters in Florida there is \"nothing imminent\" planned against Iran, but said Iran is \"misbehaving\". His remarks came a day after reports that he met top aides about possible new strikes."
-  },
-  {
-    "cat": "security",
-    "country": "ئێران",
-    "at": "2027-01-01T00:00:00Z",
-    "title": "تەقینەوە لە بەندەر عەباس و قەشم، ئەمریکا هێرش ڕەت دەکاتەوە",
-    "body": "میدیای فەرمی ئێران باسی تەقینەوەی لە بەندەر عەباس و دوورگەی قەشم کرد. بەرپرسانی ئێران گوتیان تەقینەوەکان کۆنترۆڵکراو بوون و لە دەریادا ڕوویانداوە. کۆشکی سپی هەر هێرشێکی ئەمریکی ڕەتکردەوە.",
-    "title_ar": "انفجارات في بندر عباس وقشم وواشنطن تنفي شن ضربات",
-    "body_ar": "أفادت وسائل الإعلام الرسمية الإيرانية بوقوع انفجارات في بندر عباس وجزيرة قشم. وقال مسؤولون إيرانيون إنها تفجيرات محكومة في البحر. ونفى البيت الأبيض تنفيذ أي ضربات أمريكية.",
-    "title_en": "Blasts in Bandar Abbas and Qeshm, US denies strikes",
-    "body_en": "Iranian state media reported explosions in Bandar Abbas and on Qeshm Island. Iranian officials said they were controlled blasts at sea. The White House denied any US strikes."
-  },
-  {
-    "cat": "security",
-    "country": "سعودیە",
-    "at": "2026-12-31T23:16:00Z",
-    "title": "هاوپەیمانی: مووشەک و درۆنی حووسییەکان بۆ ڕیاز گیران",
-    "body": "هاوپەیمانی بە سەرکردایەتی سعودیە گوتی مووشەکێکی کرووز و دوو درۆن و بەلەمێکی بۆمبڕێژکراوی حووسییەکانی لەناوبردووە. مووشەکەکە ڕووی لە ناوچەی ڕیاز بووە. هاوپەیمانی هەروەها گوتی 26 مینی دەریایی لە باشووری دەریای سوور لابردووە.",
-    "title_ar": "التحالف يعترض صاروخا ومسيرتين للحوثيين باتجاه الرياض",
-    "body_ar": "أعلن التحالف بقيادة السعودية اعتراض وتدمير صاروخ كروز ومسيرتين وزورق مفخخ أطلقها الحوثيون. وكان الصاروخ يستهدف منطقة الرياض. كما أعلن التحالف إزالة 26 لغما بحريا في جنوب البحر الأحمر.",
-    "title_en": "Coalition downs Houthi missile and drones aimed at Riyadh",
-    "body_en": "The Saudi-led coalition said it destroyed a Houthi cruise missile, two drones and an explosive-laden boat. The missile was aimed at the Riyadh region. The coalition also said it removed 26 naval mines from the southern Red Sea."
-  },
-  {
-    "cat": "security",
-    "country": "عومان",
-    "at": "2026-12-31T22:56:00Z",
-    "title": "تەقینەوەیەک لە نزیک کەشتییەکی نەوت لە ڕۆخی سوحاری عومان",
-    "body": "UKMTO ڕایگەیاند تەقینەوەیەک لە تەنێکی نەناسراوەوە نزیکەی 9 میلی دەریایی لە باکووری سوحار ڕوویداوە. هیچ قوربانییەک ڕانەگەیەندراوە و ناوی کەشتییەکە و سەرچاوەی تەنەکە ئاشکرا نەکراوە.",
-    "title_ar": "انفجار قرب ناقلة قبالة صحار في عُمان",
-    "body_ar": "أعلنت هيئة عمليات التجارة البحرية البريطانية UKMTO وقوع انفجار ناجم عن مقذوف مجهول على بعد نحو 9 أميال بحرية شمال صحار. ولم يبلغ عن إصابات، ولم يكشف عن اسم السفينة أو مصدر المقذوف.",
-    "title_en": "Explosion near tanker off Sohar, Oman",
-    "body_en": "UKMTO reported an explosion from an unknown projectile about 9 nautical miles north of Sohar. No casualties were reported, and the ship and the source of the projectile were not named."
-  },
-  {
-    "cat": "security",
-    "country": "هیندستان",
-    "at": "2026-12-31T20:15:00Z",
-    "title": "3 دەریاوان دوای هێرش لە هورمز ونن، 2یان هیندین",
-    "body": "دوای هێرش بۆ سەر تانکەری MT Al Faya لە گەرووی هورمز، 3 کەس لە دەستەی کارمەندان ونن. 2 لەوانە هیندین. کۆنسوڵخانەی هیندستان لە دوبەی گوتی گەڕان و ڕزگارکردن بەردەوامە.",
-    "title_ar": "فقدان 3 بحارة بينهم هنديان بعد هجوم على ناقلة في هرمز",
-    "body_ar": "فُقد 3 من أفراد طاقم الناقلة MT Al Faya بعد تعرضها لهجوم في مضيق هرمز، بينهم بحاران هنديان. وقالت القنصلية الهندية في دبي إن عمليات البحث والإنقاذ مستمرة.",
-    "title_en": "3 crew missing after Hormuz tanker attack, 2 Indian",
-    "body_en": "Three crew members are missing after the tanker MT Al Faya was attacked in the Strait of Hormuz. Two of them are Indian. India's consulate in Dubai said search and rescue is underway."
-  },
-  {
-    "cat": "politics",
-    "country": "ئێران",
-    "at": "2026-12-31T19:45:00Z",
-    "title": "ئێران کۆبوونەوەیەک لەگەڵ وڵاتانی ناوچەکە ساز دەکات",
-    "body": "بەپێی ڕۆیتەرز، ئێران پلانی کۆبوونەوەیەک لەگەڵ وەزیرانی دەرەوەی قەتەر و تورکیا و سعودیە و میسر و پاکستان دادەنێت. گوتراوە کۆبوونەوەکە ڕۆژی یەکشەممە دەبێت، هێشتا پشتڕاست نەکراوەتەوە. میری قەتەر و ترەمپ تەلەفۆنیان کرد بۆ کەمکردنەوەی گرژی.",
-    "title_ar": "إيران تخطط لاجتماع مع وزراء خارجية دول المنطقة",
-    "body_ar": "ذكرت رويترز أن إيران تعتزم عقد اجتماع مع وزراء خارجية قطر وتركيا والسعودية ومصر وباكستان. وأفادت تقارير بأنه سيعقد يوم الأحد، ولم يتأكد ذلك بعد. وبحث أمير قطر وترامب هاتفيا سبل خفض التصعيد.",
-    "title_en": "Iran plans meeting with regional foreign ministers",
-    "body_en": "Iran plans a meeting with the foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan, Reuters reported. It is reportedly set for Sunday, not yet confirmed. Qatar's emir and Trump spoke by phone about de-escalation."
-  },
-  {
-    "cat": "energy",
-    "country": "جیهان",
-    "at": "2026-12-31T17:50:00Z",
-    "title": "نەوتی برێنت 6.5% بەرزبووەوە بۆ 89.79 دۆلار",
-    "body": "نرخی نەوتی برێنت لە دوایین ڕۆژی بازرگانی 2026 بە ڕێژەی 6.5% بەرزبووەوە بۆ 89.79 دۆلار. نەوتی ئەمریکی WTI بە 5.7% گەیشتە 80.70 دۆلار. هۆکارەکە هەواڵی بیرکردنەوەی ترەمپە لە هێرشی نوێ بۆ سەر ئێران.",
-    "title_ar": "خام برنت يقفز 6.5% إلى 89.79 دولار",
-    "body_ar": "ارتفع خام برنت بنسبة 6.5% إلى 89.79 دولار في آخر جلسات تداول عام 2026. وصعد الخام الأمريكي WTI بنسبة 5.7% إلى 80.70 دولار. وجاء الارتفاع بعد تقارير عن دراسة ترامب توجيه ضربات جديدة لإيران.",
-    "title_en": "Brent jumps 6.5% to $89.79",
-    "body_en": "Brent crude rose 6.5% to $89.79 on the last trading day of 2026. US WTI crude gained 5.7% to $80.70. The rise follows reports that Trump is weighing new strikes on Iran."
   }
 ]
