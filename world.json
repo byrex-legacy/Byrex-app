@@ -2,6 +2,17 @@
   {
     "cat": "security",
     "country": "ئێران",
+    "at": "2027-01-02T04:41:42Z",
+    "title": "ئێران: دامەزراوەی ئەتۆمیی فۆردۆ کراوەتە ئامانج",
+    "body": "ڕێکخراوی وزەی ئەتۆمیی ئێران دەڵێت مەترسیی تیشکی ئەتۆمی بۆ ناوچەکانی دەوروبەر نییە. ترەمپ بە نیویۆرک تایمزی وت ئەگەری کوژرانی موجتەبا خامنەیی و فەرماندەی سپای پاسداران \"50 بە 50، لەوانەیە 70 بە 30\" بێت، بەڵام ئەمە پشتڕاست نەکراوەتەوە. فڕۆکەخانەی دوبەی دەڵێت بەشێک لە ئاسمانی ئیمارات داخراوە و هەندێک گەشت دواکەوتوون یان هەڵوەشاونەتەوە.",
+    "title_ar": "إيران: منشأة فوردو النووية تعرضت للقصف",
+    "body_ar": "تقول منظمة الطاقة الذرية الإيرانية إنه لا خطر إشعاعياً على المناطق المجاورة. وقال ترامب لصحيفة نيويورك تايمز إن احتمال مقتل مجتبى خامنئي وقائد الحرس الثوري هو \"50-50، وربما 70-30\"، لكن ذلك غير مؤكد. ويقول مطار دبي إن أجواء الإمارات مغلقة جزئياً وإن بعض الرحلات تأخرت أو أُلغيت.",
+    "title_en": "Iran says Fordow nuclear site was hit",
+    "body_en": "Iran's Atomic Energy Organization says there is no radiation risk to nearby areas. Trump told the New York Times the chance that Mojtaba Khamenei and the IRGC chief were killed is \"50-50, maybe 70-30\", but this is not confirmed. Dubai airport says UAE airspace is partly closed and some flights are delayed or cancelled."
+  },
+  {
+    "cat": "security",
+    "country": "ئێران",
     "at": "2027-01-02T03:42:02Z",
     "title": "میدیای ئێران: سەعید جەلیلی کوژرا",
     "body": "میدیای فەرمیی ئێران دەڵێت سەعید جەلیلی، ڕاوێژکاری ڕابەری باڵا و سەرۆکی پێشووی دانوستانکارانی ئەتۆمی، لەگەڵ ئەندامانی خێزانەکەی لە هێرشەکانی ئەمریکا و ئیسرائیلدا کوژرا. هەروەها دەڵێت 4 کەس لە بەندەر عەباس کوژراون. سوپای کوەیتیش وتی بەرگریی ئاسمانییەکەی ڕووبەڕووی هێرشی مووشەکی بووەتەوە.",
@@ -427,16 +438,5 @@
     "body_ar": "أفاد موقع أكسيوس وصحيفة نيويورك تايمز بأن ترامب اجتمع مساء الأربعاء في مار-أ-لاغو مع مستشاريه للأمن القومي لبحث العودة إلى عمليات عسكرية كبيرة ضد إيران. ورفعت إسرائيل حالة التأهب في جيشها إلى الدرجة القصوى.",
     "title_en": "Trump weighs renewed strikes on Iran",
     "body_en": "Axios and The New York Times reported that Trump met his national security advisers at Mar-a-Lago on Wednesday evening to discuss resuming major military action against Iran. Israel put its military on high alert."
-  },
-  {
-    "cat": "security",
-    "country": "سعودیە",
-    "at": "2026-12-31T01:06:00Z",
-    "title": "حوسییەکان داوای چۆڵکردنی بورجێکی ڕیاز دەکەن",
-    "body": "حوسییەکان داوایان کرد بورجی بازرگانی مەجدوول لە ڕیاز بە خێرایی چۆڵ بکرێت و وتیان بووەتە ئامانجێکی ڕەوا. بەرگری شارستانی سعودیە ئاگادارییەکی مەترسی بۆ ڕیاز بڵاوکردەوە و دواتر ڕایگەیاند مەترسییەکە نەماوە. ڕوون نییە ئاگادارییەکە پەیوەندی بە هەڕەشەکەوە هەبووبێت.",
-    "title_ar": "الحوثيون يطالبون بإخلاء برج تجاري في الرياض",
-    "body_ar": "دعا الحوثيون إلى الإخلاء الفوري لبرج المجدول التجاري في الرياض، معتبرين أنه أصبح هدفا مشروعا. وأصدر الدفاع المدني السعودي تحذيرا من خطر محتمل في الرياض ثم أعلن زواله لاحقا. ولم يتضح ما إذا كان التحذير مرتبطا بتهديد الحوثيين.",
-    "title_en": "Houthis urge evacuation of Riyadh tower",
-    "body_en": "The Houthis called for the immediate evacuation of Riyadh's Al Majdoul commercial tower, saying it had become a legitimate target. Saudi Civil Defence issued a danger warning for Riyadh and later gave the all clear. It is unclear whether the warning was linked to the threat."
   }
 ]

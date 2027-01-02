@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:42:02Z",
+ "updated": "2027-01-02T04:41:42Z",
  "analyses": [
   {
    "id": "xau-h2-20261230-19213",
@@ -1713,6 +1713,17 @@
   }
  ],
  "announce": [
+  {
+   "id": "brk-20270102-0441-fordow-hit",
+   "at": "2027-01-02T04:41:42Z",
+   "url": "#news",
+   "title": "ئێران: دامەزراوەی فۆردۆ کراوەتە ئامانج",
+   "body": "ئێران دەڵێت مەترسیی تیشکی ئەتۆمی نییە. ترەمپ دەڵێت لەوانەیە موجتەبا خامنەیی کوژرابێت، بەڵام پشتڕاست نەکراوەتەوە. بەشێک لە ئاسمانی ئیمارات داخراوە.",
+   "title_ar": "إيران: منشأة فوردو تعرضت للقصف",
+   "body_ar": "تقول إيران إنه لا خطر إشعاعياً. ويقول ترامب إن مجتبى خامنئي ربما قُتل، لكن ذلك غير مؤكد. وأُغلقت أجواء الإمارات جزئياً.",
+   "title_en": "Iran says Fordow nuclear site was hit",
+   "body_en": "Iran says there is no radiation risk. Trump says Mojtaba Khamenei may have been killed, but this is not confirmed. UAE airspace is partly closed."
+  },
   {
    "id": "brk-20270102-0342-jalili-killed",
    "at": "2027-01-02T03:42:02Z",
